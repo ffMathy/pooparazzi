@@ -33,11 +33,11 @@
     },
     "BottleFeed": {
       "shots": "31e7d86caf588259",
-      "look": "410471ce289619d34698939058d9f3ac8dd5a68c524fec32130f21be7b78a2d4"
+      "look": "a5683dcde1f662b770baa5725fa7c17cd15e72c95a644b370fe9a64673ced2b5"
     },
     "BreastFeed": {
       "shots": "617f56cc6964116c",
-      "look": "214e2c38043d99d0c0189a1118f3e8a096897b429e74ab394ffaf4d50f1cc8de"
+      "look": "b7e74def05ca17f83eb99bd4b9d864a77b2eb7e7e329cfaf2b85cf18920dff26"
     },
     "CoverWidget": {
       "shots": "f7f87aae5e6015b3",
@@ -77,7 +77,7 @@
     },
     "Feeds": {
       "shots": "e7367d3212ebac5c",
-      "look": "b50865b3b45687ccddf59a2c156e00cafa6051807c7989f0b430f23aa1f8262e"
+      "look": "ddd2f2729b6555c553f6aa6d21e5943c13dae94d347c30411355580d53e4166c"
     },
     "FeedWhileAsleep": {
       "shots": "de2f8973fb9d1af5",
@@ -141,7 +141,7 @@
     },
     "RepeatFeed": {
       "shots": "0bbd1bf1fa853f78",
-      "look": "a5bdc2c9d73af60937203150d9b74e82d3651f76c845a36f9a4779e929c506e9"
+      "look": "11c82e843e675aa4e4f8e3817f55cd2d1a75e8a3c2408ae5ae066e67413cf02a"
     },
     "ReviewPrompt": {
       "shots": "5cdadf317452b1ab",
@@ -169,7 +169,7 @@
     },
     "Sleep": {
       "shots": "46c93df58d2296fc",
-      "look": "fb43c1dc6a86c5f87de4f119623840608dd890de4e596725f41479ed612e0d58"
+      "look": "df842074470a565a7a2ea2bf2c03d2ce6f8bcd08a914e1818baaafa49466aea3"
     },
     "SleepNotification": {
       "shots": "c50f1a5ed1186255",
@@ -177,7 +177,7 @@
     },
     "StartSleep": {
       "shots": "8b9230398387890e",
-      "look": "d8f7618adbf125f8e9615ac2ab483a4d432b6480f6c4a6792f1ca0fec5a8fc67"
+      "look": "8d4d114774f5b2d3ae650f98a95b8fd60ea60cecb6c73a199f2b365bf0b4da17"
     },
     "StatisticsChart": {
       "shots": "953bfa801efe867c",
@@ -205,7 +205,7 @@
     },
     "WakeUp": {
       "shots": "335bcb00ed3530f5",
-      "look": "40adb13e1be7b1eff0363f826990d84cc250d137c735438de4ebdbd5788e8506"
+      "look": "104ce109dcf228472e0a94c8d9d38afd7342e263152b16325d6920ee555a6b13"
     },
     "Watch": {
       "shots": "041099e78ee7aba1",
