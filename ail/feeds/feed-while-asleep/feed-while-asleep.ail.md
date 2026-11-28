@@ -26,7 +26,7 @@ node FeedWhileAsleep : flow   level: experience
       Given the Feed sheet of a sleep that started 20 minutes ago, nudged back 10 minutes
       When the parent taps Food
       Then the sleep has ended at the feed's time: Home reads "Awake" since then, and the sleep button "Start sleep"
-      And Today counts the sleep from its start to the feed, 10 minutes in clock minutes
+      And Today counts the sleep from its start to the feed in clock minutes ("10m", or "11m" when the minute turned between the start and the feed)
     Scenario: a feed seconds after the sleep began cancels it
       Given a sleep started 20 minutes ago, and the Feed sheet opened seconds later and nudged back 20 minutes
       When the parent taps Food

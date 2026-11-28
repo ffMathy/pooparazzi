@@ -1,4 +1,4 @@
-// ail-derived-from: DiaperWhileAsleep@37c516d16f30477a
+// ail-derived-from: DiaperWhileAsleep@fbdb8867baf5bd06
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.Assert.assertTrue

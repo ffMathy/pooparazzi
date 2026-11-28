@@ -17,7 +17,7 @@ node DiaperWhileAsleep : flow   level: experience
       Given the Diaper sheet of a sleep that started 20 minutes ago, Pee ticked
       When the parent taps Save
       Then the sleep has ended at the change's time: Home reads "Awake" since then, and the sleep button "Start sleep"
-      And Home's diaper row reads "Pee", and Today counts the sleep from its start to the change, 20 minutes in clock minutes
+      And Home's diaper row reads "Pee", and Today counts the sleep from its start to the change in clock minutes ("20m", or "21m" when the minute turned between the start and the change)
     Scenario: a diaper before the sleep began leaves it running
       Given the Diaper sheet of a sleep that started 20 minutes ago
       When the parent taps −15m and then −10m
