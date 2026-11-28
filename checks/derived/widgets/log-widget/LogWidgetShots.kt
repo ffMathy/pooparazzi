@@ -1,4 +1,4 @@
-// ail-derived-from: LogWidget@f44ac579878b21e2
+// ail-derived-from: LogWidget@88ada0d4008d6833
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.After

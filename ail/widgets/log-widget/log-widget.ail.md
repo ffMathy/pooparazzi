@@ -49,7 +49,7 @@ node LogWidget : flow   level: experience
       because "a 2×2 falls back to the 4×2 content without the status row" (DESIGN_SPEC §10.11)
   look
     The widget is pictured alone on the home screen's wallpaper: a panel in color.surface.container with the system's widget
-      corner. The 4×2 at 358 × 208: padding 12dp; the 48dp status row (receipt or notice text 15sp color.text after a 16dp check icon in
+      corner. The 4×2 at 358 × 208: padding 12dp at the sides and bottom; at the top, flush with the panel's edge, the 48dp status row (receipt or notice text 15sp color.text after a 16dp check icon in
       color.text.dim, Undo in color.primary at the end); under it the three buttons side by side, 8dp apart, radius 20dp, each
       a 24dp icon over its label in 15sp, then the history and upcoming lines in 12sp after 12dp icons, in the button's
       on-container colour (feed.on.container, diaper.on.container, sleep.on.container); the lines and the icons centred in their

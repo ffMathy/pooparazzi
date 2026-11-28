@@ -9,9 +9,9 @@ node SignedIn : flow   level: experience
         any time, and delete the account and what it stored from inside the app.   <- Account
   what
     Scenario: the account screen signed in
-      Given a phone signed in by email as "parent@example.com", agreed to the backup, backed up at 14:31
+      Given a phone signed in by email as "parent@example.com", agreed to the backup, and backed up just now
       When the parent opens Settings › Account
-      Then it reads "Signed in as" and "parent@example.com", "Backed up · 14:31", with "Back up now", "Sign out" and "Delete account…"
+      Then it reads "Signed in as" and "parent@example.com", "Backed up ·" and the backup's time ("Backed up · 14:31"), with "Back up now", "Sign out" and "Delete account…"
       And "Signing out keeps the log on this phone."
     Scenario: signing out
       Given the Account screen signed in as "parent@example.com"

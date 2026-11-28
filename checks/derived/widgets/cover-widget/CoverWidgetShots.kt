@@ -1,4 +1,4 @@
-// ail-derived-from: CoverWidget@d5b40d342897885d
+// ail-derived-from: CoverWidget@f7f87aae5e6015b3
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.After
