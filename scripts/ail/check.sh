@@ -45,8 +45,19 @@ case "$1" in
       curl -sf http://127.0.0.1:8080/ >/dev/null || { tail -20 "$log" >&2; exit 1; }
     fi
     "${gradle[@]}" ":$module:testDebugUnitTest" --tests "$class" --rerun -Pail.shots="${AIL_SHOTS_DIR:-}" "${derived[@]}" || status=$?
-    if [[ $kind == e2e ]]; then
-      if [[ -f "$results/TEST-$class.xml" ]]; then cp "$results/TEST-$class.xml" "$3"; fi
+    if [[ -f "$results/TEST-$class.xml" ]]; then
+      # Kept under .ail/reports/, since the next check's run replaces Gradle's results.
+      mkdir -p .ail/reports && cp "$results/TEST-$class.xml" ".ail/reports/${node}${suffix}.xml"
+      if [[ $kind == e2e ]]; then cp "$results/TEST-$class.xml" "$3"; fi
+      # A failure says which scenario failed and why, where the build's own output shows it.
+      if (( status != 0 )); then
+        python3 - "$results/TEST-$class.xml" >&2 <<'EOF' || true
+import sys, xml.etree.ElementTree as ET
+for case in ET.parse(sys.argv[1]).getroot().iter("testcase"):
+    for failure in case.findall("failure"):
+        print(f"✗ {case.get('name')}: {(failure.get('message') or '').strip()[:1500]}")
+EOF
+      fi
     fi
     exit $status ;;
   *)
