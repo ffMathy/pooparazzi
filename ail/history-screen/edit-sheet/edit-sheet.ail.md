@@ -57,8 +57,8 @@ node EditSheet : flow   level: experience
       Close (24dp), the title in type.titleLarge, Delete in type.labelLarge color.error with its icon; the day in type.dataMedium
       color.text.dim
     A block: its label in type.labelMedium color.text.dim with the day chip at the end (48/40dp, 1dp color.outline border); the
-      time field 342 × 80, radius 20dp, fill color.time.field, a clock icon, the time in type.displaySmall color.text and "was …"
-      in type.dataMedium color.text.dim; the four nudges in equal size.chip pills
+      time field 342 × 80, radius 20dp, fill color.time.field, a clock icon, the time in type.displaySmall color.text, shrinking in 2sp steps down to 28sp where it and
+      "was …" do not fit on one line, and "was …" in type.dataMedium color.text.dim; the four nudges in equal size.chip pills
     The duration row: the moon in sleep.strong, "Duration 1h 05m" in type.titleMedium and " · was 1h 00m" in type.dataMedium
       color.text.dim; the validation slot (48dp) in color.error while a rule blocks Save
     The footer: Cancel in type.labelLarge color.text.dim; Save 160 × 56, radius 28dp, fill color.primary.container (Night)

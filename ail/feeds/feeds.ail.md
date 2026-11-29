@@ -62,7 +62,7 @@ node Feeds : flow   level: experience
     The sheet: a bottom sheet over Home and a color.scrim, fill color.sheet, top corners radius.sheet, padding gutter.sheet;
       the title in type.titleLarge color.text over the time line in type.dataMedium color.text.dim, Cancel at the end in
       type.labelLarge color.text.dim; under them one row of the four nudges, as on the sleep receipt
-    The rows: full width, 72dp tall, radius.button, gap 8dp; Breast, Bottle and Food filled feed.container, a 32dp icon
+    The rows: full width, at least 72dp tall and taller where their line wraps (Bottle's "Then milk or formula and the amount, if you like" takes two lines on the phone), radius.button, gap 8dp; Breast, Bottle and Food filled feed.container, a 32dp icon
       in feed.strong, the label in type.headlineSmall feed.on.container over the supporting line in type.bodyMedium
       feed.on.container; Just the time outlined 1dp color.outline with no fill, the clock icon, its label in color.text
   copy

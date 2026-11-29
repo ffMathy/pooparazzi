@@ -49,7 +49,7 @@ node YourBaby : flow   level: experience
       because "unknown, confirm with the owner"
   look
     Full screen on color.background, padding gutter.phone, a column with 12dp between its parts: "Your baby" in
-      type.headlineSmall color.text, the optional line in type.bodyMedium color.text.dim, the Name field (outlined,
+      type.headlineSmall color.text, the optional line in type.bodyMedium color.text.dim, 28dp above the Name field (a 4dp spacer between the column's 12dp gaps), the Name field (outlined,
       16dp corners, color.outline, label "Name", placeholder "Baby", the text in type.titleMedium), the birth date pill
       (outlined, the plus icon, or the edit icon once a date is picked), the why line in type.bodyMedium color.text,
       the hint in type.bodySmall color.text.dim; then Continue, filled color.primary.container, full width, and

@@ -12,7 +12,7 @@ node WokenByLog : flow   level: experience
       Given notifications allowed, and a sleep started 20 minutes ago
       When the parent logs a pee on Home's Diaper sheet now
       Then the shade shows "Woke up at" the time now, over "The diaper change ended the sleep · Slept" the sleep's length ("Slept 20m")
-      And expanded it reads "The diaper change ended the sleep", then "Slept" its length "·" its start "–" its end, then "Pee just now ·" the time, then the Today line
+      And expanded it reads "The diaper change ended the sleep", then "Slept" its length "·" its start "–" its end, then "Pee" how long since the change in clock minutes ("just now" within its minute, "1m ago" once it turns) "·" the time, then the Today line
       And it has the buttons "−5m", "−10m" and "−15m"
     Scenario: a feed ends the sleep
       Given notifications allowed, and a sleep started 20 minutes ago
