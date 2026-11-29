@@ -33,11 +33,11 @@
     },
     "BottleFeed": {
       "shots": "31e7d86caf588259",
-      "look": "3445d84ff8208e150b01400dd9f3343d773e55e7c4d4d45aa03091bf2bee6026"
+      "look": "f2956e387d9ca7df88bb0586cb9c3fc7c73940ccc9a370cccedde43bc33f7ecc"
     },
     "BreastFeed": {
       "shots": "617f56cc6964116c",
-      "look": "10cf14a10b0f3959fb6a35d4113657dae79bd5f60262e3ea087ba40324ede6ef"
+      "look": "477be22a8eb142a3d3cd2f53d7ac4823907c1e581f669fd006113ecf97f8d0b6"
     },
     "CoverWidget": {
       "shots": "f7f87aae5e6015b3",
@@ -53,11 +53,11 @@
     },
     "Diapers": {
       "shots": "5c6ee494a3a93b89",
-      "look": "57ed9002f387c0a37afe38bac85d07ccee846df4e40ec6d536bbf0d6ac3001db"
+      "look": "7c83c5028259f8fef9976c1449213c09d9caa71fd067fcb80b61fec7b5bffd39"
     },
     "DiaperWhileAsleep": {
       "shots": "fbdb8867baf5bd06",
-      "look": "2cc5f9663478251b6fdff2fff6c5e01f3cdf21fed9398c04c6bc969b55ad602e"
+      "look": "c1fb7958baddae8d41c7fda60fa6fe8ff0db2f3f211b9873281a8935cec7c88a"
     },
     "EditDiaper": {
       "shots": "aea8898b9d6a2c32",
@@ -77,11 +77,11 @@
     },
     "Feeds": {
       "shots": "ff6727125b271a87",
-      "look": "ddd2f2729b6555c553f6aa6d21e5943c13dae94d347c30411355580d53e4166c"
+      "look": "2635010b9e084e73d67cd28d41d182a190cc1cdc43f43ac33f74d73eddb5708f"
     },
     "FeedWhileAsleep": {
       "shots": "de2f8973fb9d1af5",
-      "look": "7becb64a5a14a6e3a0e211452ea8c21168b99abebfaa97d7d8dd6a6da1fab025"
+      "look": "8f80d885d7f78b4a3add7d14664448ebcff3570072dffa0cc0a42fae4b6f2215"
     },
     "ForecastLines": {
       "shots": "b7b20072a7aa888f",
@@ -89,7 +89,7 @@
     },
     "ForgotToLog": {
       "shots": "61bfc5b5ba4295ad",
-      "look": "0ca9cfd8bd8129d8b2a984f8b16dce3c6fb70c50aa76e165540cf644049650c3"
+      "look": "a4af1e1852266e2e147d864fba503721726ec756399d75f3394bb9ed0a3019b3"
     },
     "HistoryScreen": {
       "shots": "fb20a929c55a2b79",
@@ -97,7 +97,7 @@
     },
     "HomeLamp": {
       "shots": "74724a38a2505ca2",
-      "look": "3c2fc67e7dae423ff2ef7942b10500a4e75881ce07ba61e2a973ac621040d86b"
+      "look": "01897db9736c991b02d1ffbc4028547c6b1688f9fd79b0fe6eb6398699589444"
     },
     "HomeStatus": {
       "shots": "1194af6f177bace5",
@@ -125,7 +125,7 @@
     },
     "PoopDetails": {
       "shots": "a1fd3f6bf25f05a0",
-      "look": "10c93af54310985081202d938d7ad821bb06c078a4a1430c21d42c0418476c7d"
+      "look": "537ca81a26e9641c0097e8910cf19a5ad284ce96bf35a4bfe1fd254b5045e30d"
     },
     "QuickWidget": {
       "shots": "058a728f52c399af",
@@ -137,11 +137,11 @@
     },
     "RepeatDiaper": {
       "shots": "952f279b85322425",
-      "look": "d32c16ac30a00f32c61ccc3b0d6f5a97cf71acb52a4c6f3002597e19480bf8ec"
+      "look": "5082e9467b114d7bd5fae478fda5e69d23545752fb3e55b02c8ffbcdf7db61e8"
     },
     "RepeatFeed": {
       "shots": "0bbd1bf1fa853f78",
-      "look": "2db7fa3a76db1e7c385f86bba129546caab6dbab0eaae7e305207d71100a174a"
+      "look": "1115bfbdd58bdf8e19a363a01c535584a78b0b3fba83f3168a72cb668e622675"
     },
     "ReviewPrompt": {
       "shots": "5cdadf317452b1ab",
@@ -169,7 +169,7 @@
     },
     "Sleep": {
       "shots": "46c93df58d2296fc",
-      "look": "00a62226c24e47ffabecfe2fcd1af1aa98412aa405566ff003cbb1f8b785c33c"
+      "look": "84db67918162cc2adf436101590aa44cf67310f42af05de9f9f1eccd3a5b59c7"
     },
     "SleepNotification": {
       "shots": "c50f1a5ed1186255",
@@ -177,7 +177,7 @@
     },
     "StartSleep": {
       "shots": "8b9230398387890e",
-      "look": "4c2f5cca33e5b262640164c8dab0ca87a212c163d4b3db0504db52466b33faac"
+      "look": "3f7c66be86cfa033cf34aa942bdd0778fb6616e8742e70ce9c3e710d48627bf2"
     },
     "StatisticsChart": {
       "shots": "953bfa801efe867c",
@@ -205,7 +205,7 @@
     },
     "WakeUp": {
       "shots": "335bcb00ed3530f5",
-      "look": "12924e49315524fb05260df78d697d71299a394b6a8e583bfa4c5008c9c26210"
+      "look": "6cd9e861b73ec30cd9a4c12f00bdc6d27f86a4da0ab7c55355e07984463ad70a"
     },
     "Watch": {
       "shots": "041099e78ee7aba1",
