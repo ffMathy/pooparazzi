@@ -3,7 +3,6 @@ package com.ffmathy.pooparazzi.core.domain
 import com.ffmathy.pooparazzi.core.model.Entry
 import com.ffmathy.pooparazzi.core.model.EntryKind
 import com.ffmathy.pooparazzi.core.model.clockDurationMillis
-import com.ffmathy.pooparazzi.core.model.clockMinutesBetween
 import com.ffmathy.pooparazzi.core.model.effectiveEnd
 import com.ffmathy.pooparazzi.core.model.isRunning
 import java.time.LocalDate
@@ -17,7 +16,10 @@ data class DayCounts(
     val pee: Int,
     /** Diapers with poop (a pee + poop diaper counts once here and once in [pee]). */
     val poop: Int,
-    /** Clock minutes of sleep inside the day, including a running sleep up to now (each sleep counted as displayed). */
+    /**
+     * Clock minutes of sleep inside the day, including a running sleep up to now (each sleep counted as displayed).
+     * A minute that sleeps which overlap share counts once, so this never exceeds the day's length.
+     */
     val sleepMinutes: Long,
 )
 
@@ -107,8 +109,6 @@ internal fun countsFor(entries: List<Entry>, day: DayBounds, now: Long): DayCoun
     var feeds = 0
     var pee = 0
     var poop = 0
-    var sleepMinutes = 0L
-    val until = minOf(day.endMillis, now)
     for (entry in entries) {
         if (entry.deleted) continue
         val instantInDay = entry.startMillis in day && entry.startMillis <= now
@@ -118,11 +118,10 @@ internal fun countsFor(entries: List<Entry>, day: DayBounds, now: Long): DayCoun
                 if (entry.pee) pee++
                 if (entry.poop) poop++
             }
-            EntryKind.SLEEP -> {
-                val end = minOf(entry.endMillis ?: now, until)
-                sleepMinutes += clockMinutesBetween(maxOf(entry.startMillis, day.startMillis), end)
-            }
+            EntryKind.SLEEP -> Unit
         }
     }
+    // Sleeps that overlap are joined first, so a minute is asleep once however many sleeps cover it.
+    val sleepMinutes = sleepMinutesWithin(sleepMinuteRanges(entries, now), day.startMillis, minOf(day.endMillis, now))
     return DayCounts(feeds = feeds, pee = pee, poop = poop, sleepMinutes = sleepMinutes)
 }
