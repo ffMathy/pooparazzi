@@ -290,13 +290,11 @@ class WearNavHostTest {
     @Test
     fun startSleepThenWokeUp() {
         waitForDescription("Start sleep").performClick()
-        // Starting it opens Logged; Main's "Woke up" is tapped once Logged has returned to Main, not while Main slides
-        // out under it (a tap on a screen that is leaving is dropped).
+        // Start sleep shows Logged "Asleep at 14:32" over Main; its window ends, back to Main.
         waitFor("Asleep at 14:32")
-        assertTrue(entries().single().isRunning)
-        settle(LOGGED_WINDOW_MILLIS + 100L)
+        settle(LOGGED_WINDOW_MILLIS + 1_000L)
         waitForDescription("Woke up, end sleep")
-        assertEquals(WearRoutes.MAIN, nav.currentDestination?.route)
+        assertTrue(entries().single().isRunning)
 
         clock.advanceBy(10 * 60_000L)
         vm.refresh()

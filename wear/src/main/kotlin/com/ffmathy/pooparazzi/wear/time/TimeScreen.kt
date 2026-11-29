@@ -46,6 +46,7 @@ import com.ffmathy.pooparazzi.wear.theme.WatchAmbient
 import com.ffmathy.pooparazzi.wear.theme.XWearTheme
 import com.ffmathy.pooparazzi.wear.theme.isAmbient
 import com.ffmathy.pooparazzi.wear.ui.AutoSizeLine
+import com.ffmathy.pooparazzi.wear.ui.CrownHint
 import com.ffmathy.pooparazzi.wear.ui.events
 import com.ffmathy.pooparazzi.wear.ui.rememberCooldown
 import com.ffmathy.pooparazzi.wear.ui.rotarySteps
@@ -58,7 +59,8 @@ import com.ffmathy.pooparazzi.core.R as CoreR
  * Time (W4): corrects the time of the entry Logged shows (tap its time, or turn the crown there); the only place a
  * watch log's time moves, for every kind (the pickers log at the time of the Feed or Diaper tap). "Feed · −5m" over the time in the event colour; the crown moves it a
  * minute per step (clockwise later), "−5m" / "+5m" by 5 minutes, never into the future. Done applies it and goes back
- * to Logged; swiping back leaves the time as it was. 500 ms tap cooldown.
+ * to Logged; swiping back leaves the time as it was. 500 ms tap cooldown. A [CrownHint] beside the crown shows that
+ * it turns the time.
  */
 @Composable
 fun TimeScreen(draft: TimeDraft, onShift: (Int) -> Unit, onDone: () -> Unit, modifier: Modifier = Modifier) {
@@ -90,6 +92,7 @@ fun TimeScreen(draft: TimeDraft, onShift: (Int) -> Unit, onDone: () -> Unit, mod
 
     ScreenScaffold(modifier = modifier) { _ ->
         BoxWithConstraints(Modifier.fillMaxSize().rotarySteps(onShift)) {
+            CrownHint(timeColor, scheme.outline, ambient)
             Column(
                 Modifier.fillMaxWidth().padding(top = maxHeight * 0.12f, start = 12.dp, end = 12.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,

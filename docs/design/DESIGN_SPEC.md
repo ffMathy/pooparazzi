@@ -557,6 +557,7 @@ Opened only from Logged, by its time (tap it, or turn the crown there), to corre
 | Time | "14:25", displaySmall, in the event colour (feed strong / diaper text / sleep text). Heading and time are one node, read "Feed, 14:25, 7 minutes earlier" and announced politely |
 | Buttons | two tonal CompactButtons 64 wide, r 16, 8 apart, under the time: "−5m" / "+5m" (spoken "5 minutes earlier" / "5 minutes later"); disabled at their limit |
 | Crown | turning moves the time a minute per step (about 18 dp of rotation, one detent of a rotating bezel); clockwise later. `SegmentTick` per change, nothing at a limit |
+| Crown hint | the same hint as on Logged (§3.5.6), in the time's event colour: the crown turns the time |
 | Done | EdgeButton **Small** (56), `primaryContainer`, `check` 20 + 6 + "Done". Moves the entry (Undo still removes it or resumes the sleep, and the 5 s window starts again) and goes back to Logged. `Confirm` |
 | Cooldown | buttons and Done ignore taps for 500 ms when the screen appears |
 
@@ -577,6 +578,7 @@ The watch does not edit history: that is on the phone. Only the time just logged
 | Line 2 / sync icon | y 132–152: the `phoneSynced` icon 20 in `#B8A48E`, centred, spoken "Synced with phone · 14:32" (offline: `phoneOffline`, "Saved on watch · will sync"). When a second line is needed it takes y 132–146 in bodyMedium `#B8A48E`, and the icon moves to y 148–168 |
 | Undo | EdgeButton **Small** (56), fill `#1E1914`, `undo` 20 + 6 + "Undo" labelMedium `#E8D8C3` |
 | Time | the title sits on a tonal pill (r 16, `surfaceContainer`, padding 12 × 2; ambient: a 1 dp outline) after a `clock` 16 in the event colour. A tap opens Time (W4), click label "Change time"; so does any turn of the crown. Not for "Sleep cancelled" (plain title, no crown) |
+| Crown hint | beside the crown, inside the drain arc (r = screen − 11): a 22° track centred on 3 o'clock, stroke 2, `outline` at 55 %, with a chevron past each end pointing along the bezel (up / down), and a 8° thumb, stroke 4, round caps, in the time's event colour. 350 ms after the screen appears the thumb swings up and down twice, as if the crown turned (about 3 s), and rests in the middle. Reduced motion: no swing. Ambient: the track and chevrons only, in `outline`. Decorative (no semantics). Wear OS has no built-in hint for this: its scroll indicator shows only for scrolling content. Not for "Sleep cancelled" |
 | Taps | the whole screen except Undo and the time dismisses (→ Main). The rest of the confirmation sits in a non-interactive status layer above the dismiss target and is announced |
 | Inert period | Undo, the time and dismiss ignore taps for the first 1000 ms (Undo and the time fade 0.4 → 1 and are exposed as disabled). Exception: opened from the Tile's undo path, all are active at once. They are inert again for a second on returning from Time |
 

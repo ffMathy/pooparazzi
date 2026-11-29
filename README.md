@@ -96,11 +96,11 @@ Logs offline and syncs with the phone. A Tile, four complications and an Ongoing
 
 | Diaper | Colour | Texture | Logged + Undo |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/en/watch-diaper.png" width="170" alt="Watch Diaper screen as it opens: Diaper · 14:32, Pee and Poop tiles, and Save"> | <img src="docs/screenshots/en/watch-diaper-options.png" width="170" alt="Watch Diaper screen with Pee and Poop ticked, scrolled to the colour chips: Yellow chosen with a check on its swatch, Green, Brown, and more below"> | <img src="docs/screenshots/en/watch-diaper-texture.png" width="170" alt="Watch Diaper screen scrolled to the texture chips: Seedy chosen, Watery, Mushy, and Pale chosen among the colours above"> | <img src="docs/screenshots/en/watch-logged.png" width="170" alt="Watch logged breast feed with its side order and Undo"> |
+| <img src="docs/screenshots/en/watch-diaper.png" width="170" alt="Watch Diaper screen as it opens: Diaper · 14:32, Pee and Poop tiles, and Save"> | <img src="docs/screenshots/en/watch-diaper-options.png" width="170" alt="Watch Diaper screen with Pee and Poop ticked, scrolled to the colour chips: Yellow chosen with a check on its swatch, Green, Brown, and more below"> | <img src="docs/screenshots/en/watch-diaper-texture.png" width="170" alt="Watch Diaper screen scrolled to the texture chips: Seedy chosen, Watery, Mushy, and Pale chosen among the colours above"> | <img src="docs/screenshots/en/watch-logged.png" width="170" alt="Watch logged breast feed with its side order, the crown hint by the crown, and Undo"> |
 
 | Move the time | Woke up too | Logged bottle | Tile, asleep |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/en/watch-time.png" width="170" alt="Watch Time screen, opened from Logged for every log: Feed · −7m over 14:25, −5m and +5m buttons and Done; the crown moves the time a minute at a time"> | <img src="docs/screenshots/en/watch-logged-woke-up.png" width="170" alt="Watch logged breast feed at 03:12 during a sleep: Left → Right, then Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-bottle.png" width="170" alt="Watch logged bottle feed: Bottle at 14:32, Formula · 4 fl oz, and Undo"> | <img src="docs/screenshots/en/watch-tile-asleep.png" width="170" alt="Watch tile while asleep"> |
+| <img src="docs/screenshots/en/watch-time.png" width="170" alt="Watch Time screen, opened from Logged for every log: Feed · −7m over 14:25, −5m and +5m buttons and Done; the crown hint by the crown shows it moves the time a minute at a time"> | <img src="docs/screenshots/en/watch-logged-woke-up.png" width="170" alt="Watch logged breast feed at 03:12 during a sleep: Left → Right, then Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-bottle.png" width="170" alt="Watch logged bottle feed: Bottle at 14:32, Formula · 4 fl oz, and Undo"> | <img src="docs/screenshots/en/watch-tile-asleep.png" width="170" alt="Watch tile while asleep"> |
 
 | After a breast feed | Large font | Small watch | Complications, asleep |
 |:---:|:---:|:---:|:---:|
@@ -108,7 +108,7 @@ Logs offline and syncs with the phone. A Tile, four complications and an Ongoing
 
 | Undone | Diaper while asleep | Sleep started | Move the sleep's start |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/en/watch-undone.png" width="170" alt="Watch undone"> | <img src="docs/screenshots/en/watch-logged-diaper-woke-up.png" width="170" alt="Watch logged pee at 03:12 during a sleep: Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-sleep-started.png" width="170" alt="Watch Logged after Start sleep: Asleep at 14:32 on a tonal pill with a clock, and Undo"> | <img src="docs/screenshots/en/watch-time-sleep-started.png" width="170" alt="Watch Time screen for a sleep's start: Asleep · −10m over 14:22, −5m and +5m buttons and Done"> |
+| <img src="docs/screenshots/en/watch-undone.png" width="170" alt="Watch undone"> | <img src="docs/screenshots/en/watch-logged-diaper-woke-up.png" width="170" alt="Watch logged pee at 03:12 during a sleep: Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-sleep-started.png" width="170" alt="Watch Logged after Start sleep: Asleep at 14:32 on a tonal pill with a clock, the crown hint by the crown, and Undo"> | <img src="docs/screenshots/en/watch-time-sleep-started.png" width="170" alt="Watch Time screen for a sleep's start: Asleep · −10m over 14:22, −5m and +5m buttons and Done"> |
 
 ## Several babies
 
