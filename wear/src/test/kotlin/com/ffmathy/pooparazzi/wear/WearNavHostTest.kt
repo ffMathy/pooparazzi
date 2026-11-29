@@ -33,6 +33,7 @@ import com.ffmathy.pooparazzi.core.model.isRunning
 import com.ffmathy.pooparazzi.core.sample.SampleData
 import com.ffmathy.pooparazzi.core.sync.NoopEntrySync
 import com.ffmathy.pooparazzi.wear.logged.LOGGED_INERT_MILLIS
+import com.ffmathy.pooparazzi.wear.logged.LOGGED_WINDOW_MILLIS
 import com.ffmathy.pooparazzi.wear.logged.UNDONE_MILLIS
 import com.ffmathy.pooparazzi.wear.testing.FakeSettingsRepository
 import com.ffmathy.pooparazzi.wear.theme.XWearTheme
@@ -289,8 +290,13 @@ class WearNavHostTest {
     @Test
     fun startSleepThenWokeUp() {
         waitForDescription("Start sleep").performClick()
-        waitForDescription("Woke up, end sleep")
+        // Starting it opens Logged; Main's "Woke up" is tapped once Logged has returned to Main, not while Main slides
+        // out under it (a tap on a screen that is leaving is dropped).
+        waitFor("Asleep at 14:32")
         assertTrue(entries().single().isRunning)
+        settle(LOGGED_WINDOW_MILLIS + 100L)
+        waitForDescription("Woke up, end sleep")
+        assertEquals(WearRoutes.MAIN, nav.currentDestination?.route)
 
         clock.advanceBy(10 * 60_000L)
         vm.refresh()
