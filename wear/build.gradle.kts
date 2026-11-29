@@ -59,9 +59,9 @@ android {
         // scenario once.
         val ailDerived = providers.gradleProperty("ail.derived").isPresent
         unitTests.all { if (!ailDerived) it.exclude("**/*Shots.class", "**/*Shots$*.class") }
-        // The AIL checks (checks/, package …checks) play the real app in real time: CI runs them in a job of their own
-        // (.github/workflows/ci.yml, "AIL checks"), and ail through scripts/ail/check.sh. Both pass ail.checks; the
-        // plain test task, and the screenshot recording that runs it, leave them out.
+        // The AIL checks (checks/, package …checks) play the real app in real time, and only ail runs them, through
+        // scripts/ail/check.sh (which passes ail.checks), when something they test changed since they last passed.
+        // The plain test task, CI's, and the screenshot recording that runs it, leave them out.
         val ailChecks = ailDerived || providers.gradleProperty("ail.checks").isPresent
         unitTests.all { if (!ailChecks) it.exclude("com/ffmathy/pooparazzi/checks/**") }
     }
