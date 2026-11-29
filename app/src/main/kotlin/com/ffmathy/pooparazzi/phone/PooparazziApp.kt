@@ -17,7 +17,8 @@ class PooparazziApp : Application() {
         super.onCreate()
         // The optional account and backup (BABIES_AND_BACKUP §3–4): null in builds without a Firebase configuration.
         val backend = AppAccounts.init(this)
-        val graph = Core.init(this, cloud = backend)
+        // The phone runs the one-time repairs of the log (CoreGraph.migrate); the watch gets their result through sync.
+        val graph = Core.init(this, cloud = backend, migrate = true)
         // The account's family (created on the first sign-in) and the move of the backup from before families.
         AppAccounts.start(graph)
         // Entries waiting for the backup go up even when the app is not opened (a log from the watch or a widget).

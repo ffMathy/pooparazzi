@@ -6,6 +6,8 @@ import androidx.annotation.VisibleForTesting
 import androidx.datastore.core.DataStore
 import androidx.datastore.core.handlers.ReplaceFileCorruptionHandler
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.emptyPreferences
 import androidx.datastore.preferences.preferencesDataStore
 import com.ffmathy.pooparazzi.core.cloud.CloudBackend
@@ -32,6 +34,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
 import kotlinx.coroutines.cancel
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -54,6 +57,7 @@ class CoreGraph(
     val scope: CoroutineScope,
     private val database: PooparazziDatabase? = null,
     val cloud: CloudSync = NoopCloudSync,
+    private val migrations: DataStore<Preferences>? = null,
 ) {
     private val adopting = AtomicBoolean(false)
 
@@ -67,16 +71,47 @@ class CoreGraph(
     var afterRemoteMerge: (suspend () -> Unit)? = null
 
     /**
-     * Startup work: purge old soft deletes, merge what arrived while the app was not running, push pending writes;
-     * then start the backup.
+     * Startup work: purge old soft deletes, merge what arrived while the app was not running, run the one-time data
+     * repairs ([migrate], the phone only), push pending writes; then start the backup.
      */
     fun start() {
         scope.launch {
             runCatching { repository.purgeDeleted() }.onFailure { Log.w(TAG, "Purge failed", it) }
             sync.pullAll()
+            migrate()
             sync.retry()
         }
         cloud.start()
+    }
+
+    /**
+     * One-time repairs of the log, each run once per install and remembered in [migrations] (none without it: the watch
+     * and tests). They run after the startup merge, so they see what the watch logged, and their deletions reach the
+     * watch and the backup like any other local write. Never throws; a repair that fails runs again on the next start.
+     *
+     * - `prune_duplicate_sleeps`: deletes sleeps that repeat another sleep ([RoomEntryRepository.pruneDuplicateSleeps]),
+     *   left by the time sleeps could be saved on top of each other.
+     */
+    suspend fun migrate() {
+        val store = migrations ?: return
+        val room = repository as? RoomEntryRepository ?: return
+        runOnce(store, PRUNE_DUPLICATE_SLEEPS) {
+            val pruned = room.pruneDuplicateSleeps()
+            Log.i(TAG, "Pruned ${pruned.size} duplicate sleeps")
+        }
+    }
+
+    private suspend fun runOnce(store: DataStore<Preferences>, name: String, block: suspend () -> Unit) {
+        val done = booleanPreferencesKey(name)
+        try {
+            if (store.data.first()[done] == true) return
+            block()
+            store.edit { it[done] = true }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.w(TAG, "Migration $name failed", e)
+        }
     }
 
     /**
@@ -153,6 +188,9 @@ class CoreGraph(
     companion object {
         private const val TAG = "Core"
 
+        /** The [migrate] step that prunes duplicate sleeps. */
+        const val PRUNE_DUPLICATE_SLEEPS = "prune_duplicate_sleeps"
+
         /** [catchUpNow] merges the Data Layer at most this often. */
         const val CATCH_UP_PULL_INTERVAL_MILLIS = 60_000L
 
@@ -161,9 +199,10 @@ class CoreGraph(
 
         /**
          * The production graph: Room database, DataStore settings and Wearable Data Layer sync, plus the backup when
-         * [cloud] is given (the phone app with a backend).
+         * [cloud] is given (the phone app with a backend). [migrate] runs the one-time repairs of the log at startup
+         * ([CoreGraph.migrate]): the phone, which also holds the backup, does; the watch takes the result through sync.
          */
-        fun create(context: Context, clock: Clock = SystemClock, cloud: CloudBackend? = null): CoreGraph {
+        fun create(context: Context, clock: Clock = SystemClock, cloud: CloudBackend? = null, migrate: Boolean = false): CoreGraph {
             val app = context.applicationContext
             val scope = CoroutineScope(
                 SupervisorJob() + Dispatchers.IO + CoroutineExceptionHandler { _, e -> Log.w(TAG, "Background work failed", e) },
@@ -185,7 +224,8 @@ class CoreGraph(
                 CloudBackup(repository, settings, it.store, it.account, DataStoreCloudBookkeepingStore(app.cloudDataStore), clock, scope)
             }
             sync.attach(CoreSyncSink(repository, settings))
-            return CoreGraph(clock, repository, settings, sync, scope, database, backup ?: NoopCloudSync)
+            val migrations = if (migrate) app.migrationsDataStore else null
+            return CoreGraph(clock, repository, settings, sync, scope, database, backup ?: NoopCloudSync, migrations)
         }
     }
 }
@@ -201,11 +241,12 @@ object Core {
 
     /**
      * Builds the graph and starts the startup sync, once per process. Safe to call more than once (later calls return
-     * the graph as it is). The phone app passes its [cloud] backend, when the build has one.
+     * the graph as it is). The phone app passes its [cloud] backend, when the build has one, and [migrate]
+     * ([CoreGraph.create]).
      */
-    fun init(context: Context, clock: Clock = SystemClock, cloud: CloudBackend? = null): CoreGraph =
+    fun init(context: Context, clock: Clock = SystemClock, cloud: CloudBackend? = null, migrate: Boolean = false): CoreGraph =
         current ?: synchronized(this) {
-            current ?: CoreGraph.create(context, clock, cloud).also {
+            current ?: CoreGraph.create(context, clock, cloud, migrate).also {
                 current = it
                 it.start()
             }
@@ -252,6 +293,13 @@ private val Context.cloudDataStore: DataStore<Preferences> by preferencesDataSto
     name = "pooparazzi_cloud",
     // Losing the bookkeeping is safe (a full pull and an upload of the differences); a file that can never be
     // written again would stop every sync.
+    corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
+)
+
+/** One DataStore per process for which one-time repairs have run (the phone only, [CoreGraph.migrate]). */
+private val Context.migrationsDataStore: DataStore<Preferences> by preferencesDataStore(
+    name = "pooparazzi_migrations",
+    // Losing it only runs the repairs again, which then find nothing to do.
     corruptionHandler = ReplaceFileCorruptionHandler { emptyPreferences() },
 )
 
