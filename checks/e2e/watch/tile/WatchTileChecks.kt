@@ -1,4 +1,4 @@
-// ail-derived-from: WatchTile@2227ad95024421a5
+// ail-derived-from: WatchTile@4a434aa54771cacc
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.Test
@@ -48,8 +48,9 @@ open class WatchTileChecks : Watch() {
         openTile()
         tapTile("Start sleep")
         val start = recentClocks().first { tileShows("Asleep at $it. Tap the tile to undo") }
-        // The title's time is the renderer's dynamic time text, filled in once it has drawn a frame.
-        waitUntil("the Tile's title \"Asleep $start · \"") { tileShows("Asleep $start · ") }
+        // The title keeps the time where it fits: on the 12-hour clock not from 10:00 to 12:59 ("Asleep · ").
+        val twoDigitTwelveHour = start.endsWith("M") && start.substringBefore(":").length == 2
+        assertTileShows(if (twoDigitTwelveHour) "Asleep · " else "Asleep $start · ")
         assertTileShows("Undo")
         assertTileShows("Woke up, end sleep, Asleep since $start")
         assertTileShows("Woke up")

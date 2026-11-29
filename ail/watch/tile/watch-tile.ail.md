@@ -21,7 +21,8 @@ node WatchTile : flow   level: experience
     Scenario: starting a sleep from the tile
       Given the Tile, with the baby awake
       When the parent taps Start sleep on it
-      Then the Tile's title reads "Asleep" and the time now, then "Undo", spoken "Asleep at" the time now ". Tap the tile to undo"
+      Then the Tile's title reads "Asleep" and the time now, then "Undo" ("Asleep 9:05 AM · Undo"); where that does not fit the title, the time is left out ("Asleep · Undo" for 10:34 AM, on the English 12-hour clock)
+      And it is spoken "Asleep at" the time now ". Tap the tile to undo", with the time whatever the title shows
       And its sleep button reads "Woke up" over how long asleep in clock minutes ("just now" within the start's minute), spoken "Woke up, end sleep, Asleep since" the time now
       And ten seconds later the title is "Asleep" and how long in clock minutes ("Asleep <1m" within the start's minute), and the confirmation is gone
     Scenario: the tile's background opens logged with undo at once
@@ -44,6 +45,9 @@ node WatchTile : flow   level: experience
       because the double-toggle guard covers every surface (DESIGN_SPEC §3.6; wear/…/tile/TileActions.kt)
     decide the title keeps "Asleep 5:16 PM" without "at", and is hidden below 225 dp, where the confirmation takes the sleep button's first line
       because with "at" it would not fit the ≈168 dp title chord (DESIGN_SPEC §3.6, §3.5.10)
+    decide where the confirmation does not fit the ≈161 dp title slot, it drops the undo glyph, then the check glyph, then the time, so "Undo" always stays whole
+      because "Undo" says what the background tap does (wear/…/tile/TileTitleFit.kt: Danish "✓ Begge 14:32 · ↶ Fortryd" would be cut)
+      because "unknown, confirm with the owner": on the English 12-hour clock the title loses both glyphs at every hour ("Asleep 9:05 AM · Undo"), and from 10:00 to 12:59 its time too ("Asleep · Undo"), where a 24-hour "14:32" loses only the undo glyph (DESIGN_SPEC §3.6 is drawn with "14:32"). Keep that, or fit the 12-hour time another way?
     decide the Tile's times tick by themselves (dynamic expressions); a renderer without them gets a static Tile refreshed every minute
       because the Tile must never be stale (DESIGN_SPEC §10.9)
   look
