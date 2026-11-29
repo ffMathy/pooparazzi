@@ -213,6 +213,30 @@ class RoomEntryRepositoryTest {
         assertTrue(repo.startSleep(now + 30_000).isSuccess)
     }
 
+    @Test
+    fun pruneDuplicateSleepsDeletesTheCopiesMergedFromTheOtherDevice() = test {
+        // From before sleeps were refused on top of each other: the night on both devices, a nap three times.
+        val night = Entry.sleep(SampleData.at(22, 0, SampleData.YESTERDAY), SampleData.at(6, 0), id = "night")
+        val nightCopy = Entry.sleep(SampleData.at(22, 5, SampleData.YESTERDAY), SampleData.at(6, 2), id = "night-watch")
+        val nap = Entry.sleep(SampleData.at(12, 0), SampleData.at(13, 0), id = "nap")
+        val napCopies = List(2) { Entry.sleep(SampleData.at(12, 1 + it), SampleData.at(13, 0), id = "nap-$it") }
+        val otherBaby = Entry.sleep(SampleData.at(12, 1), SampleData.at(13, 0), id = "other", babyId = "b2")
+        repo.applyRemoteAll(listOf(night, nightCopy, nap, otherBaby) + napCopies)
+        sync.pushed.clear()
+        clock.advanceBy(1_000)
+
+        val pruned = repo.pruneDuplicateSleeps()
+        assertEquals(listOf("night-watch", "nap-0", "nap-1"), pruned.map { it.id })
+        assertTrue(pruned.all { it.deleted && it.updatedAtMillis == now })
+        // Deletions are local writes: pushed to the other device (and so to the backup) like any other.
+        assertEquals(pruned.map { it.id }.toSet(), sync.pushed.map { it.id }.toSet())
+        assertTrue(sync.pushed.all { it.deleted })
+        assertEquals(listOf("night", "nap", "other"), repo.observeAllEntries().first().map { it.id })
+
+        // Nothing is left to prune.
+        assertEquals(emptyList<Entry>(), repo.pruneDuplicateSleeps())
+    }
+
     // ---- Breastfeeds --------------------------------------------------------------------------
 
     @Test

@@ -2,6 +2,7 @@ package com.ffmathy.pooparazzi.core
 
 import android.content.Context
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.test.core.app.ApplicationProvider
 import com.ffmathy.pooparazzi.core.cloud.CloudAccount
 import com.ffmathy.pooparazzi.core.cloud.CloudBackend
@@ -113,6 +114,38 @@ class CoreTest {
             val more = withTimeout(5_000) { settings.settings.first { it.babies.size == 4 } }
             assertEquals(listOf(Baby.FIRST_ID, "b2", "b3", "b4"), more.babies.map { it.id })
             assertEquals(Baby.FIRST_ID, more.selectedBabyId)
+        } finally {
+            scope.cancel()
+            db.close()
+        }
+    }
+
+    @Test
+    fun theOneTimeRepairsRunOnceAndOnlyWithAStore() = runBlocking {
+        val clock = FixedClock(SampleData.NOW_1432)
+        val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+        val db = PooparazziDatabase.inMemory(context)
+        try {
+            val settings = DataStoreSettingsRepository(PreferenceDataStoreFactory.create(scope = scope) { folder.newFile("settings.preferences_pb").also { it.delete() } }, clock)
+            val migrations = PreferenceDataStoreFactory.create(scope = scope) { folder.newFile("migrations.preferences_pb").also { it.delete() } }
+            val repo = RoomEntryRepository(db, clock)
+            val night = Entry.sleep(SampleData.at(22, 0, SampleData.YESTERDAY), SampleData.at(6, 0), id = "night")
+            val copy = Entry.sleep(SampleData.at(22, 5, SampleData.YESTERDAY), SampleData.at(6, 0), id = "copy")
+            repo.applyRemoteAll(listOf(night, copy))
+
+            // The watch has no store: it repairs nothing and takes the phone's deletions through sync.
+            CoreGraph(clock, repo, settings, NoopEntrySync, scope, db).migrate()
+            assertEquals(listOf("night", "copy"), repo.observeAllEntries().first().map { it.id })
+
+            val phone = CoreGraph(clock, repo, settings, NoopEntrySync, scope, db, migrations = migrations)
+            phone.migrate()
+            assertEquals(listOf("night"), repo.observeAllEntries().first().map { it.id })
+            assertEquals(true, migrations.data.first()[booleanPreferencesKey(CoreGraph.PRUNE_DUPLICATE_SLEEPS)])
+
+            // Done once: a copy that arrives later is left alone (the repair is for the log from before the rule).
+            repo.applyRemoteAll(listOf(Entry.sleep(SampleData.at(22, 1, SampleData.YESTERDAY), SampleData.at(6, 0), id = "later")))
+            phone.migrate()
+            assertEquals(listOf("night", "later"), repo.observeAllEntries().first().map { it.id })
         } finally {
             scope.cancel()
             db.close()

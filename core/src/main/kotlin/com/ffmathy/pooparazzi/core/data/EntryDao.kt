@@ -29,6 +29,10 @@ abstract class EntryDao {
     @Query("SELECT * FROM entries ORDER BY startMillis ASC, id ASC")
     abstract suspend fun all(): List<EntryEntity>
 
+    /** Non-deleted sleeps of every baby, oldest first. */
+    @Query("SELECT * FROM entries WHERE deleted = 0 AND kind = 'SLEEP' ORDER BY startMillis ASC, id ASC")
+    abstract suspend fun activeSleeps(): List<EntryEntity>
+
     /** Running sleeps of every baby. */
     @Query("SELECT * FROM entries WHERE deleted = 0 AND endMillis IS NULL AND kind = 'SLEEP' ORDER BY startMillis ASC, id ASC")
     abstract suspend fun runningSleeps(): List<EntryEntity>

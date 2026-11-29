@@ -2,6 +2,7 @@ package com.ffmathy.pooparazzi.core.data
 
 import android.util.Log
 import androidx.room.withTransaction
+import com.ffmathy.pooparazzi.core.domain.duplicateSleeps
 import com.ffmathy.pooparazzi.core.model.AlreadyRunningException
 import com.ffmathy.pooparazzi.core.model.SleepOverlapException
 import com.ffmathy.pooparazzi.core.model.overlappingSleep
@@ -219,6 +220,24 @@ class RoomEntryRepository(
         }
         push(ids)
         return ids.size
+    }
+
+    /**
+     * Soft-deletes every sleep that only repeats another sleep of its baby ([duplicateSleeps]): a local write each, pushed
+     * to the other device and, with [cloudBackup], to the backup, so they drop the copies too. Returns the deleted
+     * sleeps, oldest first.
+     */
+    suspend fun pruneDuplicateSleeps(): List<Entry> {
+        val pruned = database.withTransaction {
+            val rows = dao.activeSleeps().associateBy { it.id }
+            duplicateSleeps(rows.values.map(EntryEntity::toEntry), clock.now()).map { copy ->
+                val deleted = copy.copy(deleted = true, updatedAtMillis = nextStamp(copy.updatedAtMillis))
+                writeLocal(deleted, rows.getValue(copy.id))
+                deleted
+            }
+        }
+        push(pruned.map { it.id })
+        return pruned
     }
 
     override suspend fun restore(previous: Entry): Entry {
