@@ -89,6 +89,7 @@ import com.ffmathy.pooparazzi.wear.theme.WatchAmbient
 import com.ffmathy.pooparazzi.wear.theme.XWearTheme
 import com.ffmathy.pooparazzi.wear.theme.isAmbient
 import com.ffmathy.pooparazzi.wear.ui.AutoSizeLine
+import com.ffmathy.pooparazzi.wear.ui.CrownHint
 import com.ffmathy.pooparazzi.wear.ui.SpokenLabels
 import com.ffmathy.pooparazzi.wear.ui.SyncIcon
 import com.ffmathy.pooparazzi.wear.ui.events
@@ -111,7 +112,8 @@ const val LOGGED_INERT_MILLIS = 1_000
  * the time in the event colour, an optional second line, the sync icon and a Small Undo EdgeButton, under a 270°
  * neutral bezel arc that drains over the window. Any tap outside Undo and the title dismisses; all three are inert
  * for the first second. The title sits on a tonal pill with a `clock`: tapping it, or turning the crown, runs
- * [onChangeTime] (the Time screen moves the logged time; not for "Sleep cancelled"). When the window ends,
+ * [onChangeTime] (the Time screen moves the logged time; not for "Sleep cancelled"), and a [CrownHint] by the crown
+ * says so. When the window ends,
  * [onTimeout] runs. No TimeText.
  */
 @Composable
@@ -185,6 +187,8 @@ fun LoggedScreen(
                     .semantics { contentDescription = dismissLabel },
             )
             if (!ambient) DrainArc(remaining.value, MaterialTheme.colorScheme.outline)
+            // Beside the crown, which opens Time as well as the time does.
+            if (changeable) CrownHint(receiptAccent(receipt), MaterialTheme.colorScheme.outline, ambient, key = receipt.serial)
 
             // Status layer above the dismiss target: no pointer input, so taps fall through. Announced politely.
             Column(
@@ -351,12 +355,7 @@ private fun ReceiptTitle(
         return
     }
     val scheme = MaterialTheme.colorScheme
-    val accent = when {
-        ambient -> WatchAmbient.content
-        receipt.kind == ReceiptKind.FEED_LOGGED -> events.feed.strong
-        receipt.kind == ReceiptKind.DIAPER_LOGGED -> events.diaper.text
-        else -> events.sleep.text
-    }
+    val accent = if (ambient) WatchAmbient.content else receiptAccent(receipt)
     val shape = RoundedCornerShape(16.dp)
     Row(
         modifier
@@ -371,6 +370,17 @@ private fun ReceiptTitle(
         XIcon(XIcons.clock, null, tint = accent, size = 16.dp)
         Spacer(Modifier.width(6.dp))
         text(Modifier.weight(1f, fill = false))
+    }
+}
+
+/** The colour of a receipt's time: feed strong, diaper text, sleep text. */
+@Composable
+private fun receiptAccent(receipt: Receipt): Color {
+    val events = events()
+    return when (receipt.kind) {
+        ReceiptKind.FEED_LOGGED -> events.feed.strong
+        ReceiptKind.DIAPER_LOGGED -> events.diaper.text
+        else -> events.sleep.text
     }
 }
 

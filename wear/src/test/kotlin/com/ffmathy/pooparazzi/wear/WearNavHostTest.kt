@@ -33,6 +33,7 @@ import com.ffmathy.pooparazzi.core.model.isRunning
 import com.ffmathy.pooparazzi.core.sample.SampleData
 import com.ffmathy.pooparazzi.core.sync.NoopEntrySync
 import com.ffmathy.pooparazzi.wear.logged.LOGGED_INERT_MILLIS
+import com.ffmathy.pooparazzi.wear.logged.LOGGED_WINDOW_MILLIS
 import com.ffmathy.pooparazzi.wear.logged.UNDONE_MILLIS
 import com.ffmathy.pooparazzi.wear.testing.FakeSettingsRepository
 import com.ffmathy.pooparazzi.wear.theme.XWearTheme
@@ -289,6 +290,9 @@ class WearNavHostTest {
     @Test
     fun startSleepThenWokeUp() {
         waitForDescription("Start sleep").performClick()
+        // Start sleep shows Logged "Asleep at 14:32" over Main; its window ends, back to Main.
+        waitFor("Asleep at 14:32")
+        settle(LOGGED_WINDOW_MILLIS + 1_000L)
         waitForDescription("Woke up, end sleep")
         assertTrue(entries().single().isRunning)
 
