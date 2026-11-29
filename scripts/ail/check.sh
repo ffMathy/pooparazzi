@@ -26,7 +26,7 @@ case "$1" in
     results=$module/build/test-results/testDebugUnitTest
     rm -f "$results/TEST-$class.xml"
     status=0
-    derived=(); [[ $kind == derived ]] && derived=(-Pail.derived=true)
+    derived=(-Pail.checks=true); [[ $kind == derived ]] && derived+=(-Pail.derived=true)
     # A check under account/ (other than Account's own) runs the app against the Firebase emulators. ail starts them
     # for the end-to-end checks (ail.config.json's service "firebase"), but not when it pictures a node: start them
     # here when nothing answers on their ports, and stop them afterwards.
