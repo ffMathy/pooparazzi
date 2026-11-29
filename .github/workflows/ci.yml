@@ -1,5 +1,6 @@
 # Pull requests: unit tests (JVM + Robolectric, no emulator), the repository's Bun tests (tests/) and debug builds of the
-# phone and watch apps.
+# phone and watch apps. The AIL checks (checks/) are not run here: ail build runs a node's checks only when something
+# they test changed, and records each pass in ail.lock.json.
 name: CI
 
 on:
