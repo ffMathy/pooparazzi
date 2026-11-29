@@ -645,6 +645,14 @@
         "the account screen signed in"
       ]
     },
+    "SignIn": {
+      "key": "7821b13de2bbd6fb459a19aa17f612464eaafbafcac82efb379d509dc14bb2cb",
+      "e2e": [
+        "an address that doesn't look right",
+        "asking for a sign-in link",
+        "the account screen signed out"
+      ]
+    },
     "SignInLink": {
       "key": "0897ffa0188b5fa506ed0706a7ca552b9eff3b7821077c37fa577d29093168f1",
       "e2e": [
@@ -865,6 +873,14 @@
         "the crown moves the time a minute a step",
         "a wake-up stays a minute after the sleep's start",
         "moving a sleep's start"
+      ]
+    },
+    "Welcome": {
+      "key": "172379b63ef7b3623202c3cfa7b23c03831f6528f64985522e1108569d8de9bb",
+      "e2e": [
+        "signing in on the welcome",
+        "the welcome on a first run with backup",
+        "continuing without an account"
       ]
     },
     "WidgetReceipt": {
