@@ -58,11 +58,16 @@ node WatchTime : flow   level: experience
       because nothing was logged (DESIGN_SPEC §3.5.4)
     decide the buttons and Done ignore taps for 500 ms when Time appears
       because a double tap on the time must not land on −5m (DESIGN_SPEC §3.5.4, §5.9)
+    decide a crown hint beside the crown shows that turning it moves the time; it is decorative, never spoken
+      because Wear OS shows its scroll indicator only for content that scrolls, which this screen is not (DESIGN_SPEC §3.5.4, §3.5.6; wear/…/ui/CrownHint.kt; pull request #103)
   look
     Time: the heading 12 % from the top in wear.titleMedium color.text, over the time in the Wear system's display small
       type, in the event's colour (feed.strong, diaper.text, sleep.text); under it −5m and +5m as two tonal compact
       buttons 64dp wide, radius.watch.pill, 8dp apart; Done as a size.edge.small edge button in color.primary.container
-      with the check icon and "Done" in color.on.primary.container
+      with the check icon and "Done" in color.on.primary.container; a crown hint at 3 o'clock, beside the crown, just inside the bezel: a short 2dp track in color.outline
+      along the edge with a small chevron at each end, and a 4dp thumb in the time's colour that swings up and down
+      twice when the screen appears, then rests in the middle (still with reduced motion), so a picture may catch it
+      anywhere along the track
   copy
     time.feed         "Feed"
     time.diaper       "Diaper"
@@ -74,6 +79,7 @@ node WatchTime : flow   level: experience
     time.done         "Done"
   uses      WatchLogged
   sources
+    pull request #103 "Watch: show a crown hint beside the crown on Logged and Time" (commit 04ac346), wear/…/ui/CrownHint.kt
     docs/design/DESIGN_SPEC.md §3.5.4 (W4 Time), §3.5.11; V1_ADDITIONS.md §2.2 ("every watch log's time is moved afterwards")
     commits bc0ac14, be99c60 "Move a sleep's start on the watch", c043766 "Never let a sleep be saved on top of another"
     driven on Robolectric, 2026-11-27: Time from a sleep's start ("Asleep · −5m", "−10m", the crown −3 to "−13m" and +1

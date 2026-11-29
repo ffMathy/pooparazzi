@@ -63,13 +63,19 @@ node WatchLogged : flow   level: experience
       because "unknown, confirm with the owner": the icon is drawn whole but the edge button covers its lower part on a 227dp watch; keep it there, or move it clear of Undo?
     decide if Undo would resume a sleep another sleep now overlaps, nothing changes and Main is back
       because sleeps never overlap (wear/…/MainViewModel.kt; commit c043766)
+    decide a crown hint beside the crown shows that turning it moves the time; it is decorative, never spoken
+      because Wear OS shows its scroll indicator only for content that scrolls, which this screen is not (DESIGN_SPEC §3.5.4, §3.5.6; wear/…/ui/CrownHint.kt; pull request #103)
   look
     Logged: no time text; a 270° bezel arc in color.outline, open at the bottom, draining clockwise; the check circle in
       the event's container with the check in its strong colour; the title in wear.titleLarge color.text with the time
       in the event's colour (feed.strong, diaper.text, sleep.text) on a pill of watch.surface.container, radius.watch.pill,
       after the clock icon; a second line in wear.bodyMedium color.text.dim; the sync icon in color.text.dim, centred under the
       pill, where the top edge of Undo covers its lower part, so only its top shows; Undo as a
-      size.edge.small edge button in watch.surface.container with the undo icon and "Undo" in wear.labelMedium color.text
+      size.edge.small edge button in watch.surface.container with the undo icon and "Undo" in wear.labelMedium color.text;
+      where the time can be changed (every receipt but "Sleep cancelled"), a crown hint at 3 o'clock, beside the crown, just inside the bezel: a short 2dp track in color.outline
+      along the edge with a small chevron at each end, and a 4dp thumb in the time's colour that swings up and down
+      twice when the screen appears, then rests in the middle (still with reduced motion), so a picture may catch it
+      anywhere along the track
     Undone: the undo icon in color.text.dim over "Undone" in wear.titleLarge color.text, centred, no time text
   copy
     logged.undo       "Undo"
@@ -81,6 +87,7 @@ node WatchLogged : flow   level: experience
     sync.synced       "Synced with phone · {time}"
     undone            "Undone"
   sources
+    pull request #103 "Watch: show a crown hint beside the crown on Logged and Time" (commit 04ac346), wear/…/ui/CrownHint.kt
     docs/design/DESIGN_SPEC.md §3.5.6 (W6 Logged), §3.5.7 (W7 Undone), §3.5.11, §4.4, §5.9, §5.12
     commit 4633353 "Log Woke up when a feed or diaper is saved during a sleep (#83)"
     driven on Robolectric, 2026-11-27: Logged disabled for its first second, closing after 5 s, the background, Undo

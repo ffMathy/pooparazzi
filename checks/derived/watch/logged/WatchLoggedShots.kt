@@ -1,4 +1,4 @@
-// ail-derived-from: WatchLogged@6456b583f1d9e39c
+// ail-derived-from: WatchLogged@ae7906fe3cdb4d01
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.After
