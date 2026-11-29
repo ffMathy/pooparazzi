@@ -66,6 +66,23 @@ class DailyCountsTest {
     }
 
     @Test
+    fun sleepsThatOverlapCountEachMinuteOnce() {
+        // The same night logged on two devices and merged by sync, plus a forgotten sleep that ran for days.
+        val entries = listOf(
+            Entry.sleep(SampleData.at(22, 0, YESTERDAY), SampleData.at(6, 0), id = "phone"),
+            Entry.sleep(SampleData.at(23, 0, YESTERDAY), SampleData.at(7, 0), id = "watch"),
+            Entry.sleep(SampleData.at(20, 0, TODAY.minusDays(3)), SampleData.at(2, 0), id = "forgotten"),
+            Entry.sleep(SampleData.at(13, 0), id = "running"),
+        )
+        val counts = dailyCounts(entries, YESTERDAY, TODAY, NOW_1432, ZONE)
+        // Yesterday (25 hours: summer time ended) was asleep all day, once and not three times; today until 07:00, then 13:00–14:32.
+        assertEquals(listOf(25 * 60L, 7 * 60L + 92), counts.map { it.sleepMinutes })
+        val summary = summarize(entries, NOW_1432, ZONE)
+        assertEquals(counts, listOf(summary.dayCounts(YESTERDAY), summary.dayCounts(TODAY)))
+        assertEquals(7 * 60L + 92, summary.today.sleepMinutes)
+    }
+
+    @Test
     fun everyDayAgreesWithHistoryAcrossBothDstChanges() {
         // Copenhagen: 29 Mar 2026 is 23 hours long, 25 Oct 2026 is 25 hours long.
         listOf(LocalDate.of(2026, 3, 20) to LocalDate.of(2026, 4, 6), LocalDate.of(2026, 10, 18) to LocalDate.of(2026, 11, 3)).forEach { (from, to) ->
@@ -112,6 +129,8 @@ class DailyCountsTest {
                 else -> entries += Entry.diaper(t, pee = random.nextBoolean(), poop = random.nextBoolean(), id = id)
             }
             if (random.nextInt(15) == 0) entries[entries.lastIndex] = entries.last().copy(deleted = true)
+            // Now and then a sleep on top of others, as sync can merge one in from the other device.
+            if (random.nextInt(20) == 0) entries += Entry.sleep(t - random.nextInt(6 * 3_600_000), t + random.nextInt(3_600_000), id = "o${n++}")
             t += 60_000L + random.nextInt(3 * 3_600_000)
         }
         return entries
