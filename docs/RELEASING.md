@@ -115,7 +115,7 @@ Later runs number their builds above this one, so the automatic uploads continue
 
 Until the app's first release has been reviewed and published, Play only accepts **draft** releases through the API ("Only releases with status draft may be created on draft app"). Set the repository variable `PLAY_RELEASE_STATUS` to `draft` until then, and roll the drafts out from Play Console; afterwards remove the variable (or set it to `completed`).
 
-After a rejection (or with managed publishing on), Play will not send an upload for review by itself ("Changes cannot be sent for review automatically"). The release then uploads each bundle again without sending it, with a warning; send it for review in Play Console › Publishing overview.
+If the upload fails with "Changes cannot be sent for review automatically", Play Console holds changes that were saved but not sent for review (for example store listing images the Store listing workflow could not send). Send or discard them in Play Console › Publishing overview, then re-run the failed release job. Setting `changesNotSentForReview` does not help: Play then answers "Changes are sent for review automatically".
 
 ## Store listing images
 
