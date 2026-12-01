@@ -115,6 +115,8 @@ Later runs number their builds above this one, so the automatic uploads continue
 
 Until the app's first release has been reviewed and published, Play only accepts **draft** releases through the API ("Only releases with status draft may be created on draft app"). Set the repository variable `PLAY_RELEASE_STATUS` to `draft` until then, and roll the drafts out from Play Console; afterwards remove the variable (or set it to `completed`).
 
+After a rejection (or with managed publishing on), Play will not send an upload for review by itself ("Changes cannot be sent for review automatically"). The release then uploads each bundle again without sending it, with a warning; send it for review in Play Console › Publishing overview.
+
 ## Store listing images
 
 The store images in [`docs/play/`](play/) are built from the recorded screenshots by `scripts/play_assets.py`, and the [Screenshots](../.github/workflows/screenshots.yml) workflow rebuilds and commits them on every pull request. When a merge to `main` changes them, [`store-listing.yml`](../.github/workflows/store-listing.yml) runs `scripts/play_listing_images.py`, which uploads them to the Play listing in one edit:

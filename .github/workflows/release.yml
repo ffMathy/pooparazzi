@@ -216,7 +216,9 @@ jobs:
           echo "Play tracks: phone $PLAY_TRACK, watch $wear" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload the phone bundle to Google Play
+        id: play_phone
         if: steps.secrets.outputs.play == 'true'
+        continue-on-error: true
         uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
         with:
           serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
@@ -227,10 +229,32 @@ jobs:
           status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
           releaseName: ${{ steps.version.outputs.name }} (${{ steps.version.outputs.base }})
 
+      # After a rejection (or while Play holds other changes) Play refuses to send an edit for review by itself
+      # ("Changes cannot be sent for review automatically"): commit the edit without sending it, and send it for
+      # review from Play Console (Publishing overview). Any other failure fails here too.
+      - name: Upload the phone bundle to Google Play, not sent for review
+        if: steps.play_phone.outcome == 'failure'
+        uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: ${{ env.PACKAGE_NAME }}
+          releaseFiles: app/build/outputs/bundle/release/app-release.aab
+          mappingFile: app/build/outputs/mapping/release/mapping.txt
+          track: ${{ steps.tracks.outputs.phone }}
+          status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
+          releaseName: ${{ steps.version.outputs.name }} (${{ steps.version.outputs.base }})
+          changesNotSentForReview: true
+
+      - name: Note that the phone release awaits sending for review
+        if: steps.play_phone.outcome == 'failure'
+        run: echo "::warning::The phone release was uploaded to Play but not sent for review; send it from Play Console (Publishing overview)."
+
       # The watch bundle shares the package but goes to the Wear OS form-factor track (resolved above); the Wear OS
       # form factor must be enabled for the listing first.
       - name: Upload the watch bundle to Google Play
+        id: play_wear
         if: steps.secrets.outputs.play == 'true'
+        continue-on-error: true
         uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
         with:
           serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
@@ -240,3 +264,23 @@ jobs:
           track: ${{ steps.tracks.outputs.wear }}
           status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
           releaseName: ${{ steps.version.outputs.name }} (${{ steps.version.outputs.base }}) Wear OS
+
+      # After a rejection (or while Play holds other changes) Play refuses to send an edit for review by itself
+      # ("Changes cannot be sent for review automatically"): commit the edit without sending it, and send it for
+      # review from Play Console (Publishing overview). Any other failure fails here too.
+      - name: Upload the watch bundle to Google Play, not sent for review
+        if: steps.play_wear.outcome == 'failure'
+        uses: r0adkll/upload-google-play@e738b9dd8f2476ea806d921b64aacd24f34515a5 # v1.1.5
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          packageName: ${{ env.PACKAGE_NAME }}
+          releaseFiles: wear/build/outputs/bundle/release/wear-release.aab
+          mappingFile: wear/build/outputs/mapping/release/mapping.txt
+          track: ${{ steps.tracks.outputs.wear }}
+          status: ${{ vars.PLAY_RELEASE_STATUS || 'completed' }}
+          releaseName: ${{ steps.version.outputs.name }} (${{ steps.version.outputs.base }}) Wear OS
+          changesNotSentForReview: true
+
+      - name: Note that the watch release awaits sending for review
+        if: steps.play_wear.outcome == 'failure'
+        run: echo "::warning::The watch release was uploaded to Play but not sent for review; send it from Play Console (Publishing overview)."
