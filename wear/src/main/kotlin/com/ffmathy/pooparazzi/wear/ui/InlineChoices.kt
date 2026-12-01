@@ -55,13 +55,25 @@ import com.ffmathy.pooparazzi.wear.theme.isAmbient
 /** The gap between the cells of a row (§5.9). */
 val GRID_GAP = 6.dp
 
-/** The list's side padding on the pickers: items are [listContentWidth] wide. */
-val LIST_SIDE_PADDING = 10.dp
+/**
+ * The list's side padding on the pickers: items are [listContentWidth] wide. On a round screen 10 % of its width
+ * (23 dp at 227 dp), so the tiles, rows and chip grids that rest near the top of the list stay inside the circle
+ * (Wear app quality: nothing cut off by the screen edge); 10 dp on a square one.
+ */
+@Composable
+@ReadOnlyComposable
+fun listSidePadding(): Dp {
+    val configuration = LocalConfiguration.current
+    return if (configuration.isScreenRound) configuration.screenWidthDp.dp * ROUND_SIDE_PADDING else SQUARE_SIDE_PADDING
+}
+
+private const val ROUND_SIDE_PADDING = 0.1f
+private val SQUARE_SIDE_PADDING = 10.dp
 
 /** The width of a picker list's items: the screen less the list's side padding. */
 @Composable
 @ReadOnlyComposable
-fun listContentWidth(): Dp = LocalConfiguration.current.screenWidthDp.dp - LIST_SIDE_PADDING * 2
+fun listContentWidth(): Dp = LocalConfiguration.current.screenWidthDp.dp - listSidePadding() * 2
 
 /** One cell's width in a grid of [columns] across [width] ([GRID_GAP] between cells). */
 fun gridCellWidth(width: Dp, columns: Int): Dp = (width - GRID_GAP * (columns - 1)) / columns
