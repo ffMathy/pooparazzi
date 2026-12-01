@@ -63,7 +63,6 @@ import com.ffmathy.pooparazzi.wear.theme.isAmbient
 import com.ffmathy.pooparazzi.wear.ui.CHIP_PADDING
 import com.ffmathy.pooparazzi.wear.ui.ChoiceChip
 import com.ffmathy.pooparazzi.wear.ui.GRID_GAP
-import com.ffmathy.pooparazzi.wear.ui.LIST_SIDE_PADDING
 import com.ffmathy.pooparazzi.wear.ui.SaveEdgeButton
 import com.ffmathy.pooparazzi.wear.ui.ScreenTitle
 import com.ffmathy.pooparazzi.wear.ui.StepButton
@@ -72,6 +71,7 @@ import com.ffmathy.pooparazzi.wear.ui.choiceGridItems
 import com.ffmathy.pooparazzi.wear.ui.events
 import com.ffmathy.pooparazzi.wear.ui.gridCellWidth
 import com.ffmathy.pooparazzi.wear.ui.listContentWidth
+import com.ffmathy.pooparazzi.wear.ui.listSidePadding
 import com.ffmathy.pooparazzi.wear.ui.pickerListTopPadding
 import com.ffmathy.pooparazzi.wear.ui.rememberCooldown
 import com.ffmathy.pooparazzi.wear.ui.rememberGridColumns
@@ -131,8 +131,8 @@ fun BottleScreen(draft: BottleDraft, actions: BottleActions, modifier: Modifier 
                 contentPadding = PaddingValues(
                     top = pickerListTopPadding(contentPadding.calculateTopPadding()),
                     bottom = saveListBottomPadding(saveSize),
-                    start = LIST_SIDE_PADDING,
-                    end = LIST_SIDE_PADDING,
+                    start = listSidePadding(),
+                    end = listSidePadding(),
                 ),
             ) {
                 item(key = "title") {

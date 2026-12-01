@@ -100,7 +100,7 @@ internal fun KindTiles(
         modifier = modifier.fillMaxWidth(),
         spacing = GRID_GAP,
         expansionWidth = 0.dp,
-        // The list already applies LIST_SIDE_PADDING; the default fullWidthPaddings() would inset the tiles further.
+        // The list already applies listSidePadding(); the default fullWidthPaddings() would inset the tiles further.
         contentPadding = PaddingValues(0.dp),
         transformation = transformation,
     ) {
