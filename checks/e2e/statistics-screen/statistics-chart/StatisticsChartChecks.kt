@@ -1,4 +1,4 @@
-// ail-derived-from: StatisticsChart@953bfa801efe867c
+// ail-derived-from: StatisticsChart@b9024d40496b5790
 package com.ffmathy.pooparazzi.checks
 
 import androidx.compose.ui.geometry.Offset

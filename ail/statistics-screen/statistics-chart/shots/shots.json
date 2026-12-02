@@ -6,12 +6,20 @@
       "file": "01-the-open-row-s-chart.png"
     },
     {
-      "test": "pressing a bar shows its day and value",
-      "file": "02-pressing-a-bar-shows-its-day-and-value.png"
+      "test": "pressing a bar shows its day, value and kinds",
+      "file": "02-pressing-a-bar-shows-its-day-value-and-kinds.png"
+    },
+    {
+      "test": "Feeds' chart stacks the feed types",
+      "file": "03-feeds-chart-stacks-the-feed-types.png"
+    },
+    {
+      "test": "Sleep's chart stacks night and day",
+      "file": "04-sleep-s-chart-stacks-night-and-day.png"
     },
     {
       "test": "an unusual day is grey and left out of the average",
-      "file": "03-an-unusual-day-is-grey-and-left-out-of-the-average.png"
+      "file": "05-an-unusual-day-is-grey-and-left-out-of-the-average.png"
     }
   ]
 }
