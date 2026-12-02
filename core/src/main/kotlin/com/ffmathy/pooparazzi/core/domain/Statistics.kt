@@ -1,14 +1,35 @@
 package com.ffmathy.pooparazzi.core.domain
 
+import com.ffmathy.pooparazzi.core.model.DiaperKind
 import com.ffmathy.pooparazzi.core.model.Entry
 import com.ffmathy.pooparazzi.core.model.EntryKind
+import com.ffmathy.pooparazzi.core.model.FeedType
 import java.time.LocalDate
+import java.time.LocalTime
 import java.time.ZoneId
 import java.time.temporal.ChronoUnit
 import kotlin.math.ceil
 
 /** The four averages of Statistics, in History's order (V1_ADDITIONS §4, §8: feeds · pee · poop · sleep). */
-enum class StatsMetric { FEEDS, PEE, POOP, SLEEP }
+enum class StatsMetric {
+    FEEDS, PEE, POOP, SLEEP;
+
+    /** The parts a chart of this metric stacks, from the bottom up; their values always add up to the metric's. */
+    val parts: List<StatsPart>
+        get() = when (this) {
+            FEEDS -> listOf(StatsPart.BREAST, StatsPart.BOTTLE, StatsPart.FOOD, StatsPart.JUST_THE_TIME)
+            PEE -> listOf(StatsPart.PEE_ONLY, StatsPart.PEE_AND_POOP)
+            POOP -> listOf(StatsPart.POOP_ONLY, StatsPart.PEE_AND_POOP)
+            SLEEP -> listOf(StatsPart.BY_NIGHT, StatsPart.BY_DAY)
+        }
+}
+
+/**
+ * What a metric's value splits into on the stacked chart (V1_ADDITIONS §8.4): feeds by type ([JUST_THE_TIME] has
+ * none), diapers alone or together ([PEE_AND_POOP] belongs to both pee and poop), and sleep minutes by night (the
+ * night rule's hours, 19:00 to 07:00 by default) and by day. Counts for every part but the sleep ones, which are minutes.
+ */
+enum class StatsPart { BREAST, BOTTLE, FOOD, JUST_THE_TIME, PEE_ONLY, POOP_ONLY, PEE_AND_POOP, BY_NIGHT, BY_DAY }
 
 /**
  * The one range Statistics shows (V1_ADDITIONS §8). Presets are relative to today and end yesterday; [Custom] is
@@ -53,7 +74,11 @@ data class StatsDay(
     val diaperStarts: Int,
     val sleepStarts: Int,
     val unusualFor: Set<StatsMetric> = emptySet(),
+    val parts: Map<StatsPart, Long> = emptyMap(),
 ) {
+    /** The day's value of [part]: a count, or minutes for the sleep parts. */
+    fun part(part: StatsPart): Long = parts[part] ?: 0L
+
     /**
      * Whether the day counts for [metric]: something was logged on it and an entry of the metric's kind starts on it
      * (a feed for feeds, any diaper, plain changes included, for pee and poop, a sleep for sleep). A day without one
@@ -120,6 +145,19 @@ data class StatsWindow(val from: LocalDate, val to: LocalDate, val days: List<St
         }
         return if (counted == 0) null else StatsAverage(total, counted)
     }
+
+    /** [part]'s average over the same days as [metric]'s [average], or null when no day counts for [metric]. */
+    fun partAverage(metric: StatsMetric, part: StatsPart): StatsAverage? {
+        var total = 0L
+        var counted = 0
+        for (day in days) {
+            if (day.averaged(metric)) {
+                total += day.part(part)
+                counted++
+            }
+        }
+        return if (counted == 0) null else StatsAverage(total, counted)
+    }
 }
 
 /**
@@ -152,7 +190,14 @@ fun firstLoggedDay(entries: List<Entry>, now: Long, zone: ZoneId): LocalDate? =
  * logged day through today so far instead ([StatsReport.soFar]), so a single entry already shows. One [dailyCounts]
  * call plus one pass over [entries]; their order does not matter.
  */
-fun statsReport(entries: List<Entry>, now: Long, zone: ZoneId, range: StatsRange): StatsReport? {
+fun statsReport(
+    entries: List<Entry>,
+    now: Long,
+    zone: ZoneId,
+    range: StatsRange,
+    nightStart: LocalTime = DEFAULT_NIGHT_START,
+    nightEnd: LocalTime = DEFAULT_NIGHT_END,
+): StatsReport? {
     val firstLogged = firstLoggedDay(entries, now, zone) ?: return null
     val today = localDate(now, zone)
     val soFar = firstLogged.plusDays(1) > today.minusDays(1)
@@ -167,7 +212,7 @@ fun statsReport(entries: List<Entry>, now: Long, zone: ZoneId, range: StatsRange
         firstDay = firstDay,
         lastDay = lastDay,
         range = effective,
-        window = StatsWindow(from, to, statsDays(entries, from, to, firstDay, unusual, now, zone)),
+        window = StatsWindow(from, to, statsDays(entries, from, to, firstDay, unusual, now, zone, nightStart, nightEnd)),
         soFar = soFar,
     )
 }
@@ -181,11 +226,14 @@ private fun statsDays(
     unusual: UnusualDays,
     now: Long,
     zone: ZoneId,
+    nightStart: LocalTime,
+    nightEnd: LocalTime,
 ): List<StatsDay> {
     val counts = dailyCounts(entries, from, to, now, zone)
     val anyStarts = IntArray(counts.size)
     val diaperStarts = IntArray(counts.size)
     val sleepStarts = IntArray(counts.size)
+    val parts = List(counts.size) { LongArray(StatsPart.entries.size) }
     for (entry in entries) {
         if (entry.deleted || entry.startMillis > now) continue
         val index = ChronoUnit.DAYS.between(from, localDate(entry.startMillis, zone))
@@ -193,10 +241,28 @@ private fun statsDays(
         val i = index.toInt()
         anyStarts[i]++
         when (entry.kind) {
-            EntryKind.DIAPER -> diaperStarts[i]++
+            EntryKind.DIAPER -> {
+                diaperStarts[i]++
+                when (DiaperKind.of(entry.pee, entry.poop)) {
+                    DiaperKind.PEE -> parts[i][StatsPart.PEE_ONLY.ordinal]++
+                    DiaperKind.POOP -> parts[i][StatsPart.POOP_ONLY.ordinal]++
+                    DiaperKind.BOTH -> parts[i][StatsPart.PEE_AND_POOP.ordinal]++
+                    DiaperKind.PLAIN -> Unit
+                }
+            }
             EntryKind.SLEEP -> sleepStarts[i]++
-            EntryKind.FEED -> Unit
+            EntryKind.FEED -> parts[i][feedPart(entry.feedType).ordinal]++
         }
+    }
+    // Sleep minutes by night: those inside the night hours of the day (its early morning and its evening); the rest are by day.
+    val sleeps = sleepMinuteRanges(entries, now)
+    for (i in counts.indices) {
+        val date = from.plusDays(i.toLong())
+        val dayStart = date.atStartOfDay(zone).toInstant().toEpochMilli()
+        val dayEnd = date.plusDays(1).atStartOfDay(zone).toInstant().toEpochMilli()
+        val night = nightMinutes(sleeps, date, dayStart, dayEnd, zone, nightStart, nightEnd)
+        parts[i][StatsPart.BY_NIGHT.ordinal] = night
+        parts[i][StatsPart.BY_DAY.ordinal] = counts[i].sleepMinutes - night
     }
     return List(counts.size) { i ->
         val date = from.plusDays(i.toLong())
@@ -211,9 +277,43 @@ private fun statsDays(
             if (date in unusual.diapers) addAll(listOf(StatsMetric.PEE, StatsMetric.POOP))
             if (date in unusual.sleep) add(StatsMetric.SLEEP)
         }
-        StatsDay(date, status, counts[i], diaperStarts[i], sleepStarts[i], unusualFor)
+        val dayParts = StatsPart.entries.associateWith { parts[i][it.ordinal] }
+        StatsDay(date, status, counts[i], diaperStarts[i], sleepStarts[i], unusualFor, dayParts)
     }
 }
+
+/** The stacked part a feed of [type] counts in. */
+private fun feedPart(type: FeedType?): StatsPart = when (type) {
+    FeedType.BREAST -> StatsPart.BREAST
+    FeedType.BOTTLE -> StatsPart.BOTTLE
+    FeedType.FOOD -> StatsPart.FOOD
+    null -> StatsPart.JUST_THE_TIME
+}
+
+/**
+ * The minutes of [sleeps] on [date] ([dayStart] to [dayEnd]) inside the night hours: before [nightEnd] and from
+ * [nightStart] on (or between them, for a night that does not cross midnight).
+ */
+private fun nightMinutes(
+    sleeps: List<LongRange>,
+    date: LocalDate,
+    dayStart: Long,
+    dayEnd: Long,
+    zone: ZoneId,
+    nightStart: LocalTime,
+    nightEnd: LocalTime,
+): Long {
+    fun at(time: LocalTime): Long = date.atTime(time).atZone(zone).toInstant().toEpochMilli().coerceIn(dayStart, dayEnd)
+    return if (nightStart > nightEnd) {
+        sleepMinutesWithin(sleeps, dayStart, at(nightEnd)) + sleepMinutesWithin(sleeps, at(nightStart), dayEnd)
+    } else {
+        sleepMinutesWithin(sleeps, at(nightStart), at(nightEnd))
+    }
+}
+
+/** The night rule's default hours (NightRule in the phone app): a stretch from 19:00 to 07:00 is by night. */
+private val DEFAULT_NIGHT_START: LocalTime = LocalTime.of(19, 0)
+private val DEFAULT_NIGHT_END: LocalTime = LocalTime.of(7, 0)
 
 /** A Custom range cut to [firstDay]..[lastDay], or [StatsRange.Last30Days] when it lies entirely outside. Presets are unchanged. */
 fun StatsRange.clamped(firstDay: LocalDate, lastDay: LocalDate): StatsRange = when (this) {
@@ -266,7 +366,22 @@ data class StatsBar(
     val countedDays: Int,
     val unusualTotal: Long = 0,
     val unusualDays: Int = 0,
+    val parts: Map<StatsPart, Long> = emptyMap(),
+    val unusualParts: Map<StatsPart, Long> = emptyMap(),
 ) {
+    /**
+     * [part]'s share of the bar, over the same days as [average]: its usual days, or its unusual days when it has only
+     * those; null for a gap.
+     */
+    fun partAverage(part: StatsPart): StatsAverage? = when {
+        countedDays > 0 -> StatsAverage(parts[part] ?: 0L, countedDays)
+        unusualDays > 0 -> StatsAverage(unusualParts[part] ?: 0L, unusualDays)
+        else -> null
+    }
+
+    /** [partAverage] per day, unrounded (what the stacked lines draw), or null for a gap. */
+    fun partValue(part: StatsPart): Double? = partAverage(part)?.let { it.total.toDouble() / it.days }
+
     /** Only unusual days: drawn apart, and never the highest or lowest. */
     val unusual: Boolean get() = countedDays == 0 && unusualDays > 0
 
@@ -306,7 +421,11 @@ data class StatsChart(
     val gapDays: Int,
     val daysBeforeLogging: Int,
     val unusualDays: Int = 0,
+    val partAverages: Map<StatsPart, StatsAverage?> = emptyMap(),
 ) {
+    /** The parts stacked from the bottom up, in the legend's order. */
+    val parts: List<StatsPart> get() = metric.parts
+
     /** No day of the window counts for [metric]. */
     val isEmpty: Boolean get() = highest == null
 }
@@ -324,16 +443,29 @@ fun StatsReport.chart(metric: StatsMetric): StatsChart {
         var counted = 0
         var unusualTotal = 0L
         var unusual = 0
+        val parts = LongArray(metric.parts.size)
+        val unusualParts = LongArray(metric.parts.size)
         for (i in first..last) {
             if (days[i].averaged(metric)) {
                 total += days[i].value(metric)
                 counted++
+                metric.parts.forEachIndexed { p, part -> parts[p] += days[i].part(part) }
             } else if (days[i].unusual(metric)) {
                 unusualTotal += days[i].value(metric)
                 unusual++
+                metric.parts.forEachIndexed { p, part -> unusualParts[p] += days[i].part(part) }
             }
         }
-        StatsBar(days[first].date, days[last].date, total, counted, unusualTotal, unusual)
+        StatsBar(
+            days[first].date,
+            days[last].date,
+            total,
+            counted,
+            unusualTotal,
+            unusual,
+            metric.parts.withIndex().associate { (p, part) -> part to parts[p] },
+            metric.parts.withIndex().associate { (p, part) -> part to unusualParts[p] },
+        )
     }
     val rangeLine = window.average(metric)?.shown(metric)
     val peak = (bars.mapNotNull { it.value } + listOfNotNull(rangeLine)).maxOrNull() ?: 0.0
@@ -352,6 +484,7 @@ fun StatsReport.chart(metric: StatsMetric): StatsChart {
         gapDays = days.count { it.date >= firstDay && !it.counted(metric) },
         unusualDays = days.count { it.unusual(metric) },
         daysBeforeLogging = days.count { it.date < firstDay },
+        partAverages = metric.parts.associateWith { window.partAverage(metric, it) },
     )
 }
 

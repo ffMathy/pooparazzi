@@ -64,11 +64,11 @@ Home shows what the last 7 days expect next, also as silent notifications.
 
 ## Statistics
 
-Averages per day, a bar chart, and the typical day. Unusual days are greyed out and left out.
+Averages per day, a stacked line chart of what each is made of (feeds by type, diapers alone or together, sleep by night and by day) with each part's average, and the typical day. Unusual days are grey dots, left out.
 
-| Averages | A bar pressed | An unusual day | Typical day |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/en/phone-statistics.png" width="200" alt="Statistics: averages per day for the last 30 days, with the poop chart open"> | <img src="docs/screenshots/en/phone-statistics-bar.png" width="200" alt="Statistics with the highest poop bar pressed: the other bars fade, a guide marks its day, and its date and value show under it in place of the first and last dates"> | <img src="docs/screenshots/en/phone-statistics-unusual.png" width="200" alt="Statistics with Feeds open: a half-logged day's bar is grey and picked, reading Sat 10 Oct, 1, Unusual; the legend has Unusual day next to a grey bar, and a note says grey bars are days unlike the others, left out of the average"> | <img src="docs/screenshots/en/phone-statistics-typical-day.png" width="200" alt="Statistics scrolled to the end: the Typical day card for the last 30 days, with sleep, feed and diaper lanes by half hour and the usual time between feeds and diapers, sleep length and time awake, by day and by night"> |
+| Averages | Feeds by type | A point pressed | An unusual day | Typical day |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/en/phone-statistics.png" width="200" alt="Statistics: averages per day for the last 30 days, with the poop chart open, poop only and pee + poop stacked"> | <img src="docs/screenshots/en/phone-statistics-feeds.png" width="200" alt="Statistics with Feeds open: breast, bottle, food and just the time stacked day by day over the last 30 days, with each type's average per day in the legend: Breast 4.1, Bottle 1.8, Food 0.5, Just the time 0.7"> | <img src="docs/screenshots/en/phone-statistics-bar.png" width="200" alt="Statistics with the highest poop day pressed: a guide marks its day, its date and value show under it in place of the first and last dates, and the legend shows that day's poop only and pee + poop"> | <img src="docs/screenshots/en/phone-statistics-unusual.png" width="200" alt="Statistics with Feeds open: a half-logged day is a grey dot that breaks the stacked lines, picked, reading Sat 10 Oct, 1, Unusual; the legend has Unusual day next to a grey dot, and a note says grey dots are days unlike the others, left out of the average"> | <img src="docs/screenshots/en/phone-statistics-typical-day.png" width="200" alt="Statistics scrolled to the end: the Typical day card for the last 30 days, with sleep, feed and diaper lanes by half hour and the usual time between feeds and diapers, sleep length and time awake, by day and by night"> |
 
 ## Widgets and notifications
 

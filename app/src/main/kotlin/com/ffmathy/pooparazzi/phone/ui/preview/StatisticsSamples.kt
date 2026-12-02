@@ -33,6 +33,9 @@ object StatisticsSamples {
     fun night(): StatisticsUiState = build(SampleData.history(zone = zone), SampleData.NOW_0312, StatsMetric.POOP, StatsRange.Last30Days)
 
 
+    /** Feeds open over the last 30 days: the feed types stacked (breast, bottle, food, just the time), each with its average. */
+    fun feeds(): StatisticsUiState = build(SampleData.history(zone = zone), SampleData.NOW_1432, StatsMetric.FEEDS, StatsRange.Last30Days)
+
     /**
      * Sleep open: the line at 14h 07m, scale "16h 00m"; highest Fri 2 Oct (15h 27m), lowest Sat 26 Sep
      * (11h 24m).

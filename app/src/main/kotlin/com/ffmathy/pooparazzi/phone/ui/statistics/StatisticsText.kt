@@ -9,6 +9,7 @@ import com.ffmathy.pooparazzi.core.domain.StatsAverage
 import com.ffmathy.pooparazzi.core.domain.StatsBar
 import com.ffmathy.pooparazzi.core.domain.StatsChart
 import com.ffmathy.pooparazzi.core.domain.StatsMetric
+import com.ffmathy.pooparazzi.core.domain.StatsPart
 import com.ffmathy.pooparazzi.core.domain.StatsRange
 import com.ffmathy.pooparazzi.core.domain.StatsReport
 import com.ffmathy.pooparazzi.core.domain.StatsWindow
@@ -171,10 +172,11 @@ internal fun gapsNote(metric: StatsMetric): String = stringResource(
 
 /**
  * The chart's text alternative: "Poop per day, 26 September to 25 October. Highest 5 on Wednesday 7 October. Lowest 0
- * on Friday 23 October.", for bars of several days "Poop per day, 29 April to 25 October, each bar 7 days. Highest 3.3
+ * on Friday 23 October.", for bars of several days "Poop per day, 29 April to 25 October, each point 7 days. Highest 3.3
  * from 11 May to 17 May. Lowest 1.1 from 17 August to 23 August.", then "2 days with no diapers logged are left out."
- * "1 day unlike the others is left out of the average." and "Days before 23 October are left out." when they apply. The oldest of several-day bars can be a single day; it
- * is then said like a day ("Lowest 1.0 on Sunday 23 August.").
+ * "1 day unlike the others is left out of the average." and "Days before 23 October are left out." when they apply,
+ * then each stacked part's average ("Poop only 1.3 a day. Pee + poop 0.5 a day."). The oldest of several-day bars can
+ * be a single day; it is then said like a day ("Lowest 1.0 on Sunday 23 August.").
  */
 @Composable
 @ReadOnlyComposable
@@ -205,6 +207,9 @@ internal fun chartSpoken(chart: StatsChart, report: StatsReport, today: LocalDat
     }
     if (chart.daysBeforeLogging > 0) {
         sentences += stringResource(R.string.statistics_spoken_before, spokenDate(report.firstDay, year, formatters))
+    }
+    for (part in chart.parts) {
+        sentences += stringResource(R.string.statistics_spoken_part, partName(part), averageSpoken(chart.partAverages[part], chart.metric, formatters))
     }
     return sentences.reduce { text, sentence -> stringResource(R.string.join_space, text, sentence) }
 }
@@ -267,4 +272,44 @@ internal fun barReadout(bar: StatsBar, chart: StatsChart, year: Boolean, formatt
     }
     val readout = stringResource(R.string.join_dot, dates, value)
     return if (bar.unusual) stringResource(R.string.join_dot, readout, stringResource(R.string.statistics_unusual)) else readout
+}
+
+/** A stacked part's name: "Breast", "Just the time", "Pee only", "Pee + poop", "By night". */
+@Composable
+@ReadOnlyComposable
+internal fun partName(part: StatsPart): String = stringResource(
+    when (part) {
+        StatsPart.BREAST -> CoreR.string.feed_type_breast
+        StatsPart.BOTTLE -> CoreR.string.feed_type_bottle
+        StatsPart.FOOD -> CoreR.string.feed_type_food
+        StatsPart.JUST_THE_TIME -> CoreR.string.feed_type_none
+        StatsPart.PEE_ONLY -> R.string.statistics_pee_only
+        StatsPart.POOP_ONLY -> R.string.statistics_poop_only
+        StatsPart.PEE_AND_POOP -> CoreR.string.diaper_pee_and_poop
+        StatsPart.BY_NIGHT -> R.string.typical_day_by_night
+        StatsPart.BY_DAY -> R.string.typical_day_by_day
+    },
+)
+
+/**
+ * A part in the legend: its average per day over the range ("Breast 5.1", "By night 9h 30m", "Food –" when nothing
+ * counts), or with a picked [bar] that bar's value of it, as its readout says it (a day's whole count "Food 1", a
+ * several-day bar's average "Food 0.4").
+ */
+@Composable
+@ReadOnlyComposable
+internal fun partLegend(part: StatsPart, chart: StatsChart, bar: StatsBar?, formatters: Formatters): String {
+    val value = if (bar == null) {
+        averageText(chart.partAverages[part], chart.metric, formatters)
+    } else {
+        val average = bar.partAverage(part)
+        when {
+            average == null -> stringResource(R.string.statistics_no_value)
+            chart.metric == StatsMetric.SLEEP ->
+                formatters.duration.format((if (chart.binDays == 1) average.total else average.minutes) * MINUTE_MILLIS)
+            chart.binDays == 1 -> average.total.toString()
+            else -> formatTenths(average.tenths, formatters.clock.locale)
+        }
+    }
+    return stringResource(R.string.statistics_part, partName(part), value)
 }

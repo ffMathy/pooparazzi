@@ -1,8 +1,8 @@
 # Statistics
 
 Many days at once: the average per day of feeds, pee, poop and sleep over one
-range (the last 30 days unless another is chosen), each with a bar chart of the
-range, and the typical day under them.
+range (the last 30 days unless another is chosen), each with a stacked line
+chart of the range, and the typical day under them.
 
 Written from the running app (Robolectric, a fresh install, 2026-11-27), the
 design documents and the phone app's code. The days of history its scenarios
@@ -10,7 +10,7 @@ need are made with History's Add entry, as a parent would.
 
 ```
 statistics-screen.ail.md                    StatisticsScreen: empty state, the range, the four averages, the footnote
-statistics-chart/statistics-chart.ail.md    StatisticsChart: the open row's bar chart, a pressed bar, unusual days
+statistics-chart/statistics-chart.ail.md    StatisticsChart: the open row's stacked line chart, its kinds, a pressed day, unusual days
 typical-day/typical-day.ail.md              TypicalDay: when things usually happen, and the usual time between them
 ```
 

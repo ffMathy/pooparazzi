@@ -22,6 +22,9 @@ private fun at(day: LocalDate, h: Int, m: Int = 0) = epochMillis(day, h, m, ZONE
 private fun report(entries: List<Entry> = SampleData.history(), range: StatsRange = StatsRange.Last30Days, now: Long = NOW_1432) =
     checkNotNull(statsReport(entries, now, ZONE, range)) { "no report" }
 
+/** The bar without its parts, which [StatisticsPartsTest] checks. */
+private fun StatsBar.totalsOnly() = copy(parts = emptyMap(), unusualParts = emptyMap())
+
 private fun week(entries: List<Entry> = SampleData.history(), now: Long = NOW_1432) = report(entries, StatsRange.Last7Days, now).window
 
 private fun month(entries: List<Entry> = SampleData.history(), now: Long = NOW_1432) = report(entries, StatsRange.Last30Days, now).window
@@ -333,12 +336,12 @@ class StatisticsChartTest {
     fun halfAYearIsTwentySixSevenDayBarsEndingYesterday() {
         val chart = report(SampleData.history(days = 200), StatsRange.Custom(LocalDate.of(2026, 4, 29), oct(25))).chart(StatsMetric.POOP)
         assertEquals(26, chart.bars.size)
-        assertEquals(StatsBar(LocalDate.of(2026, 4, 29), LocalDate.of(2026, 5, 3), total = 15, countedDays = 5), chart.bars.first())
-        assertEquals(StatsBar(oct(19), oct(25), total = 13, countedDays = 7), chart.bars.last())
+        assertEquals(StatsBar(LocalDate.of(2026, 4, 29), LocalDate.of(2026, 5, 3), total = 15, countedDays = 5), chart.bars.first().totalsOnly())
+        assertEquals(StatsBar(oct(19), oct(25), total = 13, countedDays = 7), chart.bars.last().totalsOnly())
         assertEquals(2.2, chart.rangeLine)
         assertEquals(4.0, chart.top, 0.0)
-        assertEquals(StatsBar(LocalDate.of(2026, 5, 11), LocalDate.of(2026, 5, 17), total = 23, countedDays = 7), chart.highest)
-        assertEquals(StatsBar(LocalDate.of(2026, 8, 17), LocalDate.of(2026, 8, 23), total = 8, countedDays = 7), chart.lowest)
+        assertEquals(StatsBar(LocalDate.of(2026, 5, 11), LocalDate.of(2026, 5, 17), total = 23, countedDays = 7), chart.highest?.totalsOnly())
+        assertEquals(StatsBar(LocalDate.of(2026, 8, 17), LocalDate.of(2026, 8, 23), total = 8, countedDays = 7), chart.lowest?.totalsOnly())
     }
 
     @Test
@@ -347,8 +350,8 @@ class StatisticsChartTest {
         assertEquals(13, chart.bars.size)
         assertEquals(LocalDate.of(2026, 7, 28) to LocalDate.of(2026, 8, 2), chart.bars.first().from to chart.bars.first().to)
         assertEquals(List(8) { 0 }, chart.bars.take(8).map { it.countedDays })
-        assertEquals(StatsBar(sep(21), sep(27), total = 14, countedDays = 5), chart.bars[8])
-        assertEquals(StatsBar(oct(19), oct(25), total = 5, countedDays = 7), chart.bars[12])
+        assertEquals(StatsBar(sep(21), sep(27), total = 14, countedDays = 5), chart.bars[8].totalsOnly())
+        assertEquals(StatsBar(oct(19), oct(25), total = 5, countedDays = 7), chart.bars[12].totalsOnly())
         assertEquals(0, chart.gapDays)
         assertEquals(57, chart.daysBeforeLogging)
     }
@@ -392,7 +395,7 @@ class StatisticsEdgeTest {
         assertEquals(TODAY to TODAY, single.firstDay to single.lastDay)
         assertEquals(listOf(null, 0L, 10L, null), single.window.averages())
         assertEquals(1, single.window.loggedDays)
-        assertEquals(StatsBar(TODAY, TODAY, total = 1, countedDays = 1), single.chart(StatsMetric.POOP).bars.last())
+        assertEquals(StatsBar(TODAY, TODAY, total = 1, countedDays = 1), single.chart(StatsMetric.POOP).bars.last().totalsOnly())
     }
 
     @Test
@@ -483,5 +486,63 @@ class StatisticsNoiseTest {
         val bar = StatsBar(oct(5), oct(11), total = 6 * 800L, countedDays = 6, unusualTotal = 200, unusualDays = 1)
         assertEquals(800.0, bar.value)
         assertFalse(bar.unusual)
+    }
+}
+
+/** The parts a chart stacks (V1_ADDITIONS §8.4): feeds by type, diapers alone or together, sleep by night and by day. */
+class StatisticsPartsTest {
+    /** Fri 16 is the first logged day; Sat 17 to Mon 19 count. */
+    private val entries = buildList {
+        add(Entry.feed(FeedType.BREAST, at(oct(16), 10), id = "first"))
+        for (day in 17..19) {
+            add(Entry.feed(FeedType.BREAST, at(oct(day), 7), id = "breast-$day"))
+            add(Entry.feed(FeedType.BOTTLE, at(oct(day), 11), id = "bottle-$day"))
+            add(Entry.feed(null, at(oct(day), 15), id = "time-$day"))
+            add(Entry.diaper(at(oct(day), 9), pee = true, poop = false, id = "pee-$day"))
+            add(Entry.diaper(at(oct(day), 10), pee = true, poop = true, id = "both-$day"))
+            add(Entry.sleep(at(oct(day), 12), at(oct(day), 13, 30), id = "nap-$day"))
+            add(Entry.sleep(at(oct(day), 21), at(oct(day), 23), id = "night-$day"))
+        }
+        add(Entry.feed(FeedType.FOOD, at(oct(19), 18), id = "food"))
+    }
+    private val report = checkNotNull(statsReport(entries, at(oct(20), 12), ZONE, StatsRange.AllDays))
+
+    @Test
+    fun feedsSplitByType() {
+        val chart = report.chart(StatsMetric.FEEDS)
+        assertEquals(listOf(StatsPart.BREAST, StatsPart.BOTTLE, StatsPart.FOOD, StatsPart.JUST_THE_TIME), chart.parts)
+        assertEquals(listOf(10, 10, 3, 10), chart.parts.map { chart.partAverages.getValue(it)?.tenths })
+        assertEquals(33, report.window.average(StatsMetric.FEEDS)?.tenths)
+        val monday = chart.bars.last()
+        assertEquals(listOf(1L, 1L, 1L, 1L), chart.parts.map { monday.partAverage(it)?.total })
+    }
+
+    @Test
+    fun diapersSplitAloneAndTogether() {
+        val pee = report.chart(StatsMetric.PEE)
+        assertEquals(listOf(10, 10), pee.parts.map { pee.partAverages.getValue(it)?.tenths })
+        val poop = report.chart(StatsMetric.POOP)
+        assertEquals(listOf(StatsPart.POOP_ONLY, StatsPart.PEE_AND_POOP), poop.parts)
+        assertEquals(listOf(0, 10), poop.parts.map { poop.partAverages.getValue(it)?.tenths })
+    }
+
+    @Test
+    fun sleepSplitsByNightAndByDayAndAddsUp() {
+        val chart = report.chart(StatsMetric.SLEEP)
+        assertEquals(listOf(120L, 90L), chart.parts.map { chart.partAverages.getValue(it)?.minutes })
+        assertEquals(210L, report.window.average(StatsMetric.SLEEP)?.minutes)
+    }
+
+    @Test
+    fun aSleepAcrossMidnightIsByNightOnBothDays() {
+        val sleeps = listOf(
+            Entry.feed(null, at(oct(16), 10), id = "first"),
+            Entry.sleep(at(oct(17), 18), at(oct(18), 8), id = "long"),
+        )
+        val days = checkNotNull(statsReport(sleeps, at(oct(20), 12), ZONE, StatsRange.AllDays)).window.days
+        val sat = days.first { it.date == oct(17) }
+        val sun = days.first { it.date == oct(18) }
+        assertEquals(300L to 60L, sat.part(StatsPart.BY_NIGHT) to sat.part(StatsPart.BY_DAY))
+        assertEquals(420L to 60L, sun.part(StatsPart.BY_NIGHT) to sun.part(StatsPart.BY_DAY))
     }
 }

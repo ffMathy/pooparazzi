@@ -25,7 +25,7 @@ internal object StatisticsStateBuilder {
         babies: List<Baby> = listOf(Baby(Baby.FIRST_ID)),
         babyId: String = babies.first().id,
     ): StatisticsUiState {
-        val report = statsReport(entries, now, zone, range)
+        val report = statsReport(entries, now, zone, range, NightRule.DEFAULT_NIGHT_START, NightRule.DEFAULT_NIGHT_END)
         val pattern = report?.let {
             dailyPattern(entries, it.window.from, it.window.to, now, zone, NightRule.DEFAULT_NIGHT_START, NightRule.DEFAULT_NIGHT_END)
         }
