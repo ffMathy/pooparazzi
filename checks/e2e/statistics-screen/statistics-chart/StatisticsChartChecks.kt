@@ -9,7 +9,7 @@ import java.time.LocalTime
 import org.junit.Test
 
 /**
- * End-to-end check for StatisticsChart: the open row's stacked chart and its parts, a pressed point and an unusual day,
+ * End-to-end check for StatisticsChart: the open row's stacked bar chart and its parts, a pressed bar and an unusual day,
  * on the real phone app.
  */
 open class StatisticsChartChecks : Phone() {
@@ -22,8 +22,8 @@ open class StatisticsChartChecks : Phone() {
         addPastDiaper(yesterday, LocalTime.of(13, 0), poop = true)
     }
 
-    /** Presses the last point of the chart spoken "[kind] per day, …": yesterday's, at the plot's end. */
-    private fun pressYesterdaysPoint(kind: String) {
+    /** Presses the last bar of the chart spoken "[kind] per day, …": yesterday's, at the plot's end. */
+    private fun pressYesterdaysBar(kind: String) {
         compose.onAllNodes(hasContentDescription("$kind per day, ", substring = true))[0]
             .performTouchInput { click(Offset(right - 5f, centerY)) }
         pass(600)
@@ -48,15 +48,15 @@ open class StatisticsChartChecks : Phone() {
     }
 
     @Test
-    fun `pressing a point shows its day, value and kinds`() {
+    fun `pressing a bar shows its day, value and kinds`() {
         freshInstall()
         poops()
         openStatistics()
-        pressYesterdaysPoint("Poop")
+        pressYesterdaysBar("Poop")
         waitFor("${shortDate(yesterday)} · 2")
         assertShows("Poop only 2")
         assertShows("Pee + poop 0")
-        pressYesterdaysPoint("Poop")
+        pressYesterdaysBar("Poop")
         waitUntilGone("${shortDate(yesterday)} · 2")
         assertShows(chartDate(from, from, yesterday))
         assertShows("Poop only 1.3")
@@ -83,7 +83,7 @@ open class StatisticsChartChecks : Phone() {
         assertShows("Food 0.3")
         assertShows("Just the time 1.0")
         assertShowsPart("Breast 1.0 a day. Bottle 1.0 a day. Food 0.3 a day. Just the time 1.0 a day.")
-        pressYesterdaysPoint("Feeds")
+        pressYesterdaysBar("Feeds")
         waitFor("${shortDate(yesterday)} · 4")
         assertShows("Breast 1")
         assertShows("Bottle 1")
@@ -121,9 +121,9 @@ open class StatisticsChartChecks : Phone() {
         waitUntil("Sleep's chart") { showsPart("Sleep per day, ") }
         assertShows("1h 30m")
         assertShows("Unusual day")
-        assertShows("Grey dots are days unlike the others, such as a half-logged day. They are left out of the average.")
+        assertShows("Grey bars are days unlike the others, such as a half-logged day. They are left out of the average.")
         assertShowsPart("1 day unlike the others is left out of the average.")
-        pressYesterdaysPoint("Sleep")
+        pressYesterdaysBar("Sleep")
         waitFor("${shortDate(yesterday)} · 5h 30m · Unusual")
     }
 }

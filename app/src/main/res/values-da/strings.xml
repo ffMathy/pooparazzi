@@ -52,14 +52,14 @@
         <item quantity="other">%1$d af %2$d dage med registreringer</item>
     </plurals>
     <plurals name="statistics_bar_days">
-        <item quantity="one">Hvert punkt er %d dag</item>
-        <item quantity="other">Hvert punkt er %d dage</item>
+        <item quantity="one">Hver søjle er %d dag</item>
+        <item quantity="other">Hver søjle er %d dage</item>
     </plurals>
     <string name="statistics_gaps_feeds">Dage uden registrerede måltider er ikke talt med.</string>
     <string name="statistics_gaps_diapers">Dage uden registrerede bleer er ikke talt med.</string>
     <string name="statistics_gaps_sleep">Dage uden registreret søvn er ikke talt med.</string>
     <string name="statistics_unusual_legend">Usædvanlig dag</string>
-    <string name="statistics_unusual_note">Grå prikker er dage, der ikke ligner de andre, fx en halvt registreret dag. De er ikke talt med i gennemsnittet.</string>
+    <string name="statistics_unusual_note">Grå søjler er dage, der ikke ligner de andre, fx en halvt registreret dag. De er ikke talt med i gennemsnittet.</string>
     <string name="statistics_unusual">Usædvanlig</string>
     <string name="statistics_pee_only">Kun tis</string>
     <string name="statistics_poop_only">Kun bæ</string>
@@ -76,7 +76,7 @@
     <string name="statistics_spoken_per_day">%1$s om dagen</string>
     <string name="statistics_spoken_not_logged">ikke registreret</string>
     <string name="statistics_spoken_chart_days">%1$s pr. dag, %2$s.</string>
-    <string name="statistics_spoken_chart_bars">%1$s pr. dag, %2$s, hvert punkt %3$s.</string>
+    <string name="statistics_spoken_chart_bars">%1$s pr. dag, %2$s, hver søjle %3$s.</string>
     <string name="statistics_spoken_highest_on">Højest %1$s %2$s.</string>
     <string name="statistics_spoken_highest_from">Højest %1$s fra %2$s.</string>
     <string name="statistics_spoken_lowest_on">Lavest %1$s %2$s.</string>

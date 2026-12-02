@@ -172,7 +172,7 @@ internal fun gapsNote(metric: StatsMetric): String = stringResource(
 
 /**
  * The chart's text alternative: "Poop per day, 26 September to 25 October. Highest 5 on Wednesday 7 October. Lowest 0
- * on Friday 23 October.", for bars of several days "Poop per day, 29 April to 25 October, each point 7 days. Highest 3.3
+ * on Friday 23 October.", for bars of several days "Poop per day, 29 April to 25 October, each bar 7 days. Highest 3.3
  * from 11 May to 17 May. Lowest 1.1 from 17 August to 23 August.", then "2 days with no diapers logged are left out."
  * "1 day unlike the others is left out of the average." and "Days before 23 October are left out." when they apply,
  * then each stacked part's average ("Poop only 1.3 a day. Pee + poop 0.5 a day."). The oldest of several-day bars can

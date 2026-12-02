@@ -59,7 +59,7 @@ class StatisticsDanishSemanticsTest {
         compose.setContent { NightLightTheme(night = false) { StatisticsScreen(state, StatisticsActions.None) } }
         compose.waitForIdle()
         compose.onNode(hasChartSummary(
-            "Bæ pr. dag, 23. august til 25. oktober, hvert punkt 7 dage. Højest 2,4 fra 14. september til 20. september. " +
+            "Bæ pr. dag, 23. august til 25. oktober, hver søjle 7 dage. Højest 2,4 fra 14. september til 20. september. " +
                 "Lavest 1,0 søndag den 23. august.",
         )).assertExists()
     }

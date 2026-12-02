@@ -92,20 +92,20 @@
         <item quantity="one">%1$d of %2$d day logged</item>
         <item quantity="other">%1$d of %2$d days logged</item>
     </plurals>
-    <!-- Chart legend when each point averages several days -->
+    <!-- Chart legend when each bar averages several days -->
     <plurals name="statistics_bar_days">
-        <item quantity="one">Each point is %d day</item>
-        <item quantity="other">Each point is %d days</item>
+        <item quantity="one">Each bar is %d day</item>
+        <item quantity="other">Each bar is %d days</item>
     </plurals>
     <string name="statistics_gaps_feeds">Days with no feeds logged are left out.</string>
     <string name="statistics_gaps_diapers">Days with no diapers logged are left out.</string>
     <string name="statistics_gaps_sleep">Days with no sleep logged are left out.</string>
-    <!-- The chart's legend, next to a grey dot: a day unlike the others, left out of the average -->
+    <!-- The chart's legend, next to a grey bar: a day unlike the others, left out of the average -->
     <string name="statistics_unusual_legend">Unusual day</string>
-    <string name="statistics_unusual_note">Grey dots are days unlike the others, such as a half-logged day. They are left out of the average.</string>
-    <!-- After a picked grey dot's value: "Wed 7 Oct · 3 · Unusual" -->
+    <string name="statistics_unusual_note">Grey bars are days unlike the others, such as a half-logged day. They are left out of the average.</string>
+    <!-- After a picked grey bar's value: "Wed 7 Oct · 3 · Unusual" -->
     <string name="statistics_unusual">Unusual</string>
-    <!-- The stacked chart's parts: pee or poop alone (with "Pee + poop" for both); feeds use the feed types, sleep "By night" and "By day" -->
+    <!-- The stacked bars' parts: pee or poop alone (with "Pee + poop" for both); feeds use the feed types, sleep "By night" and "By day" -->
     <string name="statistics_pee_only">Pee only</string>
     <string name="statistics_poop_only">Poop only</string>
     <!-- A part in the chart's legend with its average per day, or a picked day's value: "Breast 5.1", "By night 9h 30m", "Food 1" -->
@@ -127,8 +127,8 @@
     <string name="statistics_spoken_not_logged">not logged</string>
     <!-- TalkBack, the chart's first sentence with one bar per day: "Poop per day, 26 September to 25 October." -->
     <string name="statistics_spoken_chart_days">%1$s per day, %2$s.</string>
-    <!-- TalkBack, the same with points of several days: "Poop per day, 29 April to 25 October, each point 7 days." -->
-    <string name="statistics_spoken_chart_bars">%1$s per day, %2$s, each point %3$s.</string>
+    <!-- TalkBack, the same with bars of several days: "Poop per day, 29 April to 25 October, each bar 7 days." -->
+    <string name="statistics_spoken_chart_bars">%1$s per day, %2$s, each bar %3$s.</string>
     <!-- TalkBack, the highest and lowest bar: one day ("Highest 5 on Wednesday 7 October.") or several ("Highest 3.3 from 11 May to 17 May.") -->
     <string name="statistics_spoken_highest_on">Highest %1$s on %2$s.</string>
     <string name="statistics_spoken_highest_from">Highest %1$s from %2$s.</string>

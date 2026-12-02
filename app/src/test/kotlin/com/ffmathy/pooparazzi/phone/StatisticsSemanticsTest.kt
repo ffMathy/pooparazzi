@@ -221,7 +221,7 @@ class StatisticsSemanticsTest {
     fun longRangesSpeakTheirBars() {
         show(StatisticsSamples.halfYear(), night = false)
         compose.onNode(hasChartSummary(
-            "Poop per day, 29 April to 25 October, each point 7 days. Highest 3.3 from 11 May to 17 May. " +
+            "Poop per day, 29 April to 25 October, each bar 7 days. Highest 3.3 from 11 May to 17 May. " +
                 "Lowest 1.1 from 17 August to 23 August.",
         )).assertExists()
     }
@@ -230,7 +230,7 @@ class StatisticsSemanticsTest {
     fun aOneDayBarIsSpokenLikeADay() {
         show(oneDayOldestBar(), night = false)
         compose.onNode(hasChartSummary(
-            "Poop per day, 23 August to 25 October, each point 7 days. Highest 2.4 from 14 September to 20 September. " +
+            "Poop per day, 23 August to 25 October, each bar 7 days. Highest 2.4 from 14 September to 20 September. " +
                 "Lowest 1.0 on Sunday 23 August.",
         )).assertExists()
     }
