@@ -49,7 +49,6 @@ node StatisticsChart : flow   level: experience
     decide a stacked bar chart: each row's entries split into kinds, stacked in each bar from the bottom in a fixed order, the bar's height the row's total
       because the mix, not only the total, is what changes as a baby grows; the parent asked for stacked bars of the types of feeding with the count of each (2026-12-02)
       rejected stacked lines because the parent tried them and asked for bars (2026-12-02)
-      rejected one bar per kind side by side because the total, which the row's average is, would then not be drawn
     decide the kinds: Feeds by type, Breast, Bottle, Food and Just the time (no type); Pee as Pee only and Pee + poop; Poop as Poop only and Pee + poop; Sleep as By night (minutes asleep between 7:00 PM and 7:00 AM) and By day
       because these are the choices a parent makes when logging, and night is the Typical day's own 7:00 PM to 7:00 AM; the kinds of a row always add up to its total
     decide each kind's average is its total over the row's averaged days, rounded on its own as the row's is (tenths, or whole minutes), so the kinds' averages can be 0.1 or a minute off the row's
@@ -63,14 +62,10 @@ node StatisticsChart : flow   level: experience
     decide the spoken summary names the highest and the lowest bar, the latest one on a tie, says which days are left out, then each kind's average per day in the legend's order
       because "unknown, confirm with the owner" for the tie-break: seen driving the app ("Highest 2 on Thursday 26 November. Lowest 2 on Thursday 26 November.")
   look
-    The block: the scale label in type.labelSmall over a 1dp color.outline.variant hairline; the plot full width × 112dp; bars
-      60 % of their slot (2–12dp wide, at least 3dp tall), radius 3dp at the top; in each bar the kinds stacked from the
-      bottom in the legend's order, the first in the row's strong colour and the next ones blended toward
-      color.surface.container by 40 %, 60 % and 75 %, with a 1dp color.surface.container seam between two kinds; an unusual
-      bar whole in color.outline; the average a dashed 2dp color.text.dim line on a 4dp halo of color.surface.container;
-      the first and last dates (or the readout, centred under the bar, type.labelSmall color.text); the legend's kinds, a
-      12dp rounded square of each fill then its name and value in type.labelSmall color.text, wrapping; then the range,
-      the unusual-day legend (a grey bar) and the notes
+    The block: the scale label in type.labelSmall over a 1dp color.outline.variant hairline; the plot full width × 112dp; bars 60 % of their slot (2–12dp wide, at least 3dp tall), radius 3dp at the top
+    In each bar the kinds stacked from the bottom in the legend's order: the first in the row's strong colour, the next ones blended toward color.surface.container by 40 %, 60 % and 75 %, a 1dp color.surface.container seam between two; an unusual bar whole in color.outline
+    The average a dashed 2dp color.text.dim line on a 4dp halo of color.surface.container; the first and last dates (or the readout, centred under the bar, type.labelSmall color.text)
+    The legend's kinds, a 12dp rounded square of each fill then its name and value in type.labelSmall color.text, wrapping; then the range, the unusual-day legend (a grey bar) and the notes
   copy
     chart.legend.unusual  "Unusual day"
     chart.note.unusual    "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average."
@@ -80,19 +75,14 @@ node StatisticsChart : flow   level: experience
     chart.spoken          "{kind} per day, {first} to {last}. Highest {value} on {day}. Lowest {value} on {day}."
     chart.spoken.unusual  "1 day unlike the others is left out of the average."
     chart.spoken.before   "Days before {date} are left out."
-    chart.kinds.feeds     "Breast" "Bottle" "Food" "Just the time"
-    chart.kinds.pee       "Pee only" "Pee + poop"
-    chart.kinds.poop      "Poop only" "Pee + poop"
-    chart.kinds.sleep     "By night" "By day"
+    chart.kinds           "Breast" "Bottle" "Food" "Just the time" (Feeds); "Pee only" "Pee + poop" (Pee); "Poop only" "Pee + poop" (Poop); "By night" "By day" (Sleep)
     chart.legend.kind     "{kind} {value}"   ; "Breast 5.1", "By night 9h 30m", "Food 1" for a picked day
     chart.spoken.kind     "{kind} {value} a day."   ; "Breast 5.1 a day.", "By night 9 hours 30 minutes a day."
   sources
-    the parent, 2026-12-02: "show stacked line charts of different types of feeding and the counts of each, maybe the same in
-      the other types too", with a screenshot of the Feeds bar chart; then, having seen stacked lines, "It needs to be bar
-      charts stacked, not line charts stacked"
+    the parent, 2026-12-02: "show stacked line charts of different types of feeding and the counts of each, maybe the same in the other types too", with a screenshot of the Feeds bar chart
+      then, having seen stacked lines: "It needs to be bar charts stacked, not line charts stacked"
     docs/design/V1_ADDITIONS.md §8.2 (unusual days), §8.4 (chart, picking a bar), §8.5 (TalkBack)
     commits dd02fc3 (press or hover a bar), d508ffa (grey unusual days), 596819c
-    driven on Robolectric, 2026-11-27: poops on four days (scale "2", "Thu 26 Nov · 2" on a press, gone on the second), sleeps
-      with one long day (grey, left out)
+    driven on Robolectric, 2026-11-27: poops on four days (scale "2", "Thu 26 Nov · 2" on a press, gone on the second), sleeps with one long day (grey, left out)
     app/src/main/kotlin/com/ffmathy/pooparazzi/phone/ui/statistics/StatisticsChart.kt, StatisticsText.kt
 ```

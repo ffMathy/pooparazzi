@@ -180,7 +180,7 @@
       "look": "4a50f9ad915657c0a8cc03a88c60998656da9546d13bb70fb6b8137af4cdd291"
     },
     "StatisticsChart": {
-      "shots": "b9024d40496b5790",
+      "shots": "afbb94671d726a00",
       "look": "0c4ba59dcc7ca869a04861c50064796e740bb662bf856d93168d8a3a269244ab"
     },
     "StatisticsScreen": {
@@ -697,7 +697,7 @@
       ]
     },
     "StatisticsChart": {
-      "key": "86ef3d3b1f60b4af1b495efb3e51193c83513e97b2d02bb364cce3460a6e689d",
+      "key": "82780b013d29d29f1b6971f6025684a699986bdda0e71c057bcb4f47231e21bd",
       "e2e": [
         "the open row's chart",
         "an unusual day is grey and left out of the average",
