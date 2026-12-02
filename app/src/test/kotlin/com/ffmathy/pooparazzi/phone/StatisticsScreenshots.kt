@@ -39,7 +39,7 @@ import java.time.LocalDate
 /**
  * Statistics (P8) on the reference phone (390 × 844 dp, xxhdpi) with the sample history and a fixed clock (V1_ADDITIONS
  * §6, §8), in English and Danish: `app/screenshots/<lang>/21-…22-*.png`, continuing the tour after the notifications,
- * `53-statistics-bar.png` with a bar pressed, and `45-statistics-typical-day.png` scrolled to the Typical day card. The other states are written under `build/outputs/roborazzi/` for review.
+ * `53-statistics-bar.png` with a bar pressed, `62-statistics-feeds.png` with the feed types stacked, and `45-statistics-typical-day.png` scrolled to the Typical day card. The other states are written under `build/outputs/roborazzi/` for review.
  * The status and navigation bars are left empty (24 dp insets, as on the reference device).
  */
 abstract class StatisticsScreenshots(private val language: String) {
@@ -55,7 +55,13 @@ abstract class StatisticsScreenshots(private val language: String) {
 
     @Test fun statisticsNight() = screen("22-statistics-night", night = true) { Statistics(StatisticsSamples.night()) }
 
-    /** A bar pressed: the others fade, a guide marks its slot, and its day and value show under it. */
+    /** Feeds open: the feed types stacked, each with its average per day in the legend. */
+    @Test fun statisticsFeeds() = screen("62-statistics-feeds", night = false) { Statistics(StatisticsSamples.feeds()) }
+
+    /** Feeds with its highest day picked, at night: the legend shows that day's count of each type. */
+    @Test fun statisticsFeedsPicked() = barPicked("statistics-feeds-picked", night = true, StatisticsSamples.feeds(), tour = false)
+
+    /** A bar pressed: the others fade, a guide marks its slot, its day and value show under it, and the legend its parts' values. */
     @Test fun statisticsBarPicked() = barPicked("53-statistics-bar", night = false, StatisticsSamples.lastThirtyDays())
 
     @Test fun statisticsBarPickedNight() = barPicked("statistics-bar-night", night = true, StatisticsSamples.night(), tour = false)

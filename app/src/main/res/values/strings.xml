@@ -105,6 +105,13 @@
     <string name="statistics_unusual_note">Grey bars are days unlike the others, such as a half-logged day. They are left out of the average.</string>
     <!-- After a picked grey bar's value: "Wed 7 Oct · 3 · Unusual" -->
     <string name="statistics_unusual">Unusual</string>
+    <!-- The stacked bars' parts: pee or poop alone (with "Pee + poop" for both); feeds use the feed types, sleep "By night" and "By day" -->
+    <string name="statistics_pee_only">Pee only</string>
+    <string name="statistics_poop_only">Poop only</string>
+    <!-- A part in the chart's legend with its average per day, or a picked day's value: "Breast 5.1", "By night 9h 30m", "Food 1" -->
+    <string name="statistics_part">%1$s %2$s</string>
+    <!-- TalkBack, a part's average after the chart's summary: "Breast 5.1 a day.", "By night 9 hours 30 minutes a day." -->
+    <string name="statistics_spoken_part">%1$s %2$s.</string>
     <plurals name="statistics_spoken_unusual">
         <item quantity="one">%d day unlike the others is left out of the average.</item>
         <item quantity="other">%d days unlike the others are left out of the average.</item>

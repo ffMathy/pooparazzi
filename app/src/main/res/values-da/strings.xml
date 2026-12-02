@@ -61,6 +61,10 @@
     <string name="statistics_unusual_legend">Usædvanlig dag</string>
     <string name="statistics_unusual_note">Grå søjler er dage, der ikke ligner de andre, fx en halvt registreret dag. De er ikke talt med i gennemsnittet.</string>
     <string name="statistics_unusual">Usædvanlig</string>
+    <string name="statistics_pee_only">Kun tis</string>
+    <string name="statistics_poop_only">Kun bæ</string>
+    <string name="statistics_part">%1$s %2$s</string>
+    <string name="statistics_spoken_part">%1$s %2$s.</string>
     <plurals name="statistics_spoken_unusual">
         <item quantity="one">%d dag, der ikke ligner de andre, er ikke talt med i gennemsnittet.</item>
         <item quantity="other">%d dage, der ikke ligner de andre, er ikke talt med i gennemsnittet.</item>

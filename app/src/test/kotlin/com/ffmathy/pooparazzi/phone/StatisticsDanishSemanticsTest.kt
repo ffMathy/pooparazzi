@@ -40,9 +40,9 @@ class StatisticsDanishSemanticsTest {
         compose.waitForIdle()
         compose.onNodeWithContentDescription("Bæ. Seneste 30 dage: 1,8 om dagen.").assertIsSelected()
         compose.onNodeWithContentDescription("Søvn. Seneste 30 dage: 14 timer 7 minutter om dagen.").assertExists()
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Bæ pr. dag, 26. september til 25. oktober. Højest 5 onsdag den 7. oktober. Lavest 0 fredag den 23. oktober.",
-        ).assertExists()
+        )).assertExists()
         compose.onNodeWithContentDescription("Seneste 30 dage, 26. september til 25. oktober").assert(clickLabel("Skift periode"))
     }
 
@@ -58,9 +58,9 @@ class StatisticsDanishSemanticsTest {
         )
         compose.setContent { NightLightTheme(night = false) { StatisticsScreen(state, StatisticsActions.None) } }
         compose.waitForIdle()
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Bæ pr. dag, 23. august til 25. oktober, hver søjle 7 dage. Højest 2,4 fra 14. september til 20. september. " +
                 "Lavest 1,0 søndag den 23. august.",
-        ).assertExists()
+        )).assertExists()
     }
 }

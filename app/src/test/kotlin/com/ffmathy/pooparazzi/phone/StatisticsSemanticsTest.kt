@@ -21,6 +21,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.test.core.app.ApplicationProvider
 import com.ffmathy.pooparazzi.core.domain.StatsMetric
+import com.ffmathy.pooparazzi.core.domain.StatsPart
 import com.ffmathy.pooparazzi.core.domain.StatsRange
 import com.ffmathy.pooparazzi.core.sample.SampleData
 import com.ffmathy.pooparazzi.phone.ui.preview.StatisticsSamples
@@ -110,11 +111,25 @@ class StatisticsSemanticsTest {
     @Test
     fun theChartIsOneNodeWithASummary() {
         show(StatisticsSamples.lastThirtyDays())
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Poop per day, 26 September to 25 October. Highest 5 on Wednesday 7 October. Lowest 0 on Friday 23 October.",
-        ).assertExists()
+        )).assertExists()
         // The axis dates are drawn but not read on their own: the summary says them.
         compose.onAllNodes(hasText("25 Oct")).assertCountEquals(0)
+    }
+
+    /** The stacked parts: in the legend with their averages, and in the summary after the rest. */
+    @Test
+    fun theChartNamesEachPartWithItsAverage() {
+        val state = StatisticsSamples.lastThirtyDays()
+        show(state)
+        val chart = checkNotNull(state.chart)
+        fun tenths(part: StatsPart): String = checkNotNull(chart.partAverages.getValue(part)).tenths.let { "${it / 10}.${it % 10}" }
+        val alone = tenths(StatsPart.POOP_ONLY)
+        val both = tenths(StatsPart.PEE_AND_POOP)
+        compose.onNodeWithText("Poop only $alone", useUnmergedTree = true).assertExists()
+        compose.onNodeWithText("Pee + poop $both", useUnmergedTree = true).assertExists()
+        compose.onNode(hasContentDescription(". Poop only $alone a day. Pee + poop $both a day.", substring = true)).assertExists()
     }
 
     /** Only the chosen range is shown: no "Last 7 days" next to it. */
@@ -130,9 +145,9 @@ class StatisticsSemanticsTest {
         show(StatisticsSamples.lastSevenDays())
         compose.onNodeWithContentDescription("Last 7 days, 19 October to 25 October").assert(clickLabel("Change range"))
         compose.onNodeWithContentDescription("Poop. Last 7 days: 0.7 a day.").assertIsSelected()
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Poop per day, 19 October to 25 October. Highest 2 on Saturday 24 October. Lowest 0 on Friday 23 October.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
@@ -168,56 +183,56 @@ class StatisticsSemanticsTest {
         show(StatisticsSamples.custom())
         compose.onNodeWithContentDescription("Feeds. Chosen dates: 7.1 a day.").assertIsSelected()
         compose.onNodeWithContentDescription("Chosen dates, 5 October to 18 October").assert(clickLabel("Change range"))
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Feeds per day, 5 October to 18 October. Highest 8 on Thursday 15 October. Lowest 6 on Wednesday 14 October.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
     fun fewLoggedDaysAreCountedAndSaid() {
         show(StatisticsSamples.firstDays())
         compose.onNodeWithContentDescription("Last 30 days, 26 September to 25 October, 3 of 30 days logged").assertExists()
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Poop per day, 26 September to 25 October. Highest 3 on Friday 23 October. Lowest 0 on Sunday 25 October. " +
                 "Days before 23 October are left out.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
     fun gapsAreLeftOutAndSaid() {
         show(StatisticsSamples.gaps())
         compose.onNodeWithContentDescription("Last 30 days, 26 September to 25 October, 28 of 30 days logged").assertExists()
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Poop per day, 26 September to 25 October. Highest 5 on Wednesday 7 October. Lowest 0 on Friday 23 October. " +
                 "2 days with no diapers logged are left out.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
     fun sleepSpeaksDurations() {
         show(StatisticsSamples.sleep(), night = false)
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Sleep per day, 26 September to 25 October. Highest 15 hours 27 minutes on Friday 2 October. " +
                 "Lowest 11 hours 24 minutes on Saturday 26 September.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
     fun longRangesSpeakTheirBars() {
         show(StatisticsSamples.halfYear(), night = false)
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Poop per day, 29 April to 25 October, each bar 7 days. Highest 3.3 from 11 May to 17 May. " +
                 "Lowest 1.1 from 17 August to 23 August.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
     fun aOneDayBarIsSpokenLikeADay() {
         show(oneDayOldestBar(), night = false)
-        compose.onNodeWithContentDescription(
+        compose.onNode(hasChartSummary(
             "Poop per day, 23 August to 25 October, each bar 7 days. Highest 2.4 from 14 September to 20 September. " +
                 "Lowest 1.0 on Sunday 23 August.",
-        ).assertExists()
+        )).assertExists()
     }
 
     @Test
