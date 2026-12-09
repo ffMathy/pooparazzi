@@ -1,4 +1,4 @@
-// ail-derived-from: WatchSide@aed340df1d453138
+// ail-derived-from: WatchSide@aa2ef4ab5a4244d6
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.After
@@ -6,18 +6,20 @@ import org.junit.Rule
 import org.junit.rules.TestName
 
 /**
- * Derived check for WatchSide: it plays the node's scenarios exactly as its end-to-end check does (checks/e2e/watch/feed/side/WatchSideChecks.kt, which
- * passes against the app) and, with AIL_SHOTS_DIR set, saves the screen each scenario ends on, under the name ail gives
- * it, for a model to judge against the node's look and copy.
+ * WatchSide's derived check: every scenario is played by the end-to-end check
+ * WatchSideChecks (checks/e2e/watch/feed/side/WatchSideChecks.kt) against the
+ * real watch app. This class only pictures the screen each scenario ends on.
  */
 class WatchSideShots : WatchSideChecks() {
-    @get:Rule
-    val scenario = TestName()
 
-    /** The screen the scenario ended on, before the app closes: its title in lower case, other characters as one "-". */
+    @get:Rule
+    val testName = TestName()
+
     @After
-    fun pictureTheLastScreen() {
-        val name = scenario.methodName.lowercase().replace(Regex("[^a-z0-9]+"), "-").trim('-').take(60).ifEmpty { "test" }
-        pictureTheScreen(name)
+    fun pictureTheScenario() {
+        pictureTheScreen(shotName(testName.methodName))
     }
+
+    private fun shotName(title: String): String =
+        title.lowercase().replace(Regex("[^a-z0-9]+"), "-")
 }
