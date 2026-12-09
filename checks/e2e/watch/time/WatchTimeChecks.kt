@@ -85,6 +85,61 @@ open class WatchTimeChecks : Watch() {
     }
 
     @Test
+    fun `a feed moved back during a sleep ends it at the moved time`() {
+        freshInstall()
+        sleepStartedMinutesAgo(20)
+        openTimeForFood()
+        tap("5 minutes earlier")
+        tap("5 minutes earlier")
+        val moved = shownTime("Feed, ", ", 10 minutes earlier", minutesFromNow = -10)
+        tap("Done")
+        waitFor("Food at $moved")
+        assertShows("Woke up too")
+        closeLogged()
+        waitFor("Start sleep")
+        assertShowsPart("Awake since $moved")
+    }
+
+    @Test
+    fun `a feed moved to before the sleep began leaves it running`() {
+        freshInstall()
+        val start = sleepStartedMinutesAgo(5)
+        openTimeForFood()
+        tap("5 minutes earlier")
+        tap("5 minutes earlier")
+        val moved = shownTime("Feed, ", ", 10 minutes earlier", minutesFromNow = -10)
+        tap("Done")
+        waitFor("Food at $moved")
+        assertGone("Woke up too")
+        closeLogged()
+        waitFor("Woke up, end sleep")
+        waitFor("Asleep ${clockMinutesBetween(start, clock())}m")
+        assertShowsPart("Asleep since $start")
+    }
+
+    @Test
+    fun `a diaper moved to before the sleep began leaves it running`() {
+        freshInstall()
+        val start = sleepStartedMinutesAgo(5)
+        val changed = logPlainDiaper()
+        waitFor("Woke up too")
+        waitOutLoggedInertStart()
+        tap("Diaper at $changed")
+        waitFor("Diaper, $changed")
+        pass(600)
+        tap("5 minutes earlier")
+        tap("5 minutes earlier")
+        val moved = shownTime("Diaper, ", ", 10 minutes earlier", minutesFromNow = -10)
+        tap("Done")
+        waitFor("Diaper at $moved")
+        assertGone("Woke up too")
+        closeLogged()
+        waitFor("Woke up, end sleep")
+        waitFor("Asleep ${clockMinutesBetween(start, clock())}m")
+        assertShowsPart("Asleep since $start")
+    }
+
+    @Test
     fun `moving a sleep's start`() {
         freshInstall()
         val start = sleepStartedMinutesAgo(10)

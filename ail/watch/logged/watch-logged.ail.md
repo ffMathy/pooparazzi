@@ -34,9 +34,13 @@ node WatchLogged : flow   level: experience
       Then Main shows the sleep running again: the title reads "Asleep" and how long since its start in clock minutes ("Asleep 10m" right then) and the sleep edge button "Woke up"
     Scenario: a feed during a sleep wakes the baby too
       Given a sleep that started 5 minutes ago
-      When the parent logs a food feed
-      Then Logged reads "Food at" the time now over "Woke up too"
-      And Undo takes both back: Main's title reads "Asleep" and how long since its start again ("Asleep 5m" right then) and the Feed row "No feeds yet"
+      When the parent logs a food feed and Logged closes
+      Then Logged read "Food at" the time now over "Woke up too"
+      And Main's sleep edge button reads "Start sleep", in the state "Awake since" the feed's time
+    Scenario: undoing a feed during a sleep leaves the sleep running
+      Given a sleep that started 5 minutes ago
+      When the parent logs a food feed and taps Undo on its Logged
+      Then Main's title reads "Asleep" and how long since its start ("Asleep 5m" right then), the sleep edge button "Woke up", and the Feed row "No feeds yet"
     Scenario: a log within a minute of falling asleep cancels the sleep
       Given a sleep started a few seconds ago, its Logged closed
       When the parent logs a plain diaper change
@@ -53,8 +57,11 @@ node WatchLogged : flow   level: experience
       because a double tap on Save or Start sleep must not land on Undo; a tap on the Tile is already deliberate; after that the whole screen but Undo and the time dismisses (DESIGN_SPEC §3.5.6, §5.9, §10.7)
     decide Undo deletes a new feed, diaper or sleep, or makes an ended or cancelled sleep run again; then Undone shows for 1.5 s, and the double-toggle guard is reset
       because every log can be taken back at once (DESIGN_SPEC §1, §3.5.7)
-    decide a feed or diaper during a sleep first ends the sleep at the log's time ("Woke up too"; under a minute old, "Sleep cancelled too"), and Undo resumes that sleep too
+    decide a feed or diaper during a sleep ends the sleep at the log's time ("Woke up too"; under a minute old, "Sleep cancelled too"), and Undo resumes that sleep too
       because a baby being fed or changed is awake (DESIGN_SPEC §4.4; commit 4633353)
+    decide the sleep ends only once the log is registered in full: when Logged closes (its window runs out, the background is tapped, it is swiped away, or the app leaves the screen), at the time Time left it at; until then Logged says what will happen, and the sleep still runs
+      because the time may still move on Time: ending the sleep at the tap's time and patching it afterwards cancelled sleeps that a moved feed came before, and told the phone the baby woke at a time that was then changed
+      rejected ending the sleep at once and moving the wake-up with the log because a log moved to before the sleep began cannot bring back a sleep it already cancelled, and the phone learns of a wake-up that did not happen then
     decide the sync icon says where the log is: "Synced with phone · 14:32", "Saved on watch · will sync" while no phone is in reach; nothing before the watch has tried to sync
       because logging never needs the phone, and the watch never shows a dead-end "check connection" (DESIGN_SPEC §3.5.11)
     decide the first log after a new install has no sync icon on its Logged; the icon appears from a later log, once the watch has tried to reach the phone

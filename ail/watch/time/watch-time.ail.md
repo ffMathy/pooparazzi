@@ -33,6 +33,21 @@ node WatchTime : flow   level: experience
       Given Time for a food feed, moved to "−5m"
       When the parent swipes right
       Then Logged is back reading "Food at" the feed's own time, and nothing moved
+    Scenario: a feed moved back during a sleep ends it at the moved time
+      Given a sleep that started 20 minutes ago, and Logged for a food feed logged just now, reading "Woke up too"
+      When the parent opens Time from its Logged, taps −5m twice and Done, and Logged closes
+      Then Logged read "Food at" the time 10 minutes ago over "Woke up too"
+      And Main's sleep edge button reads "Start sleep", in the state "Awake since" the moved time
+    Scenario: a feed moved to before the sleep began leaves it running
+      Given a sleep that started 5 minutes ago, and Logged for a food feed logged just now, reading "Woke up too"
+      When the parent opens Time from its Logged, taps −5m twice and Done
+      Then Logged reads "Food at" the time 10 minutes ago, and "Woke up too" is gone
+      And once Logged has closed, Main's title reads "Asleep" and how long since its start ("Asleep 5m" right then), and the sleep edge button "Woke up"
+    Scenario: a diaper moved to before the sleep began leaves it running
+      Given a sleep that started 5 minutes ago, and Logged for a plain diaper change logged just now, reading "Woke up too"
+      When the parent opens Time from its Logged, taps −5m twice and Done
+      Then Logged reads "Diaper at" the time 10 minutes ago, and "Woke up too" is gone
+      And once Logged has closed, Main's title reads "Asleep" and how long since its start ("Asleep 5m" right then), and the sleep edge button "Woke up"
     Scenario: moving a sleep's start
       Given Logged for a sleep started just now, after its first second
       When the parent taps its time, taps −5m twice and Done
@@ -52,8 +67,8 @@ node WatchTime : flow   level: experience
       because the parent sees how far it moved (DESIGN_SPEC §3.5.4)
     decide nothing changes before Done; Done moves the entry, restarts Logged's five seconds and goes back to it; swiping back leaves the time as it was
       because a stray turn must not change the log (DESIGN_SPEC §3.5.4)
-    decide moving a feed's or diaper's time also moves the wake-up it caused
-      because the sleep ended when the baby was fed (DESIGN_SPEC §3.5.6; commit 4633353)
+    decide a feed or diaper logged during a sleep ends it only once Logged closes, at the time Time left it at: moved to before the sleep began it leaves the sleep running and "Woke up too" goes, moved to within a minute of its start it cancels it ("Sleep cancelled too"); a wake-up the log already caused (the app left Logged before Time's Done) moves with it
+      because the sleep ended when the baby was fed, and the feed's time is only final once Logged closes (DESIGN_SPEC §3.5.6, §4.4; commit 4633353)
     decide a cancelled sleep has no time to move
       because nothing was logged (DESIGN_SPEC §3.5.4)
     decide the buttons and Done ignore taps for 500 ms when Time appears

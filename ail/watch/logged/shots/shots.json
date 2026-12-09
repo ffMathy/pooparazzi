@@ -26,12 +26,16 @@
       "file": "06-a-feed-during-a-sleep-wakes-the-baby-too.png"
     },
     {
+      "test": "undoing a feed during a sleep leaves the sleep running",
+      "file": "07-undoing-a-feed-during-a-sleep-leaves-the-sleep-running.png"
+    },
+    {
       "test": "a log within a minute of falling asleep cancels the sleep",
-      "file": "07-a-log-within-a-minute-of-falling-asleep-cancels-the-sleep.png"
+      "file": "08-a-log-within-a-minute-of-falling-asleep-cancels-the-sleep.png"
     },
     {
       "test": "logged says the log is kept on the watch",
-      "file": "08-logged-says-the-log-is-kept-on-the-watch.png"
+      "file": "09-logged-says-the-log-is-kept-on-the-watch.png"
     }
   ]
 }

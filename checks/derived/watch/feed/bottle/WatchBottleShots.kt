@@ -1,4 +1,4 @@
-// ail-derived-from: WatchBottle@f9b79b2915cbecb1
+// ail-derived-from: WatchBottle@b743688568a924c4
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.After
@@ -6,22 +6,20 @@ import org.junit.Rule
 import org.junit.rules.TestName
 
 /**
- * Derived check for WatchBottle. It plays every scenario of the end-to-end
- * check (checks/e2e/watch/feed/bottle/WatchBottleChecks.kt) against the real
- * watch app. After each scenario it pictures the screen the scenario ends on,
- * named after the scenario's title.
+ * WatchBottle's derived check: every scenario of WatchBottleChecks
+ * (checks/e2e/watch/feed/bottle/WatchBottleChecks.kt), played against the real
+ * watch app. Each one ends by picturing the watch's screen into AIL_SHOTS_DIR.
  */
 class WatchBottleShots : WatchBottleChecks() {
 
     @get:Rule
-    val testName = TestName()
+    val watchBottleShotName = TestName()
 
     @After
-    fun pictureTheScenario() {
-        val name = testName.methodName
+    fun pictureWatchBottleScenario() {
+        val name = watchBottleShotName.methodName
             .lowercase()
             .replace(Regex("[^a-z0-9]+"), "-")
-            .trim('-')
         pictureTheScreen(name)
     }
 }

@@ -22,12 +22,20 @@
       "file": "05-swiping-back-from-time-keeps-the-time.png"
     },
     {
+      "test": "a feed moved back during a sleep ends it at the moved time",
+      "file": "06-a-feed-moved-back-during-a-sleep-ends-it-at-the-moved-time.png"
+    },
+    {
+      "test": "a feed moved to before the sleep began leaves it running",
+      "file": "07-a-feed-moved-to-before-the-sleep-began-leaves-it-running.png"
+    },
+    {
       "test": "moving a sleep's start",
-      "file": "06-moving-a-sleep-s-start.png"
+      "file": "08-moving-a-sleep-s-start.png"
     },
     {
       "test": "a wake-up stays a minute after the sleep's start",
-      "file": "07-a-wake-up-stays-a-minute-after-the-sleep-s-start.png"
+      "file": "09-a-wake-up-stays-a-minute-after-the-sleep-s-start.png"
     }
   ]
 }

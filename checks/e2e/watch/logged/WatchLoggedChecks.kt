@@ -72,9 +72,20 @@ open class WatchLoggedChecks : Watch() {
     @Test
     fun `a feed during a sleep wakes the baby too`() {
         freshInstall()
-        val start = sleepStartedMinutesAgo(5)
+        sleepStartedMinutesAgo(5)
         val fed = logFood()
         assertShows("Food at $fed")
+        waitFor("Woke up too")
+        closeLogged()
+        waitFor("Start sleep")
+        assertShowsPart("Awake since $fed")
+    }
+
+    @Test
+    fun `undoing a feed during a sleep leaves the sleep running`() {
+        freshInstall()
+        val start = sleepStartedMinutesAgo(5)
+        logFood()
         waitFor("Woke up too")
         waitOutLoggedInertStart()
         tap("Undo")

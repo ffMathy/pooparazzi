@@ -13,6 +13,7 @@ import com.ffmathy.pooparazzi.core.data.EntryRepository
 import com.ffmathy.pooparazzi.core.data.EntryRules
 import com.ffmathy.pooparazzi.core.data.FixedClock
 import com.ffmathy.pooparazzi.core.data.LogResult
+import com.ffmathy.pooparazzi.core.data.sleepToWakeFor
 import com.ffmathy.pooparazzi.core.data.wakeFor
 import com.ffmathy.pooparazzi.core.domain.Summary
 import com.ffmathy.pooparazzi.core.domain.lastBottleAmountMl
@@ -412,7 +413,7 @@ class MainViewModel(
      * Done on the Time screen: the entry on Logged is moved to the new time (Undo still removes the feed or diaper, or
      * resumes the sleep) and Logged shows it with a fresh window. Then back to Logged.
      */
-    fun saveTime(): Job = action {
+    fun saveTime(): Job = action(settlesWake = false) {
         // Consumed: a second tap on the leaving screen does nothing.
         val draft = _timeDraft.consume() ?: return@action
         restoreOnFailure(_timeDraft, draft) {
@@ -422,8 +423,14 @@ class MainViewModel(
                 val entry = repository.get(receipt.entry.id)?.takeUnless { it.deleted } ?: receipt.entry
                 val moved = if (draft.title == TimeTitle.WOKE_UP) entry.copy(endMillis = draft.at) else entry.copy(startMillis = draft.at)
                 val updated = repository.update(moved)
-                moveWake(receipt.woke, draft.at)
-                _receipt.value = receipt.copy(entry = updated, duplicate = false, serial = ++receiptSerial)
+                val woke = when {
+                    // Already ended (the app left Logged meanwhile): the sleep now ends at the new time too.
+                    receipt.woke?.pending == false -> receipt.woke.also { moveWake(it, draft.at) }
+                    // Not ended yet: what the log will wake at its new time, perhaps nothing (moved before the sleep).
+                    receipt.wakes -> pendingWake(updated)
+                    else -> null
+                }
+                _receipt.value = receipt.copy(entry = updated, duplicate = false, serial = ++receiptSerial, woke = woke)
             }
         }
         haptic(XHaptic.CONFIRM)
@@ -466,11 +473,12 @@ class MainViewModel(
     }
 
     /** Undo on Logged: reverts the receipt, then "Undone". */
-    fun undo(): Job = action {
+    fun undo(): Job = action(settlesWake = false) {
         val receipt = _receipt.value ?: return@action
         try {
-            // The sleep a feed or diaper ended runs again first: if another sleep started meanwhile, nothing changes.
-            receipt.woke?.let { repository.restore(it.previous) }
+            // The sleep a feed or diaper ended runs again first: if another sleep started meanwhile, nothing changes. One
+            // whose wake-up was still pending never stopped.
+            receipt.woke?.takeUnless { it.pending }?.let { repository.restore(it.previous) }
             when (val undo = receipt.undo) {
                 is Undo.Delete -> repository.delete(undo.id)
                 is Undo.Restore -> repository.restore(undo.previous)
@@ -554,9 +562,14 @@ class MainViewModel(
         }
     }
 
-    private fun action(block: suspend () -> Unit): Job = viewModelScope.launch {
+    /**
+     * Runs [block] as the next write. Unless [settlesWake] (Time and Undo, which act on Logged's own log), the
+     * wake-up the log on Logged causes is registered first ([settleWake]): whatever comes next sees the sleep ended.
+     */
+    private fun action(settlesWake: Boolean = true, block: suspend () -> Unit): Job = viewModelScope.launch {
         writes.withLock {
             try {
+                if (settlesWake) settleWake()
                 block()
             } catch (e: CancellationException) {
                 throw e
@@ -569,12 +582,38 @@ class MainViewModel(
     }
 
     /**
-     * Logged for a feed or diaper. A new log during a sleep first ends it at the log's time (DESIGN_SPEC §4.4), and
-     * Logged says so ("Woke up too"); a repeat ("Already logged") changes nothing.
+     * Logged for a feed or diaper. A new log during a sleep ends it at the log's time (DESIGN_SPEC §4.4), and Logged
+     * says so ("Woke up too"); a repeat ("Already logged") changes nothing. The sleep ends only once the log is
+     * registered in full ([settleWake]), at the time Time may still move it to.
      */
     private suspend fun showLogReceipt(kind: ReceiptKind, result: LogResult) {
-        val woke = if (result is LogResult.Logged) wake(result.entry) else null
-        showReceipt(kind, result.entry, Undo.Delete(result.entry.id), duplicate = result is LogResult.Duplicate, woke = woke)
+        val logged = result is LogResult.Logged
+        val woke = if (logged) pendingWake(result.entry) else null
+        showReceipt(kind, result.entry, Undo.Delete(result.entry.id), duplicate = !logged, woke = woke, wakes = logged)
+    }
+
+    /**
+     * Logged has closed (the window ran out, the background was tapped, or the app left the screen): the log on it is
+     * registered in full, so the sleep it wakes the baby from ends now, at the log's final time.
+     */
+    fun closeLogged(): Job = action { }
+
+    /** What [logged] will wake the baby from once registered at its current time ("Woke up too"); null for nothing. */
+    private suspend fun pendingWake(logged: Entry): Woke? {
+        val sleep = repository.sleepToWakeFor(logged) ?: return null
+        return Woke(sleep, cancelled = logged.startMillis - sleep.startMillis < EntryRules.MIS_TAP_MILLIS, pending = true)
+    }
+
+    /**
+     * Ends the sleep the feed or diaper on Logged wakes the baby from, at the log's stored (final) time; Logged then
+     * holds what really happened, for its Undo. Nothing when no wake-up is pending.
+     */
+    private suspend fun settleWake() {
+        val receipt = _receipt.value ?: return
+        if (receipt.woke?.pending != true) return
+        val logged = repository.get(receipt.entry.id) ?: receipt.entry
+        val woke = wake(logged)
+        _receipt.update { if (it?.serial == receipt.serial) it.copy(woke = woke) else it }
     }
 
     /** Ends the running sleep [logged] wakes the baby from; a failure there leaves the log as it is. */
@@ -594,9 +633,9 @@ class MainViewModel(
         }
     }
 
-    /** A feed or diaper that ended a sleep moved to [at] on the Time screen: the sleep now ends there too, where it can. */
-    private suspend fun moveWake(woke: Woke?, at: Long) {
-        if (woke == null || woke.cancelled) return
+    /** A feed or diaper that already ended a sleep moved to [at] on the Time screen: the sleep now ends there too, where it can. */
+    private suspend fun moveWake(woke: Woke, at: Long) {
+        if (woke.cancelled) return
         val sleep = repository.get(woke.previous.id)?.takeUnless { it.deleted || it.endMillis == null } ?: return
         if (at - sleep.startMillis < EntryRules.MIS_TAP_MILLIS) return
         try {
@@ -615,8 +654,9 @@ class MainViewModel(
         duplicate: Boolean = false,
         haptic: XHaptic? = null,
         woke: Woke? = null,
+        wakes: Boolean = false,
     ) {
-        _receipt.value = Receipt(kind, entry, undo, zone(), duplicate = duplicate, serial = ++receiptSerial, woke = woke)
+        _receipt.value = Receipt(kind, entry, undo, zone(), duplicate = duplicate, serial = ++receiptSerial, woke = woke, wakes = wakes)
         haptic(if (duplicate) XHaptic.REJECT else haptic ?: XHaptic.CONFIRM)
         send(WearEvent.ShowLogged)
     }

@@ -1,4 +1,4 @@
-// ail-derived-from: WatchDiaper@3652073d703b260f
+// ail-derived-from: WatchDiaper@68977f60b9c9a354
 package com.ffmathy.pooparazzi.checks
 
 import org.junit.After
@@ -6,17 +6,10 @@ import org.junit.Rule
 import org.junit.rules.TestName
 
 /**
- * WatchDiaper's derived check: every scenario is played against the real watch app by
- * WatchDiaperChecks (checks/e2e/watch/diaper/WatchDiaperChecks.kt), one test per scenario,
- * named exactly as the scenario:
- *  - `the diaper screen`
- *  - `poop shows its colour and texture`
- *  - `logging pee and poop with a colour and texture`
- *  - `unticking poop keeps its choices hidden`
- *  - `a plain change`
- *  - `pee alone`
- * This class adds only the picture of the screen each scenario ends on
- * (saved into AIL_SHOTS_DIR when it is set, nothing otherwise).
+ * WatchDiaper's derived check: every scenario is played by the end-to-end
+ * check WatchDiaperChecks (checks/e2e/watch/diaper/WatchDiaperChecks.kt)
+ * against the real watch app. This class adds only the picture of the
+ * screen each scenario ends on.
  */
 class WatchDiaperShots : WatchDiaperChecks() {
 
@@ -25,10 +18,9 @@ class WatchDiaperShots : WatchDiaperChecks() {
 
     @After
     fun pictureTheEnd() {
-        val name = testName.methodName
-            .lowercase()
-            .replace(Regex("[^a-z0-9]+"), "-")
-            .trim('-')
-        pictureTheScreen(name)
+        pictureTheScreen(shotName(testName.methodName))
     }
+
+    private fun shotName(title: String): String =
+        title.lowercase().replace(Regex("[^a-z0-9]+"), "-")
 }
