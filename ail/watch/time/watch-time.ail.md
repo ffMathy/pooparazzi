@@ -43,6 +43,11 @@ node WatchTime : flow   level: experience
       When the parent opens Time from its Logged, taps −5m twice and Done
       Then Logged reads "Food at" the time 10 minutes ago, and "Woke up too" is gone
       And once Logged has closed, Main's title reads "Asleep" and how long since its start ("Asleep 5m" right then), and the sleep edge button "Woke up"
+    Scenario: a diaper moved to before the sleep began leaves it running
+      Given a sleep that started 5 minutes ago, and Logged for a plain diaper change logged just now, reading "Woke up too"
+      When the parent opens Time from its Logged, taps −5m twice and Done
+      Then Logged reads "Diaper at" the time 10 minutes ago, and "Woke up too" is gone
+      And once Logged has closed, Main's title reads "Asleep" and how long since its start ("Asleep 5m" right then), and the sleep edge button "Woke up"
     Scenario: moving a sleep's start
       Given Logged for a sleep started just now, after its first second
       When the parent taps its time, taps −5m twice and Done

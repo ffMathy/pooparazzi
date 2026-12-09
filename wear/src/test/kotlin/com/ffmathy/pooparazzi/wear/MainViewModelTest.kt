@@ -294,6 +294,24 @@ class MainViewModelTest {
     }
 
     @Test
+    fun aDiaperDuringASleepEndsItOnlyOnceLoggedClosesAtItsMovedTime() = test {
+        val sleep = repo.startSleep(at(14, 27)).getOrThrow()
+        vm.beginDiaper()
+        vm.setPee(true)
+        vm.saveDiaper().join()
+        assertEquals(Woke(sleep, pending = true), present(vm.receipt.value).woke)
+        assertNull("still asleep while Logged shows", repo.get(sleep.id)?.endMillis)
+
+        assertTrue(vm.beginReceiptTime())
+        vm.shiftTime(-10)
+        vm.saveTime().join()
+        assertNull("moved before the sleep: no Woke up too", present(vm.receipt.value).woke)
+        vm.closeLogged().join()
+
+        assertNull("still running", present(repo.get(sleep.id)).endMillis)
+    }
+
+    @Test
     fun aFeedMovedToWithinAMinuteOfTheSleepsStartCancelsItOnceLoggedCloses() = test {
         val sleep = repo.startSleep(at(14, 22)).getOrThrow()
         // Logged at 14:32:30, moved back to 14:22:30: half a minute into the sleep.
