@@ -201,15 +201,47 @@ class MainViewModelTest {
     // ---- Awake on a log (DESIGN_SPEC §4.4) ------------------------------------------------------
 
     @Test
-    fun aFeedDuringASleepEndsItAndLoggedSaysWokeUpToo() = test {
+    fun aFeedDuringASleepEndsItOnceLoggedClosesAndLoggedSaysWokeUpToo() = test {
         val sleep = repo.startSleep(at(13, 25)).getOrThrow()
         vm.beginFeed()
         vm.chooseFeedType(FeedType.FOOD).join()
 
-        val receipt = present(vm.receipt.value)
-        assertEquals(Woke(sleep), receipt.woke)
-        assertEquals(SampleData.NOW_1432, repo.get(sleep.id)?.endMillis)
+        assertEquals(Woke(sleep, pending = true), present(vm.receipt.value).woke)
+        assertNull("still asleep while Logged shows", repo.get(sleep.id)?.endMillis)
         assertEquals(listOf(XHaptic.CONFIRM), haptics())
+
+        vm.closeLogged().join()
+
+        assertEquals(Woke(sleep), present(vm.receipt.value).woke)
+        assertEquals(SampleData.NOW_1432, repo.get(sleep.id)?.endMillis)
+    }
+
+    @Test
+    fun theNextWriteEndsTheSleepALogOnLoggedWakesTheBabyFrom() = test {
+        val sleep = repo.startSleep(at(13, 25)).getOrThrow()
+        vm.beginFeed()
+        vm.chooseFeedType(FeedType.FOOD).join()
+
+        vm.beginDiaper()
+        vm.saveDiaper().join()
+
+        assertEquals("ended by the feed", SampleData.NOW_1432, repo.get(sleep.id)?.endMillis)
+        assertNull("the diaper finds no sleep to end", present(vm.receipt.value).woke)
+    }
+
+    @Test
+    fun undoOnAFeedDuringASleepLeavesTheSleepRunning() = test {
+        val sleep = repo.startSleep(at(13, 25)).getOrThrow()
+        vm.beginDiaper()
+        vm.setPee(true)
+        vm.saveDiaper().join()
+        assertTrue(present(vm.receipt.value).woke != null)
+
+        vm.undo().join()
+        vm.closeLogged().join()
+
+        assertEquals(listOf(sleep.id), stored().map { it.id })
+        assertNull("still running", repo.get(sleep.id)?.endMillis)
     }
 
     @Test
@@ -218,7 +250,9 @@ class MainViewModelTest {
         vm.beginDiaper()
         vm.setPee(true)
         vm.saveDiaper().join()
-        assertTrue(present(vm.receipt.value).woke != null)
+        // The app left Logged (onStop), then came back to it.
+        vm.closeLogged().join()
+        assertEquals(Woke(sleep), present(vm.receipt.value).woke)
 
         vm.undo().join()
 
@@ -227,7 +261,7 @@ class MainViewModelTest {
     }
 
     @Test
-    fun theTimeOnLoggedMovesTheWakeUpWithTheFeed() = test {
+    fun theSleepEndsAtTheTimeTheFeedWasMovedTo() = test {
         val sleep = repo.startSleep(at(13, 25)).getOrThrow()
         vm.beginFeed()
         vm.chooseFeedType(null).join()
@@ -235,8 +269,46 @@ class MainViewModelTest {
         assertTrue(vm.beginReceiptTime())
         vm.shiftTime(-12)
         vm.saveTime().join()
+        assertNull("not before Logged closes", repo.get(sleep.id)?.endMillis)
+        vm.closeLogged().join()
 
         assertEquals(SampleData.NOW_1432 - 12 * minute, repo.get(sleep.id)?.endMillis)
+    }
+
+    @Test
+    fun aFeedMovedToBeforeTheSleepBeganLeavesItRunning() = test {
+        val sleep = repo.startSleep(at(14, 27)).getOrThrow()
+        vm.beginFeed()
+        vm.chooseFeedType(FeedType.FOOD).join()
+        assertEquals(Woke(sleep, pending = true), present(vm.receipt.value).woke)
+
+        assertTrue(vm.beginReceiptTime())
+        vm.shiftTime(-10)
+        vm.saveTime().join()
+        assertNull("no Woke up too", present(vm.receipt.value).woke)
+        vm.closeLogged().join()
+
+        val stored = present(repo.get(sleep.id))
+        assertNull("still running", stored.endMillis)
+        assertFalse(stored.deleted)
+    }
+
+    @Test
+    fun aFeedMovedToWithinAMinuteOfTheSleepsStartCancelsItOnceLoggedCloses() = test {
+        val sleep = repo.startSleep(at(14, 22)).getOrThrow()
+        // Logged at 14:32:30, moved back to 14:22:30: half a minute into the sleep.
+        clock.advanceBy(30_000)
+        vm.beginFeed()
+        vm.chooseFeedType(FeedType.FOOD).join()
+
+        assertTrue(vm.beginReceiptTime())
+        vm.shiftTime(-10)
+        vm.saveTime().join()
+        assertEquals(Woke(sleep, cancelled = true, pending = true), present(vm.receipt.value).woke)
+        assertFalse(present(repo.get(sleep.id)).deleted)
+        vm.closeLogged().join()
+
+        assertTrue("cancelled", present(repo.get(sleep.id)).deleted)
     }
 
     @Test

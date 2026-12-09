@@ -84,6 +84,13 @@ class MainActivity : ComponentActivity() {
         Core.init(applicationContext).catchUp()
     }
 
+    override fun onStop() {
+        super.onStop()
+        // Left with Logged open: its window stops with the screen, so the log is registered as it stands, and a feed
+        // or diaper ends the sleep now rather than when the app is next opened (or never).
+        viewModel.closeLogged()
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         deepLinkOf(intent)?.let { deepLinks.value = it }

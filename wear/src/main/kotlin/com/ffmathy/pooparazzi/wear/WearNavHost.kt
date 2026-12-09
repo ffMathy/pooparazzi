@@ -117,6 +117,17 @@ fun WearNavHost(
         }
     }
 
+    // Logged left the back stack (timed out, dismissed, swiped away, replaced; not for Time, which returns to it): its
+    // log is registered in full, so only now does a feed or diaper end the sleep, at its final time.
+    LaunchedEffect(viewModel, navController) {
+        var logged = false
+        navController.currentBackStack.collect { stack ->
+            val now = stack.any { it.destination.route == WearRoutes.LOGGED }
+            if (logged && !now) viewModel.closeLogged()
+            logged = now
+        }
+    }
+
     // External entry points (the Tile, complications, the Ongoing Activity), once each.
     val deepLink = deepLinks?.collectAsStateWithLifecycle()?.value
     LaunchedEffect(deepLink) {

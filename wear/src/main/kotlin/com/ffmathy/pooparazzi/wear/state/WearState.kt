@@ -195,11 +195,13 @@ sealed interface Undo {
 }
 
 /**
- * The sleep a feed or diaper logged during it ended (DESIGN_SPEC §4.4): [previous] is its running snapshot, which Undo
- * writes back; [cancelled] when it had run under a minute and was discarded instead ("Sleep cancelled too").
+ * The sleep a feed or diaper logged during it ends (DESIGN_SPEC §4.4): [previous] is its running snapshot, which Undo
+ * writes back; [cancelled] when it runs under a minute up to the log's time and is discarded instead ("Sleep
+ * cancelled too"). While [pending], the sleep still runs: it ends only once the log is registered in full, at its
+ * final time (Logged closed, after any move on Time), so a log moved back to before the sleep began leaves it running.
  */
 @Immutable
-data class Woke(val previous: Entry, val cancelled: Boolean = false)
+data class Woke(val previous: Entry, val cancelled: Boolean = false, val pending: Boolean = false)
 
 /**
  * A Logged confirmation with its Undo.
@@ -208,7 +210,9 @@ data class Woke(val previous: Entry, val cancelled: Boolean = false)
  * @property duplicate the log matched an entry within 5 s: "Already logged" (DESIGN_SPEC §4.4).
  * @property fromTile opened from the Tile's undo path: Undo and dismiss are active at once (§10.7).
  * @property serial distinguishes two otherwise equal receipts, so the 5 s window restarts on a repeat.
- * @property woke the running sleep this feed or diaper ended ("Woke up too"); Undo resumes it as well.
+ * @property woke the running sleep this feed or diaper ends ("Woke up too"), once Logged closes; Undo resumes it as well.
+ * @property wakes a feed or diaper just logged here, whose time decides whether it ends a sleep (moving it on Time
+ *   may make it wake the baby, or no longer).
  */
 @Immutable
 data class Receipt(
@@ -220,6 +224,7 @@ data class Receipt(
     val fromTile: Boolean = false,
     val serial: Long = 0,
     val woke: Woke? = null,
+    val wakes: Boolean = false,
 )
 
 /** Haptics the app plays (DESIGN_SPEC §5.11), mapped onto Compose `HapticFeedbackType` by the UI. */
