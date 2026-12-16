@@ -305,6 +305,33 @@ class WearNavHostTest {
     }
 
     @Test
+    fun theAsleepTitleOnMainMovesTheRunningSleepsStart() {
+        waitForDescription("Start sleep").performClick()
+        waitFor("Asleep at 14:32")
+        settle(LOGGED_WINDOW_MILLIS + 1_000L)
+        waitForDescription("Woke up, end sleep")
+
+        // Long after Logged closed, the "Asleep" title still opens Time for the sleep's start.
+        clock.advanceBy(30 * 60_000L)
+        vm.refresh()
+        settle()
+        waitForDescription("Asleep, 30 minutes").performClick()
+        waitForDescription("Asleep, 14:32")
+        settle(600)
+        compose.onNodeWithContentDescription("5 minutes earlier").performClick()
+        settle()
+        waitForDescription("Asleep, 14:27, 5 minutes earlier")
+        compose.onNodeWithText("Done").performClick()
+
+        // Back on Main, with the sleep still running from its new start.
+        waitForDescription("Asleep, 35 minutes")
+        assertEquals("main", nav.currentBackStackEntry?.destination?.route)
+        val sleep = entries().single()
+        assertTrue(sleep.isRunning)
+        assertEquals(at(14, 27), sleep.startMillis)
+    }
+
+    @Test
     fun breastThenSideThenSaveLogsAnInstantWithTheTickOrder() {
         waitForDescription("Feed.").performClick()
         settle(600)

@@ -56,7 +56,7 @@ Appendix A: Reference scenario · Appendix B: Not designed or deferred
 | Feed and Diaper open the app's own sheets/screens (offset, type, side order, pee/poop, colour, texture); sleep toggles in one tap | Phone widgets (4×2, 3×1, Samsung cover screen), watch Tile |
 | Status at a glance: time since last feed, awake/asleep duration, last diaper | Phone Home, watch Main, Tile, complications, widget, Live Update |
 | Undo after every log | Phone receipt sheet (logs with no sheet of their own; a Feed or Diaper sheet log is undone from its since-row's edit sheet), watch Logged screen, widget receipt, Tile title |
-| Backdating at log time and later editing | Feed and Diaper sheet offsets, phone receipt-sheet offsets, phone edit sheet; on the watch only afterwards, for every log, from Logged (W4 Time) |
+| Backdating at log time and later editing | Feed and Diaper sheet offsets, phone receipt-sheet offsets, phone edit sheet; on the watch only afterwards, for every log, from Logged (W4 Time); a running sleep's start at any time, from Main or the Tile |
 | History: day ribbon, counts, list | Phone History (the watch has none) |
 | Phone-to-watch sync status | Phone top bar, watch Logged and Main list footer |
 | Automatic Night appearance (dark, low-blue, "lights-down" while asleep) | Phone, widget; the watch is always dark |
@@ -209,7 +209,7 @@ Swipe right (system swipe-to-dismiss) cancels Diaper, Side, Bottle and Time (the
 | W1 | Watch | Main, idle | As the Tile: name, Feed and Diaper rows with time since and next estimate, "Start sleep" with how long awake and the next sleep |
 | W2 | Watch | Main, asleep | As the Tile: "Asleep 1h 07m", Feed and Diaper rows, "Woke up" with the expected wake-up |
 | W3 | Watch | Diaper (and Feed type, Side, Bottle) | Pee \| Poop tiles, colour and texture chips, Save (the time is the tap's; it moves afterwards, from Logged) |
-| W4 | Watch | Time | Correct the time of the entry Logged shows: crown a minute per step, −5m / +5m, Done |
+| W4 | Watch | Time | Correct the time of the entry Logged shows, or a running sleep's start: crown a minute per step, −5m / +5m, Done |
 | W6 | Watch | Logged | Confirmation plus a 5 s Undo |
 | W7 | Watch | Undone | Undo confirmation (1.5 s) |
 | W9 | Watch | Tile | One-tap logging and status from the tile carousel |
@@ -516,7 +516,8 @@ No Lamp and no glow.
 
 | Element | Spec |
 |---|---|
-| Title line | `sleep` 14 `#7C88C4` + 4 + "Asleep 1h 07m" titleSmall SLEEP text, as the Tile's title (spoken "Asleep, 1 hour 7 minutes, since 02:05"). With two or more babies it is the baby button's label |
+| Title line | `sleep` 14 `#7C88C4` + 4 + "Asleep 1h 07m" titleSmall SLEEP text, as the Tile's title (spoken "Asleep, 1 hour 7 minutes, since 02:05"). A tap opens Time (W4) for the sleep's start, click label "Change time". With two or more babies it is the baby button's label (which opens the baby picker) |
+| Crown | while a sleep runs, any turn opens Time (W4) for the sleep's start, as on Logged, with no crown hint (by the crown it would sit on the rows; the title is the visible way in). Idle, the crown does nothing |
 | Rows | Feed and Diaper as when idle |
 | EdgeButton | "Woke up" over `history` "1h 07m" (asleep for) and the expected wake-up `upcoming` "2h 15m" |
 | EdgeButton | fill SLEEP containerLit `#2E3660` with a 1.5 dp `#7C88C4` border; "Woke up" `#D6DBF6`. Full opacity immediately after the toggle (no fade-in) |
@@ -549,7 +550,7 @@ At rest on 227 dp the list shows the title, the tiles and, with Poop on, the "Co
 
 #### 3.5.4 W4 Time
 
-Opened only from Logged, by its time (tap it, or turn the crown there), to correct a saved entry: the logged time, which can move up to now, back up to 12 h, and a wake time no earlier than a minute after the sleep began; a sleep's start or wake time never onto another sleep (a start goes back to the previous sleep's end at most, a wake time up to the next sleep's start); not for "Sleep cancelled". It is the only place a watch log's time moves, the same for every kind (feed, diaper, sleep start, wake-up): the logging screens have no time of their own and log at the time of the Feed or Diaper tap (§3.5.3).
+Opened from Logged, by its time (tap it, or turn the crown there), to correct a saved entry; and, for as long as a sleep runs, for its start from Main (the "Asleep" title, or the crown, §3.5.2) and from the Tile (its background, §3.6), so a sleep started without a look at Logged is still corrected: the logged time, which can move up to now, back up to 12 h, and a wake time no earlier than a minute after the sleep began; a sleep's start or wake time never onto another sleep (a start goes back to the previous sleep's end at most, a wake time up to the next sleep's start); not for "Sleep cancelled". It is the only place a watch log's time moves, the same for every kind (feed, diaper, sleep start, wake-up): the logging screens have no time of their own and log at the time of the Feed or Diaper tap (§3.5.3).
 
 | Element | Spec |
 |---|---|
@@ -558,14 +559,14 @@ Opened only from Logged, by its time (tap it, or turn the crown there), to corre
 | Buttons | two tonal CompactButtons 64 wide, r 16, 8 apart, under the time: "−5m" / "+5m" (spoken "5 minutes earlier" / "5 minutes later"); disabled at their limit |
 | Crown | turning moves the time a minute per step (about 18 dp of rotation, one detent of a rotating bezel); clockwise later. `SegmentTick` per change, nothing at a limit |
 | Crown hint | the same hint as on Logged (§3.5.6), in the time's event colour: the crown turns the time |
-| Done | EdgeButton **Small** (56), `primaryContainer`, `check` 20 + 6 + "Done". Moves the entry (Undo still removes it or resumes the sleep, and the 5 s window starts again) and goes back to Logged. `Confirm` |
+| Done | EdgeButton **Small** (56), `primaryContainer`, `check` 20 + 6 + "Done". Moves the entry (Undo still removes it or resumes the sleep, and the 5 s window starts again) and goes back to Logged; opened for a running sleep, it moves the start and goes back to Main. `Confirm` |
 | Cooldown | buttons and Done ignore taps for 500 ms when the screen appears |
 
 Nothing changes before Done; swiping back leaves the time as it was.
 
 #### 3.5.5 W5 Adjust (removed)
 
-The watch does not edit history: that is on the phone. Only the time just logged can move (W4 from Logged).
+The watch does not edit history: that is on the phone. Only the time just logged can move (W4 from Logged), and the start of the sleep that is running (W4 from Main or the Tile).
 
 #### 3.5.6 W6 Logged
 
@@ -631,6 +632,7 @@ Layouts use percentage padding.
 | Start sleep | running; Logged "Asleep at 14:32" (its time moves from there, as a feed's; Undo removes the sleep), then Main (asleep); 2 s guard | `ToggleOn` |
 | Woke up | < 1 min: Logged "Sleep cancelled"; else Logged wake | `ToggleOff` |
 | Toggle within the guard | two-line "Already / asleep" for 2 s | `Reject` |
+| Main, asleep: the "Asleep" title or a crown turn | Time for the running sleep's start | — |
 | Time: crown step or −5m / +5m | shift the time | `SegmentTick` |
 | Time: Done | apply the time → back | `Confirm` |
 | Undo | revert → Undone | `Reject` |
@@ -654,7 +656,7 @@ Fixed neutral chrome (`allowDynamicTheme = false`), container fills only (night-
 |---|---|---|
 | Idle | "Pee 48m ago" | — |
 | Just logged (10 s, a Start sleep, Woke up or Sleep cancelled from the tile) | `check` 14 `#7C88C4` + 4 + "Woke up 14:32 · " (or "Asleep 14:32 · ") `#E8D8C3` + `undo` 14 + 3 + "Undo" (weight 700) | The tile background opens Logged for that entry with Undo active at once, where its time can also move (W4) |
-| Asleep | `sleepRunning` 14 `#7C88C4` + 4 + "Asleep 1h 07m" titleSmall `#AEB6E6` | Row A secondary "1h 32m ago"; EdgeButton fill `#2E3660` + 1.5 dp `#7C88C4` border, "Woke up" |
+| Asleep | `sleepRunning` 14 `#7C88C4` + 4 + "Asleep 1h 07m" titleSmall `#AEB6E6` | Row A secondary "1h 32m ago"; EdgeButton fill `#2E3660` + 1.5 dp `#7C88C4` border, "Woke up". The tile background opens the app on Time (W4) for the sleep's start, Done returning to Main |
 | Guard (2 s) | `sleep` + "Already asleep" (or `awake` + "Already awake") in `#AEB6E6` | `Reject`; nothing moves |
 
 - With both "just logged" and "asleep" active, the just-logged title wins.

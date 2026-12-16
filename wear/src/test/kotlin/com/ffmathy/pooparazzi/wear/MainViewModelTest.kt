@@ -410,6 +410,61 @@ class MainViewModelTest {
     }
 
     @Test
+    fun aRunningSleepsStartMovesFromMainLongAfterLoggedClosed() = test {
+        // A nap that ended 20 minutes ago, and a sleep started on the watch whose Logged has long closed.
+        val nap = repo.startSleep(at(13, 0)).getOrThrow()
+        repo.endSleep(nap.id, SampleData.NOW_1432 - 20 * minute)
+        vm.toggleSleep(shownSleepId = null).join()
+        val sleep = present(awaitMain { it.runningSleep != null }.runningSleep)
+        vm.closeLogged().join()
+        clock.advanceBy(30 * minute)
+        events.clear()
+
+        vm.beginSleepStartTime(sleep.id).join()
+        assertTrue(WearEvent.ShowTime in events)
+        val draft = present(vm.timeDraft.value)
+        assertEquals(TimeTitle.SLEEP_STARTED, draft.title)
+        assertEquals(sleep.startMillis, draft.base)
+        assertEquals("up to now", 30, draft.maxOffset)
+        assertEquals("back to the nap's end at the most", -20, draft.minOffset)
+        vm.shiftTime(-10)
+        vm.saveTime().join()
+        assertTrue(WearEvent.CloseTime in events)
+
+        val running = repo.get(sleep.id)!!
+        assertEquals(SampleData.NOW_1432 - 10 * minute, running.startMillis)
+        assertNull("still running", running.endMillis)
+    }
+
+    @Test
+    fun aSleepStartTapForASleepThatEndedMeanwhileOpensNothing() = test {
+        val sleep = repo.startSleep(SampleData.NOW_1432 - 30 * minute).getOrThrow()
+        repo.endSleep(sleep.id, SampleData.NOW_1432)
+        awaitMain { it.runningSleep == null }
+        events.clear()
+        vm.beginSleepStartTime(sleep.id).join()
+        assertFalse(WearEvent.ShowTime in events)
+        assertNull(vm.timeDraft.value)
+    }
+
+    @Test
+    fun loggedsTimeAfterASleepStartEditMovesLoggedsOwnLog() = test {
+        val sleep = repo.startSleep(SampleData.NOW_1432 - 30 * minute).getOrThrow()
+        awaitMain { it.runningSleep != null }
+        vm.beginSleepStartTime(sleep.id).join()
+        // Swiped away instead of Done; then a diaper is logged and its time moved on Logged.
+        vm.beginDiaper()
+        vm.setPee(true)
+        vm.saveDiaper().join()
+        val diaper = present(vm.receipt.value).entry
+        assertTrue(vm.beginReceiptTime())
+        vm.shiftTime(-5)
+        vm.saveTime().join()
+        assertEquals(SampleData.NOW_1432 - 5 * minute, repo.get(diaper.id)!!.startMillis)
+        assertEquals(sleep.startMillis, repo.get(sleep.id)!!.startMillis)
+    }
+
+    @Test
     fun theTileOpensLoggedForARunningSleep() = test {
         val sleep = repo.startSleep(SampleData.NOW_1432).getOrThrow()
         vm.openReceipt(sleep.id, fromTile = true).join()

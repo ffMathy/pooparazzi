@@ -51,7 +51,8 @@ object WearRoutes {
     const val LOGGED = "logged"
 
     /**
-     * Time (W4): opened only by the time (or the crown) on Logged, to correct a saved entry. The logging flows set
+     * Time (W4): opened by the time (or the crown) on Logged, to correct a saved entry, and by a running sleep's
+     * "Asleep" title (or the crown) on Main and the Tile's background while asleep, to move the sleep's start. The logging flows set
      * their time inline and open no screen of their own: only Feed type → Side or Bottle, and Save → Logged, navigate.
      */
     const val TIME = "time"
@@ -74,6 +75,9 @@ sealed interface WearDeepLink {
 
     /** Logged for an entry the Tile just wrote, with Undo active at once. */
     data class Logged(val entryId: String) : WearDeepLink
+
+    /** Time for the start of the sleep the Tile showed running (its background, while asleep). */
+    data class SleepStart(val sleepId: String) : WearDeepLink
 }
 
 /**
@@ -110,6 +114,7 @@ fun WearNavHost(
                 WearEvent.ShowUndone -> navController.navigate(WearRoutes.UNDONE) { popUpTo(WearRoutes.MAIN) }
                 WearEvent.ShowSide -> go(WearRoutes.SIDE)
                 WearEvent.ShowBottle -> go(WearRoutes.BOTTLE)
+                WearEvent.ShowTime -> go(WearRoutes.TIME)
                 WearEvent.BackToMain -> backToMain()
                 // By route: a second Done never pops Logged (under Time) as well.
                 WearEvent.CloseTime -> navController.popBackStack(WearRoutes.TIME, inclusive = true)
@@ -143,6 +148,11 @@ fun WearNavHost(
                 go(WearRoutes.DIAPER)
             }
             is WearDeepLink.Logged -> viewModel.openReceipt(deepLink.entryId, fromTile = true)
+            is WearDeepLink.SleepStart -> {
+                // On Main underneath, so Done (or a swipe) returns there.
+                backToMain()
+                viewModel.beginSleepStartTime(deepLink.sleepId)
+            }
         }
         onDeepLinkHandled()
     }
@@ -177,6 +187,7 @@ fun WearNavHost(
                     },
                     onSleepToggle = gate.tapWith { shown -> viewModel.toggleSleep(shown) },
                     onBaby = gate.tap { go(WearRoutes.BABY) },
+                    onSleepStart = gate.tapWith { shown -> viewModel.beginSleepStartTime(shown) },
                 ),
             )
         }

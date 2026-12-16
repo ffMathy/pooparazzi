@@ -1,6 +1,7 @@
 package com.ffmathy.pooparazzi.wear.main
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -16,6 +17,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.requiredWidthIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.InlineTextContent
+import androidx.compose.foundation.text.appendInlineContent
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.Immutable
@@ -27,18 +31,18 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
-import androidx.compose.foundation.text.InlineTextContent
-import androidx.compose.foundation.text.appendInlineContent
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.Placeholder
 import androidx.compose.ui.text.PlaceholderVerticalAlign
@@ -93,6 +97,7 @@ import com.ffmathy.pooparazzi.wear.ui.eventButtonColors
 import com.ffmathy.pooparazzi.wear.ui.events
 import com.ffmathy.pooparazzi.wear.ui.isSmallWatch
 import com.ffmathy.pooparazzi.wear.ui.rememberBabyTimeText
+import com.ffmathy.pooparazzi.wear.ui.rotarySteps
 import com.ffmathy.pooparazzi.wear.ui.spokenAgo
 import com.ffmathy.pooparazzi.wear.ui.spokenFeedType
 import com.ffmathy.pooparazzi.wear.ui.spokenRunning
@@ -111,6 +116,11 @@ data class MainActions(
     val onSleepToggle: (shownSleepId: String?) -> Unit = {},
     /** The baby button (two or more babies): opens the baby picker. */
     val onBaby: () -> Unit = {},
+    /**
+     * The running sleep's "Asleep" title tapped, or the crown turned while a sleep runs: opens Time to move the start
+     * of the sleep shown.
+     */
+    val onSleepStart: (shownSleepId: String) -> Unit = {},
 )
 
 /**
@@ -139,9 +149,14 @@ fun MainScreen(state: MainUiState, actions: MainActions, modifier: Modifier = Mo
     // The system TimeText grows with the font scale (it is not capped): the content moves down with it.
     val timeTextGrowth = TIME_TEXT_GROWTH_PER_SCALE * (LocalDensity.current.fontScale - 1f).coerceAtLeast(0f)
 
+    val running = glance.runningSleep
+    // Nothing on Main scrolls: while a sleep runs the crown moves its start (on Time), as on Logged. No crown hint:
+    // beside the crown it would sit on the rows; the "Asleep" title is the visible way in.
+    val rotary = if (running != null) Modifier.rotarySteps { actions.onSleepStart(running.id) } else Modifier
+
     ScreenScaffold(modifier = modifier, timeText = { XTimeText(baby = babyTime) }) {
         // One fixed screen, as the Tile: past this font scale the labels would no longer fit their buttons.
-        CappedFontScale(MAX_FONT_SCALE) { BoxWithConstraints(Modifier.fillMaxSize()) {
+        CappedFontScale(MAX_FONT_SCALE) { BoxWithConstraints(Modifier.fillMaxSize().then(rotary)) {
             val side = maxWidth * SIDE_MARGIN
             Column(
                 Modifier
@@ -325,7 +340,7 @@ private fun Title(state: MainUiState, f: Formatters, words: GlanceText, babyLabe
             // Keeps the rows where they are whether or not the title says anything.
             Box(Modifier.heightIn(min = TITLE_HEIGHT), contentAlignment = Alignment.Center) {
                 when (val title = glance.title) {
-                    is GlanceTitle.Asleep -> AsleepLine(title.sleep, glance.now, f)
+                    is GlanceTitle.Asleep -> AsleepLine(title.sleep, glance.now, f, onClick = { actions.onSleepStart(title.sleep.id) })
                     is GlanceTitle.Name -> TitleText(title.name, spoken = null)
                     is GlanceTitle.LastDiaper -> {
                         val kind = title.diaper.diaperKind ?: DiaperKind.PLAIN
@@ -362,14 +377,22 @@ private fun TitleText(text: String, spoken: String?) {
 private fun asleepTitle(running: Entry, now: Long, f: Formatters): String =
     stringResource(R.string.tile_title_asleep, f.duration.format(clockDurationMillis(running.startMillis, now)))
 
-/** "☾ Asleep 1h 07m" in the sleep colours, read as "Asleep, 1 hour 7 minutes, since 02:05". */
+/**
+ * "☾ Asleep 1h 07m" in the sleep colours, read as "Asleep, 1 hour 7 minutes, since 02:05". A tap ([onClick], "Change
+ * time") moves the sleep's start.
+ */
 @Composable
-private fun AsleepLine(running: Entry, now: Long, f: Formatters) {
+private fun AsleepLine(running: Entry, now: Long, f: Formatters, onClick: () -> Unit) {
     val ambient = isAmbient()
     val sleep = events().sleep
     val spoken = f.spokenRunning(stringResource(CoreR.string.status_asleep), running.startMillis, now)
+    val changeTime = stringResource(R.string.logged_change_time)
     Row(
-        Modifier.clearAndSetSemantics { contentDescription = spoken },
+        Modifier
+            .clip(RoundedCornerShape(12.dp))
+            .clickable(onClickLabel = changeTime, role = Role.Button, onClick = onClick)
+            .padding(horizontal = 8.dp)
+            .clearAndSetSemantics { contentDescription = spoken },
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.Center,
     ) {

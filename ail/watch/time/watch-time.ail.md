@@ -3,7 +3,8 @@
 Opened from Logged by its time (a tap, or a turn of the crown), Time moves the
 time just logged: −5m and +5m, or a minute per step of the crown, then Done. It
 is the only place a watch log's time moves, the same for a feed, a diaper, a
-sleep's start and a wake-up.
+sleep's start and a wake-up. A running sleep's start moves there at any time
+while it runs: Main's "Asleep" title or the crown on Main, or the Tile, open it.
 
 ```ail
 node WatchTime : flow   level: experience
@@ -53,6 +54,19 @@ node WatchTime : flow   level: experience
       When the parent taps its time, taps −5m twice and Done
       Then Logged reads "Asleep at" the time 10 minutes ago
       And once Logged has closed, Main's title reads "Asleep" and the clock minutes since the moved start ("Asleep 10m" right then)
+    Scenario: moving a running sleep's start from main
+      Given a sleep that started 30 minutes ago on the watch, its Logged long closed
+      When the parent taps Main's "Asleep" title, taps −5m and Done
+      Then Time read "Asleep" over the sleep's start, then "Asleep · −5m" over the time 35 minutes ago
+      And Main is back with the title "Asleep" and the clock minutes since the moved start ("Asleep 35m" right then), and the sleep edge button "Woke up"
+    Scenario: the crown on main moves a running sleep's start
+      Given a sleep that started 30 minutes ago
+      When the parent turns the crown on Main
+      Then Time reads "Asleep" over the sleep's start
+    Scenario: the crown on main does nothing while awake
+      Given the baby is awake on Main
+      When the parent turns the crown
+      Then Main stays as it was
     Scenario: a wake-up stays a minute after the sleep's start
       Given a sleep that started 10 minutes ago, just ended with Woke up
       When the parent opens Time from its Logged and taps −5m twice
@@ -67,6 +81,12 @@ node WatchTime : flow   level: experience
       because the parent sees how far it moved (DESIGN_SPEC §3.5.4)
     decide nothing changes before Done; Done moves the entry, restarts Logged's five seconds and goes back to it; swiping back leaves the time as it was
       because a stray turn must not change the log (DESIGN_SPEC §3.5.4)
+    decide a running sleep's start moves at any time while it runs, from Main (the "Asleep" title, click label "Change time", or any turn of the crown, with no crown hint: by the crown it would sit on the Feed and Diaper rows) and from the Tile (its background); Time opens at the start without Logged, its limits those of a sleep's start, and Done or a swipe back returns to Main
+      because a sleep is often started in the dark, from the Tile or with a glance away from Logged's five seconds, and its start must still be fixable (the owner, 2026-12-16: "I still can't modify the sleeping time after starting a sleep")
+      rejected opening Logged for the running sleep because its Undo would delete a sleep that may have run for hours
+      rejected the sleep edge button's long press because a long press is not discoverable and the button is the one a double-pinch acts on
+    decide the crown on Main does nothing while no sleep runs
+      because Main has nothing to scroll and nothing else to move
     decide a feed or diaper logged during a sleep ends it only once Logged closes, at the time Time left it at: moved to before the sleep began it leaves the sleep running and "Woke up too" goes, moved to within a minute of its start it cancels it ("Sleep cancelled too"); a wake-up the log already caused (the app left Logged before Time's Done) moves with it
       because the sleep ended when the baby was fed, and the feed's time is only final once Logged closes (DESIGN_SPEC §3.5.6, §4.4; commit 4633353)
     decide a cancelled sleep has no time to move
@@ -101,5 +121,6 @@ node WatchTime : flow   level: experience
       to "−12m", Done), from a diaper by the crown, +5m disabled at now, swipe back, a wake-up moved to "−9m" with −5m
       disabled ("Slept 1m")
     wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/time/TimeScreen.kt, wear/…/ui/Rotary.kt (18 dp a step)
-    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/MainViewModel.kt, the Time screen's limits and Done
+    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/MainViewModel.kt, the Time screen's limits and Done, beginSleepStartTime
+    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/main/MainScreen.kt, the "Asleep" title and the crown while asleep
 ```

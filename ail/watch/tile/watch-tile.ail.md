@@ -30,6 +30,11 @@ node WatchTile : flow   level: experience
       When the parent taps the Tile's background
       Then the app opens on Logged "Asleep at" the sleep's start, where Undo can be tapped at once
       And a tap on Undo there takes the sleep back: "Undone", then Main with "Start sleep" and nothing running
+    Scenario: the tile's background moves a running sleep's start
+      Given a sleep started from the Tile, its confirmation gone
+      When the parent taps the Tile's background
+      Then the app opens on Time reading "Asleep" over the sleep's start, with −5m, +5m and Done
+      And after −5m and Done, Main reads "Asleep" and the clock minutes since the moved start, with "Woke up"
     Scenario: the tile's rows open the app
       Given the Tile
       When the parent taps its Feed row, or its Diaper row
@@ -41,6 +46,8 @@ node WatchTile : flow   level: experience
       because the rows need the screens' details, and no button ever relabels or moves (DESIGN_SPEC §3.6)
     decide a sleep started or ended from the Tile is confirmed in the title for ten seconds ("Asleep 5:16 PM · Undo", "Woke up 5:16 PM · Undo", "Sleep cancelled · Undo"); the background then opens Logged with Undo live at once
       because Undo is reached through the background, never in a button's place (DESIGN_SPEC §3.6, §10.7)
+    decide while a sleep runs and no confirmation shows, the Tile's background opens the app on Time for the sleep's start, Done returning to Main
+      because the Tile has no Logged of its own to fix a late Start sleep on, and the start must be fixable for as long as the sleep runs (the owner, 2026-12-16)
     decide a Tile tap within two seconds of any sleep toggle (the Tile's, the app's, or the phone's through sync) shows "Already asleep" or "Already awake" in the title and changes nothing
       because the double-toggle guard covers every surface (DESIGN_SPEC §3.6; wear/…/tile/TileActions.kt)
     decide the title keeps "Asleep 5:16 PM" without "at", and is hidden below 225 dp, where the confirmation takes the sleep button's first line
@@ -73,5 +80,6 @@ node WatchTile : flow   level: experience
       (Feed type, Diaper), the confirmation gone after 10 s
     not driven: the Tile's guard. Here every Tile tap takes over two seconds (the Tile waits up to two seconds for its
       write to reach the phone, and there is none), so a second tap always comes after the guard
-    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/tile/PooparazziTileService.kt, TileActions.kt, TileLayout.kt
+    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/tile/PooparazziTileService.kt, TileActions.kt, TileLayout.kt,
+      TileState.kt (sleepStartEntryId)
 ```
