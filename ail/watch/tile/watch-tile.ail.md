@@ -81,5 +81,5 @@ node WatchTile : flow   level: experience
     not driven: the Tile's guard. Here every Tile tap takes over two seconds (the Tile waits up to two seconds for its
       write to reach the phone, and there is none), so a second tap always comes after the guard
     wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/tile/PooparazziTileService.kt, TileActions.kt, TileLayout.kt,
-      TileState.kt (sleepStartEntryId)
+      TileState.kt (the start of the running sleep)
 ```

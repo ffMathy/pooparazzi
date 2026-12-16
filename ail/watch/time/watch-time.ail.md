@@ -121,6 +121,6 @@ node WatchTime : flow   level: experience
       to "−12m", Done), from a diaper by the crown, +5m disabled at now, swipe back, a wake-up moved to "−9m" with −5m
       disabled ("Slept 1m")
     wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/time/TimeScreen.kt, wear/…/ui/Rotary.kt (18 dp a step)
-    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/MainViewModel.kt, the Time screen's limits and Done, beginSleepStartTime
+    wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/MainViewModel.kt, the Time screen's limits and Done, and Time for a running sleep's start
     wear/src/main/kotlin/com/ffmathy/pooparazzi/wear/main/MainScreen.kt, the "Asleep" title and the crown while asleep
 ```
