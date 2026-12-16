@@ -159,6 +159,9 @@ class MainViewModel(
     private var receiptSerial = 0L
     private var guardJob: Job? = null
 
+    /** The running sleep the Time screen moves the start of, when opened from Main or the Tile rather than Logged. */
+    private var sleepStartId: String? = null
+
     /** When each option was last chosen, for the clear guard ([CLEAR_GUARD_MILLIS]). Reset by a new Feed or Diaper. */
     private val choiceAt = mutableMapOf<Choice, Long>()
 
@@ -364,6 +367,8 @@ class MainViewModel(
      * when the receipt has no time to change ("Sleep cancelled").
      */
     fun beginReceiptTime(): Boolean {
+        // Time now moves Logged's own log, not a running sleep opened from Main or the Tile.
+        sleepStartId = null
         val receipt = _receipt.value ?: return false
         val entry = receipt.entry
         val (title, base) = when (receipt.kind) {
@@ -373,31 +378,53 @@ class MainViewModel(
             ReceiptKind.WOKE_UP -> TimeTitle.WOKE_UP to (entry.endMillis ?: return false)
             ReceiptKind.SLEEP_CANCELLED -> return false
         }
+        _timeDraft.value = timeDraft(title, entry, base, receipt.zone, log.value?.entries.orEmpty())
+        return true
+    }
+
+    /**
+     * The running sleep's start, at any time while it runs: Main's "Asleep" title or the crown on Main, or the Tile's
+     * background while a sleep runs ([shownSleepId], the sleep it showed). Opens the Time screen at the start, without
+     * Logged; Done moves the start and returns to Main. Nothing when no sleep runs (or another one than shown).
+     */
+    fun beginSleepStartTime(shownSleepId: String? = null): Job = action {
+        val entries = repository.observeEntries().first()
+        val running = summarize(entries, clock.now(), zone()).runningSleep ?: return@action
+        if (shownSleepId != null && running.id != shownSleepId) return@action
+        sleepStartId = running.id
+        _timeDraft.value = timeDraft(TimeTitle.SLEEP_STARTED, running, running.startMillis, zone(), entries)
+        send(WearEvent.ShowTime)
+    }
+
+    /**
+     * The Time screen's draft for [entry]'s time at [base]: up to now; a wake time no earlier than a minute after the
+     * sleep began; and a sleep's start or wake time never onto another of [entries]' sleeps (sleeps never overlap).
+     */
+    private fun timeDraft(title: TimeTitle, entry: Entry, base: Long, zone: ZoneId, entries: List<Entry>): TimeDraft {
         val now = clock.now()
-        val otherSleeps = log.value?.entries.orEmpty().filter { it.isSleep && !it.deleted && it.id != entry.id }
+        val otherSleeps = entries.filter { it.isSleep && !it.deleted && it.id != entry.id }
         var earliest = base - MAX_SHIFT_MILLIS
         var latest = now
-        when (receipt.kind) {
-            ReceiptKind.SLEEP_STARTED -> {
+        when (title) {
+            TimeTitle.SLEEP_STARTED -> {
                 // Back to the end of the sleep before it at most; a running sleep's start stays before now.
                 otherSleeps.filter { it.startMillis < base }.mapNotNull { it.endMillis }.maxOrNull()?.let { earliest = maxOf(earliest, it) }
                 entry.endMillis?.let { latest = minOf(latest, it - MINUTE) }
             }
-            ReceiptKind.WOKE_UP -> {
+            TimeTitle.WOKE_UP -> {
                 earliest = entry.startMillis + MINUTE
                 // Up to the start of the sleep after it at most.
                 otherSleeps.filter { it.startMillis >= entry.startMillis }.minOfOrNull { it.startMillis }?.let { latest = minOf(latest, it) }
             }
             else -> Unit
         }
-        _timeDraft.value = TimeDraft(
+        return TimeDraft(
             title = title,
             base = base,
-            zone = receipt.zone,
+            zone = zone,
             minOffset = ceilMinutes(earliest - base).coerceIn(-MAX_SHIFT_MINUTES, 0),
             maxOffset = Math.floorDiv(latest - base, MINUTE).toInt().coerceIn(0, MAX_SHIFT_MINUTES),
         )
-        return true
     }
 
     /** The crown ([minutes] ±1 a step) or a ±5m button on the Time screen; a tick per change, nothing past a limit. */
@@ -417,6 +444,11 @@ class MainViewModel(
         // Consumed: a second tap on the leaving screen does nothing.
         val draft = _timeDraft.consume() ?: return@action
         restoreOnFailure(_timeDraft, draft) {
+            val sleepId = sleepStartId
+            if (sleepId != null) {
+                moveSleepStart(sleepId, draft)
+                return@restoreOnFailure
+            }
             val receipt = _receipt.value ?: return@restoreOnFailure
             if (draft.offsetMinutes != 0) {
                 // The stored version, so a change made meanwhile (e.g. the sleep ended on the phone) is kept.
@@ -435,6 +467,17 @@ class MainViewModel(
         }
         haptic(XHaptic.CONFIRM)
         send(WearEvent.CloseTime)
+    }
+
+    /** Done on Time opened for a running sleep's start: the stored sleep (ended meanwhile or not) starts at the new time. */
+    private suspend fun moveSleepStart(sleepId: String, draft: TimeDraft) {
+        if (draft.offsetMinutes != 0) {
+            val sleep = repository.get(sleepId)?.takeUnless { it.deleted } ?: return
+            // Ended meanwhile (the phone or the Tile): its start still stays a minute before its end.
+            if (sleep.endMillis?.let { it - draft.at < MINUTE } == true) return
+            repository.update(sleep.copy(startMillis = draft.at))
+        }
+        sleepStartId = null
     }
 
     // ---- Logged / Undo -----------------------------------------------------------------------

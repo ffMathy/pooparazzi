@@ -97,10 +97,10 @@ class MainActivity : ComponentActivity() {
     }
 
     companion object {
-        /** One of [OPEN_MAIN], [OPEN_FEED_TYPE], [OPEN_DIAPER], [OPEN_LOGGED]. */
+        /** One of [OPEN_MAIN], [OPEN_FEED_TYPE], [OPEN_DIAPER], [OPEN_LOGGED], [OPEN_SLEEP_START]. */
         const val EXTRA_OPEN = "com.ffmathy.pooparazzi.wear.extra.OPEN"
 
-        /** The entry for [OPEN_LOGGED]. */
+        /** The entry for [OPEN_LOGGED], or the sleep for [OPEN_SLEEP_START]. */
         const val EXTRA_ENTRY_ID = "com.ffmathy.pooparazzi.wear.extra.ENTRY_ID"
 
         /** Main, closing any picker (complications, the Ongoing Activity). */
@@ -111,6 +111,9 @@ class MainActivity : ComponentActivity() {
         /** "End feed" of an older tile (when breastfeeds were timed): opens Main now. */
         private const val LEGACY_OPEN_END_FEED = "end_feed"
         const val OPEN_LOGGED = "logged"
+
+        /** Time for the start of the running sleep [EXTRA_ENTRY_ID] (the Tile's background while asleep). */
+        const val OPEN_SLEEP_START = "change_sleep_start"
 
         /** Today, which the watch no longer has (history is on the phone): opens Main. */
         private const val LEGACY_OPEN_TODAY = "today"
@@ -128,6 +131,7 @@ class MainActivity : ComponentActivity() {
             LEGACY_OPEN_END_FEED -> WearDeepLink.Main
             LEGACY_OPEN_TODAY -> WearDeepLink.Main
             OPEN_LOGGED -> intent.getStringExtra(EXTRA_ENTRY_ID)?.let { WearDeepLink.Logged(it) }
+            OPEN_SLEEP_START -> intent.getStringExtra(EXTRA_ENTRY_ID)?.let { WearDeepLink.SleepStart(it) } ?: WearDeepLink.Main
             else -> null
         }
     }

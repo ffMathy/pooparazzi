@@ -83,8 +83,9 @@ class TileLayoutTest {
         assertTrue(proto.has("48m"))
         assertTrue(proto.has("Diaper. Last diaper 48 minutes ago"))
         assertFalse(proto.contains("log_"))
-        // No background action outside the confirmation.
+        // No background action outside the confirmation, with no sleep running.
         assertFalse(proto.contains(MainActivity.OPEN_LOGGED))
+        assertFalse(proto.contains("open_sleep_start"))
     }
 
     @Test
@@ -112,7 +113,10 @@ class TileLayoutTest {
         assertTrue(proto.has("1h 32m"))
         // "Woke up" names the sleep it showed.
         assertTrue(proto.contains("sleep_end#5#sample-sleep-0205"))
-        assertFalse(proto.contains("sleep_start"))
+        assertFalse(proto.contains("sleep_start#"))
+        // The background opens Time for the running sleep's start, as long as it runs.
+        assertTrue(proto.contains(MainActivity.OPEN_SLEEP_START))
+        assertFalse(proto.contains(MainActivity.OPEN_LOGGED))
     }
 
     @Test

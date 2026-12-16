@@ -99,7 +99,8 @@ data class MainUiState(
 enum class TimeTitle { FEED, DIAPER, SLEEP_STARTED, WOKE_UP }
 
 /**
- * The Time screen (W4), opened from Logged only (tap its time, or turn the crown there): the logged entry's time, as
+ * The Time screen (W4), opened from Logged (tap its time, or turn the crown there), or for a running sleep's start
+ * from Main (its "Asleep" title, or the crown) and the Tile (its background while a sleep runs): the entry's time, as
  * whole minutes from [base] (the time Logged shows), between [minOffset] and [maxOffset] (never in the future, never
  * past the sleep's start or end, and never onto another sleep). The crown moves it by a minute per step, the buttons by 5; nothing is applied until Done.
  * It is the only way to move a watch log's time: the pickers log at the time of the Feed or Diaper tap.
@@ -249,6 +250,9 @@ sealed interface WearEvent {
     /** Return to Main (closing pickers). */
     data object BackToMain : WearEvent
 
-    /** Done on the Time screen: back to Logged, which opened it. */
+    /** Done on the Time screen: back to Logged, or Main, whichever opened it. */
     data object CloseTime : WearEvent
+
+    /** Main or the Tile asked to move the running sleep's start: the Time screen, at the start. */
+    data object ShowTime : WearEvent
 }

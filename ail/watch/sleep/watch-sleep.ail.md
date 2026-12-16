@@ -2,7 +2,8 @@
 
 Main's sleep edge button starts a sleep and ends it, as the phone's sleep
 button does. Each tap shows Logged, where a late tap is fixed (on Time) or taken
-back with Undo. A second tap within two seconds changes nothing.
+back with Undo. A running sleep's start is also fixed later, from Main's
+"Asleep" title or the crown. A second tap within two seconds changes nothing.
 
 ```ail
 node WatchSleep : flow   level: experience
@@ -35,6 +36,8 @@ node WatchSleep : flow   level: experience
       because only a sleep runs on the watch; feeds are instants (V1_ADDITIONS §2.2 "Main never has a breastfeeding state")
     decide Start sleep shows Logged "Asleep at" its time, like a feed or a diaper, where the time can be moved and Undo removes the sleep
       because a sleep's start is fixed the same way as every watch log (commit be99c60)
+    decide after Logged has closed, a running sleep's start still moves: Main's "Asleep" title or the crown opens Time for it (WatchTime)
+      because Logged's five seconds are easily missed at night, and a sleep started on the Tile never showed Logged at all
     decide a tap within two seconds of a toggle shows "Already" over "asleep" (or "awake") on the button for two seconds and changes nothing
       because a double tap must never toggle a sleep twice; one line would be cut by the button's width (DESIGN_SPEC §3.5.2, §11)
     decide a tap that crosses a change made elsewhere (the phone or the Tile ended or started the sleep) shows the same guard instead of flipping it back
@@ -59,7 +62,7 @@ node WatchSleep : flow   level: experience
     logged.slept        "Slept {duration}"         ; "Slept 10m", "Slept <1m"; spoken "Slept 10 minutes", "Slept less than a minute"
     guard.asleep        "Already\nasleep"          ; spoken "Already asleep"
     guard.awake         "Already\nawake"           ; spoken "Already awake"
-  uses      WatchLogged
+  uses      WatchLogged, WatchTime
   sources
     docs/design/DESIGN_SPEC.md §3.5.2 (W2 and the guard state), §3.5.6 (Logged's kinds), §3.5.11, §4.4, §5.12 (2 s)
     commit be99c60 "Move a sleep's start on the watch, as a feed's or diaper's time (#97)"

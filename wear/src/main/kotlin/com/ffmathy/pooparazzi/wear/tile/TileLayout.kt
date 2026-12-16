@@ -130,7 +130,7 @@ internal val Color.layout: LayoutColor get() = toArgb().argb
  * Feed and Diaper open the same screens as Main's buttons, so the details are asked for exactly as in the app.
  *
  * No button ever relabels or moves for feedback (§3.6): only the title changes, and the background opens Logged with
- * Undo while a confirmation shows. Below 225 dp, where there is no title, the sleep toggle's first time line carries
+ * Undo while a confirmation shows, and otherwise, while a sleep runs, the Time screen for the sleep's start. Below 225 dp, where there is no title, the sleep toggle's first time line carries
  * the confirmation instead ("✓ Woke up 14:32"), under its unchanged word, as §3.6 allows.
  *
  * @param token makes this layout's clickable ids unique (see [TileMemory.claim]).
@@ -141,18 +141,21 @@ fun MaterialScope.pooparazziTile(state: TileUiState, text: SurfaceText, token: L
     val small = deviceConfiguration.screenWidthDp < SMALL_WATCH_DP
     val builder = TileContent(this, state, text, token, dynamic, confirmOnToggle = small)
     val undoEntry = state.undoEntryId
+    val sleepStart = state.sleepStartEntryId
     val title = if (small) null else builder.title()
     return primaryLayout(
         titleSlot = title,
         mainSlot = { builder.rows() },
         bottomSlot = { builder.sleepToggle() },
-        onClick = undoEntry?.let { builder.openApp(MainActivity.OPEN_LOGGED, CLICK_UNDO, it) },
+        onClick = undoEntry?.let { builder.openApp(MainActivity.OPEN_LOGGED, CLICK_UNDO, it) }
+            ?: sleepStart?.let { builder.openApp(MainActivity.OPEN_SLEEP_START, CLICK_SLEEP_START, it) },
     )
 }
 
 private const val CLICK_OPEN_FEED = "open_feed"
 private const val CLICK_OPEN_DIAPER = "open_diaper"
 private const val CLICK_UNDO = "open_undo"
+private const val CLICK_SLEEP_START = "open_sleep_start"
 
 /** Builds the pieces of [pooparazziTile] (one instance per layout). */
 private class TileContent(

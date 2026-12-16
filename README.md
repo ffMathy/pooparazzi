@@ -84,7 +84,7 @@ A feed or diaper logged during a sleep ends it, and the phone says so in a notif
 
 ## Watch
 
-Logs offline and syncs with the phone. A Tile, four complications and an Ongoing Activity show what comes next.
+Logs offline and syncs with the phone. A Tile, four complications and an Ongoing Activity show what comes next. Every log's time can be moved right after it on Logged, and a running sleep's start at any time while it runs: tap Main's "Asleep" title, turn the crown on Main, or tap the Tile.
 
 | Main | Asleep | Tile | Complications |
 |:---:|:---:|:---:|:---:|
@@ -100,7 +100,7 @@ Logs offline and syncs with the phone. A Tile, four complications and an Ongoing
 
 | Move the time | Woke up too | Logged bottle | Tile, asleep |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/en/watch-time.png" width="170" alt="Watch Time screen, opened from Logged for every log: Feed · −7m over 14:25, −5m and +5m buttons and Done; the crown hint by the crown shows it moves the time a minute at a time"> | <img src="docs/screenshots/en/watch-logged-woke-up.png" width="170" alt="Watch logged breast feed at 03:12 during a sleep: Left → Right, then Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-bottle.png" width="170" alt="Watch logged bottle feed: Bottle at 14:32, Formula · 4 fl oz, and Undo"> | <img src="docs/screenshots/en/watch-tile-asleep.png" width="170" alt="Watch tile while asleep"> |
+| <img src="docs/screenshots/en/watch-time.png" width="170" alt="Watch Time screen, opened from Logged for every log: Feed · −7m over 14:25, −5m and +5m buttons and Done; the crown hint by the crown shows it moves the time a minute at a time"> | <img src="docs/screenshots/en/watch-logged-woke-up.png" width="170" alt="Watch logged breast feed at 03:12 during a sleep: Left → Right, then Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-bottle.png" width="170" alt="Watch logged bottle feed: Bottle at 14:32, Formula · 4 fl oz, and Undo"> | <img src="docs/screenshots/en/watch-tile-asleep.png" width="170" alt="Watch tile while asleep; a tap on it moves the sleep's start"> |
 
 | After a breast feed | Large font | Small watch | Complications, asleep |
 |:---:|:---:|:---:|:---:|

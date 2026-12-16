@@ -93,6 +93,10 @@ data class TileUiState(
     val undoEntryId: String?
         get() = (title as? TileTitle.Logged)?.feedback?.takeIf { it.undoable }?.entryId
 
+    /** Otherwise, while a sleep runs, the background opens the Time screen for this sleep's start. */
+    val sleepStartEntryId: String?
+        get() = runningSleep?.id?.takeIf { undoEntryId == null }
+
     /**
      * The same tile at [time]: the timeline entry that starts then. Feedback and guard expire on their own; every
      * duration on the tile is a dynamic expression, so the entries differ only in their title.
