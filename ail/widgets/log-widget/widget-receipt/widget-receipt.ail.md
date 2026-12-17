@@ -35,6 +35,10 @@ node WidgetReceipt : flow   level: experience
       Given a sleep just ended with the widget's Woke up, 15 minutes after it started
       When the parent taps the widget outside its buttons
       Then the app opens on Home with the receipt titled "Woke up ·" the time now, reading "Slept" the sleep's length, with Undo, the nudges, Edit and Done
+    Scenario: the background moves a running sleep's start
+      Given a sleep started on the widget, its receipt gone after ten seconds
+      When the parent taps the widget outside its buttons
+      Then the app opens on "Edit sleep", with Fell asleep at the sleep's start and Woke up reading "Still asleep", and no receipt
     Scenario: a sleep ended within a minute is cancelled on the widget
       Given a sleep started on the widget a few seconds ago, its guard over
       When the parent taps its Woke up
@@ -53,8 +57,9 @@ node WidgetReceipt : flow   level: experience
       because a double tap must never toggle a sleep twice, and twins' widgets can be tapped one after the other (DESIGN_SPEC §4.4, §10.7; BABIES_AND_BACKUP §2.4)
     decide a sleep ended less than 60 seconds after it started is discarded, as in the app: "Sleep cancelled", with Undo
       because such sleeps are mis-taps (DESIGN_SPEC §4.4)
-    decide the background opens the app on the receipt of the last widget log, where it can be nudged, edited or undone; with none, on Home
-      because the widget offers no nudges (DESIGN_SPEC §3.3.6)
+    decide the background opens the app on the receipt of the last widget log, where it can be nudged, edited or undone; with none, while a sleep runs, on that sleep's "Edit sleep" (as the Lamp opens it); else on Home
+      because the widget offers no nudges (DESIGN_SPEC §3.3.6), and a sleep started on a widget must have its start fixable for as long as it runs, not only for the receipt's ten seconds (the owner, 2026-12-17: "It also can't adjust time after sleep started from the widget")
+      rejected the "Sleep started" receipt for a running sleep because its Undo would delete a sleep that may have run for hours
     decide a feed or diaper logged on the app's sheet, though opened from the widget, is not a widget log: the widget's receipt stays
       because "unknown, confirm with the owner"
   look

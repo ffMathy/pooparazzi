@@ -39,7 +39,7 @@ node Widgets : flow   level: experience
       Then the widget's Feed reads how long since the feed in clock minutes ("just now" within its minute), spoken "Log feed, Last feed just now" ("Last feed 1 minute ago" once the minute turns)
       And its Diaper reads how long since the poop the same way, spoken "Log diaper, Last diaper just now"
     Scenario: the widget's background opens Home
-      Given a 4×2 widget on the home screen, with nothing just logged on it
+      Given a 4×2 widget on the home screen, with nothing just logged on it and the baby awake
       When the parent taps the widget outside its buttons
       Then the app opens on Home, with no sheet
   how

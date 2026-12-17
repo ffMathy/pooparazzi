@@ -58,6 +58,20 @@ open class WidgetReceiptChecks : Phone() {
     }
 
     @Test
+    fun `the background moves a running sleep's start`() {
+        freshInstall()
+        val widget = placeLogWidget()
+        val start = startSleepOnWidget(widget)
+        letThePhoneRun(10_500)
+        waitUntilWidget(widget, "the receipt to go") { !widgetShows(widget, "Undo") }
+        tapWidgetBackground(widget)
+        waitFor("Edit sleep")
+        assertShows("Fell asleep, $start")
+        assertShows("Woke up, Still asleep")
+        assertGone("Sleep started")
+    }
+
+    @Test
     fun `Woke up on the widget`() {
         freshInstall()
         sleepStarted15MinutesAgo()

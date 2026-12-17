@@ -172,7 +172,7 @@ Home ──Diaper / Feed───────▶ Diaper / Feed sheet ──Save 
  │ │                                        └─"Add entry" FAB──▶ Edit sheet ("Add past entry" mode)
  │ ├─`chart` button ────────▶ Statistics (P8) ──History button──▶ History
  │ └─Settings ──────────────▶ Settings (not designed; Appendix B)
-Widget buttons ──▶ log in place (no app launch) · Widget background ──▶ Home with the receipt for the last widget log
+Widget buttons ──▶ log in place (no app launch) · Widget background ──▶ Home with the receipt for the last widget log; else, while a sleep runs, its Edit sleep sheet
 Live Update ──"Woke up" action──▶ ends the sleep
 ```
 
@@ -452,7 +452,7 @@ Both widgets use the fixed NIGHT/DAY tokens chosen by the **app's** Appearance (
 | 2 (the rest) | 3 equal buttons side by side, gap 8, r 20, as the 3×1 but taller: icon 24 over the label 15 sp, then two lines of 12 sp (11 sp on the compact face), each after a 12 dp icon (+ 3) that says what its time is, so the words need not: `history` the time since the last one (on the sleep toggle, how long awake or asleep), `upcoming` what the week expects next ("55m", "soon", "now"). A line wraps between its parts, never inside "1h 32m" or "L → R", with the icon by its first line. Where Feed's "1h 32m · L → R" does not fit its button on one line, the breast order takes a centred line of its own ("1h 32m" / "Left") and Diaper and the sleep toggle reserve a blank line to match, so the three icons and labels stay level. Feed (FEED colours, opens the Feed sheet): `history` "2h 10m" (+ " · L → R"), `upcoming` "55m". Diaper (DIAPER colours, opens the Diaper sheet): `history` "48m", `upcoming` "3h 10m" (the next poop). Sleep toggle (SLEEP container, toggles in place): "Start sleep", `history` "1h 05m", `upcoming` "50m" | Feed and Diaper as idle; the toggle checked: SLEEP containerLit, 2 dp SLEEP strong border, `wake` + "Woke up" (name "Woke up, end sleep"), `history` "1h 07m", `upcoming` "2h 15m" | unchanged |
 
 - Just logged: nothing else changes. No button moves, relabels or changes colour, and Undo never sits where a log button is. The receipt reverts on the next log or after 10 s.
-- The widget background (outside the buttons) opens the app with the receipt for the last widget log.
+- The widget background (outside the buttons) opens the app with the receipt for the last widget log. Once that receipt has gone (10 s), while a sleep runs, it opens the app on that sleep's Edit sleep sheet (as the Lamp does), so a sleep started on any widget can have its start moved at any time; otherwise Home. The same holds for the 3×1 and the cover widget, whose background has no receipt row to show but opens the same.
 
 **3×1** (reference 260 × 100, padding 12, minimum 160 wide): three equal buttons 76 tall, gap 8, r 20, content column (icon 24, label 14 sp, max 2 lines, never broken inside a word): Feed (`feed`, opens the Feed sheet); Diaper (`diaper`, DIAPER colours, opens the Diaper sheet); Sleep ("Start sleep", the toggle). When asleep, Sleep shows `wake` + "Woke up" with the checked style. Every widget offers all three: Feed, Diaper and Sleep. (It was a 2×1 with Feed and Sleep; the provider keeps its receiver so placed widgets survive.)
 

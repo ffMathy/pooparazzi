@@ -36,6 +36,8 @@ data class WidgetSnapshot(
     val lastFeed: Entry?,
     val lastDiaper: Entry?,
     val runningSleepStart: Long?,
+    /** The running sleep's id, which the background opens the edit sheet of; null while awake. */
+    val runningSleepId: String? = null,
     val awakeSinceMillis: Long?,
     val receipt: WidgetReceipt?,
     val notice: WidgetNotice?,
@@ -57,9 +59,14 @@ data class WidgetSnapshot(
     /** The baby the app is opened for from this widget (null with one baby: the links stay as they were). */
     val launchBabyId: String? get() = babyId.takeIf { hasSeveralBabies }
 
-    /** What a tap on the widget background opens: Home with the receipt sheet, or Home. */
+    /**
+     * What a tap on the widget background opens: Home with the receipt sheet of the last widget log; else, while a
+     * sleep runs, its "Edit sleep" sheet, where its start moves at any time; else Home.
+     */
     val backgroundLaunch: HomeLaunch
-        get() = receipt?.let { HomeLaunch.Receipt(it.kind, it.entryId) } ?: HomeLaunch.Home
+        get() = receipt?.let { HomeLaunch.Receipt(it.kind, it.entryId) }
+            ?: runningSleepId?.let { HomeLaunch.EditSleep(it) }
+            ?: HomeLaunch.Home
 
     companion object {
         /**
@@ -89,6 +96,7 @@ data class WidgetSnapshot(
                 lastFeed = summary.lastFeed,
                 lastDiaper = summary.lastDiaper,
                 runningSleepStart = sleep?.startMillis,
+                runningSleepId = sleep?.id,
                 awakeSinceMillis = if (sleep == null) summary.lastSleepEnd else null,
                 receipt = memo.receipt?.takeIf {
                     it.expiresAtMillis > now && it.babyId == babyId && it.stillStands(entries)

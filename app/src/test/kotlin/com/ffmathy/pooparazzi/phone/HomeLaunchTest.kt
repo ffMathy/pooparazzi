@@ -114,6 +114,14 @@ class HomeLaunchTest : HomeViewModelTestBase() {
     }
 
     @Test
+    fun aRunningSleepsEditSheetClosesAnOpenSheet() = homeTest { home ->
+        home.viewModel.onLaunch(HomeLaunch.Feed)
+        assertTrue(home.settle().sheet is HomeSheetUi.Feed)
+        home.viewModel.onLaunch(HomeLaunch.EditSleep("sample-sleep-1240"))
+        assertNull("the edit sheet opens over Home instead", home.settle().sheet)
+    }
+
+    @Test
     fun aStaleReceiptShowsNothing() = homeTest { home ->
         home.viewModel.onLaunch(HomeLaunch.Receipt(ReceiptKind.LOGGED, "gone"))
         assertNull(home.settle().sheet)

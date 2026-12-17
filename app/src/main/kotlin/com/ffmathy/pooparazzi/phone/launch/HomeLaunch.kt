@@ -29,8 +29,14 @@ sealed interface HomeLaunch {
     /** The receipt for a log made on the widget ([entryId]), so it can be undone or backdated in the app. */
     data class Receipt(val kind: ReceiptKind, val entryId: String) : HomeLaunch
 
-    /** True for the launches that open a logging sheet or a receipt (which replaces an open edit sheet). */
-    val opensSheet: Boolean get() = this == Feed || this == Diaper || this is Receipt
+    /**
+     * "Edit sleep" for the running sleep [sleepId] (a widget's background while a sleep runs and no receipt shows), so
+     * its start can be moved at any time, as the Lamp does. Nothing opens once that sleep has ended.
+     */
+    data class EditSleep(val sleepId: String) : HomeLaunch
+
+    /** True for the launches that open a logging sheet, a receipt or the edit sheet (which replaces an open one). */
+    val opensSheet: Boolean get() = this == Feed || this == Diaper || this is Receipt || this is EditSleep
 }
 
 /** Which widget log a [HomeLaunch.Receipt] describes. */
@@ -47,7 +53,8 @@ enum class ReceiptKind(val path: String) {
 }
 
 /**
- * The app's deep links, `pooparazzi://home[/<sheet>]`, `pooparazzi://home/receipt/<kind>/<entryId>` and
+ * The app's deep links, `pooparazzi://home[/<sheet>]`, `pooparazzi://home/receipt/<kind>/<entryId>`,
+ * `pooparazzi://home/sleep/<sleepId>` (the running sleep's edit sheet) and
  * `pooparazzi://history` (the watch's "More on phone"), and the intents that carry them to [MainActivity]. The links
  * only open a screen; they never log anything.
  */
@@ -62,6 +69,7 @@ object DeepLinks {
     private const val LEGACY_SIDE = "side"
     private const val DIAPER = "diaper"
     private const val RECEIPT = "receipt"
+    private const val SLEEP = "sleep"
 
     /** `?baby=<id>`: the baby a widget is for, made the app's current baby as it opens (two or more babies). */
     private const val BABY = "baby"
@@ -74,6 +82,7 @@ object DeepLinks {
             HomeLaunch.Feed -> builder.appendPath(FEED)
             HomeLaunch.Diaper -> builder.appendPath(DIAPER)
             is HomeLaunch.Receipt -> builder.appendPath(RECEIPT).appendPath(launch.kind.path).appendPath(launch.entryId)
+            is HomeLaunch.EditSleep -> builder.appendPath(SLEEP).appendPath(launch.sleepId)
         }
         if (babyId != null) builder.appendQueryParameter(BABY, babyId)
         return builder.build()
@@ -99,6 +108,7 @@ object DeepLinks {
                 val id = segments.getOrNull(2)?.takeIf { it.isNotBlank() } ?: return HomeLaunch.Home
                 HomeLaunch.Receipt(kind, id)
             }
+            SLEEP -> segments.getOrNull(1)?.takeIf { it.isNotBlank() }?.let { HomeLaunch.EditSleep(it) } ?: HomeLaunch.Home
             else -> HomeLaunch.Home
         }
     }

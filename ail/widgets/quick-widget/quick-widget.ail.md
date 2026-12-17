@@ -16,6 +16,10 @@ node QuickWidget : flow   level: experience
       When the parent taps its Start sleep
       Then its sleep button reads "Woke up", spoken "Woke up, end sleep", and the app's Home reads "Asleep"
       And the widget shows no receipt
+    Scenario: the quick widget's background moves a running sleep's start
+      Given a sleep that started 15 minutes ago, and a 3×1 widget at 260 × 100
+      When the parent taps the widget outside its buttons
+      Then the app opens on "Edit sleep", with Fell asleep at the sleep's start and Woke up reading "Still asleep"
     Scenario: a narrow quick widget shows icons only
       Given a 3×1 widget placed at 180 × 100
       Then its three buttons show their icons only, spoken "Log feed", "Log diaper" and "Start sleep"
@@ -32,6 +36,8 @@ node QuickWidget : flow   level: experience
       because "unknown, confirm with the owner"
     decide no receipt, notice or times: its taps still go through the guard and the mis-tap rule, and their receipt shows on any 4×2 of the same baby
       because the 3×1 has no room for a status row (DESIGN_SPEC §3.3.6)
+    decide its background opens what the 4×2's does: the last widget log's receipt for its ten seconds, then while a sleep runs that sleep's "Edit sleep", else Home
+      because with no receipt row, the background is the 3×1's only way to fix a sleep it started (WidgetReceipt)
     decide it keeps the receiver it had as a 2×1 (Feed and Sleep)
       because placed widgets must survive the update that added Diaper (DESIGN_SPEC §3.3.6)
   look
