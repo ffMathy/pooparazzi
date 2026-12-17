@@ -19,6 +19,8 @@ import com.ffmathy.pooparazzi.core.model.FeedType
 import com.ffmathy.pooparazzi.core.model.PoopColor
 import com.ffmathy.pooparazzi.core.model.PoopTexture
 import com.ffmathy.pooparazzi.core.model.isFeed
+import com.ffmathy.pooparazzi.core.model.isRunning
+import com.ffmathy.pooparazzi.core.model.isSleep
 import com.ffmathy.pooparazzi.phone.app.launchMinuteTicker
 import com.ffmathy.pooparazzi.phone.ui.home.HomeHaptic
 import kotlinx.coroutines.CancellationException
@@ -90,6 +92,15 @@ class EditViewModel(
     /** Opens the sheet for [entryId] (a History row, a since-row, the Adjust card's Edit chip). */
     fun openEntry(entryId: String) = act {
         val entry = attempt { repository.get(entryId) }?.takeUnless { it.deleted } ?: return@act
+        setSession(EditSession(++nextKey, EditMode.EDIT, entry, EditDraft.of(entry)))
+    }
+
+    /**
+     * "Edit sleep" for [sleepId] while it still runs (a widget's background): its start moves, or it ends with End now.
+     * Nothing opens for a sleep that ended or was deleted meanwhile.
+     */
+    fun openRunningSleep(sleepId: String) = act {
+        val entry = attempt { repository.get(sleepId) }?.takeIf { it.isSleep && it.isRunning && !it.deleted } ?: return@act
         setSession(EditSession(++nextKey, EditMode.EDIT, entry, EditDraft.of(entry)))
     }
 

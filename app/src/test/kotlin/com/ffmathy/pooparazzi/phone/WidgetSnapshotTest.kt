@@ -110,6 +110,17 @@ class WidgetSnapshotTest {
     }
 
     @Test
+    fun whileASleepRunsTheBackgroundOpensItsEditSheet() {
+        val asleep = WidgetSamples.asleep()
+        val sleep = SampleData.historyAt0312(SampleData.ZONE).single { it.endMillis == null && !it.deleted && it.kind == com.ffmathy.pooparazzi.core.model.EntryKind.SLEEP }
+        assertEquals(sleep.id, asleep.runningSleepId)
+        assertEquals(HomeLaunch.EditSleep(sleep.id), asleep.backgroundLaunch)
+        assertEquals("pooparazzi://home/sleep/${sleep.id}", DeepLinks.uri(asleep.backgroundLaunch).toString())
+        // A receipt still wins while it shows.
+        assertTrue(WidgetSamples.justLogged(night = true).backgroundLaunch is HomeLaunch.Receipt)
+    }
+
+    @Test
     fun deepLinksRoundTrip() {
         val launches = listOf(
             HomeLaunch.Home,
@@ -117,6 +128,7 @@ class WidgetSnapshotTest {
             HomeLaunch.Diaper,
             HomeLaunch.Receipt(ReceiptKind.WOKE_UP, "sleep-1"),
             HomeLaunch.Receipt(ReceiptKind.LOGGED, "diaper-2"),
+            HomeLaunch.EditSleep("sleep-3"),
         )
         launches.forEach { assertEquals(it, DeepLinks.parse(DeepLinks.uri(it))) }
         assertEquals("pooparazzi://home/feed", DeepLinks.uri(HomeLaunch.Feed).toString())

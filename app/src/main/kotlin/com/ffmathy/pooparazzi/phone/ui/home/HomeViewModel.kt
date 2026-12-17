@@ -583,6 +583,11 @@ class HomeViewModel(
                 openSheet(SheetModel.Diaper(stamp = clock.now()))
             }
             is HomeLaunch.Receipt -> showWidgetReceipt(launch)
+            // The edit sheet opens over Home (HomeRoute): whatever sheet was open here closes for it.
+            is HomeLaunch.EditSleep -> {
+                switchingBaby.value = false
+                sheet.value = null
+            }
         }
     }
 

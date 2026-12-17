@@ -29,6 +29,17 @@ open class QuickWidgetChecks : Phone() {
     }
 
     @Test
+    fun `the quick widget's background moves a running sleep's start`() {
+        freshInstall()
+        val start = sleepStarted15MinutesAgo()
+        val widget = placeQuickWidget(260)
+        tapWidgetBackground(widget)
+        waitFor("Edit sleep")
+        assertShows("Fell asleep, $start")
+        assertShows("Woke up, Still asleep")
+    }
+
+    @Test
     fun `a narrow quick widget shows icons only`() {
         freshInstall()
         val widget = placeQuickWidget(180)

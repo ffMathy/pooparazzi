@@ -98,6 +98,7 @@ fun HomeRoute(
         // A sheet from a widget or notification replaces the edit sheet rather than stacking on it.
         if (launch.opensSheet) editViewModel.onDismiss()
         viewModel.onLaunch(launch)
+        if (launch is HomeLaunch.EditSleep) editViewModel.openRunningSleep(launch.sleepId)
         handled(launch)
     }
     val history by rememberUpdatedState(onOpenHistory)

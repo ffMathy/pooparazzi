@@ -72,7 +72,7 @@ Averages per day, a stacked bar chart of what each is made of (feeds by type, di
 
 ## Widgets and notifications
 
-A feed or diaper logged during a sleep ends it, and the phone says so in a notification, wherever it was logged.
+A feed or diaper logged during a sleep ends it, and the phone says so in a notification, wherever it was logged. While a sleep runs, a tap on any widget outside its buttons opens that sleep's Edit sleep sheet, so a sleep started from a widget can have its start moved at any time.
 
 | Widget 4×2 | Widget 3×1 | Samsung flip cover | Running sleep |
 |:---:|:---:|:---:|:---:|
