@@ -15,7 +15,7 @@ set -euo pipefail
 export ANDROID_HOME="${ANDROID_HOME:-/opt/android-sdk}"
 ADB="$ANDROID_HOME/platform-tools/adb"
 EMU="$ANDROID_HOME/emulator/emulator"
-AVDMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager"
+AVDMANAGER="$(command -v avdmanager || echo "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager")"
 LOGS="${AIL_EMULATOR_LOGS:-${TMPDIR:-/tmp}/pooparazzi-emulators}"
 mkdir -p "$LOGS"
 

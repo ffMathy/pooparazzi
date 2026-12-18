@@ -1,0 +1,172 @@
+# AIL: recheck the spec's nodes in the real apps, on Android emulators with KVM, and commit what passed.
+#
+# ail 0.2.0 has an agent perform every screen's scenarios in the running app (scripts/ail/run-app.sh: the phone and
+# watch emulators mirrored onto a virtual X display) and records each pass in ail.lock.json, with the screenshots of
+# every step under ail/**/shots/. This job runs that for the nodes `ail owed` lists (or the ones given), in batches,
+# and pushes the lock and screenshots to the branch it runs on after each batch (scripts/ail/ci-build.sh). A full pass
+# can take longer than one job may run: run the workflow again and it carries on where it stopped.
+#
+# Run it by adding the label "ail" to a pull request (it runs on the pull request's branch, and the label is taken
+# off again so adding it once more runs it again), or by hand once this file is on main (Actions › AIL › Run
+# workflow, on the pull request's branch). The agent needs one of the repository
+# secrets ANTHROPIC_API_KEY (an Anthropic API key) or CLAUDE_CODE_OAUTH_TOKEN (from `claude setup-token`, which bills
+# a Claude subscription).
+name: AIL
+
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      nodes:
+        description: "Nodes to check, space-separated (empty: every node whose checks are owed)"
+        required: false
+        default: ""
+      force:
+        description: "Run every check of those nodes, even ones that already passed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ail-${{ github.head_ref || github.ref }}
+  cancel-in-progress: false
+
+env:
+  # The ail version this project's spec is written for (ffMathy/agentic-intermediate-language, 0.2.0).
+  AIL_REF: b739998569e8bfed863530fe6cbbec84baa0b151
+  SCRCPY_VERSION: v3.3.4
+
+jobs:
+  build:
+    name: ail build
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'ail'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The branch itself (a pull request's, not its merge commit), so what passed can be pushed to it; all of
+          # its history, as the pull request's map compares with origin/main.
+          ref: ${{ github.head_ref || github.ref_name }}
+          fetch-depth: 0
+
+      - name: Take the label off again
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/${{ github.repository }}/issues/${{ github.event.pull_request.number }}/labels/ail" || true
+
+      - name: Check the agent's login
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ] && [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "::error::Add the repository secret ANTHROPIC_API_KEY or CLAUDE_CODE_OAUTH_TOKEN: the agent that performs the scenarios needs one."
+            exit 1
+          fi
+
+      # GitHub's Linux runners have hardware virtualisation; this lets the runner's user open /dev/kvm.
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          test -w /dev/kvm
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Android SDK and emulator images
+        uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          packages: >-
+            platform-tools platforms;android-37.0 build-tools;36.1.0 emulator
+            system-images;android-34;default;x86_64 system-images;android-34;android-wear;x86_64
+
+      - name: Set up Gradle (with cache)
+        uses: gradle/actions/setup-gradle@3f5f9adaf7d9fecd50b5935e54106014257a94e6 # v6.4.0
+        with:
+          cache-read-only: true
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+
+      # The X display ail starts (Xvfb), and the tools its agent uses there: xdotool to click and type, ImageMagick
+      # for screenshots, xdpyinfo to tell the display runs. scrcpy 2 or later mirrors the emulators onto it (1.x
+      # cannot send input to Android 14).
+      - name: Install the desktop tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q xvfb xdotool imagemagick x11-utils
+          curl -sSLf -o "$RUNNER_TEMP/scrcpy.tgz" \
+            "https://github.com/Genymobile/scrcpy/releases/download/$SCRCPY_VERSION/scrcpy-linux-x86_64-$SCRCPY_VERSION.tar.gz"
+          tar -xzf "$RUNNER_TEMP/scrcpy.tgz" -C "$RUNNER_TEMP"
+          echo "SCRCPY=$RUNNER_TEMP/scrcpy-linux-x86_64-$SCRCPY_VERSION/scrcpy" >> "$GITHUB_ENV"
+          # ail 0.2.0 clicks with `xdotool mousemove --sync`, which blocks forever when the pointer is already at the
+          # point (a second click on the same spot): this wrapper drops --sync after mousemove (scripts/ail/run-app.sh).
+          sudo tee /usr/local/bin/xdotool > /dev/null <<'EOF'
+          #!/usr/bin/env bash
+          args=(); prev=
+          for a in "$@"; do
+            if [ "$a" = --sync ] && [ "$prev" = mousemove ]; then prev=$a; continue; fi
+            args+=("$a"); prev=$a
+          done
+          exec /usr/bin/xdotool "${args[@]}"
+          EOF
+          sudo chmod +x /usr/local/bin/xdotool
+
+      - name: Install ail and Claude Code
+        run: |
+          git init -q "$RUNNER_TEMP/ail"
+          git -C "$RUNNER_TEMP/ail" fetch -q --depth 1 https://github.com/ffMathy/agentic-intermediate-language "$AIL_REF"
+          git -C "$RUNNER_TEMP/ail" checkout -q FETCH_HEAD
+          (cd "$RUNNER_TEMP/ail" && bun install)
+          echo "AIL=$RUNNER_TEMP/ail/src/cli.ts" >> "$GITHUB_ENV"
+          npm install -g @anthropic-ai/claude-code
+
+      # Booted before the first batch, so its time is not counted against a batch's start-up timeout.
+      - name: Start the emulators
+        run: scripts/ail/emulators.sh
+
+      - name: Build
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          FORCE: ${{ inputs.force && '1' || '' }}
+          NODES: ${{ inputs.nodes }}
+          BUDGET_MINUTES: "270"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # shellcheck disable=SC2086 # NODES is a space-separated list
+          scripts/ail/ci-build.sh $NODES
+
+      # The map of what changed and every check with its screens, written into the branch's pull request.
+      - name: Update the pull request
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pr="${{ github.event.pull_request.number }}"
+          [ -n "$pr" ] || pr=$(gh api "repos/${{ github.repository }}/pulls?head=${{ github.repository_owner }}:${{ github.ref_name }}&state=open" --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then bun "$AIL" show pr "$pr" --since origin/main || true; fi
+
+      - name: Upload the emulators' and the app's logs
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ail-logs
+          path: |
+            .ail/
+            /tmp/pooparazzi-emulators/
+          include-hidden-files: true
+          if-no-files-found: ignore
