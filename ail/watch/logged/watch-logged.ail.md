@@ -5,7 +5,7 @@ tap (or the crown to turn) to move it. It closes by itself after five seconds;
 Undo takes the log back and shows Undone.
 
 ```ail
-node WatchLogged : flow   level: experience
+node WatchLogged : flow   level: 2-experience
   why   The parent sees at once that the tap counted, and takes a wrong one back
         with one more tap, without a dialog to read in the dark.   <- Watch
   what

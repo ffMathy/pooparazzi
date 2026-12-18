@@ -4,7 +4,7 @@ A feed of the same type logged again within five seconds is the same feed,
 tapped twice: it is not logged again, and Home says so.
 
 ```ail
-node RepeatFeed : flow   level: experience
+node RepeatFeed : flow   level: 2-experience
   why   A double log at night, or the same feed logged on the phone and the watch,
         must not count as two feeds, and the refusal must never be silent.   <- Feeds
   what

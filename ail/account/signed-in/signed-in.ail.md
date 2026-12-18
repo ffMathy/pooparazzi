@@ -4,7 +4,7 @@ The Account screen while signed in: the address and the backup's state, Back
 up now, Sign out, and Delete account with its confirmation.
 
 ```ail
-node SignedIn : flow   level: experience
+node SignedIn : flow   level: 2-experience
   why   A parent should see that the log is backed up, be able to stop the backup at
         any time, and delete the account and what it stored from inside the app.   <- Account
   what

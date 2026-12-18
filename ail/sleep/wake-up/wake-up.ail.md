@@ -4,7 +4,7 @@ Woke up ends the running sleep now and brings up its receipt. A sleep that
 lasted less than a minute was a mis-tap, and is cancelled instead.
 
 ```ail
-node WakeUp : flow   level: experience
+node WakeUp : flow   level: 2-experience
   why   The end of a sleep is logged as late as its start, and a sleep started by
         mistake must not stay in the log as a sleep.   <- Sleep
   what

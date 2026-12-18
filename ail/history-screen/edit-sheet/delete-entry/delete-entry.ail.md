@@ -4,7 +4,7 @@ Delete in the edit sheet removes the entry at once and says so, with Undo:
 a short note at the bottom of History, the receipt sheet on Home.
 
 ```ail
-node DeleteEntry : flow   level: experience
+node DeleteEntry : flow   level: 2-experience
   why   A wrong entry must be removable, and a wrong delete must be just as easy
         to take back.   <- EditSheet
   what

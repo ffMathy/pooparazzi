@@ -5,7 +5,7 @@ the dimmed Home above it, and Home takes the next tap at once. After a feed is
 logged, Home rests for a moment, so a double tap can't open the sheet again.
 
 ```ail
-node LeavingTheFeedSheet : flow   level: experience
+node LeavingTheFeedSheet : flow   level: 2-experience
   why   Opening the sheet by mistake must cost nothing, and a double tap on a row
         must never land on Feed and open the sheet again.   <- Feeds
   what

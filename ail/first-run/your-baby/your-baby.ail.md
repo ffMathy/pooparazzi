@@ -5,7 +5,7 @@ optional, with why a birth date helps. Continue saves what was given; "Skip
 for now" and Back save nothing.
 
 ```ail
-node YourBaby : flow   level: experience
+node YourBaby : flow   level: 2-experience
   why   The baby's name makes every screen and notification read naturally, and a
         birth date makes the predictions fit the baby's age; but a tired parent must
         be able to skip both and add them later.   <- FirstRun

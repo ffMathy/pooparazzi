@@ -5,7 +5,7 @@ while asleep, since the last feed), row 2 the last diaper. Each opens its
 entry in the edit sheet.
 
 ```ail
-node SinceRows : flow   level: experience
+node SinceRows : flow   level: 2-experience
   why   Besides the last feed, a parent needs to know since when the baby has been
         awake and when the last diaper was, and fix either with one tap.   <- HomeStatus
   what

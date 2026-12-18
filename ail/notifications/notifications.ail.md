@@ -18,7 +18,7 @@ forecast-notifications/forecast-notifications.ail.md  ForecastNotifications: "Ne
 ```
 
 ```ail
-node Notifications : flow   level: experience
+node Notifications : flow   level: 2-experience
   why   The parent should see a running sleep, end it and fix its end from the lock
         screen, and know what comes next, without opening the app.   <- Pooparazzi
   what

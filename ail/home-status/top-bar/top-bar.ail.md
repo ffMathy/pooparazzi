@@ -4,7 +4,7 @@ The baby's name, the sync status as small icons under it, and the buttons to
 History, Statistics and Settings.
 
 ```ail
-node TopBar : flow   level: experience
+node TopBar : flow   level: 2-experience
   why   The parent must see whose log this is and whether the other devices have
         it, and reach the day's list, the averages and the settings in one tap.   <- HomeStatus
   what

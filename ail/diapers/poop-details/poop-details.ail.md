@@ -5,7 +5,7 @@ optional. Pale, red or black poop shows a gentle hint to call a doctor or
 health visitor; the app never diagnoses.
 
 ```ail
-node PoopDetails : flow   level: experience
+node PoopDetails : flow   level: 2-experience
   why   Colour and texture are what a doctor or health visitor asks about, and a
         worried parent at 3am should be pointed to them, not frightened.   <- Diapers
   what

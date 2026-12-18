@@ -4,7 +4,7 @@ History's Add entry logs something that was forgotten: a sleep, a feed or a
 diaper, at any past day and time, with the same blocks as the edit sheet.
 
 ```ail
-node AddPastEntry : flow   level: experience
+node AddPastEntry : flow   level: 2-experience
   why   Parents forget to log at night; a missed feed or nap must be added later,
         on the right day, without being able to make the log impossible.   <- HistoryScreen
   what

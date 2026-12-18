@@ -1,3 +1,5 @@
 # AIL: generated code and the lock file stay committed, but GitHub collapses them in pull request diffs.
 core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/** linguist-generated=true
 ail.lock.json linguist-generated=true
+ail/**/shots/** linguist-generated=true
+ail/**/shots/**/README.md -linguist-generated
