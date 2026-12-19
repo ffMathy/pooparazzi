@@ -26,6 +26,8 @@ public class Viewer {
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
     static final int PANEL = 660; // the screen reader's list, to the right of the phone
+    static final int NOTES = 112; // the notes above the buttons
+    static final int LOGS = 74; // the Logs box and what the phone made of it, above the notes
 
     public static void main(String[] args) throws Exception {
         File dir = new File(args[0]);
@@ -51,8 +53,11 @@ public class Viewer {
         });
         File spoken = new File(dir, "spoken.txt");
         File status = new File(dir, "status.txt");
-        long seen = 0, heard = 0, told = 0;
+        File logged = new File(dir, "logs.txt");
+        long seen = 0, heard = 0, told = 0, read = -1;
         while (true) {
+            long given = logged.exists() ? logged.lastModified() : 0;
+            if (given != read) { read = given; phone.logged(logged); }
             long now = status.lastModified();
             if (now != told) { told = now; phone.status(status); }
             long modified = png.lastModified();
@@ -80,6 +85,10 @@ public class Viewer {
                 boolean down;
                 public void mousePressed(MouseEvent e) {
                     requestFocusInWindow();
+                    // The Logs box takes the keys while it is clicked; a click anywhere else gives them back to the phone.
+                    boolean box = e.getX() >= width + 10 && e.getY() >= logsTop() + 4 && e.getY() <= logsTop() + 40;
+                    if (box && e.getX() >= width + PANEL - 34) { logs.setLength(0); typing = true; repaint(); return; }
+                    if (box != typing) { typing = box; repaint(); }
                     if (e.getY() < height && e.getX() < width) { down = true; send("down", e); }
                 }
                 public void mouseDragged(MouseEvent e) { if (down) send("move", e); }
@@ -91,7 +100,7 @@ public class Viewer {
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
                         if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b == WAIT) { if (step > 0) out.println("wait"); }
-                        else if (b >= 0) { out.println(BUTTONS[b][0]); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
+                        else if (b >= 0) { out.println(BUTTONS[b][0] + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
                     }
                 }
                 public void mouseWheelMoved(MouseWheelEvent e) {
@@ -105,6 +114,15 @@ public class Viewer {
             addMouseWheelListener(mouse);
             addKeyListener(new KeyAdapter() {
                 public void keyPressed(KeyEvent e) {
+                    if (typing) {
+                        switch (e.getKeyCode()) {
+                            case KeyEvent.VK_BACK_SPACE -> { if (logs.length() > 0) logs.setLength(logs.length() - 1); }
+                            case KeyEvent.VK_ENTER, KeyEvent.VK_ESCAPE, KeyEvent.VK_TAB -> typing = false;
+                            default -> { }
+                        }
+                        repaint();
+                        return;
+                    }
                     switch (e.getKeyCode()) {
                         case KeyEvent.VK_ESCAPE -> out.println("back");
                         case KeyEvent.VK_ENTER -> out.println("key ENTER");
@@ -120,7 +138,8 @@ public class Viewer {
                 }
                 public void keyTyped(KeyEvent e) {
                     char c = e.getKeyChar();
-                    if (c != KeyEvent.CHAR_UNDEFINED && !Character.isISOControl(c)) out.println("text " + c);
+                    if (c == KeyEvent.CHAR_UNDEFINED || Character.isISOControl(c)) return;
+                    if (typing) { logs.append(c); repaint(); } else out.println("text " + c);
                 }
             });
         }
@@ -130,6 +149,17 @@ public class Viewer {
                 java.util.List<String> said = java.nio.file.Files.readAllLines(file.toPath(), StandardCharsets.UTF_8);
                 if (!said.equals(spoken)) { spoken = said; readFrom = 0; repaint(); }
             }
+            catch (IOException e) { /* being replaced */ }
+        }
+
+        final StringBuilder logs = new StringBuilder(); // the Logs box: what each New logs before the app starts
+        volatile boolean typing; // whether keys go to the Logs box, not the phone
+        volatile String logsSaid = ""; // what the phone logged from it at the last New (logs.txt)
+
+        int logsTop() { return height - NOTES - LOGS; }
+
+        void logged(File file) {
+            try { logsSaid = file.exists() ? java.nio.file.Files.readString(file.toPath(), StandardCharsets.UTF_8).trim() : ""; repaint(); }
             catch (IOException e) { /* being replaced */ }
         }
 
@@ -205,20 +235,63 @@ public class Viewer {
                 g2.drawString(label, buttonLeft(i) + (buttonWidth(i) - g2.getFontMetrics().stringWidth(label)) / 2, cy + 4);
             }
             // What the buttons do, and what this phone lacks, so it is not taken for the app's doing.
-            int ny = height - 78;
+            int ny = height - NOTES + 16;
             g2.setColor(new Color(0x2a, 0x2a, 0x2a));
-            g2.fillRect(width, ny - 16, PANEL, 94);
+            g2.fillRect(width, height - NOTES - LOGS, PANEL, NOTES + LOGS);
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
-            g2.drawString("New: the app as just installed, no data (or the last 9 days logged), on a phone in that region (~10 s). Lit: now.", width + 16, ny);
-            g2.drawString("Clock (tap to change: real time, 0.85 s, 0.3 s a step): stepped, the phone's time stands still between your", width + 16, ny + 16);
-            g2.drawString("actions (until New), and each action lets one step go by: for quick sequences (taps within 2 s; 0.3 s for within", width + 16, ny + 32);
-            g2.drawString("600 ms). Wait one step: a step goes by, nothing touched. Test phone (Robolectric): no Play services or", width + 16, ny + 48);
-            g2.drawString("watch app, so the top bar's \"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 64);
+            String[] notes = {
+                "New: the app as just installed (~10 s), on a phone in that region; + a week: a sample baby's last 9 days logged; Lit: now.",
+                "Logs: what New logs first, for a Given (click the box, type, then New; it stays for the next New; × clears). Split by ;",
+                "each is food, breast, bottle, feed (just the time), pee, poop, pee+poop or sleep, then when: 4d 08:00 (4 days ago at",
+                "8:00; 0d: today), 2h58m or 15m (that long ago), or now. Sleeps: sleep 1d 13:00 to 1d 14:00, sleep 20m to now (running).",
+                "Clock (real time, 0.85 s, 0.3 s a step; New keeps it): stepped, the phone's time stands still between your actions and",
+                "each lets one step go by (Wait one step: nothing touched). No Play services or watch: \"Couldn't save\" is the phone's.",
+            };
+            for (int i = 0; i < notes.length; i++) g2.drawString(notes[i], width + 16, ny + 15 * i);
+            // The Logs box, and what the phone made of it at the last New.
+            int ly = logsTop();
+            g2.setColor(typing ? new Color(0x14, 0x14, 0x14) : new Color(0x22, 0x22, 0x22));
+            g2.fillRoundRect(width + 10, ly + 4, PANEL - 20, 36, 8, 8);
+            g2.setColor(typing ? new Color(0x9a, 0xc8, 0xff) : new Color(0x55, 0x55, 0x55));
+            g2.drawRoundRect(width + 10, ly + 4, PANEL - 20, 36, 8, 8);
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 12));
+            FontMetrics lm = g2.getFontMetrics();
+            int boxText = PANEL - 64;
+            String typed = logs.toString();
+            java.util.List<String> logRows = new java.util.ArrayList<>();
+            for (String rest = typed; !rest.isEmpty(); ) {
+                int n = rest.length();
+                while (n > 1 && lm.stringWidth(rest.substring(0, n)) > boxText) n--;
+                logRows.add(rest.substring(0, n));
+                rest = rest.substring(n);
+            }
+            if (logRows.isEmpty()) {
+                g2.setColor(new Color(0x88, 0x88, 0x88));
+                logRows.add(typing ? "" : "Logs for New: click here and type, e.g. food 1d 08:00; sleep 20m to now");
+            } else g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+            java.util.List<String> showLogs = logRows.subList(Math.max(0, logRows.size() - 2), logRows.size());
+            for (int i = 0; i < showLogs.size(); i++) {
+                String row = showLogs.get(i) + (typing && i == showLogs.size() - 1 ? "▏" : "");
+                g2.drawString(row, width + 18, ly + 19 + 15 * i);
+            }
+            g2.setColor(new Color(0xb0, 0xb0, 0xb0));
+            g2.drawString("×", width + PANEL - 26, ly + 27);
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
+            String said = logsSaid.replace('\n', ' ');
+            g2.setColor(said.startsWith("Not understood") ? new Color(0xff, 0x90, 0x80) : new Color(0xa8, 0xd8, 0xa0));
+            FontMetrics sm = g2.getFontMetrics();
+            for (int i = 0; i < 2 && !said.isEmpty(); i++) {
+                int n = said.length();
+                while (n > 1 && sm.stringWidth(said.substring(0, n)) > PANEL - 32) n--;
+                if (i == 1 && n < said.length()) { while (n > 1 && sm.stringWidth(said.substring(0, n) + "…") > PANEL - 32) n--; g2.drawString(said.substring(0, n) + "…", width + 16, ly + 55 + 13 * i); break; }
+                g2.drawString(said.substring(0, n), width + 16, ly + 55 + 13 * i);
+                said = said.substring(n);
+            }
             // The screen reader's list.
             int x = width + 16, y = 24, right = width + PANEL - 12;
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
-            g2.fillRect(width, 0, PANEL, height - 94);
+            g2.fillRect(width, 0, PANEL, logsTop());
             g2.setColor(new Color(0x9a, 0xc8, 0xff));
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
             g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
@@ -239,7 +312,7 @@ public class Viewer {
                     if (rest.isBlank()) rest = "";
                 }
             }
-            int fit = (height - 100 - y) / 16;
+            int fit = (logsTop() - 4 - y) / 16;
             if (rows.size() > fit) fit -= 2; // room for the hints above and below
             int from = Math.min(readFrom, Math.max(0, rows.size() - fit));
             readFrom = from;

@@ -36,6 +36,12 @@ import androidx.test.core.app.ApplicationProvider
 import com.ffmathy.pooparazzi.core.Core
 import com.ffmathy.pooparazzi.core.CoreGraph
 import com.ffmathy.pooparazzi.core.data.Clock
+import com.ffmathy.pooparazzi.core.model.BreastSide
+import com.ffmathy.pooparazzi.core.model.Entry
+import com.ffmathy.pooparazzi.core.model.FeedType
+import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
 import com.ffmathy.pooparazzi.core.sample.SampleData
 import kotlinx.coroutines.runBlocking
 import com.ffmathy.pooparazzi.phone.system.SystemSurfaces
@@ -59,9 +65,10 @@ import org.robolectric.shadows.ShadowSystemClock
  * carries out what the window sent, and, when the screen changed, writes it (every window, a sheet or dialog over the
  * app included) to screen.png in live.dir. The window sends one command per line on a local socket (live.port):
  * `down x y`, `move x y`, `up x y` (a finger, in the phone's pixels), `scroll x y dy` (a swipe of dy notches),
- * `back`, `key <KEYCODE name>`, `text <characters>`, `reset [language-REGION [week]]`: a fresh install (the app's
- * data gone, the app started again, as each run of this test is a new install, on a phone in that region; with
- * `week`, with the last nine days of the sample history logged), and
+ * `back`, `key <KEYCODE name>`, `text <characters>`, `reset [language-REGION [week]] [logs <logs>]`: a fresh install
+ * (the app's data gone, the app started again, as each run of this test is a new install, on a phone in that region;
+ * with `week`, with the last nine days of the sample history logged; with `logs`, with those logged, as [logGiven]
+ * reads them), `wait` (a step of the step clock with nothing touched), and
  * `clock <milliseconds>` or `clock real`: with a step clock the phone's time stands still between actions and each
  * action lets that much go by, so that quick sequences (a second tap within two seconds, a tap within 600 ms) can be
  * made at an agent's pace. Beside the screen it writes spoken.txt, what a screen reader reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
@@ -95,6 +102,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         writeStatus()
         val graph = phoneClock()
         if (System.getProperty("live.week") == "yes") logWeek(graph)
+        System.getProperty("live.logs")?.let { logGiven(graph, it) } ?: File(dir, "logs.txt").delete()
         try {
             ActivityScenario.launch(MainActivity::class.java).use {
                 // From here frames come as the phone's clock passes their vsync, as on a phone, never by themselves: an
@@ -124,11 +132,14 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                 val command = commands().poll() ?: break
                 val words = command.trim().split(" ")
                 if (words[0] == "reset") {
-                    words.getOrNull(1)?.let { System.setProperty("live.locale", it) }
+                    val head = command.substringBefore(" logs ").trim().split(" ")
+                    head.getOrNull(1)?.let { System.setProperty("live.locale", it) }
                     // `reset en-US week`: with the last week and a bit of logs, for what needs days of them.
-                    if (words.getOrNull(2) == "week") System.setProperty("live.week", "yes") else System.clearProperty("live.week")
-                    // A new install starts on real time, as a phone does.
-                    System.clearProperty("live.clock")
+                    if (head.getOrNull(2) == "week") System.setProperty("live.week", "yes") else System.clearProperty("live.week")
+                    // `reset en-US logs food 1d 08:00; …`: with the logs a scenario's Given names.
+                    val logs = command.substringAfter(" logs ", "").trim()
+                    if (logs.isNotEmpty()) System.setProperty("live.logs", logs) else System.clearProperty("live.logs")
+                    // The step clock stays as it was: it is how the window drives the phone, not the phone's state.
                     println("live: a fresh install after $frames frames")
                     return
                 }
@@ -191,6 +202,64 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             .filter { it.startMillis < now && (it.endMillis ?: 0) < now }
         runBlocking { entries.forEach { graph.repository.add(it) } }
         println("live: logged ${entries.size} entries of a sample week")
+    }
+
+    /**
+     * Logs what a scenario's Given names before the app starts, from the window's Logs box: entries split by `;`, each
+     * a kind (`food`, `breast`, `bottle`, `feed` for just the time, `pee`, `poop`, `pee+poop`, `sleep`) and when: `4d
+     * 08:00` (four days ago at 8:00, `0d` today), `08:00` (today), `2h58m`, `1h` or `15m` (that long ago) or `now`; a
+     * sleep from one to another, `sleep 1d 13:00 to 1d 14:00`, or `sleep 20m to now` for one still running. What it
+     * logged, or could not read, goes to logs.txt, which the window shows.
+     */
+    private fun logGiven(graph: CoreGraph, text: String) {
+        val now = graph.clock.now()
+        val zone = ZoneId.systemDefault()
+        val today = Instant.ofEpochMilli(now).atZone(zone).toLocalDate()
+        fun at(time: String): Long? {
+            val t = time.trim()
+            if (t == "now") return now
+            Regex("""(?:(\d+)d\s+)?(\d{1,2}):(\d{2})""").matchEntire(t)?.let { m ->
+                val day = today.minusDays(m.groupValues[1].ifEmpty { "0" }.toLong())
+                val (h, min) = m.groupValues[2].toInt() to m.groupValues[3].toInt()
+                return if (h > 23 || min > 59) null else day.atTime(h, min).atZone(zone).toInstant().toEpochMilli()
+            }
+            Regex("""(?:(\d+)h)?\s*(?:(\d+)m)?""").matchEntire(t)?.takeIf { t.isNotEmpty() }?.let { m ->
+                return now - (m.groupValues[1].ifEmpty { "0" }.toLong() * 60 + m.groupValues[2].ifEmpty { "0" }.toLong()) * 60_000
+            }
+            return null
+        }
+        val shown = DateTimeFormatter.ofPattern("EEE d MMM HH:mm", Locale.US).withZone(zone)
+        val logged = mutableListOf<String>()
+        val unread = mutableListOf<String>()
+        val entries = mutableListOf<Entry>()
+        for (part in text.split(';').map { it.trim().lowercase() }.filter { it.isNotEmpty() }) {
+            val m = Regex("""(food|breast|bottle|feed|pee\+poop|poop\+pee|pee|poop|sleep)\s+(.+?)(?:\s+to\s+(.+))?""").matchEntire(part)
+            val kind = m?.groupValues?.get(1)
+            val start = m?.let { at(it.groupValues[2]) }
+            val until = m?.groupValues?.get(3).orEmpty()
+            val end = if (until.isEmpty() || until == "now") null else at(until)
+            val fine = start != null && start <= now && (kind == "sleep") == until.isNotEmpty() &&
+                (until.isEmpty() || until == "now" || (end != null && end in (start + 1)..now))
+            if (!fine) { unread += part; continue }
+            entries += when (kind) {
+                "food" -> Entry.feed(FeedType.FOOD, start!!)
+                "breast" -> Entry.breastfeed(start!!, BreastSide.LEFT_THEN_RIGHT)
+                "bottle" -> Entry.feed(FeedType.BOTTLE, start!!)
+                "feed" -> Entry.feed(null, start!!)
+                "pee" -> Entry.diaper(start!!, pee = true, poop = false)
+                "poop" -> Entry.diaper(start!!, pee = false, poop = true)
+                "sleep" -> Entry.sleep(start!!, end)
+                else -> Entry.diaper(start!!, pee = true, poop = true)
+            }
+            logged += "$kind ${shown.format(Instant.ofEpochMilli(start!!))}" +
+                if (kind != "sleep") "" else end?.let { " to " + shown.format(Instant.ofEpochMilli(it)) } ?: ", still running"
+        }
+        runBlocking { entries.forEach { graph.repository.add(it) } }
+        File(dir, "logs.txt").writeText(
+            (if (unread.isEmpty()) "" else "Not understood, not logged: " + unread.joinToString("; ") { "\"$it\"" } + "\n") +
+                "Logged (now ${shown.format(Instant.ofEpochMilli(now))}): " + logged.joinToString("; ").ifEmpty { "nothing" },
+        )
+        println("live: logged ${entries.size} given entries")
     }
 
     /**
