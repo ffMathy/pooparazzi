@@ -1,6 +1,6 @@
 # Feeds · logging just the time
 
-❌ **Does not hold.** After tapping Just the time once (and waiting), the Feed sheet is still open over Home ("Feed", "10:05 PM", Cancel and the rows are still shown). The Lamp still reads "Last fed" over "No feeds yet", and a "Couldn't save · Tap to retry" button has appeared. The scenario says the sheet closes and the Lamp reads "Last fed" over "just now" with the feed's time (10:05 PM) and no type.
+✅ **Holds.** After tapping Just the time the Feed sheet closed. The Lamp reads "Last fed" over "1 m" with "10:41 PM" under it and no type (no "· Food"); the screen reader reads "Last feed, 1 minute ago, at 10:41 PM". The clock's minute had moved past the feed's 10:41, so it shows 1 m rather than "just now". Today counts 1 feed. The "Couldn't save" banner is the harness's note about missing Play services, which the scenario doesn't mention.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the sheet closes, and the Lamp reads "Last fed" over the clock minutes sinc
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- one feed with no type, logged at 10:41 PM from the Feed sheet with Just the time
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,12 +33,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: click at 85,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: click at 159,641<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,641">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 159,641
 
 <img src="final.png" width="512" alt="logging just the time: the final screen">

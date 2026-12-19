@@ -1,6 +1,6 @@
 # WakeUp · waking up
 
-✅ **Holds.** After tapping Woke up, the receipt's title reads "Woke up". Under it is the time line "9:55 PM · Slept 20m" (the sleep ran from 9:35 PM to 9:55 PM), with Undo beside the title. It offers the nudges −15m, −10m, −5m and +5m, and only +5m is disabled. The screen reader reads the sleep button as "Start sleep · Awake since 9:55 PM". Home's row reads "Awake" over "&lt;1m · 9:55 PM", the time now.
+✅ **Holds.** After tapping Woke up, the receipt reads "Woke up" over "10:36 PM · Slept 20m" (sleep 22:16 to now 22:36) with Undo. It offers −15m, −10m, −5m and +5m, and +5m is greyed out and read as "5 minutes later · button, disabled". The sleep button is read as "Start sleep · Awake since 10:36 PM". Home shows "Awake" over "&lt;1m · 10:36 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ And Home reads "Awake" since the time now
 **Test data**
 
 - typed “sleep 20m to now”
-- a fresh US install with one sleep logged from 9:35 PM, still running when the app opened at 9:55 PM ("sleep 20m to now")
+- a fresh US install with one sleep logged from 20 minutes ago and still running ("sleep 20m to now": 22:16 to 22:36)
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,12 +31,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “sleep 20m to now” at 640,526<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 640,526">
 
-3. after: click at 364,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
+3. after: click at 363,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
-
-**The screen it ended on**, after: click at 918,712
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="waking up: the final screen">
