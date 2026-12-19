@@ -1,6 +1,6 @@
 # TopBar · the top bar of a new install
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After a new install (US) with the first run skipped without a name, the top bar shows the name "Baby" with three icon buttons on its line. TalkBack reads them as "History · button", "Statistics · button" and "Settings · button", in that order. The watch icon under the name is read as "Syncing with watch… · image", though no watch was ever paired.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,21 @@ And the watch icon is spoken "Syncing with watch…", though no watch was ever p
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (3)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the top bar of a new install: the final screen">
+2. after: click at 382,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 382,712">
+
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+
+**The screen it ended on**, after: click at 288,23
+
+<img src="final.png" width="512" alt="the top bar of a new install: the final screen">

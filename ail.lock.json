@@ -28,14 +28,14 @@
       ]
     },
     "AddPastEntry": {
-      "key": "7a6e5b3029e50a6e03632ffffaf9b67fd8e2a3c092b7ed2b4f3fa925cbafa2f3",
-      "e2e": [
-        "every kind of past entry is listed by its kind",
-        "a time that hasn't happened yet offers yesterday",
-        "a past sleep starts as the last 15 minutes",
-        "a past sleep can't overlap another",
+      "key": "e60ec182347c66ddbdae826aab245506840a3afa0a56ccb43830f79ff99de4ae",
+      "tests": [
         "Add entry opens a feed 15 minutes ago",
-        "adding a past sleep"
+        "a past sleep starts as the last 15 minutes",
+        "adding a past sleep",
+        "a past sleep can't overlap another",
+        "a time that hasn't happened yet offers yesterday",
+        "every kind of past entry is listed by its kind"
       ]
     },
     "Appearance": {
@@ -144,13 +144,13 @@
       ]
     },
     "EditSheet": {
-      "key": "0de3204d0c7beaef6b96b201058c46d383f7c718ade36067e5073242cb43a6c0",
-      "e2e": [
-        "Cancel keeps the entry as it was",
+      "key": "bf2b480bd3ffa93c428078dd5a1fc6be985f61d493d1e2e64467b0e7ed23aa51",
+      "tests": [
         "a History row opens its entry",
-        "waking up before falling asleep can't be saved",
+        "a nudge shows what the time was",
         "nudges add up and back",
-        "a nudge shows what the time was"
+        "waking up before falling asleep can't be saved",
+        "Cancel keeps the entry as it was"
       ]
     },
     "Family": {
@@ -223,13 +223,13 @@
       ]
     },
     "HistoryScreen": {
-      "key": "051e9cff4ec4883411c46f781aa5126a377f0c7cb5bfdb355fff9cf2f3e8879d",
-      "e2e": [
+      "key": "4ffab521670386bf61addda3dcff54b8b611a058196113d28511c9faaf1a85f1",
+      "tests": [
+        "History of a new install",
         "today's entries, newest first",
-        "History opens Statistics, and Back returns",
         "stepping back to yesterday",
         "a sleep across midnight is listed on both days",
-        "History of a new install"
+        "History opens Statistics, and Back returns"
       ]
     },
     "HomeLamp": {
@@ -461,18 +461,18 @@
       ]
     },
     "TodayGrid": {
-      "key": "eed9c1e35630280853054b0e8094d7b72689a28b41863bbbb7a8ae0ab829a6e9",
-      "e2e": [
+      "key": "db39ddc41b1307ff16776b6a205baea0f91bb243be727b4be7bc4462da4dab90",
+      "tests": [
+        "Today before anything is logged",
         "Today counts what was logged today",
-        "tapping Today opens History",
-        "Today before anything is logged"
+        "tapping Today opens History"
       ]
     },
     "TopBar": {
-      "key": "4c9b7001ce6bb37f96a194e3c5121c736ebf2e75b846579de23d89fc7d849a5d",
-      "e2e": [
-        "the top bar opens History, Statistics and Settings",
-        "the top bar of a new install"
+      "key": "f95c32e342baae785f5c34d5887b69a5716548b0ed8e8475d348935fd9c234c9",
+      "tests": [
+        "the top bar of a new install",
+        "the top bar opens History, Statistics and Settings"
       ]
     },
     "TypicalDay": {

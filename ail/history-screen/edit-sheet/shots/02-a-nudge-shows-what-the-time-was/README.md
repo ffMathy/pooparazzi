@@ -1,6 +1,6 @@
 # EditSheet · a nudge shows what the time was
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After one −5m under Fell asleep, the sheet showed Fell asleep 12:55 PM with "was 1:00 PM" and "Duration 1h 05m · was 1h 00m". After Save, yesterday's History row reads "Sleep · 1h 05m" over "12:55 PM – 2:00 PM", and the day summary shows 1h 05m sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,18 @@ And Save lists "Sleep · 1h 05m" over "12:55 PM – 2:00 PM"
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a sleep yesterday from 1:00 PM to 2:00 PM, its start nudged to 12:55 PM and saved
 
-**Steps** (0)
+**Steps** (2)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="a nudge shows what the time was: the final screen">
+2. after: click at 52,234<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 52,234">
+
+**The screen it ended on**, after: click at 233,615
+
+<img src="final.png" width="512" alt="a nudge shows what the time was: the final screen">
