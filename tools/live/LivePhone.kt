@@ -14,6 +14,7 @@ import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getAllSemanticsNodes
 import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.state.ToggleableState
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.IdlingPolicies
 import androidx.test.platform.app.InstrumentationRegistry
@@ -25,6 +26,7 @@ import java.net.InetAddress
 import java.net.ServerSocket
 import java.nio.file.Files
 import java.nio.file.StandardCopyOption
+import java.util.Locale
 import java.util.concurrent.ConcurrentLinkedQueue
 import java.util.concurrent.TimeUnit
 import org.junit.Assume.assumeTrue
@@ -33,6 +35,7 @@ import org.junit.runner.RunWith
 import com.ffmathy.pooparazzi.core.Core
 import com.ffmathy.pooparazzi.phone.account.AppAccounts
 import org.robolectric.ParameterizedRobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
@@ -50,8 +53,10 @@ import org.robolectric.shadows.ShadowSystemClock
  * carries out what the window sent, and, when the screen changed, writes it (every window, a sheet or dialog over the
  * app included) to screen.png in live.dir. The window sends one command per line on a local socket (live.port):
  * `down x y`, `move x y`, `up x y` (a finger, in the phone's pixels), `scroll x y dy` (a swipe of dy notches),
- * `back`, `key <KEYCODE name>`, `text <characters>`, and `reset`: a fresh install (the app's data gone, the app
- * started again, as each run of this test is a new install). Beside the screen it writes spoken.txt, what a screen
+ * `back`, `key <KEYCODE name>`, `text <characters>`, `reset [language-REGION]`: a fresh install (the app's data
+ * gone, the app started again, as each run of this test is a new install, on a phone in that region), and
+ * `clock step` or `clock real`: with the step clock the phone's time stands still between actions and each action
+ * lets 0.7 s go by, so that quick sequences (a second tap within two seconds) can be made at an agent's pace. Beside the screen it writes spoken.txt, what a screen
  * reader reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
  *
  * Unlike a test it never waits for the main thread to go idle: with a popup open (a dropdown menu) that never happens,
@@ -75,6 +80,12 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         IdlingPolicies.setMasterPolicyTimeout(1, TimeUnit.DAYS)
         listen()
         commands().clear()
+        // The phone's region and language, as the window's Fresh install chose (`reset en-GB`): US English at first.
+        val tag = System.getProperty("live.locale") ?: "en-US"
+        val locale = Locale.forLanguageTag(tag)
+        RuntimeEnvironment.setQualifiers("+${locale.language}-r${locale.country}")
+        Locale.setDefault(locale)
+        writeStatus()
         try {
             ActivityScenario.launch(MainActivity::class.java).use {
                 // From here frames come as the phone's clock passes their vsync, as on a phone, never by themselves: an
@@ -101,13 +112,28 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             var acted = false
             while (true) {
                 val command = commands().poll() ?: break
-                if (command.trim() == "reset") { println("live: a fresh install after $frames frames"); return }
+                val words = command.trim().split(" ")
+                if (words[0] == "reset") {
+                    words.getOrNull(1)?.let { System.setProperty("live.locale", it) }
+                    // A new install starts on real time, as a phone does.
+                    System.clearProperty("live.clock")
+                    println("live: a fresh install after $frames frames")
+                    return
+                }
+                if (words[0] == "clock") {
+                    System.setProperty("live.clock", if (words.getOrNull(1) == "step") "step" else "real")
+                    writeStatus()
+                    continue
+                }
                 runCatching { act(command) }.onFailure { System.err.println("live: $command: $it") }
                 acted = true
-                idle(0)
+                // A finger still down (`down`, `move`) is the action going on, as long as a quick tap's touch; the
+                // step comes when it lifts.
+                idle(if (!stepClock()) 0 else if (words[0] == "down" || words[0] == "move") TOUCH_MILLIS else STEP_MILLIS)
             }
             val now = System.nanoTime() / 1_000_000
-            idle(now - last)
+            // With the step clock the phone's time stands still between actions: each one lets STEP_MILLIS go by.
+            if (!stepClock()) idle(now - last) else idle(0)
             last = now
             // The screen, a few times a second, and at once after a command.
             if (acted || now - lastShot >= 250) {
@@ -120,22 +146,46 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         println("live: stopped after $frames frames")
     }
 
+    private fun stepClock() = System.getProperty("live.clock") == "step"
+
+    /** status.txt in live.dir, for the window: the phone's region and its clock. */
+    private fun writeStatus() {
+        File(dir, "status.txt").writeText("${System.getProperty("live.locale") ?: "en-US"} ${System.getProperty("live.clock") ?: "real"}")
+    }
+
     /**
-     * Lets [millis] of the phone's time go by, and runs what is due, for at most a fifth of a second of real time.
+     * Lets [millis] of the phone's time go by, and runs what is due, for at most a fifth of a second of real time (five
+     * seconds for a step of the step clock).
      * Robolectric's own idle runs until nothing is due, which never happens while a popup (a dropdown menu) is open:
      * its window keeps posting work for the same instant.
      */
     private fun idle(millis: Long) {
-        val looper = shadowOf(Looper.getMainLooper())
-        val target = SystemClock.uptimeMillis() + millis
-        val deadline = System.nanoTime() + 200_000_000
-        while (System.nanoTime() < deadline) {
-            val next = looper.nextScheduledTaskTime.toMillis()
-            if (next == 0L || next > target) break
-            looper.runOneTask()
+        // A step of the step clock runs all its frames (the clock then stands still, so whatever animation was left
+        // would wait for the next action); a popup's endless frames still end it.
+        val deadline = System.nanoTime() + if (millis >= STEP_MILLIS) 6_000_000_000 else 200_000_000
+        val end = SystemClock.uptimeMillis() + millis
+        // A frame comes as the clock passes a vsync, so the clock moves a frame at a time, running what is due.
+        while (true) {
+            runDue(deadline)
+            val now = SystemClock.uptimeMillis()
+            if (now >= end || System.nanoTime() >= deadline) break
+            val frame = minOf(FRAME_MILLIS, end - now)
+            // A step also takes its time for real, so that work on other threads (the database) comes back inside it.
+            if (millis >= STEP_MILLIS) Thread.sleep(frame)
+            ShadowSystemClock.advanceBy(frame, TimeUnit.MILLISECONDS)
         }
         val now = SystemClock.uptimeMillis()
-        if (now < target) ShadowSystemClock.advanceBy(target - now, TimeUnit.MILLISECONDS)
+        if (now < end) ShadowSystemClock.advanceBy(end - now, TimeUnit.MILLISECONDS)
+    }
+
+    /** Runs the main thread's work that is due by now, until [deadline]. */
+    private fun runDue(deadline: Long) {
+        val looper = shadowOf(Looper.getMainLooper())
+        while (System.nanoTime() < deadline) {
+            val next = looper.nextScheduledTaskTime.toMillis()
+            if (next == 0L || next > SystemClock.uptimeMillis()) return
+            looper.runOneTask()
+        }
     }
 
     /** Writes screen.png when it differs from [previous]; returns what it wrote, or null when nothing changed. */
@@ -180,7 +230,14 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         val editable = config.getOrNull(SemanticsProperties.EditableText)?.text
         val label = (described.ifEmpty { texts } + listOfNotNull(editable?.takeIf { it.isNotEmpty() }))
             .filter { it.isNotBlank() }.joinToString(", ")
+        // As TalkBack says them: a checkbox or switch's state, and a chosen tab or option.
         val state = config.getOrNull(SemanticsProperties.StateDescription)
+            ?: when (config.getOrNull(SemanticsProperties.ToggleableState)) {
+                ToggleableState.On -> "checked"
+                ToggleableState.Off -> "not checked"
+                ToggleableState.Indeterminate -> "partly checked"
+                null -> if (config.getOrNull(SemanticsProperties.Selected) == true) "selected" else null
+            }
         val pane = config.getOrNull(SemanticsProperties.PaneTitle)
         val role = when {
             editable != null -> "text field"
@@ -261,6 +318,11 @@ class LivePhone(@Suppress("unused") private val install: Int) {
     }
 
     companion object {
+        /** The phone's time each action lets go by with the step clock: inside a 2-second guard, past a 600 ms pause. */
+        private const val STEP_MILLIS = 700L
+        private const val TOUCH_MILLIS = 50L
+        private const val FRAME_MILLIS = 16L
+
         /** Each run is a fresh install; a `reset` ends one and the next begins. */
         @JvmStatic
         @ParameterizedRobolectricTestRunner.Parameters(name = "install {0}")
