@@ -4,7 +4,7 @@
 // a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
 // right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir), and under
 // that list its buttons start the app again with no data, as a new install on a phone in the US, the UK or Denmark,
-// and switch the phone's clock between real time and 0.7 s per action.
+// and switch the phone's clock between real time and 0.85 s per action.
 import java.awt.*;
 import java.awt.event.*;
 import java.awt.image.BufferedImage;
@@ -183,7 +183,7 @@ public class Viewer {
             g2.fillRect(width, height, PANEL, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < BUTTONS.length; i++) {
-                String label = i == 3 ? (stepClock ? "Clock: 0.7 s per action" : "Clock: real time") : BUTTONS[i][1];
+                String label = i == 3 ? (stepClock ? "Clock: 0.85 s per action" : "Clock: real time") : BUTTONS[i][1];
                 boolean on = i == 3 ? stepClock : BUTTONS[i][0].endsWith(region);
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
@@ -197,7 +197,7 @@ public class Viewer {
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             g2.drawString("New: the app as just installed, no data, on a phone in that region (~10 s). Lit: the phone now.", width + 16, ny);
-            g2.drawString("Clock: with 0.7 s per action the phone's time stands still between your actions (until New), for quick", width + 16, ny + 16);
+            g2.drawString("Clock: with 0.85 s per action the phone's time stands still between your actions (until New), for quick", width + 16, ny + 16);
             g2.drawString("sequences (two taps within 2 s); with real time it runs on, as for a wait. Test phone (Robolectric):", width + 16, ny + 32);
             g2.drawString("no Play services or watch app, so the top bar's \"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 48);
             // The screen reader's list.

@@ -56,7 +56,7 @@ import org.robolectric.shadows.ShadowSystemClock
  * `back`, `key <KEYCODE name>`, `text <characters>`, `reset [language-REGION]`: a fresh install (the app's data
  * gone, the app started again, as each run of this test is a new install, on a phone in that region), and
  * `clock step` or `clock real`: with the step clock the phone's time stands still between actions and each action
- * lets 0.7 s go by, so that quick sequences (a second tap within two seconds) can be made at an agent's pace. Beside the screen it writes spoken.txt, what a screen
+ * lets 0.85 s go by, so that quick sequences (a second tap within two seconds) can be made at an agent's pace. Beside the screen it writes spoken.txt, what a screen
  * reader reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
  *
  * Unlike a test it never waits for the main thread to go idle: with a popup open (a dropdown menu) that never happens,
@@ -319,8 +319,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
 
     companion object {
         /** The phone's time each action lets go by with the step clock: inside a 2-second guard, past a 600 ms pause. */
-        private const val STEP_MILLIS = 700L
-        private const val TOUCH_MILLIS = 50L
+        private const val STEP_MILLIS = 850L
+        private const val TOUCH_MILLIS = 20L
         private const val FRAME_MILLIS = 16L
 
         /** Each run is a fresh install; a `reset` ends one and the next begins. */
