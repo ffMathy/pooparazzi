@@ -94,6 +94,8 @@ public class Viewer {
                 }
                 public void mouseWheelMoved(MouseWheelEvent e) {
                     if (e.getY() < height && e.getX() < width) out.println("scroll " + px(e.getX()) + " " + px(e.getY()) + " " + e.getWheelRotation());
+                    // Over the screen reader's list: scrolls the list.
+                    else if (e.getX() >= width) { readFrom = Math.max(0, readFrom + 3 * e.getWheelRotation()); repaint(); }
                 }
             };
             addMouseListener(mouse);
@@ -122,10 +124,14 @@ public class Viewer {
         }
 
         void hear(File file) {
-            try { spoken = java.nio.file.Files.readAllLines(file.toPath(), StandardCharsets.UTF_8); repaint(); }
+            try {
+                java.util.List<String> said = java.nio.file.Files.readAllLines(file.toPath(), StandardCharsets.UTF_8);
+                if (!said.equals(spoken)) { spoken = said; readFrom = 0; repaint(); }
+            }
             catch (IOException e) { /* being replaced */ }
         }
 
+        volatile int readFrom; // the first line of the screen reader's list shown, as scrolled
         volatile String region = "en-US";
         volatile boolean week;
         volatile int step; // ms per action of the step clock, 0 for real time
@@ -217,18 +223,37 @@ public class Viewer {
             g2.setColor(new Color(0xe8, 0xe8, 0xe8));
             FontMetrics fm = g2.getFontMetrics();
             y += 20;
+            // Wrapped to the panel's width, then shown from where the list is scrolled to.
+            java.util.List<String> rows = new java.util.ArrayList<>();
             for (String line : spoken) {
                 String rest = "• " + line;
-                while (!rest.isEmpty() && y < height - 100) {
+                while (!rest.isEmpty()) {
                     int n = rest.length();
                     while (n > 1 && fm.stringWidth(rest.substring(0, n)) > right - x) n--;
                     if (n < rest.length()) { int sp = rest.lastIndexOf(' ', n); if (sp > 2) n = sp; }
-                    g2.drawString(rest.substring(0, n), x, y);
+                    rows.add(rest.substring(0, n));
                     rest = "   " + rest.substring(n).trim();
                     if (rest.isBlank()) rest = "";
-                    y += 16;
                 }
+            }
+            int fit = (height - 100 - y) / 16;
+            if (rows.size() > fit) fit -= 2; // room for the hints above and below
+            int from = Math.min(readFrom, Math.max(0, rows.size() - fit));
+            readFrom = from;
+            if (from > 0) {
+                g2.setColor(new Color(0xff, 0xd0, 0x80));
+                g2.drawString("▲ " + lines(from) + " above: turn the wheel up over this list", x, y);
+                g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+                y += 16;
+            }
+            for (int i = from; i < rows.size() && i < from + fit; i++, y += 16) g2.drawString(rows.get(i), x, y);
+            int below = rows.size() - from - fit;
+            if (below > 0) {
+                g2.setColor(new Color(0xff, 0xd0, 0x80));
+                g2.drawString("▼ " + lines(below) + " more: turn the wheel down over this list", x, y);
             }
         }
     }
+
+    static String lines(int n) { return n == 1 ? "1 line" : n + " lines"; }
 }

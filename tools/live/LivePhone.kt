@@ -107,6 +107,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             // As the app's tests do between installs.
             Core.reset()
             AppAccounts.reset()
+            forgetDataStores()
         }
         if (File(dir, "stop").exists()) Runtime.getRuntime().halt(0)
     }
@@ -190,6 +191,19 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             .filter { it.startMillis < now && (it.endMillis ?: 0) < now }
         runBlocking { entries.forEach { graph.repository.add(it) } }
         println("live: logged ${entries.size} entries of a sample week")
+    }
+
+    /**
+     * Forgets the app's DataStores (its settings among them). They are one per process, and every install here runs in
+     * this one, so the next install would read the last one's settings (its baby's name) from memory.
+     */
+    private fun forgetDataStores() {
+        for (field in Class.forName("com.ffmathy.pooparazzi.core.CoreKt").declaredFields) {
+            if (!field.name.endsWith("\$delegate")) continue
+            field.isAccessible = true
+            val delegate = field.get(null) ?: continue
+            delegate.javaClass.declaredFields.firstOrNull { it.name == "INSTANCE" }?.apply { isAccessible = true; set(delegate, null) }
+        }
     }
 
     /** The phone's time each action lets go by with the step clock, or null on real time. */
