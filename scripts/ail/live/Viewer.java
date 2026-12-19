@@ -17,9 +17,11 @@ import javax.swing.*;
 public class Viewer {
     // The buttons under the screen reader's list: a fresh install in each region, and the phone's clock.
     static final String[][] BUTTONS = {
-        {"reset en-US", "New: US"}, {"reset en-GB", "New: UK"}, {"reset da-DK", "New: Denmark"}, {"clock", ""},
+        {"reset en-US", "New: US"}, {"reset en-GB", "New: UK"}, {"reset da-DK", "New: Denmark"},
+        {"reset en-US week", "New: US, a week logged"}, {"clock", ""},
     };
-    static final int BUTTON_WIDTH = 104, CLOCK_WIDTH = 220;
+    static final int CLOCK = 4;
+    static final int[] WIDTHS = {84, 84, 104, 168, 176};
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
     static final int PANEL = 660; // the screen reader's list, to the right of the phone
@@ -86,7 +88,7 @@ public class Viewer {
                     else {
                         int b = buttonAt(e.getX(), e.getY());
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
-                        if (b == 3) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
+                        if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b >= 0) { out.println(BUTTONS[b][0]); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
                     }
                 }
@@ -125,20 +127,22 @@ public class Viewer {
         }
 
         volatile String region = "en-US";
+        volatile boolean week;
         volatile int step; // ms per action of the step clock, 0 for real time
 
         void status(File file) {
             try {
                 String[] words = java.nio.file.Files.readString(file.toPath(), StandardCharsets.UTF_8).trim().split(" ");
                 region = words[0];
+                week = words.length > 2 && words[2].equals("week");
                 step = words.length > 1 && words[1].matches("\\d+") ? Integer.parseInt(words[1]) : 0;
                 repaint();
             } catch (IOException e) { /* being replaced */ }
         }
 
-        int buttonLeft(int i) { return width + 12 + i * (BUTTON_WIDTH + 8); }
+        int buttonLeft(int i) { int x = width + 10; for (int j = 0; j < i; j++) x += WIDTHS[j] + 6; return x; }
 
-        int buttonWidth(int i) { return i == 3 ? CLOCK_WIDTH : BUTTON_WIDTH; }
+        int buttonWidth(int i) { return WIDTHS[i]; }
 
         /** Which of [BUTTONS], at the foot of the screen reader's list beside the Back bar, is at x, y; -1 for none. */
         int buttonAt(int x, int y) {
@@ -184,8 +188,8 @@ public class Viewer {
             g2.fillRect(width, height, PANEL, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < BUTTONS.length; i++) {
-                String label = i == 3 ? (step > 0 ? "Clock: " + (step / 1000.0) + " s per action" : "Clock: real time") : BUTTONS[i][1];
-                boolean on = i == 3 ? step > 0 : BUTTONS[i][0].endsWith(region);
+                String label = i == CLOCK ? (step > 0 ? "Clock: " + (step / 1000.0) + " s per action" : "Clock: real time") : BUTTONS[i][1];
+                boolean on = i == CLOCK ? step > 0 : BUTTONS[i][0].equals("reset " + region + (week ? " week" : ""));
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
                 g2.setColor(new Color(0xe8, 0xe8, 0xe8));
@@ -197,7 +201,7 @@ public class Viewer {
             g2.fillRect(width, ny - 16, PANEL, 94);
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
-            g2.drawString("New: the app as just installed, no data, on a phone in that region (~10 s). Lit: the phone now.", width + 16, ny);
+            g2.drawString("New: the app as just installed, no data (or the last 9 days logged), on a phone in that region (~10 s). Lit: now.", width + 16, ny);
             g2.drawString("Clock (tap to change: real time, 0.85 s, 0.3 s per action): stepped, the phone's time stands still between", width + 16, ny + 16);
             g2.drawString("your actions (until New), for quick sequences (taps within 2 s; 0.3 s for within 600 ms); a tap on an empty", width + 16, ny + 32);
             g2.drawString("spot lets one step go by. Test phone (Robolectric): no Play services or watch app, so the top bar's", width + 16, ny + 48);

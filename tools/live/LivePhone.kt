@@ -34,7 +34,10 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import androidx.test.core.app.ApplicationProvider
 import com.ffmathy.pooparazzi.core.Core
+import com.ffmathy.pooparazzi.core.CoreGraph
 import com.ffmathy.pooparazzi.core.data.Clock
+import com.ffmathy.pooparazzi.core.sample.SampleData
+import kotlinx.coroutines.runBlocking
 import com.ffmathy.pooparazzi.phone.system.SystemSurfaces
 import com.ffmathy.pooparazzi.phone.account.AppAccounts
 import org.robolectric.ParameterizedRobolectricTestRunner
@@ -56,8 +59,9 @@ import org.robolectric.shadows.ShadowSystemClock
  * carries out what the window sent, and, when the screen changed, writes it (every window, a sheet or dialog over the
  * app included) to screen.png in live.dir. The window sends one command per line on a local socket (live.port):
  * `down x y`, `move x y`, `up x y` (a finger, in the phone's pixels), `scroll x y dy` (a swipe of dy notches),
- * `back`, `key <KEYCODE name>`, `text <characters>`, `reset [language-REGION]`: a fresh install (the app's data
- * gone, the app started again, as each run of this test is a new install, on a phone in that region), and
+ * `back`, `key <KEYCODE name>`, `text <characters>`, `reset [language-REGION [week]]`: a fresh install (the app's
+ * data gone, the app started again, as each run of this test is a new install, on a phone in that region; with
+ * `week`, with the last nine days of the sample history logged), and
  * `clock <milliseconds>` or `clock real`: with a step clock the phone's time stands still between actions and each
  * action lets that much go by, so that quick sequences (a second tap within two seconds, a tap within 600 ms) can be
  * made at an agent's pace. Beside the screen it writes spoken.txt, what a screen reader reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
@@ -89,7 +93,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         RuntimeEnvironment.setQualifiers("+${locale.language}-r${locale.country}")
         Locale.setDefault(locale)
         writeStatus()
-        phoneClock()
+        val graph = phoneClock()
+        if (System.getProperty("live.week") == "yes") logWeek(graph)
         try {
             ActivityScenario.launch(MainActivity::class.java).use {
                 // From here frames come as the phone's clock passes their vsync, as on a phone, never by themselves: an
@@ -119,6 +124,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                 val words = command.trim().split(" ")
                 if (words[0] == "reset") {
                     words.getOrNull(1)?.let { System.setProperty("live.locale", it) }
+                    // `reset en-US week`: with the last week and a bit of logs, for what needs days of them.
+                    if (words.getOrNull(2) == "week") System.setProperty("live.week", "yes") else System.clearProperty("live.week")
                     // A new install starts on real time, as a phone does.
                     System.clearProperty("live.clock")
                     println("live: a fresh install after $frames frames")
@@ -157,7 +164,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
      * times the app writes (a log's stamp, the 5 s in which a repeat is refused) would run on while the step clock
      * holds the phone's time still.
      */
-    private fun phoneClock() {
+    private fun phoneClock(): CoreGraph {
         val app = ApplicationProvider.getApplicationContext<android.app.Application>()
         val wall = System.currentTimeMillis()
         val uptime = SystemClock.uptimeMillis()
@@ -168,6 +175,21 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         AppAccounts.start(graph)
         graph.adoptBabiesFromEntries()
         SystemSurfaces.start(app, graph)
+        return graph
+    }
+
+    /**
+     * The sample history the app's screenshots use (SampleData.history: cycles of sleep, feeds and diapers, longer
+     * sleeps at night), its last nine days moved to end now (the sample's 14:32 is now), without what would be to come.
+     */
+    private fun logWeek(graph: CoreGraph) {
+        val now = graph.clock.now()
+        // The sample's "now" (14:32) becomes the phone's now, so the last logs are minutes old and the forecasts ahead.
+        fun moved(millis: Long) = millis + now - SampleData.NOW_1432
+        val entries = SampleData.history(days = 7).map { e -> e.copy(startMillis = moved(e.startMillis), endMillis = e.endMillis?.let(::moved)) }
+            .filter { it.startMillis < now && (it.endMillis ?: 0) < now }
+        runBlocking { entries.forEach { graph.repository.add(it) } }
+        println("live: logged ${entries.size} entries of a sample week")
     }
 
     /** The phone's time each action lets go by with the step clock, or null on real time. */
@@ -175,7 +197,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
 
     /** status.txt in live.dir, for the window: the phone's region and its clock. */
     private fun writeStatus() {
-        File(dir, "status.txt").writeText("${System.getProperty("live.locale") ?: "en-US"} ${System.getProperty("live.clock") ?: "real"}")
+        val week = if (System.getProperty("live.week") == "yes") " week" else ""
+        File(dir, "status.txt").writeText("${System.getProperty("live.locale") ?: "en-US"} ${System.getProperty("live.clock") ?: "real"}$week")
     }
 
     /**
