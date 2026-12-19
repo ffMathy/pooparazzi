@@ -63,7 +63,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "c25f45e99323d730fb9b7a91ef2594c8cab4de25e2c7e7f2b881b9c53a4f9bf1",
+      "key": "df358e4e7ef7cc2b3918083ba78c2a6757f11338af96086ac121a7079401b2df",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -108,7 +108,7 @@
       ]
     },
     "Diapers": {
-      "key": "849c254867d887a62e9ca5d900fc08c88829d9ccfe86d5063d2f39ed0588b848",
+      "key": "b37dbe53a7a625fc35d188ad13319388ff11a3575ce309a4c55bc30ea981165f",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -317,7 +317,7 @@
       "key": "a120cbb23c902ef33d1f6d22c623725de430a97f2ba55f882d0ccbfff3338182"
     },
     "PoopDetails": {
-      "key": "eced0b924eee787c288d4adffecde5c59d82a64927fcb78d2186147c8fc111f0",
+      "key": "1c80b30b88657d8268ad4d1f606098cd4e11604d09268ee8694a58806d37e076",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",

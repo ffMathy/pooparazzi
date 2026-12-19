@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** After Pee was ticked and Cancel tapped, the sheet closed. Home shows only "Last fed, No feeds yet" and "Today: 0 feeds, 0 pee, 0 poop", with no diaper row. Tapping Diaper again opened the "Diaper" sheet at once, with Pee and Poop both "not checked".
+✅ **Holds.** After Cancel, Home showed no diaper row: only "Last fed / No feeds yet" is shown, and Today reads "0 feeds, 0 pee, 0 poop". Tapping Diaper again opened the "Diaper" sheet right away, with Pee and Poop both "not checked".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -36,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-6. after: click at 87,565<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,565">
+6. after: click at 87,566<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
 7. after: click at 264,441<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 264,441">

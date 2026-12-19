@@ -1,6 +1,6 @@
 # PoopDetails · poop reveals its colour and texture
 
-✅ **Holds.** With Poop ticked, "Colour" shows the chips Yellow, Green, Brown, Black, Red and Pale, and "Texture" shows Watery, Seedy, Mushy, Formed and Hard. None is filled or checked: the screen reader reads them as plain buttons with no selected state. No hint text shows under the chips.
+✅ **Holds.** After ticking Poop, "Colour" shows Yellow, Green, Brown, Black, Red and Pale, and "Texture" shows Watery, Seedy, Mushy, Formed and Hard. None is filled or checked (the screen reader lists them all as plain buttons), and no hint text appears under the chips.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

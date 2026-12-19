@@ -7,17 +7,17 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": false,
-      "why": "After the second Food was logged from the Feed sheet (about 2 phone-clock seconds after the first, at 0.85 s per action), no notice ever showed. In all 6 watched screens, Today stayed in place and read \"2 feeds\"; TalkBack read \"Today: 2 feeds, 0 pee, 0 poop\". The spec says the notice reads \"Food\" over \"Already logged at <first time>\" and Today still counts 1 feed.",
+      "why": "I logged Food from the Feed sheet, then reopened the sheet and tapped Food again under a second later on the stepped clock. No notice reading \"Food\" over \"Already logged at 2:29 PM\" appeared on any watched screen. From 0.7 s to 3.7 s the Today area kept showing \"2 feeds\" (TalkBack: \"Today: 2 feeds, 0 pee, 0 poop\"). The spec says Today still counts 1 feed and the repeat notice shows in place of Today.",
       "data": [
-        "a fresh US install with onboarding skipped, then Food logged twice from the Feed sheet in quick succession"
+        "a fresh US install with two Food feeds logged from the Feed sheet, under a second apart, around 2:29 PM"
       ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "click at 382,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "01-the-same-feed-again-within-five-seconds/step-02.png"
         },
         {
@@ -25,52 +25,53 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-03.png"
         },
         {
-          "action": "click at 776,711",
+          "action": "click at 85,553",
           "file": "01-the-same-feed-again-within-five-seconds/step-04.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-05.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "click at 85,553",
           "file": "01-the-same-feed-again-within-five-seconds/step-06.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-07.png"
         },
         {
-          "action": "click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-08.png"
+          "action": "0.7 s after click at 159,575",
+          "file": "01-the-same-feed-again-within-five-seconds/step-08.png",
+          "watched": true
         },
         {
-          "action": "0.7 s after click at 159,575",
+          "action": "1.1 s after click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-09.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 159,575",
+          "action": "1.7 s after click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-10.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 159,575",
+          "action": "2.2 s after click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-11.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,575",
+          "action": "2.7 s after click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-12.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 159,575",
+          "action": "3.2 s after click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-13.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 159,575",
+          "action": "3.7 s after click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-14.png",
           "watched": true
         }
@@ -82,13 +83,14 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After logging Food and then, about 2 s later, Just the time from the Feed sheet, no notice shows. Today reads \"2 feeds, 0 pee, 0 poop\" in its usual place, and Last fed reads \"just now\" at 1:34 PM.",
+      "why": "After logging Food and then 'Just the time' from the Feed sheet within a few stepped actions (under 5 s, both at 2:30 PM), no 'Already logged at' notice shows. The Today row reads '2 feeds', and Last fed says 'just now · 2:30 PM'.",
       "data": [
-        "on a freshly installed US app: a Food feed, then a Just the time feed logged about 2 s later, both at 1:34 PM"
+        "a fresh US install with onboarding skipped and the clock at 0.85 s per action",
+        "a Food feed at 2:30 PM, then a 'Just the time' feed seconds later"
       ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "click at 382,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-01.png"
         },
         {
@@ -100,20 +102,24 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 776,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "wait 1 s",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-05.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 159,575",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-06.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "wait 1 s",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-07.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-08.png"
         }
       ]
     }

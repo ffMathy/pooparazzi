@@ -1,6 +1,6 @@
 # BottleFeed · tapping the picked contents again clears it
 
-✅ **Holds.** The Bottle step had Formula picked, left from the earlier scenario. After tapping Formula again, Milk and Formula both show as plain outlined buttons with no fill and no check, so neither is picked.
+✅ **Holds.** After tapping the picked Formula again, neither Milk nor Formula is filled or checked. Both show as plain outlined buttons, and the screen reader reads them as "Milk · radiobutton" and "Formula · radiobutton" with no checked state.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
