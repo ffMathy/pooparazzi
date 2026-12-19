@@ -15,13 +15,14 @@ import javax.imageio.ImageIO;
 import javax.swing.*;
 
 public class Viewer {
-    // The buttons under the screen reader's list: a fresh install in each region, and the phone's clock.
+    // The buttons under the screen reader's list: a fresh install in each region, the phone's clock, and a step of
+    // it with nothing touched.
     static final String[][] BUTTONS = {
         {"reset en-US", "New: US"}, {"reset en-GB", "New: UK"}, {"reset da-DK", "New: Denmark"},
-        {"reset en-US week", "New: US, a week logged"}, {"clock", ""},
+        {"reset en-US week", "New: US + a week"}, {"clock", ""}, {"wait", "Wait one step"},
     };
-    static final int CLOCK = 4;
-    static final int[] WIDTHS = {84, 84, 104, 168, 176};
+    static final int CLOCK = 4, WAIT = 5;
+    static final int[] WIDTHS = {70, 70, 96, 124, 150, 100};
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
     static final int PANEL = 660; // the screen reader's list, to the right of the phone
@@ -89,6 +90,7 @@ public class Viewer {
                         int b = buttonAt(e.getX(), e.getY());
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
                         if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
+                        else if (b == WAIT) { if (step > 0) out.println("wait"); }
                         else if (b >= 0) { out.println(BUTTONS[b][0]); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
                     }
                 }
@@ -194,11 +196,12 @@ public class Viewer {
             g2.fillRect(width, height, PANEL, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < BUTTONS.length; i++) {
-                String label = i == CLOCK ? (step > 0 ? "Clock: " + (step / 1000.0) + " s per action" : "Clock: real time") : BUTTONS[i][1];
+                String label = i == CLOCK ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : BUTTONS[i][1];
                 boolean on = i == CLOCK ? step > 0 : BUTTONS[i][0].equals("reset " + region + (week ? " week" : ""));
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
-                g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+                // Waiting a step only means something on the stepped clock.
+                g2.setColor(i == WAIT && step == 0 ? new Color(0x80, 0x80, 0x80) : new Color(0xe8, 0xe8, 0xe8));
                 g2.drawString(label, buttonLeft(i) + (buttonWidth(i) - g2.getFontMetrics().stringWidth(label)) / 2, cy + 4);
             }
             // What the buttons do, and what this phone lacks, so it is not taken for the app's doing.
@@ -208,10 +211,10 @@ public class Viewer {
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             g2.drawString("New: the app as just installed, no data (or the last 9 days logged), on a phone in that region (~10 s). Lit: now.", width + 16, ny);
-            g2.drawString("Clock (tap to change: real time, 0.85 s, 0.3 s per action): stepped, the phone's time stands still between", width + 16, ny + 16);
-            g2.drawString("your actions (until New), for quick sequences (taps within 2 s; 0.3 s for within 600 ms); a tap on an empty", width + 16, ny + 32);
-            g2.drawString("spot lets one step go by. Test phone (Robolectric): no Play services or watch app, so the top bar's", width + 16, ny + 48);
-            g2.drawString("\"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 64);
+            g2.drawString("Clock (tap to change: real time, 0.85 s, 0.3 s a step): stepped, the phone's time stands still between your", width + 16, ny + 16);
+            g2.drawString("actions (until New), and each action lets one step go by: for quick sequences (taps within 2 s; 0.3 s for within", width + 16, ny + 32);
+            g2.drawString("600 ms). Wait one step: a step goes by, nothing touched. Test phone (Robolectric): no Play services or", width + 16, ny + 48);
+            g2.drawString("watch app, so the top bar's \"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 64);
             // The screen reader's list.
             int x = width + 16, y = 24, right = width + PANEL - 12;
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));

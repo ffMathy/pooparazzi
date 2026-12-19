@@ -343,6 +343,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             "scroll" -> swipe(numbers[0], numbers[1], numbers[2])
             "back" -> key(KeyEvent.KEYCODE_BACK)
             "key" -> key(KeyEvent.keyCodeFromString(if (args.startsWith("KEYCODE_")) args else "KEYCODE_$args"))
+            // A step of the clock with nothing touched (the window's Wait one step).
+            "wait" -> Unit
             "text" -> KeyCharacterMap.load(KeyCharacterMap.VIRTUAL_KEYBOARD).getEvents(args.toCharArray())?.forEach { inject(it) }
             else -> System.err.println("live: unknown command $command")
         }
