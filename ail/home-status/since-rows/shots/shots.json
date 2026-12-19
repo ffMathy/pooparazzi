@@ -7,7 +7,36 @@
       "file": "01-a-diaper-shows-in-the-second-row/final.png",
       "doc": "01-a-diaper-shows-in-the-second-row/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After logging a pee diaper, the diaper row on Home reads \"Pee\" over \"just now · 4:00 PM\". There is no first row, because no sleep has ended. The TalkBack list reads \"Last diaper, pee, just now, at 4:00 PM · button\".",
+      "data": [
+        "a pee diaper logged now (4:00 PM) on a fresh US install, with onboarding skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "01-a-diaper-shows-in-the-second-row/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-diaper-shows-in-the-second-row/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-a-diaper-shows-in-the-second-row/step-03.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "01-a-diaper-shows-in-the-second-row/step-04.png"
+        },
+        {
+          "action": "click at 87,565",
+          "file": "01-a-diaper-shows-in-the-second-row/step-05.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-a-diaper-shows-in-the-second-row/step-06.png"
+        }
+      ]
     },
     {
       "test": "tapping the diaper row opens the diaper",
@@ -15,7 +44,28 @@
       "file": "02-tapping-the-diaper-row-opens-the-diaper/final.png",
       "doc": "02-tapping-the-diaper-row-opens-the-diaper/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping the diaper row (spoken \"Last diaper, poop, 1 minute ago, at 4:00 PM\"), the \"Edit diaper\" sheet opened. It shows Time 4:00 PM, Pee unchecked, Poop checked, the Colour chips (Yellow to Pale) and the Texture chips (Watery to Hard).",
+      "data": [
+        "a poop diaper logged at 4:00 PM today through Diaper → Poop → Save"
+      ],
+      "steps": [
+        {
+          "action": "click at 233,553",
+          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-01.png"
+        },
+        {
+          "action": "click at 231,565",
+          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-02.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-03.png"
+        },
+        {
+          "action": "click at 160,356",
+          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-04.png"
+        }
+      ]
     },
     {
       "test": "after waking the first row reads Awake",
@@ -23,23 +73,155 @@
       "file": "03-after-waking-the-first-row-reads-awake/final.png",
       "doc": "03-after-waking-the-first-row-reads-awake/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After Woke up and Done, the first since-row reads \"Awake\" over \"<1m · 4:02 PM\", the wake-up's time. The screen reader panel reads it as \"Awake less than a minute, since 4:02 PM · button\".",
+      "data": [
+        "a sleep started at 3:41 PM (moved 20 minutes back from 4:01 PM with -15m, -15m, +5m, +5m), ended with Woke up and Done at 4:02 PM"
+      ],
+      "steps": [
+        {
+          "action": "click at 382,711",
+          "file": "03-after-waking-the-first-row-reads-awake/step-01.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "03-after-waking-the-first-row-reads-awake/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-after-waking-the-first-row-reads-awake/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-after-waking-the-first-row-reads-awake/step-04.png"
+        },
+        {
+          "action": "click at 52,591",
+          "file": "03-after-waking-the-first-row-reads-awake/step-05.png"
+        },
+        {
+          "action": "click at 266,591",
+          "file": "03-after-waking-the-first-row-reads-awake/step-06.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-after-waking-the-first-row-reads-awake/step-07.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "03-after-waking-the-first-row-reads-awake/step-08.png"
+        },
+        {
+          "action": "wait 1.2 s",
+          "file": "03-after-waking-the-first-row-reads-awake/step-09.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-after-waking-the-first-row-reads-awake/step-10.png"
+        }
+      ]
     },
     {
       "test": "tapping the Awake row opens the last sleep",
-      "dir": "04-tapping-the-awake-row-opens-the-last-sleep",
-      "file": "04-tapping-the-awake-row-opens-the-last-sleep/final.png",
-      "doc": "04-tapping-the-awake-row-opens-the-last-sleep/README.md",
+      "dir": "04-tapping-the-awake-row-opens-the-last-sle",
+      "file": "04-tapping-the-awake-row-opens-the-last-sle/final.png",
+      "doc": "04-tapping-the-awake-row-opens-the-last-sle/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Tapping the Awake row opened \"Edit sleep\" (Today · Sat 19 Dec). It shows Fell asleep 3:42 PM, the sleep's start, which I set 20 minutes back. It shows Woke up 4:03 PM, the end logged with Woke up and Done. Duration reads 21m.",
+      "data": [
+        "a sleep started at 3:42 PM (set back 20 minutes with −15m and −5m), ended with Woke up and Done at 4:03 PM"
+      ],
+      "steps": [
+        {
+          "action": "click at 383,712",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-03.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-04.png"
+        },
+        {
+          "action": "click at 52,592",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-05.png"
+        },
+        {
+          "action": "click at 195,592",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-06.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-07.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-08.png"
+        },
+        {
+          "action": "click at 160,310",
+          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-09.png"
+        }
+      ]
     },
     {
       "test": "while asleep the first row is the last feed",
-      "dir": "05-while-asleep-the-first-row-is-the-last-feed",
-      "file": "05-while-asleep-the-first-row-is-the-last-feed/final.png",
-      "doc": "05-while-asleep-the-first-row-is-the-last-feed/README.md",
+      "dir": "05-while-asleep-the-first-row-is-the-last-f",
+      "file": "05-while-asleep-the-first-row-is-the-last-f/final.png",
+      "doc": "05-while-asleep-the-first-row-is-the-last-f/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "While asleep (since 4:04 PM), row 1 read \"Last fed\" over \"16m · 3:48 PM\" (the minute had turned since the feed 15 minutes earlier); the screen reader says \"Last feed, 16 minutes ago, at 3:48 PM\". Tapping it opened \"Edit feed\" with Time 3:48 PM, the feed's time.",
+      "data": [
+        "a feed at 3:48 PM logged with Just the time (now minus 15m)",
+        "a sleep started right after, running since 4:04 PM"
+      ],
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-01.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-03.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-04.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-05.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-06.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-07.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-08.png"
+        },
+        {
+          "action": "click at 264,589",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-09.png"
+        },
+        {
+          "action": "click at 160,310",
+          "file": "05-while-asleep-the-first-row-is-the-last-f/step-10.png"
+        }
+      ]
     }
   ]
 }

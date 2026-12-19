@@ -119,11 +119,11 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "77e2365f965c1e9e0574cd301d0fda354dab97e0628feb8b6f53a50ec522db0f",
-      "e2e": [
+      "key": "aa7d8675438f90e09800662cfdb5b5f0950605c6daabbcafcea2f5e76eab81a9",
+      "tests": [
         "the Diaper sheet says the sleep will end",
-        "a diaper before the sleep began leaves it running",
-        "saving the diaper ends the sleep"
+        "saving the diaper ends the sleep",
+        "a diaper before the sleep began leaves it running"
       ]
     },
     "EditDiaper": {
@@ -233,18 +233,18 @@
       ]
     },
     "HomeLamp": {
-      "key": "48747822144988499d795287bff960f79fbfa7e5c36a7f115c9aab672a7859b8",
-      "e2e": [
-        "tapping the Lamp opens the last feed",
-        "the Lamp counts the time since the last feed",
+      "key": "9e8a4bd3701ca05fea42d6d9c666323e86cf5fb6dc11fd0ab3d7c4f28f158d45",
+      "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
+        "the Lamp counts the time since the last feed",
+        "tapping the Lamp opens the last feed",
         "tapping the Lamp while asleep opens the running sleep"
       ]
     },
     "HomeStatus": {
-      "key": "6fcb2919ba8fc45c93874d2f0c708f9e123bba85e15e99b6b2ca83436dd94c29",
-      "e2e": [
+      "key": "89fc35d7bdaed179a946a30d13dbe4e6044322b43e057802161a0861699c887b",
+      "tests": [
         "a new install has nothing to show yet"
       ]
     },
@@ -345,8 +345,8 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "b0672e93208399dd0303aa9cf3631253375015902ac50b4c130a803c9ce106a6",
-      "e2e": [
+      "key": "be2ecafefc0b123a25055a0a8c0c8b3b254c3db0e1ddf33d0838570cb8313dae",
+      "tests": [
         "the same diaper again within five seconds"
       ]
     },
@@ -396,13 +396,13 @@
       ]
     },
     "SinceRows": {
-      "key": "7b8cc6fa584e28d76f6e74e1122e19c47f514cd5b977c7999818fce9d422e5eb",
-      "e2e": [
-        "while asleep the first row is the last feed",
-        "tapping the diaper row opens the diaper",
+      "key": "5bd2309294e57d51b21b6bc8945b7f1842cb49cc65a4402319791dda77d2d6b7",
+      "tests": [
         "a diaper shows in the second row",
+        "tapping the diaper row opens the diaper",
+        "after waking the first row reads Awake",
         "tapping the Awake row opens the last sleep",
-        "after waking the first row reads Awake"
+        "while asleep the first row is the last feed"
       ]
     },
     "Sleep": {

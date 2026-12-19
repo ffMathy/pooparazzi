@@ -1,6 +1,6 @@
 # SinceRows · tapping the diaper row opens the diaper
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After tapping the diaper row (spoken "Last diaper, poop, 1 minute ago, at 4:00 PM"), the "Edit diaper" sheet opened. It shows Time 4:00 PM, Pee unchecked, Poop checked, the Colour chips (Yellow to Pale) and the Texture chips (Watery to Hard).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,24 @@ Then "Edit diaper" opens with its Time, Pee, Poop, Colour and Texture
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a poop diaper logged at 4:00 PM today through Diaper → Poop → Save
 
-**Steps** (0)
+**Steps** (4)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="tapping the diaper row opens the diaper: the final screen">
+2. after: click at 233,553<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 233,553">
+
+3. after: click at 231,565<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 231,565">
+
+4. after: click at 233,647<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 233,647">
+
+**The screen it ended on**, after: click at 160,356
+
+<img src="final.png" width="512" alt="tapping the diaper row opens the diaper: the final screen">
