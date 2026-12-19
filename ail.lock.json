@@ -74,13 +74,13 @@
       ]
     },
     "BreastFeed": {
-      "key": "73cbee2fe27442ffe860d4ceceaf330afa4c588cd1141b3a7025e9b30ff5aa70",
-      "e2e": [
-        "logging a breast feed with its order",
-        "logging a breast feed with no side",
-        "ticking the sides in order",
+      "key": "e86d21f6f659a76768d5b8d689889d69c3a98c84ee0c41e4788c3783fdb387b6",
+      "tests": [
         "the Breast step",
-        "unticking a side takes it out of the order"
+        "ticking the sides in order",
+        "unticking a side takes it out of the order",
+        "logging a breast feed with its order",
+        "logging a breast feed with no side"
       ]
     },
     "CoverWidget": {
@@ -164,7 +164,7 @@
       ]
     },
     "Feeds": {
-      "key": "f569d0e1817617c3272230d1a942eb3cf262077921fc43a46b9801e715f7b1b2",
+      "key": "a3ee9e02117463ecf54ddf957a2c5805fedd9250abfb421d494e8a5c091d8ec4",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",
@@ -314,7 +314,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "e1f034e3de304c262f7598dac83271aeca23798093e8a1d64e8f4f0db443b888"
+      "key": "48f0c6d7b6cb2b8470417f3afc7c7bb6b00261518bd88f7e8f87527c3ead6204"
     },
     "PoopDetails": {
       "key": "58070cba8b8722875605a60b7280f982e721917b666fb8d5d0751c25a4b90d72",
@@ -421,7 +421,7 @@
       ]
     },
     "StartSleep": {
-      "key": "21834ad2cfa447c225321f4d65bcace04e48631c89c606a555391e4af3667833",
+      "key": "fd459f152726ed5bef061317dd15e777c4f1606641089c358c03ebc6b6c33e0e",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
@@ -483,7 +483,7 @@
       ]
     },
     "WakeUp": {
-      "key": "2bf347311dbb6f972623dcfa5695add2fa9adc86af002dc22a701937bbe394fd",
+      "key": "048d5a201c18223b79b0a9ba2187558c7b3465f54ee767eb5d9b9765e8e0b1d8",
       "tests": [
         "waking up",
         "undoing a wake-up",

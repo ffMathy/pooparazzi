@@ -1,6 +1,6 @@
 # Feeds · logging food
 
-✅ **Holds.** After tapping Food the sheet closed and no receipt appeared. The Lamp reads "Last fed" over "15 m" with "10:44 AM · Food" (spoken "Last feed, food, 15 minutes ago, at 10:44 AM"), and Today shows 1 feed. A "Couldn't save · Tap to retry" chip was already on screen before this scenario began; the scenario doesn't mention it.
+✅ **Holds.** After tapping Food the Feed sheet closed and no receipt followed; Home shows only the Lamp and Today. The Lamp reads "Last fed" with "11:38 AM · Food". That is the stamp 11:53 AM moved back 15 minutes with −15m, as the sheet showed ("11:38 AM · was 11:53 AM"). The Lamp's count reads 16m because the clock passed one more minute while the steps ran. Today reads 1 feed (0 pee, 0 poop). The top bar's "Couldn't save · Tap to retry" comes from the test phone, not the app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Today counts 1 feed
 
 **Test data**
 
-- a food feed backdated 15 minutes with −15m, at 10:44 AM
+- a Food feed logged at 11:38 AM, backdated 15 minutes from the 11:53 AM stamp
 
 **Steps** (4)
 

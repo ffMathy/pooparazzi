@@ -1,6 +1,6 @@
 # StartSleep · nudging the start earlier
 
-✅ **Holds.** After tapping −15m then −5m, the receipt's time line reads "10:33 AM · was 10:53 AM" (20 minutes before the start, then "was" and the time now). The Lamp reads "Asleep" with "20 m" since 10:33 AM, and the screen reader says "Asleep, 20 minutes, since 10:33 AM". Not covered by this scenario: the screen reader also lists a "Couldn't save · Tap to retry" button on Home, so the sleep may not have saved.
+✅ **Holds.** After −15m then −5m the receipt's time line reads "11:26 AM · was 11:46 AM" (20 minutes before the logged 11:46 AM, then "was" and that time). The Lamp reads "Asleep" with "21 m" and "11:26 AM" as its start; the screen reader reads it as "Asleep, 21 minutes, since 11:26 AM". 21m is the clock-minute count once the minute has turned past 11:46, which the scenario allows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,23 +16,17 @@ And the Lamp reads "Asleep" since 20 minutes ago, for how long in clock minutes 
 
 **Test data**
 
-- a sleep started at 10:53 AM from Home, nudged to 10:33 AM (the earlier leftover sleep was undone first)
+- a sleep started at 11:46 AM, nudged back to 11:26 AM
 
-**Steps** (4)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 263,539<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 263,539">
-
-3. after: click at 159,641<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,641">
-
-4. after: click at 52,592<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 52,592">
+2. after: click at 52,592<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 52,592">
 
 **The screen it ended on**, after: click at 195,592
 

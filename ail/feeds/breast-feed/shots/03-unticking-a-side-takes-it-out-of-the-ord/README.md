@@ -1,6 +1,6 @@
 # BreastFeed · unticking a side takes it out of the order
 
-✅ **Holds.** After unticking Right and ticking it again, the Left tile shows badge "1" and the Right tile badge "2", both ticked, and the order under the tiles reads "Left → Right" (spoken "Left then right").
+✅ **Holds.** After unticking Right and ticking it again, Left carries badge "1" and Right badge "2", both ticked, and the order under the tiles reads "Left → Right". The screen reader also reads "Left, first", "Right, second" and "Left then right".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

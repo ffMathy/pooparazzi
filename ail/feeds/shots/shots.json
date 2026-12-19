@@ -7,38 +7,23 @@
       "file": "01-opening-the-feed-sheet/final.png",
       "doc": "01-opening-the-feed-sheet/README.md",
       "ok": true,
-      "why": "After tapping Feed, a bottom sheet titled \"Feed\" opened over Home, showing \"10:58 AM\" on its own line under the title and Cancel at the end; its pane is read as \"Feed · 10:58 AM\". It shows one row of nudges, −15m, −10m, −5m and +5m, and +5m is disabled (dimmed, read as \"5 minutes later · button, disabled\"). Below them are the rows Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and the outlined Just the time. Two things outside the scenario: Home showed a \"Couldn't save · Tap to retry\" indicator, and Today read \"0 feeds, 0 pee, 0 poop, less than a minute sleep\".",
-      "data": [
-        "a 22-minute sleep, left by an earlier scenario, deleted from History so nothing was logged"
-      ],
+      "why": "After a fresh install and skipping onboarding, Home showed 'No feeds yet' and 'Start sleep', so the baby was awake with nothing logged. Tapping Feed opened a bottom sheet titled \"Feed\" with the time line \"11:52 AM\" under it and Cancel at the end; the screen reader lists its window as \"Feed · 11:52 AM\". Under them are the nudges −15m, −10m, −5m and +5m, and +5m is greyed and read as \"5 minutes later · button, disabled\". The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and an outlined Just the time.",
       "steps": [
         {
-          "action": "click at 159,641",
+          "action": "click at 394,711",
           "file": "01-opening-the-feed-sheet/step-01.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 159,429",
           "file": "01-opening-the-feed-sheet/step-02.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 288,22",
           "file": "01-opening-the-feed-sheet/step-03.png"
         },
         {
-          "action": "click at 159,298",
-          "file": "01-opening-the-feed-sheet/step-04.png"
-        },
-        {
-          "action": "click at 263,59",
-          "file": "01-opening-the-feed-sheet/step-05.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "01-opening-the-feed-sheet/step-06.png"
-        },
-        {
           "action": "click at 85,552",
-          "file": "01-opening-the-feed-sheet/step-07.png"
+          "file": "01-opening-the-feed-sheet/step-04.png"
         }
       ]
     },
@@ -48,14 +33,14 @@
       "file": "02-nudging-the-feed-earlier/final.png",
       "doc": "02-nudging-the-feed-earlier/README.md",
       "ok": true,
-      "why": "After −15m and −5m the time line under \"Feed\" reads \"10:38 AM · was 10:58 AM\", 20 minutes before the 10:58 AM stamp, followed by \"was\" and the time now. The +5m chip is drawn as brightly as the other nudges, and TalkBack reads it as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
+      "why": "After tapping −15m and then −5m, the time line under \"Feed\" reads \"11:33 AM · was 11:53 AM\": 20 minutes before the stamp, then \"was\" and the time the sheet opened (the pane reads \"Feed · 11:33 AM\"). The +5m chip is drawn as brightly as the other nudges, not dimmed. TalkBack lists it as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
       "steps": [
         {
           "action": "click at 264,322",
           "file": "02-nudging-the-feed-earlier/step-01.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "wait 1 s",
           "file": "02-nudging-the-feed-earlier/step-02.png"
         },
         {
@@ -74,9 +59,9 @@
       "file": "03-logging-food/final.png",
       "doc": "03-logging-food/README.md",
       "ok": true,
-      "why": "After tapping Food the sheet closed and no receipt appeared. The Lamp reads \"Last fed\" over \"15 m\" with \"10:44 AM · Food\" (spoken \"Last feed, food, 15 minutes ago, at 10:44 AM\"), and Today shows 1 feed. A \"Couldn't save · Tap to retry\" chip was already on screen before this scenario began; the scenario doesn't mention it.",
+      "why": "After tapping Food the Feed sheet closed and no receipt followed; Home shows only the Lamp and Today. The Lamp reads \"Last fed\" with \"11:38 AM · Food\". That is the stamp 11:53 AM moved back 15 minutes with −15m, as the sheet showed (\"11:38 AM · was 11:53 AM\"). The Lamp's count reads 16m because the clock passed one more minute while the steps ran. Today reads 1 feed (0 pee, 0 poop). The top bar's \"Couldn't save · Tap to retry\" comes from the test phone, not the app.",
       "data": [
-        "a food feed backdated 15 minutes with −15m, at 10:44 AM"
+        "a Food feed logged at 11:38 AM, backdated 15 minutes from the 11:53 AM stamp"
       ],
       "steps": [
         {
@@ -103,18 +88,22 @@
       "file": "04-logging-just-the-time/final.png",
       "doc": "04-logging-just-the-time/README.md",
       "ok": true,
-      "why": "After tapping Just the time the sheet closed. The Lamp reads \"Last fed\" over \"just now\" with the time line \"10:59 AM\" and no type such as \"· Food\". The screen reader says \"Last feed, just now, at 10:59 AM\".",
+      "why": "After tapping Just the time, the sheet closed and Home shows again. The Lamp reads \"Last fed\" over \"just now\", with the time line \"11:54 AM\" and no \" · Food\" or other type after it. The screen reader reads \"Last feed, just now, at 11:54 AM\", also with no type. Today now counts 2 feeds; one was already logged by the earlier scenario.",
       "data": [
-        "a feed with no type, logged at 10:59 AM through Feed › Just the time"
+        "a feed with no type at 11:54 AM, logged with Just the time"
       ],
       "steps": [
         {
-          "action": "click at 85,553",
+          "action": "wait 1 s",
           "file": "04-logging-just-the-time/step-01.png"
         },
         {
           "action": "click at 159,641",
           "file": "04-logging-just-the-time/step-02.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-logging-just-the-time/step-03.png"
         }
       ]
     }

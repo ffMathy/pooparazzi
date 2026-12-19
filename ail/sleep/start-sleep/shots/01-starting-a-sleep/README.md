@@ -1,6 +1,6 @@
 # StartSleep · starting a sleep
 
-✅ **Holds.** After tapping Start sleep, the receipt reads "Sleep started" over "10:52 AM", with Undo on the right. It offers −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and the screen reader reads it as "5 minutes later · button, disabled". The sleep button now reads "Woke up, end sleep · Asleep since 10:52 AM". The Lamp reads "Asleep", "just now", since 10:52 AM.
+✅ **Holds.** After tapping Start sleep, a receipt shows "Sleep started" over "11:46 AM" (the time now) with Undo. It offers −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and the screen reader reads it as "5 minutes later · button, disabled". The sleep button now reads "Woke up, end sleep · Asleep since 11:46 AM". The Lamp reads "Asleep", "just now", since 11:46 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And the Lamp reads "Asleep" since the time now, "just now" while the minute hasn
 
 **Test data**
 
-- a sleep started at 10:52 AM by tapping Start sleep on Home
+- a sleep started at 11:46 AM on a baby that was awake on Home
 
 **Steps** (2)
 
@@ -28,9 +28,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 233,647<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 233,647">
+2. after: wait 1 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 1 s">
 
-**The screen it ended on**, after: click at 159,641
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="starting a sleep: the final screen">
