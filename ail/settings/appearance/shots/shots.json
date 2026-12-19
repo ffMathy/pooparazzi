@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "a new install follows auto",
-      "file": "01-a-new-install-follows-auto.png"
+      "dir": "01-a-new-install-follows-auto",
+      "file": "01-a-new-install-follows-auto/final.png",
+      "doc": "01-a-new-install-follows-auto/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "choosing night",
-      "file": "02-choosing-night.png"
+      "dir": "02-choosing-night",
+      "file": "02-choosing-night/final.png",
+      "doc": "02-choosing-night/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "choosing day",
-      "file": "03-choosing-day.png"
+      "dir": "03-choosing-day",
+      "file": "03-choosing-day/final.png",
+      "doc": "03-choosing-day/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "Feed on a widget opens the Feed sheet",
-      "file": "01-feed-on-a-widget-opens-the-feed-sheet.png"
+      "dir": "01-feed-on-a-widget-opens-the-feed-sheet",
+      "file": "01-feed-on-a-widget-opens-the-feed-sheet/final.png",
+      "doc": "01-feed-on-a-widget-opens-the-feed-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Diaper on a widget opens the Diaper sheet",
-      "file": "02-diaper-on-a-widget-opens-the-diaper-sheet.png"
+      "dir": "02-diaper-on-a-widget-opens-the-diaper-sheet",
+      "file": "02-diaper-on-a-widget-opens-the-diaper-sheet/final.png",
+      "doc": "02-diaper-on-a-widget-opens-the-diaper-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "what the sheets log shows on the widget",
-      "file": "03-what-the-sheets-log-shows-on-the-widget.png"
+      "dir": "03-what-the-sheets-log-shows-on-the-widget",
+      "file": "03-what-the-sheets-log-shows-on-the-widget/final.png",
+      "doc": "03-what-the-sheets-log-shows-on-the-widget/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the widget's background opens Home",
-      "file": "04-the-widget-s-background-opens-home.png"
+      "dir": "04-the-widget-s-background-opens-home",
+      "file": "04-the-widget-s-background-opens-home/final.png",
+      "doc": "04-the-widget-s-background-opens-home/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

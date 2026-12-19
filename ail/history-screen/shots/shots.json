@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "History of a new install",
-      "file": "01-history-of-a-new-install.png"
+      "dir": "01-history-of-a-new-install",
+      "file": "01-history-of-a-new-install/final.png",
+      "doc": "01-history-of-a-new-install/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "today's entries, newest first",
-      "file": "02-today-s-entries-newest-first.png"
+      "dir": "02-today-s-entries-newest-first",
+      "file": "02-today-s-entries-newest-first/final.png",
+      "doc": "02-today-s-entries-newest-first/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "stepping back to yesterday",
-      "file": "03-stepping-back-to-yesterday.png"
+      "dir": "03-stepping-back-to-yesterday",
+      "file": "03-stepping-back-to-yesterday/final.png",
+      "doc": "03-stepping-back-to-yesterday/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a sleep across midnight is listed on both days",
-      "file": "04-a-sleep-across-midnight-is-listed-on-both-days.png"
+      "dir": "04-a-sleep-across-midnight-is-listed-on-both-days",
+      "file": "04-a-sleep-across-midnight-is-listed-on-both-days/final.png",
+      "doc": "04-a-sleep-across-midnight-is-listed-on-both-days/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "History opens Statistics, and Back returns",
-      "file": "05-history-opens-statistics-and-back-returns.png"
+      "dir": "05-history-opens-statistics-and-back-returns",
+      "file": "05-history-opens-statistics-and-back-returns/final.png",
+      "doc": "05-history-opens-statistics-and-back-returns/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

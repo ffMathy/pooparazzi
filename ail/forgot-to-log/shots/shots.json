@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "a forgotten feed is offered its expected time",
-      "file": "01-a-forgotten-feed-is-offered-its-expected-time.png"
+      "dir": "01-a-forgotten-feed-is-offered-its-expected-time",
+      "file": "01-a-forgotten-feed-is-offered-its-expected-time/final.png",
+      "doc": "01-a-forgotten-feed-is-offered-its-expected-time/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "picking the expected time moves the feed there",
-      "file": "02-picking-the-expected-time-moves-the-feed-there.png"
+      "dir": "02-picking-the-expected-time-moves-the-feed-there",
+      "file": "02-picking-the-expected-time-moves-the-feed-there/final.png",
+      "doc": "02-picking-the-expected-time-moves-the-feed-there/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a second tap goes back",
-      "file": "03-a-second-tap-goes-back.png"
+      "dir": "03-a-second-tap-goes-back",
+      "file": "03-a-second-tap-goes-back/final.png",
+      "doc": "03-a-second-tap-goes-back/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an expected time close to now is not offered",
-      "file": "04-an-expected-time-close-to-now-is-not-offered.png"
+      "dir": "04-an-expected-time-close-to-now-is-not-offered",
+      "file": "04-an-expected-time-close-to-now-is-not-offered/final.png",
+      "doc": "04-an-expected-time-close-to-now-is-not-offered/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "without a week to go on there is no Expected",
-      "file": "05-without-a-week-to-go-on-there-is-no-expected.png"
+      "dir": "05-without-a-week-to-go-on-there-is-no-expected",
+      "file": "05-without-a-week-to-go-on-there-is-no-expected/final.png",
+      "doc": "05-without-a-week-to-go-on-there-is-no-expected/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a late Start sleep is offered its expected start",
-      "file": "06-a-late-start-sleep-is-offered-its-expected-start.png"
+      "dir": "06-a-late-start-sleep-is-offered-its-expected-start",
+      "file": "06-a-late-start-sleep-is-offered-its-expected-start/final.png",
+      "doc": "06-a-late-start-sleep-is-offered-its-expected-start/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,7 +3,11 @@
   "shots": [
     {
       "test": "a new install has nothing to show yet",
-      "file": "01-a-new-install-has-nothing-to-show-yet.png"
+      "dir": "01-a-new-install-has-nothing-to-show-yet",
+      "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
+      "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

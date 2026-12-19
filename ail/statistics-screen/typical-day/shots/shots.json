@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "a typical day needs three logged days",
-      "file": "01-a-typical-day-needs-three-logged-days.png"
+      "dir": "01-a-typical-day-needs-three-logged-days",
+      "file": "01-a-typical-day-needs-three-logged-days/final.png",
+      "doc": "01-a-typical-day-needs-three-logged-days/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the usual time between feeds and the usual sleep",
-      "file": "02-the-usual-time-between-feeds-and-the-usual-sleep.png"
+      "dir": "02-the-usual-time-between-feeds-and-the-usual-sleep",
+      "file": "02-the-usual-time-between-feeds-and-the-usual-sleep/final.png",
+      "doc": "02-the-usual-time-between-feeds-and-the-usual-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

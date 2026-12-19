@@ -3,23 +3,97 @@
   "shots": [
     {
       "test": "the Lamp before the first feed",
-      "file": "01-the-lamp-before-the-first-feed.png"
+      "dir": "01-the-lamp-before-the-first-feed",
+      "file": "01-the-lamp-before-the-first-feed/final.png",
+      "doc": "01-the-lamp-before-the-first-feed/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the Lamp just after a feed",
-      "file": "02-the-lamp-just-after-a-feed.png"
+      "dir": "02-the-lamp-just-after-a-feed",
+      "file": "02-the-lamp-just-after-a-feed/final.png",
+      "doc": "02-the-lamp-just-after-a-feed/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the Lamp counts the time since the last feed",
-      "file": "03-the-lamp-counts-the-time-since-the-last-feed.png"
+      "dir": "03-the-lamp-counts-the-time-since-the-last-feed",
+      "file": "03-the-lamp-counts-the-time-since-the-last-feed/final.png",
+      "doc": "03-the-lamp-counts-the-time-since-the-last-feed/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "tapping the Lamp opens the last feed",
-      "file": "04-tapping-the-lamp-opens-the-last-feed.png"
+      "dir": "04-tapping-the-lamp-opens-the-last-feed",
+      "file": "04-tapping-the-lamp-opens-the-last-feed/final.png",
+      "doc": "04-tapping-the-lamp-opens-the-last-feed/README.md",
+      "ok": true,
+      "why": "Tapping the Lamp opened \"Edit feed\" with Time at 10:32 AM, the feed's logged time, plus Delete (top right), Cancel and Save at the bottom.",
+      "data": [
+        "a feed logged at 10:32 AM today (15 minutes before), with Just the time"
+      ],
+      "steps": [
+        {
+          "action": "click at 85,552",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-01.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-02.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-03.png"
+        },
+        {
+          "action": "click at 160,183",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-04.png"
+        }
+      ]
     },
     {
       "test": "tapping the Lamp while asleep opens the running sleep",
-      "file": "05-tapping-the-lamp-while-asleep-opens-the-running-sleep.png"
+      "dir": "05-tapping-the-lamp-while-asleep-opens-the",
+      "file": "05-tapping-the-lamp-while-asleep-opens-the/final.png",
+      "doc": "05-tapping-the-lamp-while-asleep-opens-the/README.md",
+      "ok": true,
+      "why": "Tapping the Lamp while the sleep runs opened \"Edit sleep\". Fell asleep reads 10:27 AM, the start set about 20 minutes earlier (the sheet shows Duration 21m). Woke up reads \"Still asleep\" with an \"End now\" button.",
+      "data": [
+        "a sleep started from Home, its start moved back to 10:27 AM (about 20 minutes before now)"
+      ],
+      "steps": [
+        {
+          "action": "click at 60,614",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-01.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-02.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-03.png"
+        },
+        {
+          "action": "click at 195,591",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-04.png"
+        },
+        {
+          "action": "click at 266,591",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-05.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-06.png"
+        },
+        {
+          "action": "click at 159,180",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-07.png"
+        }
+      ]
     }
   ]
 }

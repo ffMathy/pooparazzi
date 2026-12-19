@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "no forecast without a week to go on",
-      "file": "01-no-forecast-without-a-week-to-go-on.png"
+      "dir": "01-no-forecast-without-a-week-to-go-on",
+      "file": "01-no-forecast-without-a-week-to-go-on/final.png",
+      "doc": "01-no-forecast-without-a-week-to-go-on/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Feed says when the next feed is expected",
-      "file": "02-feed-says-when-the-next-feed-is-expected.png"
+      "dir": "02-feed-says-when-the-next-feed-is-expected",
+      "file": "02-feed-says-when-the-next-feed-is-expected/final.png",
+      "doc": "02-feed-says-when-the-next-feed-is-expected/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the feed forecast reads soon in its last minutes",
-      "file": "03-the-feed-forecast-reads-soon-in-its-last-minutes.png"
+      "dir": "03-the-feed-forecast-reads-soon-in-its-last-minutes",
+      "file": "03-the-feed-forecast-reads-soon-in-its-last-minutes/final.png",
+      "doc": "03-the-feed-forecast-reads-soon-in-its-last-minutes/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the feed forecast reads now once it is due",
-      "file": "04-the-feed-forecast-reads-now-once-it-is-due.png"
+      "dir": "04-the-feed-forecast-reads-now-once-it-is-due",
+      "file": "04-the-feed-forecast-reads-now-once-it-is-due/final.png",
+      "doc": "04-the-feed-forecast-reads-now-once-it-is-due/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Diaper says when the next poop is expected",
-      "file": "05-diaper-says-when-the-next-poop-is-expected.png"
+      "dir": "05-diaper-says-when-the-next-poop-is-expected",
+      "file": "05-diaper-says-when-the-next-poop-is-expected/final.png",
+      "doc": "05-diaper-says-when-the-next-poop-is-expected/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Woke up says when the baby is expected to wake",
-      "file": "06-woke-up-says-when-the-baby-is-expected-to-wake.png"
+      "dir": "06-woke-up-says-when-the-baby-is-expected-to-wake",
+      "file": "06-woke-up-says-when-the-baby-is-expected-to-wake/final.png",
+      "doc": "06-woke-up-says-when-the-baby-is-expected-to-wake/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

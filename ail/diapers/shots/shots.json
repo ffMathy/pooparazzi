@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "opening the Diaper sheet",
-      "file": "01-opening-the-diaper-sheet.png"
+      "dir": "01-opening-the-diaper-sheet",
+      "file": "01-opening-the-diaper-sheet/final.png",
+      "doc": "01-opening-the-diaper-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "saving a pee",
-      "file": "02-saving-a-pee.png"
+      "dir": "02-saving-a-pee",
+      "file": "02-saving-a-pee/final.png",
+      "doc": "02-saving-a-pee/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "saving pee and poop, nudged earlier",
-      "file": "03-saving-pee-and-poop-nudged-earlier.png"
+      "dir": "03-saving-pee-and-poop-nudged-earlier",
+      "file": "03-saving-pee-and-poop-nudged-earlier/final.png",
+      "doc": "03-saving-pee-and-poop-nudged-earlier/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "saving with nothing ticked logs a plain change",
-      "file": "04-saving-with-nothing-ticked-logs-a-plain-change.png"
+      "dir": "04-saving-with-nothing-ticked-logs-a-plain-change",
+      "file": "04-saving-with-nothing-ticked-logs-a-plain-change/final.png",
+      "doc": "04-saving-with-nothing-ticked-logs-a-plain-change/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "cancel logs nothing",
-      "file": "05-cancel-logs-nothing.png"
+      "dir": "05-cancel-logs-nothing",
+      "file": "05-cancel-logs-nothing/final.png",
+      "doc": "05-cancel-logs-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "going back logs nothing",
-      "file": "06-going-back-logs-nothing.png"
+      "dir": "06-going-back-logs-nothing",
+      "file": "06-going-back-logs-nothing/final.png",
+      "doc": "06-going-back-logs-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

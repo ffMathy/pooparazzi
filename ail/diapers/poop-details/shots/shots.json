@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "poop reveals its colour and texture",
-      "file": "01-poop-reveals-its-colour-and-texture.png"
+      "dir": "01-poop-reveals-its-colour-and-texture",
+      "file": "01-poop-reveals-its-colour-and-texture/final.png",
+      "doc": "01-poop-reveals-its-colour-and-texture/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "red poop shows the doctor hint",
-      "file": "02-red-poop-shows-the-doctor-hint.png"
+      "dir": "02-red-poop-shows-the-doctor-hint",
+      "file": "02-red-poop-shows-the-doctor-hint/final.png",
+      "doc": "02-red-poop-shows-the-doctor-hint/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "black and pale poop show the hint, other colours don't",
-      "file": "03-black-and-pale-poop-show-the-hint-other-colours-don-t.png"
+      "dir": "03-black-and-pale-poop-show-the-hint-other-colours-don-t",
+      "file": "03-black-and-pale-poop-show-the-hint-other-colours-don-t/final.png",
+      "doc": "03-black-and-pale-poop-show-the-hint-other-colours-don-t/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "unticking poop clears its details",
-      "file": "04-unticking-poop-clears-its-details.png"
+      "dir": "04-unticking-poop-clears-its-details",
+      "file": "04-unticking-poop-clears-its-details/final.png",
+      "doc": "04-unticking-poop-clears-its-details/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "saving a poop with its details",
-      "file": "05-saving-a-poop-with-its-details.png"
+      "dir": "05-saving-a-poop-with-its-details",
+      "file": "05-saving-a-poop-with-its-details/final.png",
+      "doc": "05-saving-a-poop-with-its-details/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

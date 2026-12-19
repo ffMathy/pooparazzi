@@ -3,7 +3,11 @@
   "shots": [
     {
       "test": "the same diaper again within five seconds",
-      "file": "01-the-same-diaper-again-within-five-seconds.png"
+      "dir": "01-the-same-diaper-again-within-five-seconds",
+      "file": "01-the-same-diaper-again-within-five-seconds/final.png",
+      "doc": "01-the-same-diaper-again-within-five-seconds/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "what about offers",
-      "file": "01-what-about-offers.png"
+      "dir": "01-what-about-offers",
+      "file": "01-what-about-offers/final.png",
+      "doc": "01-what-about-offers/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the font licences",
-      "file": "02-the-font-licences.png"
+      "dir": "02-the-font-licences",
+      "file": "02-the-font-licences/final.png",
+      "doc": "02-the-font-licences/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "Add entry opens a feed 15 minutes ago",
-      "file": "01-add-entry-opens-a-feed-15-minutes-ago.png"
+      "dir": "01-add-entry-opens-a-feed-15-minutes-ago",
+      "file": "01-add-entry-opens-a-feed-15-minutes-ago/final.png",
+      "doc": "01-add-entry-opens-a-feed-15-minutes-ago/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a past sleep starts as the last 15 minutes",
-      "file": "02-a-past-sleep-starts-as-the-last-15-minutes.png"
+      "dir": "02-a-past-sleep-starts-as-the-last-15-minutes",
+      "file": "02-a-past-sleep-starts-as-the-last-15-minutes/final.png",
+      "doc": "02-a-past-sleep-starts-as-the-last-15-minutes/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "adding a past sleep",
-      "file": "03-adding-a-past-sleep.png"
+      "dir": "03-adding-a-past-sleep",
+      "file": "03-adding-a-past-sleep/final.png",
+      "doc": "03-adding-a-past-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a past sleep can't overlap another",
-      "file": "04-a-past-sleep-can-t-overlap-another.png"
+      "dir": "04-a-past-sleep-can-t-overlap-another",
+      "file": "04-a-past-sleep-can-t-overlap-another/final.png",
+      "doc": "04-a-past-sleep-can-t-overlap-another/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a time that hasn't happened yet offers yesterday",
-      "file": "05-a-time-that-hasn-t-happened-yet-offers-yesterday.png"
+      "dir": "05-a-time-that-hasn-t-happened-yet-offers-yesterday",
+      "file": "05-a-time-that-hasn-t-happened-yet-offers-yesterday/final.png",
+      "doc": "05-a-time-that-hasn-t-happened-yet-offers-yesterday/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "every kind of past entry is listed by its kind",
-      "file": "06-every-kind-of-past-entry-is-listed-by-its-kind.png"
+      "dir": "06-every-kind-of-past-entry-is-listed-by-its-kind",
+      "file": "06-every-kind-of-past-entry-is-listed-by-its-kind/final.png",
+      "doc": "06-every-kind-of-past-entry-is-listed-by-its-kind/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

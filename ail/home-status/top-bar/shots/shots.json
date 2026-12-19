@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "the top bar of a new install",
-      "file": "01-the-top-bar-of-a-new-install.png"
+      "dir": "01-the-top-bar-of-a-new-install",
+      "file": "01-the-top-bar-of-a-new-install/final.png",
+      "doc": "01-the-top-bar-of-a-new-install/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the top bar opens History, Statistics and Settings",
-      "file": "02-the-top-bar-opens-history-statistics-and-settings.png"
+      "dir": "02-the-top-bar-opens-history-statistics-and-settings",
+      "file": "02-the-top-bar-opens-history-statistics-and-settings/final.png",
+      "doc": "02-the-top-bar-opens-history-statistics-and-settings/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "the account screen signed in",
-      "file": "01-the-account-screen-signed-in.png"
+      "dir": "01-the-account-screen-signed-in",
+      "file": "01-the-account-screen-signed-in/final.png",
+      "doc": "01-the-account-screen-signed-in/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "signing out",
-      "file": "02-signing-out.png"
+      "dir": "02-signing-out",
+      "file": "02-signing-out/final.png",
+      "doc": "02-signing-out/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "deleting the account asks first",
-      "file": "03-deleting-the-account-asks-first.png"
+      "dir": "03-deleting-the-account-asks-first",
+      "file": "03-deleting-the-account-asks-first/final.png",
+      "doc": "03-deleting-the-account-asks-first/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "deleting the account with the emailed link",
-      "file": "04-deleting-the-account-with-the-emailed-link.png"
+      "dir": "04-deleting-the-account-with-the-emailed-link",
+      "file": "04-deleting-the-account-with-the-emailed-link/final.png",
+      "doc": "04-deleting-the-account-with-the-emailed-link/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

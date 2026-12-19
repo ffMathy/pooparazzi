@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "naming the baby in settings",
-      "file": "01-naming-the-baby-in-settings.png"
+      "dir": "01-naming-the-baby-in-settings",
+      "file": "01-naming-the-baby-in-settings/final.png",
+      "doc": "01-naming-the-baby-in-settings/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "one baby has no remove button",
-      "file": "02-one-baby-has-no-remove-button.png"
+      "dir": "02-one-baby-has-no-remove-button",
+      "file": "02-one-baby-has-no-remove-button/final.png",
+      "doc": "02-one-baby-has-no-remove-button/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "giving and removing a birth date in settings",
-      "file": "03-giving-and-removing-a-birth-date-in-settings.png"
+      "dir": "03-giving-and-removing-a-birth-date-in-settings",
+      "file": "03-giving-and-removing-a-birth-date-in-settings/final.png",
+      "doc": "03-giving-and-removing-a-birth-date-in-settings/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the welcome on a first run with backup",
-      "file": "01-the-welcome-on-a-first-run-with-backup.png"
+      "dir": "01-the-welcome-on-a-first-run-with-backup",
+      "file": "01-the-welcome-on-a-first-run-with-backup/final.png",
+      "doc": "01-the-welcome-on-a-first-run-with-backup/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "continuing without an account",
-      "file": "02-continuing-without-an-account.png"
+      "dir": "02-continuing-without-an-account",
+      "file": "02-continuing-without-an-account/final.png",
+      "doc": "02-continuing-without-an-account/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "signing in on the welcome",
-      "file": "03-signing-in-on-the-welcome.png"
+      "dir": "03-signing-in-on-the-welcome",
+      "file": "03-signing-in-on-the-welcome/final.png",
+      "doc": "03-signing-in-on-the-welcome/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

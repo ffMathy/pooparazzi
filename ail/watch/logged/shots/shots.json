@@ -3,39 +3,75 @@
   "shots": [
     {
       "test": "logged closes after five seconds",
-      "file": "01-logged-closes-after-five-seconds.png"
+      "dir": "01-logged-closes-after-five-seconds",
+      "file": "01-logged-closes-after-five-seconds/final.png",
+      "doc": "01-logged-closes-after-five-seconds/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logged ignores taps for its first second",
-      "file": "02-logged-ignores-taps-for-its-first-second.png"
+      "dir": "02-logged-ignores-taps-for-its-first-second",
+      "file": "02-logged-ignores-taps-for-its-first-second/final.png",
+      "doc": "02-logged-ignores-taps-for-its-first-second/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "tapping the background closes logged",
-      "file": "03-tapping-the-background-closes-logged.png"
+      "dir": "03-tapping-the-background-closes-logged",
+      "file": "03-tapping-the-background-closes-logged/final.png",
+      "doc": "03-tapping-the-background-closes-logged/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "undo takes a watch log back",
-      "file": "04-undo-takes-a-watch-log-back.png"
+      "dir": "04-undo-takes-a-watch-log-back",
+      "file": "04-undo-takes-a-watch-log-back/final.png",
+      "doc": "04-undo-takes-a-watch-log-back/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "undoing a wake-up resumes the sleep",
-      "file": "05-undoing-a-wake-up-resumes-the-sleep.png"
+      "dir": "05-undoing-a-wake-up-resumes-the-sleep",
+      "file": "05-undoing-a-wake-up-resumes-the-sleep/final.png",
+      "doc": "05-undoing-a-wake-up-resumes-the-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a feed during a sleep wakes the baby too",
-      "file": "06-a-feed-during-a-sleep-wakes-the-baby-too.png"
+      "dir": "06-a-feed-during-a-sleep-wakes-the-baby-too",
+      "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/final.png",
+      "doc": "06-a-feed-during-a-sleep-wakes-the-baby-too/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "undoing a feed during a sleep leaves the sleep running",
-      "file": "07-undoing-a-feed-during-a-sleep-leaves-the-sleep-running.png"
+      "dir": "07-undoing-a-feed-during-a-sleep-leaves-the-sleep-running",
+      "file": "07-undoing-a-feed-during-a-sleep-leaves-the-sleep-running/final.png",
+      "doc": "07-undoing-a-feed-during-a-sleep-leaves-the-sleep-running/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a log within a minute of falling asleep cancels the sleep",
-      "file": "08-a-log-within-a-minute-of-falling-asleep-cancels-the-sleep.png"
+      "dir": "08-a-log-within-a-minute-of-falling-asleep-cancels-the-sleep",
+      "file": "08-a-log-within-a-minute-of-falling-asleep-cancels-the-sleep/final.png",
+      "doc": "08-a-log-within-a-minute-of-falling-asleep-cancels-the-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logged says the log is kept on the watch",
-      "file": "09-logged-says-the-log-is-kept-on-the-watch.png"
+      "dir": "09-logged-says-the-log-is-kept-on-the-watch",
+      "file": "09-logged-says-the-log-is-kept-on-the-watch/final.png",
+      "doc": "09-logged-says-the-log-is-kept-on-the-watch/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "a phone that can't reach the watch service",
-      "file": "01-a-phone-that-can-t-reach-the-watch-service.png"
+      "dir": "01-a-phone-that-can-t-reach-the-watch-service",
+      "file": "01-a-phone-that-can-t-reach-the-watch-service/final.png",
+      "doc": "01-a-phone-that-can-t-reach-the-watch-service/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "what the watch face shows",
-      "file": "02-what-the-watch-face-shows.png"
+      "dir": "02-what-the-watch-face-shows",
+      "file": "02-what-the-watch-face-shows/final.png",
+      "doc": "02-what-the-watch-face-shows/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

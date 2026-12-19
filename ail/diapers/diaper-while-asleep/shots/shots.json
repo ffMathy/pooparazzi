@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the Diaper sheet says the sleep will end",
-      "file": "01-the-diaper-sheet-says-the-sleep-will-end.png"
+      "dir": "01-the-diaper-sheet-says-the-sleep-will-end",
+      "file": "01-the-diaper-sheet-says-the-sleep-will-end/final.png",
+      "doc": "01-the-diaper-sheet-says-the-sleep-will-end/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "saving the diaper ends the sleep",
-      "file": "02-saving-the-diaper-ends-the-sleep.png"
+      "dir": "02-saving-the-diaper-ends-the-sleep",
+      "file": "02-saving-the-diaper-ends-the-sleep/final.png",
+      "doc": "02-saving-the-diaper-ends-the-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a diaper before the sleep began leaves it running",
-      "file": "03-a-diaper-before-the-sleep-began-leaves-it-running.png"
+      "dir": "03-a-diaper-before-the-sleep-began-leaves-it-running",
+      "file": "03-a-diaper-before-the-sleep-began-leaves-it-running/final.png",
+      "doc": "03-a-diaper-before-the-sleep-began-leaves-it-running/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -2,272 +2,6 @@
   "version": 1,
   "nodes": {},
   "glue": {},
-  "hand": {
-    "About": {
-      "shots": "cc7db2512ba220dc",
-      "look": "33440a0e0bc87d7e8f129841db921c3cdaad7b0db4a575bf8b3c01b5e6db8d00"
-    },
-    "Account": {
-      "shots": "7d40752b854fc584",
-      "look": "e0f3676f3b5bc4fdd10f6abc28d572583f4cd581758e3062bb91dcac0f2cbfb6"
-    },
-    "AddBaby": {
-      "shots": "38f78232edc2652a",
-      "look": "1094ea303adbafb7e76a0435f0fec59bf250191127d00a94e07940b60be5f250"
-    },
-    "AddPastEntry": {
-      "shots": "360221f1982558e9",
-      "look": "8990d7b61088b84017599e4ce0213d3bb64c13ffa8b215d952bac00531fbd42d"
-    },
-    "Appearance": {
-      "shots": "321d318f1e9e3089",
-      "look": "5a7aa7c97ab2b44683577405e4f3e950e7fcb9a4ab2bf8d53f9cd054b6055823"
-    },
-    "Babies": {
-      "shots": "a34821f055855184",
-      "look": "d2595ff2717788501e226784d5198c81d5ac4c4e0dd7503550a4f04e345ac6e6"
-    },
-    "BackupConsent": {
-      "shots": "e9f22a7792eefad9",
-      "look": "9e9f9bae4169e8d1f3020f940a632d6e6bb3c059ebbceeec78c8a110edc33c52"
-    },
-    "BottleFeed": {
-      "shots": "31e7d86caf588259",
-      "look": "b62613df44997fd49d4cf587ed09a7ee8d6a12f8f9eb971836ed34cb35c0e831"
-    },
-    "BreastFeed": {
-      "shots": "617f56cc6964116c",
-      "look": "d8e24e8ce7e87fc35f174168a263bc23f483d8cfe9c5aeef896b6d77ec496c5d"
-    },
-    "CoverWidget": {
-      "shots": "f7f87aae5e6015b3",
-      "look": "f82d1206df26cd8d456c75b068af8c516c1b0103e85534f5eeb78d6450cefcef"
-    },
-    "DanishPhone": {
-      "shots": "eb890abe94cb3789",
-      "look": "c8f8ea0029e42cbe403131ec6546eb189355a8feb83db5848f3613535ec7fd94"
-    },
-    "DeleteEntry": {
-      "shots": "6798d36525013bb4",
-      "look": "bac3b8effb39fc9ae037b5ef6805919ea824fb8ee26e0c10ef21817f68a0c61e"
-    },
-    "Diapers": {
-      "shots": "5c6ee494a3a93b89",
-      "look": "e68fa8d31b0f54842b82c02b9e9c3e79691273e995d51556f479972f4b7af82d"
-    },
-    "DiaperWhileAsleep": {
-      "shots": "fbdb8867baf5bd06",
-      "look": "83fec65d085d13aae6f2de8b75867dbc902ea96b8c3a1071e0254f3b34fbd2c1"
-    },
-    "EditDiaper": {
-      "shots": "aea8898b9d6a2c32",
-      "look": "ca1b131bf421258adccad2cef1ab7090a3377d2827bf05b66f1047412bd800b8"
-    },
-    "EditFeed": {
-      "shots": "faad01f2b6b381a3",
-      "look": "ad33ba56e167817730754287e53c3fbc2210d7165315c8ea49842f7f177af150"
-    },
-    "EditSheet": {
-      "shots": "b750715df8109442",
-      "look": "aee31e229272a2045d2c277f85ea5f3baab4dda43e2217cbfce03d33e085e4e8"
-    },
-    "Family": {
-      "shots": "07754186835d08f8",
-      "look": "76635afb03c04269d3f76c743b47bf4d955ae8c24625952910f96774081ed5bf"
-    },
-    "Feeds": {
-      "shots": "ff6727125b271a87",
-      "look": "e42f54e60c49bd603b09aea036044e29121533f74b7ecf4c0df1914898200a25"
-    },
-    "FeedWhileAsleep": {
-      "shots": "de2f8973fb9d1af5",
-      "look": "1d41fd814b5b1d45d7c28f2caf924572302d4ad2e9deeaaef298cbb4b0ecc048"
-    },
-    "ForecastLines": {
-      "shots": "b7b20072a7aa888f",
-      "look": "7c0bd00c1426419d98c209f7cbab5f232010b9746d774d3b7a8955efc7ad47cc"
-    },
-    "ForgotToLog": {
-      "shots": "61bfc5b5ba4295ad",
-      "look": "e8c5bbfd4af38dc33234f18266ed4a635e3aa51944c88373dcb2205199ca219a"
-    },
-    "HistoryScreen": {
-      "shots": "fb20a929c55a2b79",
-      "look": "e6081d19414e84258cbb572270c6538b6e41d63b55fd33ca1a3e02f485f19a00"
-    },
-    "HomeLamp": {
-      "shots": "74724a38a2505ca2",
-      "look": "36c61bc3a54ebb0d9bdcc186c38ccceaa41dbdc7d0d9789db60002b3b3611641"
-    },
-    "HomeStatus": {
-      "shots": "1194af6f177bace5",
-      "look": "01f13a32558d38fd0e6f73fe7e8c1d4fe9ae2fa8e44cfa4333e13a3806fc14b8"
-    },
-    "Introduction": {
-      "shots": "f0951ec754b8a35e",
-      "look": "1ee1116411cc8ef30a62d387c7e182290f2a4c5c19df6bc33bb3a845cbfbd338"
-    },
-    "JoinFamily": {
-      "shots": "9e572cd59712a146",
-      "look": "2c00f5a4e39d880e0cf5b05b2b78bc35fbd7beef071149b962ed559aeaf75211"
-    },
-    "Language": {
-      "shots": "3bb2f08a2d932a51",
-      "look": "9455fb8fb52a181e80a2aea6242387ba0fce0690d73ef3869d60b75b974b85bc"
-    },
-    "LogWidget": {
-      "shots": "88ada0d4008d6833",
-      "look": "dbc0c68db8739085a9d3ce2695343932b63adcb9529765455915c51b63ed2655"
-    },
-    "NotificationSettings": {
-      "shots": "ed30d41936915461",
-      "look": "50aa913cb6512a2c0e589b003b803a97f4263987f7502bb70b834427a4464732"
-    },
-    "PoopDetails": {
-      "shots": "a1fd3f6bf25f05a0",
-      "look": "9f89bc4471323ff4ab409b0547a375378304b7b5abc6fbf0bd7281276915cc1c"
-    },
-    "QuickWidget": {
-      "shots": "058a728f52c399af",
-      "look": "ef752b0b62fa3f207e8f0b49ae63a48aa58cd65fde48013a13b1da5fa5972c4d"
-    },
-    "RemoveBaby": {
-      "shots": "12be13386295a5f5",
-      "look": "658700f1fd5d949335cd447c5b209491b8a268a9694f051c8a03efe3298ca579"
-    },
-    "RepeatDiaper": {
-      "shots": "952f279b85322425",
-      "look": "1770e70e06ca4e0660116ccea9975b669cc0ea20dd1e2846380e682cc912fb8e"
-    },
-    "RepeatFeed": {
-      "shots": "0bbd1bf1fa853f78",
-      "look": "6f0eedc4f9411f227b7c041c75ad31a89bca36514e46e640fb6c61c9d3dc8022"
-    },
-    "ReviewPrompt": {
-      "shots": "5cdadf317452b1ab",
-      "look": "2b9149901e0f8dee6f4e6e2df24237a6dfadf5154a886931c5cf563325574872"
-    },
-    "Settings": {
-      "shots": "3394b5a9903e7871",
-      "look": "64b6717b6e2817a5d7cf07ec3402f6eccde4ca5cf60d37526605601d23f3aa18"
-    },
-    "SignedIn": {
-      "shots": "7035996d140ea9da",
-      "look": "998cb2f53fd4a706f030a26accdb1e182df02b4f04bd23f36651a6b51f6fcb4e"
-    },
-    "SignIn": {
-      "shots": "4e3b7ff9795f0166",
-      "look": "e2b835b2c50c05fdd786d80d77e040f70cf60e9039253e8580489f6e256a8586"
-    },
-    "SignInLink": {
-      "shots": "f80d6a22517e81de",
-      "look": "9a39d47955a94c8d68f19bd844d7978f7201cb37a9bd9b1458ff11bd705968f3"
-    },
-    "SinceRows": {
-      "shots": "a77c22d030a4e6b2",
-      "look": "c6b10398edd380b2d31992bae2860a5b81a036881dce353bda2fb308ca7a9044"
-    },
-    "Sleep": {
-      "shots": "46c93df58d2296fc",
-      "look": "e8206e6542160f85a1fed130662ac37066bfe3b6110099d0173b67710c8b381a"
-    },
-    "SleepNotification": {
-      "shots": "c50f1a5ed1186255",
-      "look": "0184c3d518a854857e0bf2274bce8a96f657e71c3c8666f40a22648701082ae2"
-    },
-    "StartSleep": {
-      "shots": "8b9230398387890e",
-      "look": "cae5ba882f20ef7e8e0c7536648c3b89afe3644d48b8731d34bf9f59587cc6d4"
-    },
-    "StatisticsChart": {
-      "shots": "afbb94671d726a00",
-      "look": "27eef057c50779c651460ae5240511e5df21a09f92c989bd353684393af9521a"
-    },
-    "StatisticsScreen": {
-      "shots": "fa70f5dee13ca904",
-      "look": "5124d6052b6f7833d4d7fc8136b5f0785c87fd605ec872fdbc19503c40525f5a"
-    },
-    "SwitchBaby": {
-      "shots": "f4b1e2cdc51f3e2d",
-      "look": "cc4ed5cea072c54338b9a3852916493920fe3d57ad9b67e415896dd793fcf97e"
-    },
-    "TodayGrid": {
-      "shots": "a6952c607a5db159",
-      "look": "be693e49cef1784464bb01ded76cc53fe150d4a807667acd73810a33da3f56e0"
-    },
-    "TopBar": {
-      "shots": "b8921dc8f0c4bb0b",
-      "look": "9cf835e02644d002df51553dda7c0cb3a103fab9057796ad816195c83985e1ab"
-    },
-    "TypicalDay": {
-      "shots": "c84699cd2e366efc",
-      "look": "7ab19dfdeacba5c516ef40436db2dc0eab38a46b5a221e4777dcd3b231893f70"
-    },
-    "WakeUp": {
-      "shots": "335bcb00ed3530f5",
-      "look": "69951199d3013c1e01aeba758c3447792ea610cf15474b7bbe3e558976501239"
-    },
-    "Watch": {
-      "shots": "041099e78ee7aba1",
-      "look": "716446fded69ecd0dc5ff7394f8bae6766e92d7849117878be3b96628ed36a70"
-    },
-    "WatchBottle": {
-      "shots": "b743688568a924c4",
-      "look": "7b77b78ff36d42167253ef3915b7a874100cc9a98ca73fedd90e049aef654639"
-    },
-    "WatchDiaper": {
-      "shots": "68977f60b9c9a354",
-      "look": "3ed18cb79531e3a2156d62411ff8ee3e93775312dbc33fd56768f742396bae5b"
-    },
-    "WatchFeed": {
-      "shots": "948f0c67ff488b60",
-      "look": "766d85e274f02ea338640db0f55d2a12baac4e8c7bf353a25a7b6b0897df465c"
-    },
-    "WatchLogged": {
-      "shots": "cc54549c686bdb40",
-      "look": "94218a33947126f8c7c5e5fe9719ffbcb7c2b8ed09585bbcc095aa718eeca79b"
-    },
-    "WatchSettings": {
-      "shots": "d6e0e1797e59ea49",
-      "look": "313b444d6f0bb5a5b5282eb0773c3059c21498da4a708261e9a26d2e93d38739"
-    },
-    "WatchSide": {
-      "shots": "aa2ef4ab5a4244d6",
-      "look": "4c67f99dcea559707d07c1e0d7e573c1007566b0a5ff5aba792f4f08dd650887"
-    },
-    "WatchSleep": {
-      "shots": "a157ad0453af0acb",
-      "look": "baefc8a315913098973618a5057d6ebf1690671060ca714b743180f7d98efbcf"
-    },
-    "WatchTile": {
-      "shots": "4a434aa54771cacc",
-      "look": "db342ab7ddff46c07347bdbb300593ec86d06678855946521b433ae18d752b07"
-    },
-    "WatchTime": {
-      "shots": "e02e8e8d7e215ee7",
-      "look": "bf6019cab43c4a3342ae09a683f1b9acabad1fc6e95a08143d61482a7b19f277"
-    },
-    "Welcome": {
-      "shots": "bc885500011ad3aa",
-      "look": "c5bc4f3f564c69137767a75ccca40bf623e16b4ba1f5e1d0ef0af0b38e5cd565"
-    },
-    "WidgetReceipt": {
-      "shots": "0a8221ca0dca6fcd",
-      "look": "8996e8f5ec787cf2a5a6b7d6145817b0adaa1de2aa56329e1a6410dd7ae3067c"
-    },
-    "Widgets": {
-      "shots": "b32be72879b79053",
-      "look": "f416a61f052953bbf5ba7c37314c127fd9945b2662abd7eb5d70334ab27062ff"
-    },
-    "WokeUpNotification": {
-      "shots": "9a6d2dbf4e28b0c1",
-      "look": "186e6b17bcd591d56c7a4a70be04fd9a0c1190f4688ee20fc75b1dedfc98b465"
-    },
-    "YourBaby": {
-      "shots": "d9f8172cd11d6f0a",
-      "look": "4c34de2914e4afb01053f282374bac4d0cd07f5ecd8ee417f937c06d45bcece4"
-    }
-  },
   "checked": {
     "About": {
       "key": "8a8333a7e44af4c6dac307f893a3c1bb725daba9bb286b722c394af5a5bcda93",
@@ -430,12 +164,12 @@
       ]
     },
     "Feeds": {
-      "key": "9f8a9a62118081192e410307d4c6a636742b60d6df0c343fdd103fe11d6e56d4",
-      "e2e": [
-        "logging just the time",
+      "key": "f569d0e1817617c3272230d1a942eb3cf262077921fc43a46b9801e715f7b1b2",
+      "tests": [
+        "opening the Feed sheet",
         "nudging the feed earlier",
         "logging food",
-        "opening the Feed sheet"
+        "logging just the time"
       ]
     },
     "FeedWhileAsleep": {
@@ -580,7 +314,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "c850aea6ca97c092c33aca6ca646888a61006ff72f25889e996df7fad828d2a2"
+      "key": "e1f034e3de304c262f7598dac83271aeca23798093e8a1d64e8f4f0db443b888"
     },
     "PoopDetails": {
       "key": "f5f4563763ff620ff6f24f62e29ecb1e32e444001501efbf512747c142b3f3fb",
@@ -687,13 +421,13 @@
       ]
     },
     "StartSleep": {
-      "key": "27075077ade747c0e42617d2da1e4edc93d8d95ef22e76f9f575d649f5f01fe5",
-      "e2e": [
-        "nudging the start earlier",
-        "edit opens the sleep",
+      "key": "21834ad2cfa447c225321f4d65bcace04e48631c89c606a555391e4af3667833",
+      "tests": [
         "starting a sleep",
+        "nudging the start earlier",
         "done keeps the sleep running",
-        "undoing a sleep start"
+        "undoing a sleep start",
+        "edit opens the sleep"
       ]
     },
     "StatisticsChart": {
@@ -749,13 +483,13 @@
       ]
     },
     "WakeUp": {
-      "key": "65b8e0e2b1fa6ba28e435dfc7155e2fdf7de0ffe409aed38c3ecd6ec9110ee4a",
-      "e2e": [
-        "undoing a cancelled sleep",
-        "undoing a wake-up",
+      "key": "2bf347311dbb6f972623dcfa5695add2fa9adc86af002dc22a701937bbe394fd",
+      "tests": [
         "waking up",
+        "undoing a wake-up",
         "going back from the receipt keeps the log",
-        "a sleep ended within a minute is cancelled"
+        "a sleep ended within a minute is cancelled",
+        "undoing a cancelled sleep"
       ]
     },
     "Watch": {

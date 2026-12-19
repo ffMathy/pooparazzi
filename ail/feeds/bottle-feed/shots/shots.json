@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "the Bottle step",
-      "file": "01-the-bottle-step.png"
+      "dir": "01-the-bottle-step",
+      "file": "01-the-bottle-step/final.png",
+      "doc": "01-the-bottle-step/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "picking the contents and the amount",
-      "file": "02-picking-the-contents-and-the-amount.png"
+      "dir": "02-picking-the-contents-and-the-amount",
+      "file": "02-picking-the-contents-and-the-amount/final.png",
+      "doc": "02-picking-the-contents-and-the-amount/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "tapping the picked contents again clears it",
-      "file": "03-tapping-the-picked-contents-again-clears-it.png"
+      "dir": "03-tapping-the-picked-contents-again-clears-it",
+      "file": "03-tapping-the-picked-contents-again-clears-it/final.png",
+      "doc": "03-tapping-the-picked-contents-again-clears-it/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logging a bottle with its contents and amount",
-      "file": "04-logging-a-bottle-with-its-contents-and-amount.png"
+      "dir": "04-logging-a-bottle-with-its-contents-and-amount",
+      "file": "04-logging-a-bottle-with-its-contents-and-amount/final.png",
+      "doc": "04-logging-a-bottle-with-its-contents-and-amount/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logging a bottle with nothing picked",
-      "file": "05-logging-a-bottle-with-nothing-picked.png"
+      "dir": "05-logging-a-bottle-with-nothing-picked",
+      "file": "05-logging-a-bottle-with-nothing-picked/final.png",
+      "doc": "05-logging-a-bottle-with-nothing-picked/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a phone in the United States picks ounces",
-      "file": "06-a-phone-in-the-united-states-picks-ounces.png"
+      "dir": "06-a-phone-in-the-united-states-picks-ounces",
+      "file": "06-a-phone-in-the-united-states-picks-ounces/final.png",
+      "doc": "06-a-phone-in-the-united-states-picks-ounces/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

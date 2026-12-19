@@ -3,7 +3,11 @@
   "shots": [
     {
       "test": "a build without a backup",
-      "file": "01-a-build-without-a-backup.png"
+      "dir": "01-a-build-without-a-backup",
+      "file": "01-a-build-without-a-backup/final.png",
+      "doc": "01-a-build-without-a-backup/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

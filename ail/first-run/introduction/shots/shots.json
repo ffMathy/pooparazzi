@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "the six pages",
-      "file": "01-the-six-pages.png"
+      "dir": "01-the-six-pages",
+      "file": "01-the-six-pages/final.png",
+      "doc": "01-the-six-pages/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "back on the first page can't be tapped",
-      "file": "02-back-on-the-first-page-can-t-be-tapped.png"
+      "dir": "02-back-on-the-first-page-can-t-be-tapped",
+      "file": "02-back-on-the-first-page-can-t-be-tapped/final.png",
+      "doc": "02-back-on-the-first-page-can-t-be-tapped/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "back turns to the page before",
-      "file": "03-back-turns-to-the-page-before.png"
+      "dir": "03-back-turns-to-the-page-before",
+      "file": "03-back-turns-to-the-page-before/final.png",
+      "doc": "03-back-turns-to-the-page-before/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "skipping the introduction",
-      "file": "04-skipping-the-introduction.png"
+      "dir": "04-skipping-the-introduction",
+      "file": "04-skipping-the-introduction/final.png",
+      "doc": "04-skipping-the-introduction/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "getting started",
-      "file": "05-getting-started.png"
+      "dir": "05-getting-started",
+      "file": "05-getting-started/final.png",
+      "doc": "05-getting-started/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the introduction from settings",
-      "file": "06-the-introduction-from-settings.png"
+      "dir": "06-the-introduction-from-settings",
+      "file": "06-the-introduction-from-settings/final.png",
+      "doc": "06-the-introduction-from-settings/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

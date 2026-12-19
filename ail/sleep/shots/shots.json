@@ -3,7 +3,11 @@
   "shots": [
     {
       "test": "a second tap within two seconds changes nothing",
-      "file": "01-a-second-tap-within-two-seconds-changes-nothing.png"
+      "dir": "01-a-second-tap-within-two-seconds-changes-nothing",
+      "file": "01-a-second-tap-within-two-seconds-changes-nothing/final.png",
+      "doc": "01-a-second-tap-within-two-seconds-changes-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

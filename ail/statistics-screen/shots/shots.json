@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "Statistics before anything is logged",
-      "file": "01-statistics-before-anything-is-logged.png"
+      "dir": "01-statistics-before-anything-is-logged",
+      "file": "01-statistics-before-anything-is-logged/final.png",
+      "doc": "01-statistics-before-anything-is-logged/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "averages per day over the last 30 days",
-      "file": "02-averages-per-day-over-the-last-30-days.png"
+      "dir": "02-averages-per-day-over-the-last-30-days",
+      "file": "02-averages-per-day-over-the-last-30-days/final.png",
+      "doc": "02-averages-per-day-over-the-last-30-days/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "today so far until a whole day is logged",
-      "file": "03-today-so-far-until-a-whole-day-is-logged.png"
+      "dir": "03-today-so-far-until-a-whole-day-is-logged",
+      "file": "03-today-so-far-until-a-whole-day-is-logged/final.png",
+      "doc": "03-today-so-far-until-a-whole-day-is-logged/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "changing the range",
-      "file": "04-changing-the-range.png"
+      "dir": "04-changing-the-range",
+      "file": "04-changing-the-range/final.png",
+      "doc": "04-changing-the-range/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a row opens its chart",
-      "file": "05-a-row-opens-its-chart.png"
+      "dir": "05-a-row-opens-its-chart",
+      "file": "05-a-row-opens-its-chart/final.png",
+      "doc": "05-a-row-opens-its-chart/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

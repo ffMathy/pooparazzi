@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "a pee diaper's sheet",
-      "file": "01-a-pee-diaper-s-sheet.png"
+      "dir": "01-a-pee-diaper-s-sheet",
+      "file": "01-a-pee-diaper-s-sheet/final.png",
+      "doc": "01-a-pee-diaper-s-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "ticking Poop shows its colour and texture",
-      "file": "02-ticking-poop-shows-its-colour-and-texture.png"
+      "dir": "02-ticking-poop-shows-its-colour-and-texture",
+      "file": "02-ticking-poop-shows-its-colour-and-texture/final.png",
+      "doc": "02-ticking-poop-shows-its-colour-and-texture/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a diaper with nothing ticked is a plain change",
-      "file": "03-a-diaper-with-nothing-ticked-is-a-plain-change.png"
+      "dir": "03-a-diaper-with-nothing-ticked-is-a-plain-change",
+      "file": "03-a-diaper-with-nothing-ticked-is-a-plain-change/final.png",
+      "doc": "03-a-diaper-with-nothing-ticked-is-a-plain-change/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

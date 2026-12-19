@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "deleting from History, and Undo",
-      "file": "01-deleting-from-history-and-undo.png"
+      "dir": "01-deleting-from-history-and-undo",
+      "file": "01-deleting-from-history-and-undo/final.png",
+      "doc": "01-deleting-from-history-and-undo/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "deleting from Home, and Undo",
-      "file": "02-deleting-from-home-and-undo.png"
+      "dir": "02-deleting-from-home-and-undo",
+      "file": "02-deleting-from-home-and-undo/final.png",
+      "doc": "02-deleting-from-home-and-undo/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Done keeps the delete",
-      "file": "03-done-keeps-the-delete.png"
+      "dir": "03-done-keeps-the-delete",
+      "file": "03-done-keeps-the-delete/final.png",
+      "doc": "03-done-keeps-the-delete/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

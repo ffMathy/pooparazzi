@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "a bottle feed's sheet",
-      "file": "01-a-bottle-feed-s-sheet.png"
+      "dir": "01-a-bottle-feed-s-sheet",
+      "file": "01-a-bottle-feed-s-sheet/final.png",
+      "doc": "01-a-bottle-feed-s-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "changing a feed's type to breast",
-      "file": "02-changing-a-feed-s-type-to-breast.png"
+      "dir": "02-changing-a-feed-s-type-to-breast",
+      "file": "02-changing-a-feed-s-type-to-breast/final.png",
+      "doc": "02-changing-a-feed-s-type-to-breast/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "tapping the picked type clears it",
-      "file": "03-tapping-the-picked-type-clears-it.png"
+      "dir": "03-tapping-the-picked-type-clears-it",
+      "file": "03-tapping-the-picked-type-clears-it/final.png",
+      "doc": "03-tapping-the-picked-type-clears-it/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "moving a feed's time",
-      "file": "04-moving-a-feed-s-time.png"
+      "dir": "04-moving-a-feed-s-time",
+      "file": "04-moving-a-feed-s-time/final.png",
+      "doc": "04-moving-a-feed-s-time/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

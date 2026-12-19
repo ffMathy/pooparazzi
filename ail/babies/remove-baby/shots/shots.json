@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "removing asks first",
-      "file": "01-removing-asks-first.png"
+      "dir": "01-removing-asks-first",
+      "file": "01-removing-asks-first/final.png",
+      "doc": "01-removing-asks-first/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "cancelling keeps the baby",
-      "file": "02-cancelling-keeps-the-baby.png"
+      "dir": "02-cancelling-keeps-the-baby",
+      "file": "02-cancelling-keeps-the-baby/final.png",
+      "doc": "02-cancelling-keeps-the-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "removing a baby",
-      "file": "03-removing-a-baby.png"
+      "dir": "03-removing-a-baby",
+      "file": "03-removing-a-baby/final.png",
+      "doc": "03-removing-a-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "removing the current baby",
-      "file": "04-removing-the-current-baby.png"
+      "dir": "04-removing-the-current-baby",
+      "file": "04-removing-the-current-baby/final.png",
+      "doc": "04-removing-the-current-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

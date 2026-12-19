@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "what add a baby asks",
-      "file": "01-what-add-a-baby-asks.png"
+      "dir": "01-what-add-a-baby-asks",
+      "file": "01-what-add-a-baby-asks/final.png",
+      "doc": "01-what-add-a-baby-asks/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "adding a second baby",
-      "file": "02-adding-a-second-baby.png"
+      "dir": "02-adding-a-second-baby",
+      "file": "02-adding-a-second-baby/final.png",
+      "doc": "02-adding-a-second-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "adding a baby with a birth date",
-      "file": "03-adding-a-baby-with-a-birth-date.png"
+      "dir": "03-adding-a-baby-with-a-birth-date",
+      "file": "03-adding-a-baby-with-a-birth-date/final.png",
+      "doc": "03-adding-a-baby-with-a-birth-date/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "cancelling adds nothing",
-      "file": "04-cancelling-adds-nothing.png"
+      "dir": "04-cancelling-adds-nothing",
+      "file": "04-cancelling-adds-nothing/final.png",
+      "doc": "04-cancelling-adds-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an unnamed second baby",
-      "file": "05-an-unnamed-second-baby.png"
+      "dir": "05-an-unnamed-second-baby",
+      "file": "05-an-unnamed-second-baby/final.png",
+      "doc": "05-an-unnamed-second-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "at most eight babies",
-      "file": "06-at-most-eight-babies.png"
+      "dir": "06-at-most-eight-babies",
+      "file": "06-at-most-eight-babies/final.png",
+      "doc": "06-at-most-eight-babies/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

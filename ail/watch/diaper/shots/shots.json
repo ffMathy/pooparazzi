@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "the diaper screen",
-      "file": "01-the-diaper-screen.png"
+      "dir": "01-the-diaper-screen",
+      "file": "01-the-diaper-screen/final.png",
+      "doc": "01-the-diaper-screen/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "poop shows its colour and texture",
-      "file": "02-poop-shows-its-colour-and-texture.png"
+      "dir": "02-poop-shows-its-colour-and-texture",
+      "file": "02-poop-shows-its-colour-and-texture/final.png",
+      "doc": "02-poop-shows-its-colour-and-texture/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logging pee and poop with a colour and texture",
-      "file": "03-logging-pee-and-poop-with-a-colour-and-texture.png"
+      "dir": "03-logging-pee-and-poop-with-a-colour-and-texture",
+      "file": "03-logging-pee-and-poop-with-a-colour-and-texture/final.png",
+      "doc": "03-logging-pee-and-poop-with-a-colour-and-texture/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "unticking poop keeps its choices hidden",
-      "file": "04-unticking-poop-keeps-its-choices-hidden.png"
+      "dir": "04-unticking-poop-keeps-its-choices-hidden",
+      "file": "04-unticking-poop-keeps-its-choices-hidden/final.png",
+      "doc": "04-unticking-poop-keeps-its-choices-hidden/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a plain change",
-      "file": "05-a-plain-change.png"
+      "dir": "05-a-plain-change",
+      "file": "05-a-plain-change/final.png",
+      "doc": "05-a-plain-change/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "pee alone",
-      "file": "06-pee-alone.png"
+      "dir": "06-pee-alone",
+      "file": "06-pee-alone/final.png",
+      "doc": "06-pee-alone/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

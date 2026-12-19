@@ -3,7 +3,11 @@
   "shots": [
     {
       "test": "notifications not allowed yet",
-      "file": "01-notifications-not-allowed-yet.png"
+      "dir": "01-notifications-not-allowed-yet",
+      "file": "01-notifications-not-allowed-yet/final.png",
+      "doc": "01-notifications-not-allowed-yet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

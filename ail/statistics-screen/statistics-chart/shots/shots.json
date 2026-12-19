@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "the open row's chart",
-      "file": "01-the-open-row-s-chart.png"
+      "dir": "01-the-open-row-s-chart",
+      "file": "01-the-open-row-s-chart/final.png",
+      "doc": "01-the-open-row-s-chart/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "pressing a bar shows its day, value and kinds",
-      "file": "02-pressing-a-bar-shows-its-day-value-and-kinds.png"
+      "dir": "02-pressing-a-bar-shows-its-day-value-and-kinds",
+      "file": "02-pressing-a-bar-shows-its-day-value-and-kinds/final.png",
+      "doc": "02-pressing-a-bar-shows-its-day-value-and-kinds/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Feeds' chart stacks the feed types",
-      "file": "03-feeds-chart-stacks-the-feed-types.png"
+      "dir": "03-feeds-chart-stacks-the-feed-types",
+      "file": "03-feeds-chart-stacks-the-feed-types/final.png",
+      "doc": "03-feeds-chart-stacks-the-feed-types/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Sleep's chart stacks night and day",
-      "file": "04-sleep-s-chart-stacks-night-and-day.png"
+      "dir": "04-sleep-s-chart-stacks-night-and-day",
+      "file": "04-sleep-s-chart-stacks-night-and-day/final.png",
+      "doc": "04-sleep-s-chart-stacks-night-and-day/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an unusual day is grey and left out of the average",
-      "file": "05-an-unusual-day-is-grey-and-left-out-of-the-average.png"
+      "dir": "05-an-unusual-day-is-grey-and-left-out-of-the-average",
+      "file": "05-an-unusual-day-is-grey-and-left-out-of-the-average/final.png",
+      "doc": "05-an-unusual-day-is-grey-and-left-out-of-the-average/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

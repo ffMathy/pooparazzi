@@ -3,39 +3,75 @@
   "shots": [
     {
       "test": "moving a feed's time",
-      "file": "01-moving-a-feed-s-time.png"
+      "dir": "01-moving-a-feed-s-time",
+      "file": "01-moving-a-feed-s-time/final.png",
+      "doc": "01-moving-a-feed-s-time/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "moving a feed's time back ten minutes",
-      "file": "02-moving-a-feed-s-time-back-ten-minutes.png"
+      "dir": "02-moving-a-feed-s-time-back-ten-minutes",
+      "file": "02-moving-a-feed-s-time-back-ten-minutes/final.png",
+      "doc": "02-moving-a-feed-s-time-back-ten-minutes/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the crown moves the time a minute a step",
-      "file": "03-the-crown-moves-the-time-a-minute-a-step.png"
+      "dir": "03-the-crown-moves-the-time-a-minute-a-step",
+      "file": "03-the-crown-moves-the-time-a-minute-a-step/final.png",
+      "doc": "03-the-crown-moves-the-time-a-minute-a-step/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "turning the crown on logged opens time",
-      "file": "04-turning-the-crown-on-logged-opens-time.png"
+      "dir": "04-turning-the-crown-on-logged-opens-time",
+      "file": "04-turning-the-crown-on-logged-opens-time/final.png",
+      "doc": "04-turning-the-crown-on-logged-opens-time/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "swiping back from time keeps the time",
-      "file": "05-swiping-back-from-time-keeps-the-time.png"
+      "dir": "05-swiping-back-from-time-keeps-the-time",
+      "file": "05-swiping-back-from-time-keeps-the-time/final.png",
+      "doc": "05-swiping-back-from-time-keeps-the-time/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a feed moved back during a sleep ends it at the moved time",
-      "file": "06-a-feed-moved-back-during-a-sleep-ends-it-at-the-moved-time.png"
+      "dir": "06-a-feed-moved-back-during-a-sleep-ends-it-at-the-moved-time",
+      "file": "06-a-feed-moved-back-during-a-sleep-ends-it-at-the-moved-time/final.png",
+      "doc": "06-a-feed-moved-back-during-a-sleep-ends-it-at-the-moved-time/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a feed moved to before the sleep began leaves it running",
-      "file": "07-a-feed-moved-to-before-the-sleep-began-leaves-it-running.png"
+      "dir": "07-a-feed-moved-to-before-the-sleep-began-leaves-it-running",
+      "file": "07-a-feed-moved-to-before-the-sleep-began-leaves-it-running/final.png",
+      "doc": "07-a-feed-moved-to-before-the-sleep-began-leaves-it-running/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "moving a sleep's start",
-      "file": "08-moving-a-sleep-s-start.png"
+      "dir": "08-moving-a-sleep-s-start",
+      "file": "08-moving-a-sleep-s-start/final.png",
+      "doc": "08-moving-a-sleep-s-start/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a wake-up stays a minute after the sleep's start",
-      "file": "09-a-wake-up-stays-a-minute-after-the-sleep-s-start.png"
+      "dir": "09-a-wake-up-stays-a-minute-after-the-sleep-s-start",
+      "file": "09-a-wake-up-stays-a-minute-after-the-sleep-s-start/final.png",
+      "doc": "09-a-wake-up-stays-a-minute-after-the-sleep-s-start/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

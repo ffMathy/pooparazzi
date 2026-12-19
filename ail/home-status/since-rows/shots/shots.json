@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "a diaper shows in the second row",
-      "file": "01-a-diaper-shows-in-the-second-row.png"
+      "dir": "01-a-diaper-shows-in-the-second-row",
+      "file": "01-a-diaper-shows-in-the-second-row/final.png",
+      "doc": "01-a-diaper-shows-in-the-second-row/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "tapping the diaper row opens the diaper",
-      "file": "02-tapping-the-diaper-row-opens-the-diaper.png"
+      "dir": "02-tapping-the-diaper-row-opens-the-diaper",
+      "file": "02-tapping-the-diaper-row-opens-the-diaper/final.png",
+      "doc": "02-tapping-the-diaper-row-opens-the-diaper/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "after waking the first row reads Awake",
-      "file": "03-after-waking-the-first-row-reads-awake.png"
+      "dir": "03-after-waking-the-first-row-reads-awake",
+      "file": "03-after-waking-the-first-row-reads-awake/final.png",
+      "doc": "03-after-waking-the-first-row-reads-awake/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "tapping the Awake row opens the last sleep",
-      "file": "04-tapping-the-awake-row-opens-the-last-sleep.png"
+      "dir": "04-tapping-the-awake-row-opens-the-last-sleep",
+      "file": "04-tapping-the-awake-row-opens-the-last-sleep/final.png",
+      "doc": "04-tapping-the-awake-row-opens-the-last-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "while asleep the first row is the last feed",
-      "file": "05-while-asleep-the-first-row-is-the-last-feed.png"
+      "dir": "05-while-asleep-the-first-row-is-the-last-feed",
+      "file": "05-while-asleep-the-first-row-is-the-last-feed/final.png",
+      "doc": "05-while-asleep-the-first-row-is-the-last-feed/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

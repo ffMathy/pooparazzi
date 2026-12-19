@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "a new install follows the phone's language",
-      "file": "01-a-new-install-follows-the-phone-s-language.png"
+      "dir": "01-a-new-install-follows-the-phone-s-language",
+      "file": "01-a-new-install-follows-the-phone-s-language/final.png",
+      "doc": "01-a-new-install-follows-the-phone-s-language/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "choosing dansk",
-      "file": "02-choosing-dansk.png"
+      "dir": "02-choosing-dansk",
+      "file": "02-choosing-dansk/final.png",
+      "doc": "02-choosing-dansk/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }
