@@ -7,7 +7,7 @@
 # .ail/live/ready says the window shows the app; this then stays up until ail stops it, which closes the app.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
-LIVE="$PWD/.ail/live"
+LIVE="${LIVE_DIR:-$PWD/.ail/live}"
 PORT="${LIVE_PORT:-47811}"
 : "${DISPLAY:?ail gives the app a DISPLAY to show its window on}"
 

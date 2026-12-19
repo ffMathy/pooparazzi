@@ -4,7 +4,7 @@
 // a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
 // right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir), and under
 // that list its buttons start the app again with no data, as a new install on a phone in the US, the UK or Denmark,
-// and switch the phone's clock between real time and 0.85 s per action.
+// and switch the phone's clock between real time, 0.85 s per action and 0.3 s per action.
 import java.awt.*;
 import java.awt.event.*;
 import java.awt.image.BufferedImage;
@@ -85,7 +85,8 @@ public class Viewer {
                     else if (e.getY() >= height && e.getX() < width) out.println("back"); // the bar's Back button
                     else {
                         int b = buttonAt(e.getX(), e.getY());
-                        if (b == 3) out.println(stepClock ? "clock real" : "clock step");
+                        // Real time, then 0.85 s per action, then 0.3 s, then real time again.
+                        if (b == 3) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b >= 0) { out.println(BUTTONS[b][0]); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
                     }
                 }
@@ -124,13 +125,13 @@ public class Viewer {
         }
 
         volatile String region = "en-US";
-        volatile boolean stepClock;
+        volatile int step; // ms per action of the step clock, 0 for real time
 
         void status(File file) {
             try {
                 String[] words = java.nio.file.Files.readString(file.toPath(), StandardCharsets.UTF_8).trim().split(" ");
                 region = words[0];
-                stepClock = words.length > 1 && words[1].equals("step");
+                step = words.length > 1 && words[1].matches("\\d+") ? Integer.parseInt(words[1]) : 0;
                 repaint();
             } catch (IOException e) { /* being replaced */ }
         }
@@ -183,27 +184,28 @@ public class Viewer {
             g2.fillRect(width, height, PANEL, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < BUTTONS.length; i++) {
-                String label = i == 3 ? (stepClock ? "Clock: 0.85 s per action" : "Clock: real time") : BUTTONS[i][1];
-                boolean on = i == 3 ? stepClock : BUTTONS[i][0].endsWith(region);
+                String label = i == 3 ? (step > 0 ? "Clock: " + (step / 1000.0) + " s per action" : "Clock: real time") : BUTTONS[i][1];
+                boolean on = i == 3 ? step > 0 : BUTTONS[i][0].endsWith(region);
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
                 g2.setColor(new Color(0xe8, 0xe8, 0xe8));
                 g2.drawString(label, buttonLeft(i) + (buttonWidth(i) - g2.getFontMetrics().stringWidth(label)) / 2, cy + 4);
             }
             // What the buttons do, and what this phone lacks, so it is not taken for the app's doing.
-            int ny = height - 62;
+            int ny = height - 78;
             g2.setColor(new Color(0x2a, 0x2a, 0x2a));
-            g2.fillRect(width, ny - 16, PANEL, 78);
+            g2.fillRect(width, ny - 16, PANEL, 94);
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             g2.drawString("New: the app as just installed, no data, on a phone in that region (~10 s). Lit: the phone now.", width + 16, ny);
-            g2.drawString("Clock: with 0.85 s per action the phone's time stands still between your actions (until New), for quick", width + 16, ny + 16);
-            g2.drawString("sequences (two taps within 2 s); with real time it runs on, as for a wait. Test phone (Robolectric):", width + 16, ny + 32);
-            g2.drawString("no Play services or watch app, so the top bar's \"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 48);
+            g2.drawString("Clock (tap to change: real time, 0.85 s, 0.3 s per action): stepped, the phone's time stands still between", width + 16, ny + 16);
+            g2.drawString("your actions (until New), for quick sequences (taps within 2 s; 0.3 s for within 600 ms); a tap on an empty", width + 16, ny + 32);
+            g2.drawString("spot lets one step go by. Test phone (Robolectric): no Play services or watch app, so the top bar's", width + 16, ny + 48);
+            g2.drawString("\"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 64);
             // The screen reader's list.
             int x = width + 16, y = 24, right = width + PANEL - 12;
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
-            g2.fillRect(width, 0, PANEL, height - 78);
+            g2.fillRect(width, 0, PANEL, height - 94);
             g2.setColor(new Color(0x9a, 0xc8, 0xff));
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
             g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
@@ -213,7 +215,7 @@ public class Viewer {
             y += 20;
             for (String line : spoken) {
                 String rest = "• " + line;
-                while (!rest.isEmpty() && y < height - 84) {
+                while (!rest.isEmpty() && y < height - 100) {
                     int n = rest.length();
                     while (n > 1 && fm.stringWidth(rest.substring(0, n)) > right - x) n--;
                     if (n < rest.length()) { int sp = rest.lastIndexOf(' ', n); if (sp > 2) n = sp; }
