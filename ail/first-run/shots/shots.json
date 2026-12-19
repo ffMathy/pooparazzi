@@ -1,0 +1,41 @@
+{
+  "node": "FirstRun",
+  "shots": [
+    {
+      "test": "a new install starts with your baby",
+      "dir": "01-a-new-install-starts-with-your-baby",
+      "file": "01-a-new-install-starts-with-your-baby/final.png",
+      "doc": "01-a-new-install-starts-with-your-baby/README.md",
+      "ok": true,
+      "why": "After a fresh US install with nothing logged, the app opens on the \"Your baby\" screen (Name field, Add birth date, Continue, Skip for now), not Home. No Welcome, sign-in, account, consent or backup screen came first. The screen-reader list mentions no account or backup; it only notes that names stay on this phone and the watch.",
+      "steps": [
+        {
+          "action": "click at 370,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-01.png"
+        }
+      ]
+    },
+    {
+      "test": "skipping both ends on Home",
+      "dir": "02-skipping-both-ends-on-home",
+      "file": "02-skipping-both-ends-on-home/final.png",
+      "doc": "02-skipping-both-ends-on-home/README.md",
+      "ok": true,
+      "why": "After Skip for now and Skip on the introduction, Home shows. Its top bar reads \"Baby\" (unnamed), Last fed reads \"No feeds yet\", and Today counts 0 feeds, 0 pee and 0 poop, so nothing is logged.",
+      "steps": [
+        {
+          "action": "click at 370,712",
+          "file": "02-skipping-both-ends-on-home/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-skipping-both-ends-on-home/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "02-skipping-both-ends-on-home/step-03.png"
+        }
+      ]
+    }
+  ]
+}
