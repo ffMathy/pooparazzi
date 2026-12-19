@@ -101,8 +101,16 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         Locale.setDefault(locale)
         writeStatus()
         val graph = phoneClock()
-        if (System.getProperty("live.week") == "yes") logWeek(graph)
-        System.getProperty("live.logs")?.let { logGiven(graph, it) } ?: File(dir, "logs.txt").delete()
+        try {
+            if (System.getProperty("live.week") == "yes") logWeek(graph)
+            System.getProperty("live.logs")?.let { logGiven(graph, it) } ?: File(dir, "logs.txt").delete()
+        } catch (e: Exception) {
+            // Kept, what failed would fail every install after this one too, until none were left.
+            System.clearProperty("live.logs")
+            System.clearProperty("live.week")
+            File(dir, "logs.txt").writeText("The logs could not be logged, so New will log none until they are typed again: $e")
+            throw e
+        }
         try {
             ActivityScenario.launch(MainActivity::class.java).use {
                 // From here frames come as the phone's clock passes their vsync, as on a phone, never by themselves: an
@@ -233,7 +241,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         val shown = DateTimeFormatter.ofPattern("EEE d MMM HH:mm", Locale.US).withZone(zone)
         val logged = mutableListOf<String>()
         val unread = mutableListOf<String>()
-        val entries = mutableListOf<Entry>()
+        val entries = mutableListOf<Pair<Entry, String>>()
         for (part in text.split(';').map { it.trim().lowercase() }.filter { it.isNotEmpty() }) {
             val m = Regex("""(food|breast|bottle|feed|pee\+poop|poop\+pee|pee|poop|sleep)\s+(.+?)(?:\s+to\s+(.+))?""").matchEntire(part)
             val kind = m?.groupValues?.get(1)
@@ -243,7 +251,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             val fine = start != null && start <= now && (kind == "sleep") == until.isNotEmpty() &&
                 (until.isEmpty() || until == "now" || (end != null && end in (start + 1)..now))
             if (!fine) { unread += part; continue }
-            entries += when (kind) {
+            val entry = when (kind) {
                 "food" -> Entry.feed(FeedType.FOOD, start!!)
                 "breast" -> Entry.breastfeed(start!!, BreastSide.LEFT_THEN_RIGHT)
                 "bottle" -> Entry.feed(FeedType.BOTTLE, start!!)
@@ -253,15 +261,24 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                 "sleep" -> Entry.sleep(start!!, end)
                 else -> Entry.diaper(start!!, pee = true, poop = true)
             }
-            logged += "$kind ${shown.format(Instant.ofEpochMilli(start!!))}" +
+            entries += entry to "$kind ${shown.format(Instant.ofEpochMilli(start!!))}" +
                 if (kind != "sleep") "" else end?.let { " to " + shown.format(Instant.ofEpochMilli(it)) } ?: ", still running"
         }
-        runBlocking { entries.forEach { graph.repository.add(it) } }
+        // One by one, as the app would take them: what it refuses (a sleep overlapping another) is said, not logged.
+        val refused = mutableListOf<String>()
+        runBlocking {
+            for ((entry, said) in entries) {
+                runCatching { graph.repository.add(entry) }
+                    .onSuccess { logged += said }
+                    .onFailure { refused += "$said (${it.message?.replace(Regex(" [0-9a-f]{8}-[0-9a-f-]{27}"), "")?.take(80) ?: it.javaClass.simpleName})" }
+            }
+        }
         File(dir, "logs.txt").writeText(
             (if (unread.isEmpty()) "" else "Not understood, not logged: " + unread.joinToString("; ") { "\"$it\"" } + "\n") +
+                (if (refused.isEmpty()) "" else "The app refused, not logged: " + refused.joinToString("; ") + "\n") +
                 "Logged (now ${shown.format(Instant.ofEpochMilli(now))}): " + logged.joinToString("; ").ifEmpty { "nothing" },
         )
-        println("live: logged ${entries.size} given entries")
+        println("live: logged ${logged.size} given entries")
     }
 
     /**

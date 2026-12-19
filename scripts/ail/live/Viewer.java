@@ -279,7 +279,7 @@ public class Viewer {
             g2.drawString("×", width + PANEL - 26, ly + 27);
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             String said = logsSaid.replace('\n', ' ');
-            g2.setColor(said.startsWith("Not understood") ? new Color(0xff, 0x90, 0x80) : new Color(0xa8, 0xd8, 0xa0));
+            g2.setColor(!said.startsWith("Logged") ? new Color(0xff, 0x90, 0x80) : new Color(0xa8, 0xd8, 0xa0));
             FontMetrics sm = g2.getFontMetrics();
             for (int i = 0; i < 2 && !said.isEmpty(); i++) {
                 int n = said.length();
