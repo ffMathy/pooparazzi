@@ -1,6 +1,6 @@
 # AddBaby · adding a baby with a birth date
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After Add birth date, picking 19 Dec, OK and Add, the new baby's pill in Settings reads "Born Dec 19, 2026". That is today (2026-12-19).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,30 @@ Then the new baby's pill in Settings reads "Born" and today's date
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a third, unnamed baby born Dec 19, 2026, added after Noa and Ida
 
-**Steps** (0)
+**Steps** (6)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="adding a baby with a birth date: the final screen">
+2. after: scroll up at 160,300<br>
+   <img src="step-02.png" width="512" alt="step 2: after: scroll up at 160,300">
+
+3. after: click at 72,423<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 72,423">
+
+4. after: click at 86,138<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 86,138">
+
+5. after: click at 276,281<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 276,281">
+
+6. after: click at 278,438<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 278,438">
+
+**The screen it ended on**, after: click at 275,289
+
+<img src="final.png" width="512" alt="adding a baby with a birth date: the final screen">

@@ -3,11 +3,50 @@
   "shots": [
     {
       "test": "a phone that can't reach the watch service",
-      "dir": "01-a-phone-that-can-t-reach-the-watch-service",
-      "file": "01-a-phone-that-can-t-reach-the-watch-service/final.png",
-      "doc": "01-a-phone-that-can-t-reach-the-watch-service/README.md",
+      "dir": "01-a-phone-that-can-t-reach-the-watch-servi",
+      "file": "01-a-phone-that-can-t-reach-the-watch-servi/final.png",
+      "doc": "01-a-phone-that-can-t-reach-the-watch-servi/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "In Settings, the Watch group reads \"Couldn't save · Tap to retry\" in the error colour, with the warning icon and an outlined \"Sync now\" pill under it. \"No watch yet\" appears nowhere: not on screen, and not in the screen reader's list either. This is on a new install (New: US) with its first run skipped, on the test phone whose watch service fails.",
+      "steps": [
+        {
+          "action": "click at 371,712",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-01.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-02.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-03.png"
+        },
+        {
+          "action": "0.9 s after click at 289,26",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 289,26",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click at 289,26",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after click at 289,26",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,400",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-08.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "what the watch face shows",
@@ -15,7 +54,29 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Under \"On the watch face\" the app lists \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked before the tap, with the hint \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After tapping \"Next poop\" its box is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "steps": [
+        {
+          "action": "click at 370,712",
+          "file": "02-what-the-watch-face-shows/step-01.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "02-what-the-watch-face-shows/step-02.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "02-what-the-watch-face-shows/step-03.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "02-what-the-watch-face-shows/step-04.png"
+        },
+        {
+          "action": "click at 160,585",
+          "file": "02-what-the-watch-face-shows/step-05.png"
+        }
+      ]
     }
   ]
 }

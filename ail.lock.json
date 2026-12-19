@@ -4,10 +4,10 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "8a8333a7e44af4c6dac307f893a3c1bb725daba9bb286b722c394af5a5bcda93",
-      "e2e": [
-        "the font licences",
-        "what about offers"
+      "key": "20758afe2ce1c7ee30d04dd61cc2ddd4c6e390662802b55f88d2102d8f48b5af",
+      "tests": [
+        "what about offers",
+        "the font licences"
       ]
     },
     "Account": {
@@ -47,11 +47,11 @@
       ]
     },
     "Babies": {
-      "key": "75988b951f4c335881f1613aed457d66fec9d23e9e45848b625eff3f947d0043",
-      "e2e": [
+      "key": "4194cece818c946b23ab17e3054db8d3ce1a53e0578a219a7675283a3fd4a008",
+      "tests": [
+        "naming the baby in settings",
         "one baby has no remove button",
-        "giving and removing a birth date in settings",
-        "naming the baby in settings"
+        "giving and removing a birth date in settings"
       ]
     },
     "BackupConsent": {
@@ -308,8 +308,8 @@
       ]
     },
     "NotificationSettings": {
-      "key": "c1052f3b16a103f7b1e4a086cce7a6375dd34e9fd47b8195619a6399dce36d51",
-      "e2e": [
+      "key": "7b081560252139e6258452372cd3b2b921cf168d0a28dfb6dc9fc7d0b7954ad4",
+      "tests": [
         "notifications not allowed yet"
       ]
     },
@@ -697,10 +697,10 @@
       ]
     },
     "WatchSettings": {
-      "key": "993153856b448e8971701d9c2c3fc33a8f1c8f1f937bc55c1f64f0144516a981",
-      "e2e": [
-        "what the watch face shows",
-        "a phone that can't reach the watch service"
+      "key": "cc4b10c0d745a032b780124921c9d0858c600de5a710efd01974c6262650f9e3",
+      "tests": [
+        "a phone that can't reach the watch service",
+        "what the watch face shows"
       ]
     },
     "WatchSide": {
