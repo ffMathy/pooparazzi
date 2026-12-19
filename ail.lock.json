@@ -2,278 +2,12 @@
   "version": 1,
   "nodes": {},
   "glue": {},
-  "hand": {
-    "About": {
-      "shots": "cc7db2512ba220dc",
-      "look": "33440a0e0bc87d7e8f129841db921c3cdaad7b0db4a575bf8b3c01b5e6db8d00"
-    },
-    "Account": {
-      "shots": "7d40752b854fc584",
-      "look": "e0f3676f3b5bc4fdd10f6abc28d572583f4cd581758e3062bb91dcac0f2cbfb6"
-    },
-    "AddBaby": {
-      "shots": "38f78232edc2652a",
-      "look": "1094ea303adbafb7e76a0435f0fec59bf250191127d00a94e07940b60be5f250"
-    },
-    "AddPastEntry": {
-      "shots": "360221f1982558e9",
-      "look": "8990d7b61088b84017599e4ce0213d3bb64c13ffa8b215d952bac00531fbd42d"
-    },
-    "Appearance": {
-      "shots": "321d318f1e9e3089",
-      "look": "5a7aa7c97ab2b44683577405e4f3e950e7fcb9a4ab2bf8d53f9cd054b6055823"
-    },
-    "Babies": {
-      "shots": "a34821f055855184",
-      "look": "d2595ff2717788501e226784d5198c81d5ac4c4e0dd7503550a4f04e345ac6e6"
-    },
-    "BackupConsent": {
-      "shots": "e9f22a7792eefad9",
-      "look": "9e9f9bae4169e8d1f3020f940a632d6e6bb3c059ebbceeec78c8a110edc33c52"
-    },
-    "BottleFeed": {
-      "shots": "31e7d86caf588259",
-      "look": "b62613df44997fd49d4cf587ed09a7ee8d6a12f8f9eb971836ed34cb35c0e831"
-    },
-    "BreastFeed": {
-      "shots": "617f56cc6964116c",
-      "look": "d8e24e8ce7e87fc35f174168a263bc23f483d8cfe9c5aeef896b6d77ec496c5d"
-    },
-    "CoverWidget": {
-      "shots": "f7f87aae5e6015b3",
-      "look": "f82d1206df26cd8d456c75b068af8c516c1b0103e85534f5eeb78d6450cefcef"
-    },
-    "DanishPhone": {
-      "shots": "eb890abe94cb3789",
-      "look": "c8f8ea0029e42cbe403131ec6546eb189355a8feb83db5848f3613535ec7fd94"
-    },
-    "DeleteEntry": {
-      "shots": "6798d36525013bb4",
-      "look": "bac3b8effb39fc9ae037b5ef6805919ea824fb8ee26e0c10ef21817f68a0c61e"
-    },
-    "Diapers": {
-      "shots": "5c6ee494a3a93b89",
-      "look": "e68fa8d31b0f54842b82c02b9e9c3e79691273e995d51556f479972f4b7af82d"
-    },
-    "DiaperWhileAsleep": {
-      "shots": "fbdb8867baf5bd06",
-      "look": "83fec65d085d13aae6f2de8b75867dbc902ea96b8c3a1071e0254f3b34fbd2c1"
-    },
-    "EditDiaper": {
-      "shots": "aea8898b9d6a2c32",
-      "look": "ca1b131bf421258adccad2cef1ab7090a3377d2827bf05b66f1047412bd800b8"
-    },
-    "EditFeed": {
-      "shots": "faad01f2b6b381a3",
-      "look": "ad33ba56e167817730754287e53c3fbc2210d7165315c8ea49842f7f177af150"
-    },
-    "EditSheet": {
-      "shots": "b750715df8109442",
-      "look": "aee31e229272a2045d2c277f85ea5f3baab4dda43e2217cbfce03d33e085e4e8"
-    },
-    "Family": {
-      "shots": "07754186835d08f8",
-      "look": "76635afb03c04269d3f76c743b47bf4d955ae8c24625952910f96774081ed5bf"
-    },
-    "Feeds": {
-      "shots": "ff6727125b271a87",
-      "look": "e42f54e60c49bd603b09aea036044e29121533f74b7ecf4c0df1914898200a25"
-    },
-    "FeedWhileAsleep": {
-      "shots": "de2f8973fb9d1af5",
-      "look": "1d41fd814b5b1d45d7c28f2caf924572302d4ad2e9deeaaef298cbb4b0ecc048"
-    },
-    "ForecastLines": {
-      "shots": "b7b20072a7aa888f",
-      "look": "7c0bd00c1426419d98c209f7cbab5f232010b9746d774d3b7a8955efc7ad47cc"
-    },
-    "ForgotToLog": {
-      "shots": "61bfc5b5ba4295ad",
-      "look": "e8c5bbfd4af38dc33234f18266ed4a635e3aa51944c88373dcb2205199ca219a"
-    },
-    "HistoryScreen": {
-      "shots": "fb20a929c55a2b79",
-      "look": "e6081d19414e84258cbb572270c6538b6e41d63b55fd33ca1a3e02f485f19a00"
-    },
-    "HomeLamp": {
-      "shots": "74724a38a2505ca2",
-      "look": "36c61bc3a54ebb0d9bdcc186c38ccceaa41dbdc7d0d9789db60002b3b3611641"
-    },
-    "HomeStatus": {
-      "shots": "1194af6f177bace5",
-      "look": "01f13a32558d38fd0e6f73fe7e8c1d4fe9ae2fa8e44cfa4333e13a3806fc14b8"
-    },
-    "Introduction": {
-      "shots": "f0951ec754b8a35e",
-      "look": "1ee1116411cc8ef30a62d387c7e182290f2a4c5c19df6bc33bb3a845cbfbd338"
-    },
-    "JoinFamily": {
-      "shots": "9e572cd59712a146",
-      "look": "2c00f5a4e39d880e0cf5b05b2b78bc35fbd7beef071149b962ed559aeaf75211"
-    },
-    "Language": {
-      "shots": "3bb2f08a2d932a51",
-      "look": "9455fb8fb52a181e80a2aea6242387ba0fce0690d73ef3869d60b75b974b85bc"
-    },
-    "LogWidget": {
-      "shots": "88ada0d4008d6833",
-      "look": "dbc0c68db8739085a9d3ce2695343932b63adcb9529765455915c51b63ed2655"
-    },
-    "NotificationSettings": {
-      "shots": "ed30d41936915461",
-      "look": "50aa913cb6512a2c0e589b003b803a97f4263987f7502bb70b834427a4464732"
-    },
-    "PoopDetails": {
-      "shots": "a1fd3f6bf25f05a0",
-      "look": "9f89bc4471323ff4ab409b0547a375378304b7b5abc6fbf0bd7281276915cc1c"
-    },
-    "QuickWidget": {
-      "shots": "058a728f52c399af",
-      "look": "ef752b0b62fa3f207e8f0b49ae63a48aa58cd65fde48013a13b1da5fa5972c4d"
-    },
-    "RemoveBaby": {
-      "shots": "12be13386295a5f5",
-      "look": "658700f1fd5d949335cd447c5b209491b8a268a9694f051c8a03efe3298ca579"
-    },
-    "RepeatDiaper": {
-      "shots": "952f279b85322425",
-      "look": "1770e70e06ca4e0660116ccea9975b669cc0ea20dd1e2846380e682cc912fb8e"
-    },
-    "RepeatFeed": {
-      "shots": "0bbd1bf1fa853f78",
-      "look": "6f0eedc4f9411f227b7c041c75ad31a89bca36514e46e640fb6c61c9d3dc8022"
-    },
-    "ReviewPrompt": {
-      "shots": "5cdadf317452b1ab",
-      "look": "2b9149901e0f8dee6f4e6e2df24237a6dfadf5154a886931c5cf563325574872"
-    },
-    "Settings": {
-      "shots": "3394b5a9903e7871",
-      "look": "64b6717b6e2817a5d7cf07ec3402f6eccde4ca5cf60d37526605601d23f3aa18"
-    },
-    "SignedIn": {
-      "shots": "7035996d140ea9da",
-      "look": "998cb2f53fd4a706f030a26accdb1e182df02b4f04bd23f36651a6b51f6fcb4e"
-    },
-    "SignIn": {
-      "shots": "4e3b7ff9795f0166",
-      "look": "e2b835b2c50c05fdd786d80d77e040f70cf60e9039253e8580489f6e256a8586"
-    },
-    "SignInLink": {
-      "shots": "f80d6a22517e81de",
-      "look": "9a39d47955a94c8d68f19bd844d7978f7201cb37a9bd9b1458ff11bd705968f3"
-    },
-    "SinceRows": {
-      "shots": "a77c22d030a4e6b2",
-      "look": "c6b10398edd380b2d31992bae2860a5b81a036881dce353bda2fb308ca7a9044"
-    },
-    "Sleep": {
-      "shots": "46c93df58d2296fc",
-      "look": "e8206e6542160f85a1fed130662ac37066bfe3b6110099d0173b67710c8b381a"
-    },
-    "SleepNotification": {
-      "shots": "c50f1a5ed1186255",
-      "look": "0184c3d518a854857e0bf2274bce8a96f657e71c3c8666f40a22648701082ae2"
-    },
-    "StartSleep": {
-      "shots": "8b9230398387890e",
-      "look": "cae5ba882f20ef7e8e0c7536648c3b89afe3644d48b8731d34bf9f59587cc6d4"
-    },
-    "StatisticsChart": {
-      "shots": "afbb94671d726a00",
-      "look": "27eef057c50779c651460ae5240511e5df21a09f92c989bd353684393af9521a"
-    },
-    "StatisticsScreen": {
-      "shots": "fa70f5dee13ca904",
-      "look": "5124d6052b6f7833d4d7fc8136b5f0785c87fd605ec872fdbc19503c40525f5a"
-    },
-    "SwitchBaby": {
-      "shots": "f4b1e2cdc51f3e2d",
-      "look": "cc4ed5cea072c54338b9a3852916493920fe3d57ad9b67e415896dd793fcf97e"
-    },
-    "TodayGrid": {
-      "shots": "a6952c607a5db159",
-      "look": "be693e49cef1784464bb01ded76cc53fe150d4a807667acd73810a33da3f56e0"
-    },
-    "TopBar": {
-      "shots": "b8921dc8f0c4bb0b",
-      "look": "9cf835e02644d002df51553dda7c0cb3a103fab9057796ad816195c83985e1ab"
-    },
-    "TypicalDay": {
-      "shots": "c84699cd2e366efc",
-      "look": "7ab19dfdeacba5c516ef40436db2dc0eab38a46b5a221e4777dcd3b231893f70"
-    },
-    "WakeUp": {
-      "shots": "335bcb00ed3530f5",
-      "look": "69951199d3013c1e01aeba758c3447792ea610cf15474b7bbe3e558976501239"
-    },
-    "Watch": {
-      "shots": "041099e78ee7aba1",
-      "look": "716446fded69ecd0dc5ff7394f8bae6766e92d7849117878be3b96628ed36a70"
-    },
-    "WatchBottle": {
-      "shots": "b743688568a924c4",
-      "look": "7b77b78ff36d42167253ef3915b7a874100cc9a98ca73fedd90e049aef654639"
-    },
-    "WatchDiaper": {
-      "shots": "68977f60b9c9a354",
-      "look": "3ed18cb79531e3a2156d62411ff8ee3e93775312dbc33fd56768f742396bae5b"
-    },
-    "WatchFeed": {
-      "shots": "948f0c67ff488b60",
-      "look": "766d85e274f02ea338640db0f55d2a12baac4e8c7bf353a25a7b6b0897df465c"
-    },
-    "WatchLogged": {
-      "shots": "cc54549c686bdb40",
-      "look": "94218a33947126f8c7c5e5fe9719ffbcb7c2b8ed09585bbcc095aa718eeca79b"
-    },
-    "WatchSettings": {
-      "shots": "d6e0e1797e59ea49",
-      "look": "313b444d6f0bb5a5b5282eb0773c3059c21498da4a708261e9a26d2e93d38739"
-    },
-    "WatchSide": {
-      "shots": "aa2ef4ab5a4244d6",
-      "look": "4c67f99dcea559707d07c1e0d7e573c1007566b0a5ff5aba792f4f08dd650887"
-    },
-    "WatchSleep": {
-      "shots": "a157ad0453af0acb",
-      "look": "baefc8a315913098973618a5057d6ebf1690671060ca714b743180f7d98efbcf"
-    },
-    "WatchTile": {
-      "shots": "4a434aa54771cacc",
-      "look": "db342ab7ddff46c07347bdbb300593ec86d06678855946521b433ae18d752b07"
-    },
-    "WatchTime": {
-      "shots": "e02e8e8d7e215ee7",
-      "look": "bf6019cab43c4a3342ae09a683f1b9acabad1fc6e95a08143d61482a7b19f277"
-    },
-    "Welcome": {
-      "shots": "bc885500011ad3aa",
-      "look": "c5bc4f3f564c69137767a75ccca40bf623e16b4ba1f5e1d0ef0af0b38e5cd565"
-    },
-    "WidgetReceipt": {
-      "shots": "0a8221ca0dca6fcd",
-      "look": "8996e8f5ec787cf2a5a6b7d6145817b0adaa1de2aa56329e1a6410dd7ae3067c"
-    },
-    "Widgets": {
-      "shots": "b32be72879b79053",
-      "look": "f416a61f052953bbf5ba7c37314c127fd9945b2662abd7eb5d70334ab27062ff"
-    },
-    "WokeUpNotification": {
-      "shots": "9a6d2dbf4e28b0c1",
-      "look": "186e6b17bcd591d56c7a4a70be04fd9a0c1190f4688ee20fc75b1dedfc98b465"
-    },
-    "YourBaby": {
-      "shots": "d9f8172cd11d6f0a",
-      "look": "4c34de2914e4afb01053f282374bac4d0cd07f5ecd8ee417f937c06d45bcece4"
-    }
-  },
   "checked": {
     "About": {
-      "key": "8a8333a7e44af4c6dac307f893a3c1bb725daba9bb286b722c394af5a5bcda93",
-      "e2e": [
-        "the font licences",
-        "what about offers"
+      "key": "20758afe2ce1c7ee30d04dd61cc2ddd4c6e390662802b55f88d2102d8f48b5af",
+      "tests": [
+        "what about offers",
+        "the font licences"
       ]
     },
     "Account": {
@@ -294,30 +28,30 @@
       ]
     },
     "AddPastEntry": {
-      "key": "7a6e5b3029e50a6e03632ffffaf9b67fd8e2a3c092b7ed2b4f3fa925cbafa2f3",
-      "e2e": [
-        "every kind of past entry is listed by its kind",
-        "a time that hasn't happened yet offers yesterday",
-        "a past sleep starts as the last 15 minutes",
-        "a past sleep can't overlap another",
+      "key": "e60ec182347c66ddbdae826aab245506840a3afa0a56ccb43830f79ff99de4ae",
+      "tests": [
         "Add entry opens a feed 15 minutes ago",
-        "adding a past sleep"
+        "a past sleep starts as the last 15 minutes",
+        "adding a past sleep",
+        "a past sleep can't overlap another",
+        "a time that hasn't happened yet offers yesterday",
+        "every kind of past entry is listed by its kind"
       ]
     },
     "Appearance": {
-      "key": "460bdf9f9adbc8ef770ca302470138717812065be6575e10e07dd89c16ae9f09",
-      "e2e": [
-        "choosing day",
+      "key": "9efee32744b0e863852a9785248c4d3024cf160cb3c9816bccc11915d1ac1c18",
+      "tests": [
+        "a new install follows auto",
         "choosing night",
-        "a new install follows auto"
+        "choosing day"
       ]
     },
     "Babies": {
-      "key": "75988b951f4c335881f1613aed457d66fec9d23e9e45848b625eff3f947d0043",
-      "e2e": [
+      "key": "4194cece818c946b23ab17e3054db8d3ce1a53e0578a219a7675283a3fd4a008",
+      "tests": [
+        "naming the baby in settings",
         "one baby has no remove button",
-        "giving and removing a birth date in settings",
-        "naming the baby in settings"
+        "giving and removing a birth date in settings"
       ]
     },
     "BackupConsent": {
@@ -329,24 +63,24 @@
       ]
     },
     "BottleFeed": {
-      "key": "3aff0a790d5ac1bfe3caaaf136f0aee418881a51d566061f8e291166a8002067",
-      "e2e": [
-        "picking the contents and the amount",
-        "logging a bottle with its contents and amount",
-        "a phone in the United States picks ounces",
+      "key": "df358e4e7ef7cc2b3918083ba78c2a6757f11338af96086ac121a7079401b2df",
+      "tests": [
         "the Bottle step",
+        "picking the contents and the amount",
         "tapping the picked contents again clears it",
-        "logging a bottle with nothing picked"
+        "logging a bottle with its contents and amount",
+        "logging a bottle with nothing picked",
+        "a phone in the United States picks ounces"
       ]
     },
     "BreastFeed": {
-      "key": "73cbee2fe27442ffe860d4ceceaf330afa4c588cd1141b3a7025e9b30ff5aa70",
-      "e2e": [
-        "logging a breast feed with its order",
-        "logging a breast feed with no side",
-        "ticking the sides in order",
+      "key": "46a65274824a6fdc171f63d3c91f5c280c27bcd58b52f885554274f91f8d9782",
+      "tests": [
         "the Breast step",
-        "unticking a side takes it out of the order"
+        "ticking the sides in order",
+        "unticking a side takes it out of the order",
+        "logging a breast feed with its order",
+        "logging a breast feed with no side"
       ]
     },
     "CoverWidget": {
@@ -366,57 +100,57 @@
       ]
     },
     "DeleteEntry": {
-      "key": "eb8792e81491bbaf583840df50561093a8e900ba09f90d42f42a6af0f29c1f84",
-      "e2e": [
+      "key": "adf05c65dad6750d32cd458f35e028dfbf193aa7a418161b91b762a24b984772",
+      "tests": [
+        "deleting from History, and Undo",
         "deleting from Home, and Undo",
-        "Done keeps the delete",
-        "deleting from History, and Undo"
+        "Done keeps the delete"
       ]
     },
     "Diapers": {
-      "key": "2b619da32d545edbc9245473e26bff713d2f6c3967d3c511e3db589bbaea1f84",
-      "e2e": [
-        "cancel logs nothing",
-        "going back logs nothing",
+      "key": "b37dbe53a7a625fc35d188ad13319388ff11a3575ce309a4c55bc30ea981165f",
+      "tests": [
         "opening the Diaper sheet",
+        "saving a pee",
         "saving pee and poop, nudged earlier",
         "saving with nothing ticked logs a plain change",
-        "saving a pee"
+        "cancel logs nothing",
+        "going back logs nothing"
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "77e2365f965c1e9e0574cd301d0fda354dab97e0628feb8b6f53a50ec522db0f",
-      "e2e": [
+      "key": "aa7d8675438f90e09800662cfdb5b5f0950605c6daabbcafcea2f5e76eab81a9",
+      "tests": [
         "the Diaper sheet says the sleep will end",
-        "a diaper before the sleep began leaves it running",
-        "saving the diaper ends the sleep"
+        "saving the diaper ends the sleep",
+        "a diaper before the sleep began leaves it running"
       ]
     },
     "EditDiaper": {
-      "key": "b84bcd6bc9ee216c5462760e7c9912d89b4fee0e7d9d585f8d7c3c675c10bbb8",
-      "e2e": [
+      "key": "0e74fc29a5f7fc0352bbae7f119f7c9e7b57d4d0239e191cd946ee41aa3fed88",
+      "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
         "a diaper with nothing ticked is a plain change"
       ]
     },
     "EditFeed": {
-      "key": "fc3c4f70ed6c3c5ecedec0311425ca27e9ba6da1ed002101f446e067af745346",
-      "e2e": [
-        "moving a feed's time",
-        "tapping the picked type clears it",
+      "key": "69a3ea2ef79f85e5a9284cd142885c3e6f63f6ce885fde89c643ab6f68161839",
+      "tests": [
         "a bottle feed's sheet",
-        "changing a feed's type to breast"
+        "changing a feed's type to breast",
+        "tapping the picked type clears it",
+        "moving a feed's time"
       ]
     },
     "EditSheet": {
-      "key": "0de3204d0c7beaef6b96b201058c46d383f7c718ade36067e5073242cb43a6c0",
-      "e2e": [
-        "Cancel keeps the entry as it was",
+      "key": "bf2b480bd3ffa93c428078dd5a1fc6be985f61d493d1e2e64467b0e7ed23aa51",
+      "tests": [
         "a History row opens its entry",
-        "waking up before falling asleep can't be saved",
+        "a nudge shows what the time was",
         "nudges add up and back",
-        "a nudge shows what the time was"
+        "waking up before falling asleep can't be saved",
+        "Cancel keeps the entry as it was"
       ]
     },
     "Family": {
@@ -430,27 +164,27 @@
       ]
     },
     "Feeds": {
-      "key": "9f8a9a62118081192e410307d4c6a636742b60d6df0c343fdd103fe11d6e56d4",
-      "e2e": [
-        "logging just the time",
+      "key": "4e3028edb832408334ea0de84c1c02410d78072287a9e6571f67d3aadee91ba5",
+      "tests": [
+        "opening the Feed sheet",
         "nudging the feed earlier",
         "logging food",
-        "opening the Feed sheet"
+        "logging just the time"
       ]
     },
     "FeedWhileAsleep": {
-      "key": "4f33f69280c9af57d20aba0a8bda193dbf28016c93f3d9248b382e5aa14c594a",
-      "e2e": [
+      "key": "5f4cccd853da77f75ff7bffc1975e838b42109b19471971475baf0f25dfac85a",
+      "tests": [
         "the sheet says the sleep will end",
-        "a feed before the sleep began leaves it running",
-        "a feed seconds after the sleep began cancels it",
         "a nudge to before the sleep began hides the note",
-        "saving the feed ends the sleep"
+        "a feed before the sleep began leaves it running",
+        "saving the feed ends the sleep",
+        "a feed seconds after the sleep began cancels it"
       ]
     },
     "FirstRun": {
-      "key": "cf33dd3b274651e7cc438ac6bbf8a7b7d13c3a49846da93341351dd772d0524a",
-      "e2e": [
+      "key": "0a8c835323acfbcf72a988d4d12d008ef24d14f3f70060f37771a1bf61cb14aa",
+      "tests": [
         "a new install starts with your baby",
         "skipping both ends on Home"
       ]
@@ -489,39 +223,39 @@
       ]
     },
     "HistoryScreen": {
-      "key": "051e9cff4ec4883411c46f781aa5126a377f0c7cb5bfdb355fff9cf2f3e8879d",
-      "e2e": [
+      "key": "4ffab521670386bf61addda3dcff54b8b611a058196113d28511c9faaf1a85f1",
+      "tests": [
+        "History of a new install",
         "today's entries, newest first",
-        "History opens Statistics, and Back returns",
         "stepping back to yesterday",
         "a sleep across midnight is listed on both days",
-        "History of a new install"
+        "History opens Statistics, and Back returns"
       ]
     },
     "HomeLamp": {
-      "key": "48747822144988499d795287bff960f79fbfa7e5c36a7f115c9aab672a7859b8",
-      "e2e": [
-        "tapping the Lamp opens the last feed",
-        "the Lamp counts the time since the last feed",
+      "key": "9e8a4bd3701ca05fea42d6d9c666323e86cf5fb6dc11fd0ab3d7c4f28f158d45",
+      "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
+        "the Lamp counts the time since the last feed",
+        "tapping the Lamp opens the last feed",
         "tapping the Lamp while asleep opens the running sleep"
       ]
     },
     "HomeStatus": {
-      "key": "6fcb2919ba8fc45c93874d2f0c708f9e123bba85e15e99b6b2ca83436dd94c29",
-      "e2e": [
+      "key": "89fc35d7bdaed179a946a30d13dbe4e6044322b43e057802161a0861699c887b",
+      "tests": [
         "a new install has nothing to show yet"
       ]
     },
     "Introduction": {
-      "key": "e00d1e3597f1b0a71098a1f118a7f5354129c8196f58a17f9356d9a16c042cb5",
-      "e2e": [
+      "key": "65dbec17efa628c08402928bd6a829af9263bde11fcde8dd488e26182caec461",
+      "tests": [
         "the six pages",
         "back on the first page can't be tapped",
+        "back turns to the page before",
         "skipping the introduction",
         "getting started",
-        "back turns to the page before",
         "the introduction from settings"
       ]
     },
@@ -538,18 +272,18 @@
       ]
     },
     "Language": {
-      "key": "5f64a47be67193eee04baee0a6ea8f2f94a0258af498662832c630bc849af612",
-      "e2e": [
+      "key": "59b372590c4ac61b25060c38fe5b5ea370b4897a88d6c13455a09ac740e08e61",
+      "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "e71c93d1bb7f2906e888931fb35a648444f6e42e8964e51c0f841cf0b4732915",
-      "e2e": [
-        "a tap outside the sheet logs nothing",
+      "key": "a4c66ddc80fc95158b08b67688ae3c92bbe61f2b0b3ce01b3ce230e8739b48aa",
+      "tests": [
         "cancel logs nothing",
         "going back logs nothing",
+        "a tap outside the sheet logs nothing",
         "Home rests a moment after a feed is logged"
       ]
     },
@@ -574,22 +308,22 @@
       ]
     },
     "NotificationSettings": {
-      "key": "c1052f3b16a103f7b1e4a086cce7a6375dd34e9fd47b8195619a6399dce36d51",
-      "e2e": [
+      "key": "7b081560252139e6258452372cd3b2b921cf168d0a28dfb6dc9fc7d0b7954ad4",
+      "tests": [
         "notifications not allowed yet"
       ]
     },
     "Pooparazzi": {
-      "key": "c850aea6ca97c092c33aca6ca646888a61006ff72f25889e996df7fad828d2a2"
+      "key": "30a053ace66b6bef0b7d9f325a8140bc805d3caa8c1bc68f3f9983adcb2cb607"
     },
     "PoopDetails": {
-      "key": "f5f4563763ff620ff6f24f62e29ecb1e32e444001501efbf512747c142b3f3fb",
-      "e2e": [
+      "key": "1c80b30b88657d8268ad4d1f606098cd4e11604d09268ee8694a58806d37e076",
+      "tests": [
         "poop reveals its colour and texture",
-        "black and pale poop show the hint, other colours don't",
-        "saving a poop with its details",
         "red poop shows the doctor hint",
-        "unticking poop clears its details"
+        "black and pale poop show the hint, other colours don't",
+        "unticking poop clears its details",
+        "saving a poop with its details"
       ]
     },
     "QuickWidget": {
@@ -611,8 +345,8 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "b0672e93208399dd0303aa9cf3631253375015902ac50b4c130a803c9ce106a6",
-      "e2e": [
+      "key": "be2ecafefc0b123a25055a0a8c0c8b3b254c3db0e1ddf33d0838570cb8313dae",
+      "tests": [
         "the same diaper again within five seconds"
       ]
     },
@@ -624,8 +358,8 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "51b7a998b7e540138e4983dcfcf6bb9165a6acde4936954f89373668a2b136b4",
-      "e2e": [
+      "key": "e0edbac95ff543e7b45b4326e09c5ead6a6ef21aa44e132c110f964843414892",
+      "tests": [
         "a new install is not asked"
       ]
     },
@@ -662,13 +396,13 @@
       ]
     },
     "SinceRows": {
-      "key": "7b8cc6fa584e28d76f6e74e1122e19c47f514cd5b977c7999818fce9d422e5eb",
-      "e2e": [
-        "while asleep the first row is the last feed",
-        "tapping the diaper row opens the diaper",
+      "key": "5bd2309294e57d51b21b6bc8945b7f1842cb49cc65a4402319791dda77d2d6b7",
+      "tests": [
         "a diaper shows in the second row",
+        "tapping the diaper row opens the diaper",
+        "after waking the first row reads Awake",
         "tapping the Awake row opens the last sleep",
-        "after waking the first row reads Awake"
+        "while asleep the first row is the last feed"
       ]
     },
     "Sleep": {
@@ -687,13 +421,13 @@
       ]
     },
     "StartSleep": {
-      "key": "27075077ade747c0e42617d2da1e4edc93d8d95ef22e76f9f575d649f5f01fe5",
-      "e2e": [
-        "nudging the start earlier",
-        "edit opens the sleep",
+      "key": "4bce67b8eb32343d16df9af315fc280e86209251bd2533e5f2fabd8e518ac492",
+      "tests": [
         "starting a sleep",
+        "nudging the start earlier",
         "done keeps the sleep running",
-        "undoing a sleep start"
+        "undoing a sleep start",
+        "edit opens the sleep"
       ]
     },
     "StatisticsChart": {
@@ -727,18 +461,18 @@
       ]
     },
     "TodayGrid": {
-      "key": "eed9c1e35630280853054b0e8094d7b72689a28b41863bbbb7a8ae0ab829a6e9",
-      "e2e": [
+      "key": "db39ddc41b1307ff16776b6a205baea0f91bb243be727b4be7bc4462da4dab90",
+      "tests": [
+        "Today before anything is logged",
         "Today counts what was logged today",
-        "tapping Today opens History",
-        "Today before anything is logged"
+        "tapping Today opens History"
       ]
     },
     "TopBar": {
-      "key": "4c9b7001ce6bb37f96a194e3c5121c736ebf2e75b846579de23d89fc7d849a5d",
-      "e2e": [
-        "the top bar opens History, Statistics and Settings",
-        "the top bar of a new install"
+      "key": "f95c32e342baae785f5c34d5887b69a5716548b0ed8e8475d348935fd9c234c9",
+      "tests": [
+        "the top bar of a new install",
+        "the top bar opens History, Statistics and Settings"
       ]
     },
     "TypicalDay": {
@@ -749,132 +483,368 @@
       ]
     },
     "WakeUp": {
-      "key": "65b8e0e2b1fa6ba28e435dfc7155e2fdf7de0ffe409aed38c3ecd6ec9110ee4a",
-      "e2e": [
-        "undoing a cancelled sleep",
-        "undoing a wake-up",
+      "key": "fd9b473202ceedc3a5a714c27694abb5bdb5c0ae249465ddd2486b801b5c9fb0",
+      "tests": [
         "waking up",
+        "undoing a wake-up",
         "going back from the receipt keeps the log",
-        "a sleep ended within a minute is cancelled"
+        "a sleep ended within a minute is cancelled",
+        "undoing a cancelled sleep"
       ]
     },
     "Watch": {
-      "key": "94a3660b4e54223b92a03495e6894ab2ce3a173b47c01075dee3af89d05d691a",
-      "e2e": [
-        "main while the baby sleeps",
-        "main shows how long since the last feed and diaper",
-        "main after waking up",
-        "a fresh watch has nothing logged"
+      "key": "21d8dcb031e8d8e83a93f30f43b5df574628bf938ad636f04b20f99c4004d696",
+      "elsewhere": [
+        {
+          "test": "a fresh watch has nothing logged",
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator, freshly installed"
+        },
+        {
+          "test": "main shows how long since the last feed and diaper",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "main while the baby sleeps",
+          "needs": "the Pooparazzi Wear OS watch app on a Wear OS watch or watch emulator"
+        },
+        {
+          "test": "main after waking up",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchBottle": {
-      "key": "79f7577f51bd6e6195c749245b888de66f0d6442770cb6036239b5e7caaf5faa",
-      "e2e": [
-        "an amount chip sets the amount",
-        "the bottle screen",
-        "a second tap within half a second keeps a choice",
-        "stepping the amount",
-        "the chips follow the last bottle",
-        "saving a bottle"
+      "key": "61e9bb57ae03019e2f2c8cd3afa07d94a4f3feaecef978c7dae910e981f9ce32",
+      "elsewhere": [
+        {
+          "test": "the bottle screen",
+          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+        },
+        {
+          "test": "a second tap within half a second keeps a choice",
+          "needs": "a Wear OS watch (or watch emulator) set to US English, running the Pooparazzi watch app"
+        },
+        {
+          "test": "stepping the amount",
+          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+        },
+        {
+          "test": "an amount chip sets the amount",
+          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+        },
+        {
+          "test": "saving a bottle",
+          "needs": "a Wear OS watch (or watch emulator) set to US English, with the Pooparazzi watch app paired to the phone"
+        },
+        {
+          "test": "the chips follow the last bottle",
+          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app, set to US English"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchComplications": {
-      "key": "a608d71b969574c04f248fcf4fa6e3ce5842a569d91ffdceabd4afbc824590b9",
-      "e2e": [
-        "tapping a complication opens the app",
-        "complications while asleep",
-        "complications after a feed and a pee",
-        "complications before anything is logged"
+      "key": "5399abc49ac90be08bada58479301988731010d9badc62e1931d845f38df256c",
+      "elsewhere": [
+        {
+          "test": "complications before anything is logged",
+          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app installed and a watch face holding all four of its complications"
+        },
+        {
+          "test": "complications after a feed and a pee",
+          "needs": "A Wear OS watch (or emulator) with the Pooparazzi watch app, on a face with the four Pooparazzi complications"
+        },
+        {
+          "test": "complications while asleep",
+          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app, with a watch face holding its complications"
+        },
+        {
+          "test": "tapping a complication opens the app",
+          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app installed and a face showing its \"Asleep or awake\" complication"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchDiaper": {
-      "key": "559ffb779a3f7c0c24065a01fae4de62a4de8ff3d141b93bbe6e7d0204428b1b",
-      "e2e": [
-        "the diaper screen",
-        "a plain change",
-        "poop shows its colour and texture",
-        "pee alone",
-        "unticking poop keeps its choices hidden",
-        "logging pee and poop with a colour and texture"
+      "key": "4b1a66e87c62cc2e4ee4e8bbb592edc77c68547e330cbbd50ff94568e99306c5",
+      "elsewhere": [
+        {
+          "test": "the diaper screen",
+          "needs": "the Pooparazzi Wear OS watch app on a watch or Wear OS emulator"
+        },
+        {
+          "test": "poop shows its colour and texture",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "logging pee and poop with a colour and texture",
+          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "unticking poop keeps its choices hidden",
+          "needs": "Pooparazzi's Wear OS watch app, on a watch or a Wear OS emulator"
+        },
+        {
+          "test": "a plain change",
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
+        },
+        {
+          "test": "pee alone",
+          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchFeed": {
-      "key": "9be0eb770d1f57ff6d201192a9a96caccbf06cd53b09faa39cbc2b3b48c6e243",
-      "e2e": [
-        "the same feed twice within five seconds",
-        "logging just the time of a feed",
-        "the feed type screen",
-        "swiping back from feed type logs nothing",
-        "logging food on the watch"
+      "key": "dc6ea35d9e5b102cbd96135f88c9504d859d2467cc738adecb74e3cca77f7736",
+      "elsewhere": [
+        {
+          "test": "the feed type screen",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "logging food on the watch",
+          "needs": "a Wear OS watch (or watch emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "logging just the time of a feed",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "the same feed twice within five seconds",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "swiping back from feed type logs nothing",
+          "needs": "the Pooparazzi Wear OS watch app, running on a Wear OS watch or watch emulator"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchLogged": {
-      "key": "a722194e88996b1135a2f8d233e435600a0cf4ad0ee2890410a6503969216db2",
-      "e2e": [
-        "undo takes a watch log back",
-        "undoing a wake-up resumes the sleep",
-        "tapping the background closes logged",
-        "logged ignores taps for its first second",
-        "logged closes after five seconds",
-        "a feed during a sleep wakes the baby too",
-        "a log within a minute of falling asleep cancels the sleep",
-        "logged says the log is kept on the watch"
+      "key": "affdf3e2a30f7f936c81ac4909957f056ddcc8e71b453a842dd868df7738c044",
+      "elsewhere": [
+        {
+          "test": "logged closes after five seconds",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "logged ignores taps for its first second",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "tapping the background closes logged",
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator"
+        },
+        {
+          "test": "undo takes a watch log back",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "undoing a wake-up resumes the sleep",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "a feed during a sleep wakes the baby too",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "undoing a feed during a sleep leaves the sleep running",
+          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+        },
+        {
+          "test": "a log within a minute of falling asleep cancels the sleep",
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator"
+        },
+        {
+          "test": "logged says the log is kept on the watch",
+          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app, with its paired phone out of reach"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchOngoing": {
-      "key": "48e41fd89411221cce7dfcc0b87829e2d7f03c38e30e893f61f4a050c7431041",
-      "e2e": [
-        "tapping the ongoing activity opens main",
-        "a running sleep shows on the watch face",
-        "no ongoing activity while awake with nothing predicted"
+      "key": "6edf87f4df0d0f28697e98df5a5446839eff277c0e775c96f972646e90eb83c6",
+      "elsewhere": [
+        {
+          "test": "a running sleep shows on the watch face",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with notification permission allowed"
+        },
+        {
+          "test": "no ongoing activity while awake with nothing predicted",
+          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with a fresh install and nothing logged"
+        },
+        {
+          "test": "tapping the ongoing activity opens main",
+          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app installed and notification permission allowed"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchSettings": {
-      "key": "993153856b448e8971701d9c2c3fc33a8f1c8f1f937bc55c1f64f0144516a981",
-      "e2e": [
-        "what the watch face shows",
-        "a phone that can't reach the watch service"
+      "key": "cc4b10c0d745a032b780124921c9d0858c600de5a710efd01974c6262650f9e3",
+      "tests": [
+        "a phone that can't reach the watch service",
+        "what the watch face shows"
       ]
     },
     "WatchSide": {
-      "key": "be605ee8f1294b362626cb82dc36b30129c37f544e89074f02f799c1d0aee979",
-      "e2e": [
-        "unticking a side moves the other one first",
-        "saving a breast feed with no side",
-        "the side screen",
-        "ticking both sides records their order",
-        "swiping back from side returns to feed type"
+      "key": "71d56d26520280e9ba67e0cbf5297a3056fef4bfb38b766973f32347f67db90b",
+      "elsewhere": [
+        {
+          "test": "the side screen",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, set to US English"
+        },
+        {
+          "test": "ticking both sides records their order",
+          "needs": "a Wear OS watch (round, about 227dp) running the Pooparazzi watch app, set to US English"
+        },
+        {
+          "test": "unticking a side moves the other one first",
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator (227dp round, set to US English)"
+        },
+        {
+          "test": "saving a breast feed with no side",
+          "needs": "the Pooparazzi Wear OS watch app on a watch or Wear OS emulator (set to US English)"
+        },
+        {
+          "test": "swiping back from side returns to feed type",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, set to US English"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchSleep": {
-      "key": "df236146fefb9b69eb43ca81cefa767741136df80daa2e121ac0e05bb85a98c1",
-      "e2e": [
-        "waking up on the watch",
-        "waking up within a minute cancels the sleep on the watch",
-        "a second tap within two seconds changes nothing on the watch",
-        "starting a sleep on the watch"
+      "key": "6152079d2244405876295b3f35b181a2ba4abc1a7f8e589e7ce5bca58d4267b6",
+      "elsewhere": [
+        {
+          "test": "starting a sleep on the watch",
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator"
+        },
+        {
+          "test": "a second tap within two seconds changes nothing on the watch",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "waking up on the watch",
+          "needs": "a Wear OS watch (or Wear emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "waking up within a minute cancels the sleep on the watch",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchTile": {
-      "key": "af487f1f708de54e1b273a02a34cc06a5d704ac531489f5f8ef8ccbc115b621e",
-      "e2e": [
-        "the tile's background opens logged with undo at once",
-        "the tile shows the last feed and diaper",
-        "starting a sleep from the tile",
-        "the tile's rows open the app",
-        "a fresh tile"
+      "key": "6db37301b4689bdc31eb7665d5dfd785ccdf1fd1879e142fde2039fbabdf3c18",
+      "elsewhere": [
+        {
+          "test": "a fresh tile",
+          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi freshly installed, swiping from the watch face to its Tile"
+        },
+        {
+          "test": "the tile shows the last feed and diaper",
+          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi's watch app installed and its Tile added"
+        },
+        {
+          "test": "starting a sleep from the tile",
+          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app and its Tile added"
+        },
+        {
+          "test": "the tile's background opens logged with undo at once",
+          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app and its Tile added"
+        },
+        {
+          "test": "the tile's background moves a running sleep's start",
+          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app and its Tile added"
+        },
+        {
+          "test": "the tile's rows open the app",
+          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi's Tile added"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchTime": {
-      "key": "776d2705ec6ab42f968d2d4e54cf314f818b2afe59b64b63b5d102263c444fe1",
-      "e2e": [
-        "swiping back from time keeps the time",
-        "moving a feed's time back ten minutes",
-        "moving a feed's time",
-        "turning the crown on logged opens time",
-        "the crown moves the time a minute a step",
-        "a wake-up stays a minute after the sleep's start",
-        "moving a sleep's start"
+      "key": "8fc4b754e19b3904d02ebb878b760d7dab587590fc6370964da83223bf241389",
+      "elsewhere": [
+        {
+          "test": "moving a feed's time",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "moving a feed's time back ten minutes",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "the crown moves the time a minute a step",
+          "needs": "the Pooparazzi Wear OS watch app on a watch (or a Wear OS emulator) with a rotating crown or bezel"
+        },
+        {
+          "test": "turning the crown on logged opens time",
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator with a rotary crown"
+        },
+        {
+          "test": "swiping back from time keeps the time",
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, with a crown and swipe-back"
+        },
+        {
+          "test": "a feed moved back during a sleep ends it at the moved time",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with its crown and edge button"
+        },
+        {
+          "test": "a feed moved to before the sleep began leaves it running",
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or a Wear OS emulator, with a crown"
+        },
+        {
+          "test": "a diaper moved to before the sleep began leaves it running",
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator"
+        },
+        {
+          "test": "moving a sleep's start",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "moving a running sleep's start from main",
+          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "the crown on main moves a running sleep's start",
+          "needs": "a Wear OS watch (or Wear OS emulator) with a rotating crown, running the Pooparazzi watch app"
+        },
+        {
+          "test": "the crown on main does nothing while awake",
+          "needs": "the Pooparazzi Wear OS watch app on a Wear OS watch or emulator with a rotary crown"
+        },
+        {
+          "test": "a wake-up stays a minute after the sleep's start",
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator with a rotating crown"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "Welcome": {

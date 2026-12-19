@@ -5,7 +5,7 @@ baby fed, or none, and Log feed. The next feed starts from the side the last
 one ended on, so the order is what Home shows.
 
 ```ail
-node BreastFeed : flow   level: experience
+node BreastFeed : flow   level: 2-experience
   why   The side the baby fed on last decides where the next feed starts, so the
         order is worth one or two more taps, but never required.   <- Feeds
   what

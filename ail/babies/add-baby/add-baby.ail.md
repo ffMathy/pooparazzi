@@ -4,7 +4,7 @@
 both optional. Adding does not change which baby the phone shows.
 
 ```ail
-node AddBaby : flow   level: experience
+node AddBaby : flow   level: 2-experience
   why   Twins or a sibling should get their own log in a few taps, without the
         phone switching away from the baby the parent is looking after.   <- Babies
   what

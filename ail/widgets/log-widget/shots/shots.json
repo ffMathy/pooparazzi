@@ -3,27 +3,51 @@
   "shots": [
     {
       "test": "a new widget has nothing to show yet",
-      "file": "01-a-new-widget-has-nothing-to-show-yet.png"
+      "dir": "01-a-new-widget-has-nothing-to-show-yet",
+      "file": "01-a-new-widget-has-nothing-to-show-yet/final.png",
+      "doc": "01-a-new-widget-has-nothing-to-show-yet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the sleep button says how long the baby has slept",
-      "file": "02-the-sleep-button-says-how-long-the-baby-has-slept.png"
+      "dir": "02-the-sleep-button-says-how-long-the-baby-has-slept",
+      "file": "02-the-sleep-button-says-how-long-the-baby-has-slept/final.png",
+      "doc": "02-the-sleep-button-says-how-long-the-baby-has-slept/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "after waking the sleep button says how long the baby is awake",
-      "file": "03-after-waking-the-sleep-button-says-how-long-the-baby-is-awak.png"
+      "dir": "03-after-waking-the-sleep-button-says-how-long-the-baby-is-awak",
+      "file": "03-after-waking-the-sleep-button-says-how-long-the-baby-is-awak/final.png",
+      "doc": "03-after-waking-the-sleep-button-says-how-long-the-baby-is-awak/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Feed says when the next feed is expected",
-      "file": "04-feed-says-when-the-next-feed-is-expected.png"
+      "dir": "04-feed-says-when-the-next-feed-is-expected",
+      "file": "04-feed-says-when-the-next-feed-is-expected/final.png",
+      "doc": "04-feed-says-when-the-next-feed-is-expected/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a small log widget keeps only the icons",
-      "file": "05-a-small-log-widget-keeps-only-the-icons.png"
+      "dir": "05-a-small-log-widget-keeps-only-the-icons",
+      "file": "05-a-small-log-widget-keeps-only-the-icons/final.png",
+      "doc": "05-a-small-log-widget-keeps-only-the-icons/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a log widget that is not tall enough has no status row",
-      "file": "06-a-log-widget-that-is-not-tall-enough-has-no-status-row.png"
+      "dir": "06-a-log-widget-that-is-not-tall-enough-has-no-status-row",
+      "file": "06-a-log-widget-that-is-not-tall-enough-has-no-status-row/final.png",
+      "doc": "06-a-log-widget-that-is-not-tall-enough-has-no-status-row/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

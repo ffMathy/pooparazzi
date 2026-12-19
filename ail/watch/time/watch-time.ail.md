@@ -7,7 +7,7 @@ sleep's start and a wake-up. A running sleep's start moves there at any time
 while it runs: Main's "Asleep" title or the crown on Main, or the Tile, open it.
 
 ```ail
-node WatchTime : flow   level: experience
+node WatchTime : flow   level: 2-experience
   why   The parent often logs on the watch a while after it happened; the time is
         fixed right after logging, with the crown, never on the way in.   <- Watch
   what

@@ -7,7 +7,7 @@ average as a dashed line, a pressed bar's day, value and kinds, and grey bars
 for days unlike the others.
 
 ```ail
-node StatisticsChart : flow   level: experience
+node StatisticsChart : flow   level: 2-experience
   why   An average hides a trend and an odd day; the chart shows both, and a day the
         parent half forgot must not drag the average down. A count hides its mix:
         "8 feeds" reads differently as 8 breast feeds or as 5 and 3 bottles, and a

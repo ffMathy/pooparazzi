@@ -3,31 +3,59 @@
   "shots": [
     {
       "test": "an invite asks first",
-      "file": "01-an-invite-asks-first.png"
+      "dir": "01-an-invite-asks-first",
+      "file": "01-an-invite-asks-first/final.png",
+      "doc": "01-an-invite-asks-first/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "joining",
-      "file": "02-joining.png"
+      "dir": "02-joining",
+      "file": "02-joining/final.png",
+      "doc": "02-joining/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "not now",
-      "file": "03-not-now.png"
+      "dir": "03-not-now",
+      "file": "03-not-now/final.png",
+      "doc": "03-not-now/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an invite opened while signed out",
-      "file": "04-an-invite-opened-while-signed-out.png"
+      "dir": "04-an-invite-opened-while-signed-out",
+      "file": "04-an-invite-opened-while-signed-out/final.png",
+      "doc": "04-an-invite-opened-while-signed-out/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an invite that was used",
-      "file": "05-an-invite-that-was-used.png"
+      "dir": "05-an-invite-that-was-used",
+      "file": "05-an-invite-that-was-used/final.png",
+      "doc": "05-an-invite-that-was-used/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an invite from your own family",
-      "file": "06-an-invite-from-your-own-family.png"
+      "dir": "06-an-invite-from-your-own-family",
+      "file": "06-an-invite-from-your-own-family/final.png",
+      "doc": "06-an-invite-from-your-own-family/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a link that isn't an invite",
-      "file": "07-a-link-that-isn-t-an-invite.png"
+      "dir": "07-a-link-that-isn-t-an-invite",
+      "file": "07-a-link-that-isn-t-an-invite/final.png",
+      "doc": "07-a-link-that-isn-t-an-invite/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

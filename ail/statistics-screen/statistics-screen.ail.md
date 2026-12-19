@@ -15,7 +15,7 @@ typical-day/typical-day.ail.md              TypicalDay: when things usually happ
 ```
 
 ```ail
-node StatisticsScreen : flow   level: experience
+node StatisticsScreen : flow   level: 2-experience
   why   Parents, health visitors and doctors ask "how many feeds a day, how much
         sleep?" about weeks, not about today; the answer must not count the
         days nothing was logged.   <- Pooparazzi

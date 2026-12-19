@@ -4,7 +4,7 @@ The first time the app opens in a build with a backup and nobody signed in, it
 explains the choice before anything else: only on this phone, or backed up.
 
 ```ail
-node Welcome : flow   level: experience
+node Welcome : flow   level: 2-experience
   why   A parent must know, before logging, that without an account the log lives only
         on this phone, and that an account can come later.   <- Account
   what

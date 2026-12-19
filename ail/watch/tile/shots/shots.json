@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "a fresh tile",
-      "file": "01-a-fresh-tile.png"
+      "dir": "01-a-fresh-tile",
+      "file": "01-a-fresh-tile/final.png",
+      "doc": "01-a-fresh-tile/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the tile shows the last feed and diaper",
-      "file": "02-the-tile-shows-the-last-feed-and-diaper.png"
+      "dir": "02-the-tile-shows-the-last-feed-and-diaper",
+      "file": "02-the-tile-shows-the-last-feed-and-diaper/final.png",
+      "doc": "02-the-tile-shows-the-last-feed-and-diaper/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "starting a sleep from the tile",
-      "file": "03-starting-a-sleep-from-the-tile.png"
+      "dir": "03-starting-a-sleep-from-the-tile",
+      "file": "03-starting-a-sleep-from-the-tile/final.png",
+      "doc": "03-starting-a-sleep-from-the-tile/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the tile's background opens logged with undo at once",
-      "file": "04-the-tile-s-background-opens-logged-with-undo-at-once.png"
+      "dir": "04-the-tile-s-background-opens-logged-with-undo-at-once",
+      "file": "04-the-tile-s-background-opens-logged-with-undo-at-once/final.png",
+      "doc": "04-the-tile-s-background-opens-logged-with-undo-at-once/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the tile's rows open the app",
-      "file": "05-the-tile-s-rows-open-the-app.png"
+      "dir": "05-the-tile-s-rows-open-the-app",
+      "file": "05-the-tile-s-rows-open-the-app/final.png",
+      "doc": "05-the-tile-s-rows-open-the-app/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

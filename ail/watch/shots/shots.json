@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "a fresh watch has nothing logged",
-      "file": "01-a-fresh-watch-has-nothing-logged.png"
+      "dir": "01-a-fresh-watch-has-nothing-logged",
+      "file": "01-a-fresh-watch-has-nothing-logged/final.png",
+      "doc": "01-a-fresh-watch-has-nothing-logged/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "main shows how long since the last feed and diaper",
-      "file": "02-main-shows-how-long-since-the-last-feed-and-diaper.png"
+      "dir": "02-main-shows-how-long-since-the-last-feed-and-diaper",
+      "file": "02-main-shows-how-long-since-the-last-feed-and-diaper/final.png",
+      "doc": "02-main-shows-how-long-since-the-last-feed-and-diaper/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "main while the baby sleeps",
-      "file": "03-main-while-the-baby-sleeps.png"
+      "dir": "03-main-while-the-baby-sleeps",
+      "file": "03-main-while-the-baby-sleeps/final.png",
+      "doc": "03-main-while-the-baby-sleeps/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "main after waking up",
-      "file": "04-main-after-waking-up.png"
+      "dir": "04-main-after-waking-up",
+      "file": "04-main-after-waking-up/final.png",
+      "doc": "04-main-after-waking-up/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

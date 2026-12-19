@@ -3,11 +3,67 @@
   "shots": [
     {
       "test": "what about offers",
-      "file": "01-what-about-offers.png"
+      "dir": "01-what-about-offers",
+      "file": "01-what-about-offers/final.png",
+      "doc": "01-what-about-offers/README.md",
+      "ok": true,
+      "why": "The About section reads \"Pooparazzi\" over \"Version 0.1.0\". Its rows follow in this order: \"Introduction\" (\"How to use Pooparazzi, step by step\"), \"Privacy policy\" (\"What is stored, where, and your rights\"), \"Download my data\" (\"The whole log and the babies' names as a ZIP file\"), \"Import data\" (\"Merge a downloaded ZIP file into the log\") and \"Font licences\" (\"Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1\").",
+      "steps": [
+        {
+          "action": "click at 370,711",
+          "file": "01-what-about-offers/step-01.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-what-about-offers/step-02.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "01-what-about-offers/step-03.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "01-what-about-offers/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "01-what-about-offers/step-05.png"
+        }
+      ]
     },
     {
       "test": "the font licences",
-      "file": "02-the-font-licences.png"
+      "dir": "02-the-font-licences",
+      "file": "02-the-font-licences/final.png",
+      "doc": "02-the-font-licences/README.md",
+      "ok": true,
+      "why": "Tapping \"Font licences\" opened a screen titled \"Font licences\". It showed \"Google Sans Flex\" with its licence starting \"Copyright 2015 The Google Sans Flex Authors\", and further down \"Atkinson Hyperlegible Next\" with its own licence (\"Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors\"). After tapping Back, the screen titled \"Settings\" shows again, with its About rows.",
+      "steps": [
+        {
+          "action": "click at 160,522",
+          "file": "02-the-font-licences/step-01.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "02-the-font-licences/step-02.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "02-the-font-licences/step-03.png"
+        },
+        {
+          "action": "scroll up at 160,400",
+          "file": "02-the-font-licences/step-04.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "02-the-font-licences/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-font-licences/step-06.png"
+        }
+      ]
     }
   ]
 }

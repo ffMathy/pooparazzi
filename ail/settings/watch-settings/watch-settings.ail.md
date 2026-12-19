@@ -4,7 +4,7 @@ How the phone and the watch are getting on, a way to sync again, an offer to
 install the watch app, and which estimates the watch face shows.
 
 ```ail
-node WatchSettings : flow   level: experience
+node WatchSettings : flow   level: 2-experience
   why   A parent with a watch needs to see that it is in step with the phone, and a
         parent without one should learn that there is a watch app.   <- Settings
   what

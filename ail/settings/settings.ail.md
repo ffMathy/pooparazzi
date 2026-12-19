@@ -17,7 +17,7 @@ about/about.ail.md                                   About: version, Introductio
 The Account and Babies sections are their own nodes (Account, Babies).
 
 ```ail
-node Settings : flow   level: experience
+node Settings : flow   level: 2-experience
   why   What a parent sets once (the babies, the look, the language) and what they
         rarely need (the watch, the notifications, the privacy policy, their data)
         must be in one place, out of the way of logging.   <- Pooparazzi

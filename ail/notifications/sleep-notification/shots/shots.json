@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "the notification of a running sleep",
-      "file": "01-the-notification-of-a-running-sleep.png"
+      "dir": "01-the-notification-of-a-running-sleep",
+      "file": "01-the-notification-of-a-running-sleep/final.png",
+      "doc": "01-the-notification-of-a-running-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the last feed shows in the expanded notification",
-      "file": "02-the-last-feed-shows-in-the-expanded-notification.png"
+      "dir": "02-the-last-feed-shows-in-the-expanded-notification",
+      "file": "02-the-last-feed-shows-in-the-expanded-notification/final.png",
+      "doc": "02-the-last-feed-shows-in-the-expanded-notification/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Woke up on the notification ends the sleep",
-      "file": "03-woke-up-on-the-notification-ends-the-sleep.png"
+      "dir": "03-woke-up-on-the-notification-ends-the-sleep",
+      "file": "03-woke-up-on-the-notification-ends-the-sleep/final.png",
+      "doc": "03-woke-up-on-the-notification-ends-the-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Woke up within a minute cancels the sleep",
-      "file": "04-woke-up-within-a-minute-cancels-the-sleep.png"
+      "dir": "04-woke-up-within-a-minute-cancels-the-sleep",
+      "file": "04-woke-up-within-a-minute-cancels-the-sleep/final.png",
+      "doc": "04-woke-up-within-a-minute-cancels-the-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

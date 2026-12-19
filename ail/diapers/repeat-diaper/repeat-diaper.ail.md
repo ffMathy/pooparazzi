@@ -4,7 +4,7 @@ A diaper of the same kind saved again within five seconds is the same change,
 saved twice: it is not logged again, and Home says so.
 
 ```ail
-node RepeatDiaper : flow   level: experience
+node RepeatDiaper : flow   level: 2-experience
   why   A double save at night, or the same change logged on the phone and the
         watch, must not count twice, and the refusal must never be silent.   <- Diapers
   what

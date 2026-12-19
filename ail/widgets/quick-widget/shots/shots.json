@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "the quick widget shows three labelled buttons",
-      "file": "01-the-quick-widget-shows-three-labelled-buttons.png"
+      "dir": "01-the-quick-widget-shows-three-labelled-buttons",
+      "file": "01-the-quick-widget-shows-three-labelled-buttons/final.png",
+      "doc": "01-the-quick-widget-shows-three-labelled-buttons/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the sleep button logs in place",
-      "file": "02-the-sleep-button-logs-in-place.png"
+      "dir": "02-the-sleep-button-logs-in-place",
+      "file": "02-the-sleep-button-logs-in-place/final.png",
+      "doc": "02-the-sleep-button-logs-in-place/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a narrow quick widget shows icons only",
-      "file": "03-a-narrow-quick-widget-shows-icons-only.png"
+      "dir": "03-a-narrow-quick-widget-shows-icons-only",
+      "file": "03-a-narrow-quick-widget-shows-icons-only/final.png",
+      "doc": "03-a-narrow-quick-widget-shows-icons-only/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Feed on the quick widget opens the Feed sheet",
-      "file": "04-feed-on-the-quick-widget-opens-the-feed-sheet.png"
+      "dir": "04-feed-on-the-quick-widget-opens-the-feed-sheet",
+      "file": "04-feed-on-the-quick-widget-opens-the-feed-sheet/final.png",
+      "doc": "04-feed-on-the-quick-widget-opens-the-feed-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

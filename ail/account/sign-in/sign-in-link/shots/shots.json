@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the link in the email signs in",
-      "file": "01-the-link-in-the-email-signs-in.png"
+      "dir": "01-the-link-in-the-email-signs-in",
+      "file": "01-the-link-in-the-email-signs-in/final.png",
+      "doc": "01-the-link-in-the-email-signs-in/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a link opened on a phone that didn't ask for it",
-      "file": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it.png"
+      "dir": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it",
+      "file": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it/final.png",
+      "doc": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a link that was used",
-      "file": "03-a-link-that-was-used.png"
+      "dir": "03-a-link-that-was-used",
+      "file": "03-a-link-that-was-used/final.png",
+      "doc": "03-a-link-that-was-used/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

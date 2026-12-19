@@ -5,7 +5,7 @@ since the last feed while the baby is awake, how long the baby has slept while
 a sleep runs. Its text is one tap target that opens that entry.
 
 ```ail
-node HomeLamp : flow   level: experience
+node HomeLamp : flow   level: 2-experience
   why   The time since the last feed is what a parent checks most at night, and
         a wrong feed time must be fixable from where it is read.   <- HomeStatus
   what

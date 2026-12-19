@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the consent after signing in",
-      "file": "01-the-consent-after-signing-in.png"
+      "dir": "01-the-consent-after-signing-in",
+      "file": "01-the-consent-after-signing-in/final.png",
+      "doc": "01-the-consent-after-signing-in/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "not now signs out",
-      "file": "02-not-now-signs-out.png"
+      "dir": "02-not-now-signs-out",
+      "file": "02-not-now-signs-out/final.png",
+      "doc": "02-not-now-signs-out/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "agreeing starts the backup",
-      "file": "03-agreeing-starts-the-backup.png"
+      "dir": "03-agreeing-starts-the-backup",
+      "file": "03-agreeing-starts-the-backup/final.png",
+      "doc": "03-agreeing-starts-the-backup/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

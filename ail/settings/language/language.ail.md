@@ -4,7 +4,7 @@ System default, English or Dansk. The app is written in English and Danish;
 the phone's own language decides until the parent chooses.
 
 ```ail
-node Language : flow   level: experience
+node Language : flow   level: 2-experience
   why   The app is made in Denmark for parents who may run their phone in English
         or Danish, or want the app in the other one.   <- Settings
   what

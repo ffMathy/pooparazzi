@@ -17,7 +17,7 @@ join-family/join-family.ail.md         JoinFamily: an invite link, Join, the ref
 ```
 
 ```ail
-node Account : flow   level: experience
+node Account : flow   level: 2-experience
   why   A phone gets lost or reset, and two parents log for the same baby; an
         account keeps the log safe and shared, but nobody must need one, and nothing
         is uploaded without the parent's yes.   <- Pooparazzi

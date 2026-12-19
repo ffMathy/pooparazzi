@@ -4,7 +4,7 @@ An invite link opens the app, which asks, on a screen of its own, whether to
 join the inviter's family.
 
 ```ail
-node JoinFamily : flow   level: experience
+node JoinFamily : flow   level: 2-experience
   why   A partner or grandparent joins with one link, and must know before joining
         that their log and babies will be shared and merged.   <- Account
   what

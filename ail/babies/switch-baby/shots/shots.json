@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "the switch baby sheet",
-      "file": "01-the-switch-baby-sheet.png"
+      "dir": "01-the-switch-baby-sheet",
+      "file": "01-the-switch-baby-sheet/final.png",
+      "doc": "01-the-switch-baby-sheet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "switching to the other baby",
-      "file": "02-switching-to-the-other-baby.png"
+      "dir": "02-switching-to-the-other-baby",
+      "file": "02-switching-to-the-other-baby/final.png",
+      "doc": "02-switching-to-the-other-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "cancelling keeps the baby",
-      "file": "03-cancelling-keeps-the-baby.png"
+      "dir": "03-cancelling-keeps-the-baby",
+      "file": "03-cancelling-keeps-the-baby/final.png",
+      "doc": "03-cancelling-keeps-the-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "each baby has its own sleep",
-      "file": "04-each-baby-has-its-own-sleep.png"
+      "dir": "04-each-baby-has-its-own-sleep",
+      "file": "04-each-baby-has-its-own-sleep/final.png",
+      "doc": "04-each-baby-has-its-own-sleep/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "history names the current baby",
-      "file": "05-history-names-the-current-baby.png"
+      "dir": "05-history-names-the-current-baby",
+      "file": "05-history-names-the-current-baby/final.png",
+      "doc": "05-history-names-the-current-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

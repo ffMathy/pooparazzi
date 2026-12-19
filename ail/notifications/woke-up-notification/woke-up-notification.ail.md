@@ -5,7 +5,7 @@ when the baby woke and how long they slept, with buttons that move the
 wake-up earlier.
 
 ```ail
-node WokeUpNotification : flow   level: experience
+node WokeUpNotification : flow   level: 2-experience
   why   Woke up is often tapped a while after the baby woke; the time must be
         fixable from the lock screen too, as the receipt's nudges fix it in the app.   <- Notifications
   what

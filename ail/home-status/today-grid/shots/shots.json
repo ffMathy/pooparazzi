@@ -3,15 +3,98 @@
   "shots": [
     {
       "test": "Today before anything is logged",
-      "file": "01-today-before-anything-is-logged.png"
+      "dir": "01-today-before-anything-is-logged",
+      "file": "01-today-before-anything-is-logged/final.png",
+      "doc": "01-today-before-anything-is-logged/README.md",
+      "ok": true,
+      "why": "After New: US and skipping onboarding, Home's Today block reads \"0\" feeds, \"0\" pee, \"0\" poop and \"<1m\" sleep, and the screen reader lists it as \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep · button\".",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "01-today-before-anything-is-logged/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-today-before-anything-is-logged/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-today-before-anything-is-logged/step-03.png"
+        }
+      ]
     },
     {
       "test": "Today counts what was logged today",
-      "file": "02-today-counts-what-was-logged-today.png"
+      "dir": "02-today-counts-what-was-logged-today",
+      "file": "02-today-counts-what-was-logged-today/final.png",
+      "doc": "02-today-counts-what-was-logged-today/README.md",
+      "ok": true,
+      "why": "Today reads \"1\" feed, \"1\" pee, \"1\" poop and \"20m\" sleep, with the sleep still running since 3:46 PM. The screen reader reads \"Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button\".",
+      "data": [
+        "a feed logged at 4:05 PM with Just the time",
+        "a diaper with Pee and Poop logged at 4:06 PM",
+        "a sleep started at 4:06 PM and moved back to 3:46 PM (−15m, −5m), still running"
+      ],
+      "steps": [
+        {
+          "action": "wait 1 s",
+          "file": "02-today-counts-what-was-logged-today/step-01.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "02-today-counts-what-was-logged-today/step-02.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-today-counts-what-was-logged-today/step-03.png"
+        },
+        {
+          "action": "click at 87,566",
+          "file": "02-today-counts-what-was-logged-today/step-04.png"
+        },
+        {
+          "action": "click at 231,566",
+          "file": "02-today-counts-what-was-logged-today/step-05.png"
+        },
+        {
+          "action": "click at 235,648",
+          "file": "02-today-counts-what-was-logged-today/step-06.png"
+        },
+        {
+          "action": "click at 52,591",
+          "file": "02-today-counts-what-was-logged-today/step-07.png"
+        },
+        {
+          "action": "click at 196,591",
+          "file": "02-today-counts-what-was-logged-today/step-08.png"
+        }
+      ]
     },
     {
       "test": "tapping Today opens History",
-      "file": "03-tapping-today-opens-history.png"
+      "dir": "03-tapping-today-opens-history",
+      "file": "03-tapping-today-opens-history/final.png",
+      "doc": "03-tapping-today-opens-history/README.md",
+      "ok": true,
+      "why": "After tapping the Today block on Home, History opened. Its header reads \"Today · Sat 19 Dec\", today's date, and the screen reader reads \"Today · Sat 19 Dec\" as well.",
+      "steps": [
+        {
+          "action": "click at 383,712",
+          "file": "03-tapping-today-opens-history/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-tapping-today-opens-history/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-tapping-today-opens-history/step-03.png"
+        },
+        {
+          "action": "click at 150,405",
+          "file": "03-tapping-today-opens-history/step-04.png"
+        }
+      ]
     }
   ]
 }

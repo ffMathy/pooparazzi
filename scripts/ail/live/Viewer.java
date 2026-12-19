@@ -1,0 +1,259 @@
+// The window of the live phone (tools/live/LivePhone.kt), run with `java Viewer.java <live dir> <port>` by
+// scripts/ail/run-live.sh: it shows the phone's screen (screen.png in the live dir, rewritten whenever the screen
+// changes), scaled to fit, over a bar with Android's Back button, and sends the mouse and the keyboard to the phone as
+// a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
+// right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir), and under
+// that list its buttons start the app again with no data, as a new install on a phone in the US, the UK or Denmark,
+// and switch the phone's clock between real time, 0.85 s per action and 0.3 s per action.
+import java.awt.*;
+import java.awt.event.*;
+import java.awt.image.BufferedImage;
+import java.io.*;
+import java.net.Socket;
+import java.nio.charset.StandardCharsets;
+import javax.imageio.ImageIO;
+import javax.swing.*;
+
+public class Viewer {
+    // The buttons under the screen reader's list: a fresh install in each region, and the phone's clock.
+    static final String[][] BUTTONS = {
+        {"reset en-US", "New: US"}, {"reset en-GB", "New: UK"}, {"reset da-DK", "New: Denmark"},
+        {"reset en-US week", "New: US, a week logged"}, {"clock", ""},
+    };
+    static final int CLOCK = 4;
+    static final int[] WIDTHS = {84, 84, 104, 168, 176};
+    static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
+    static final int BAR = 44;
+    static final int PANEL = 660; // the screen reader's list, to the right of the phone
+
+    public static void main(String[] args) throws Exception {
+        File dir = new File(args[0]);
+        int port = Integer.parseInt(args[1]);
+        File png = new File(dir, "screen.png");
+        Socket socket = null;
+        for (int i = 0; i < 600 && socket == null; i++) {
+            try { socket = new Socket("127.0.0.1", port); } catch (IOException e) { Thread.sleep(500); }
+        }
+        if (socket == null) throw new IOException("the live phone does not answer on port " + port);
+        PrintWriter out = new PrintWriter(new OutputStreamWriter(socket.getOutputStream(), StandardCharsets.UTF_8), true);
+        while (!png.exists()) Thread.sleep(200);
+        Phone phone = new Phone(png, out);
+        SwingUtilities.invokeAndWait(() -> {
+            JFrame frame = new JFrame("Pooparazzi phone");
+            frame.setUndecorated(true);
+            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+            frame.add(phone);
+            frame.pack();
+            frame.setLocation(0, 0);
+            frame.setVisible(true);
+            phone.requestFocusInWindow();
+        });
+        File spoken = new File(dir, "spoken.txt");
+        File status = new File(dir, "status.txt");
+        long seen = 0, heard = 0, told = 0;
+        while (true) {
+            long now = status.lastModified();
+            if (now != told) { told = now; phone.status(status); }
+            long modified = png.lastModified();
+            if (modified != seen) { seen = modified; phone.load(); }
+            long said = spoken.lastModified();
+            if (said != heard) { heard = said; phone.hear(spoken); }
+            Thread.sleep(50);
+        }
+    }
+
+    static class Phone extends JComponent {
+        final File png;
+        final PrintWriter out;
+        volatile BufferedImage image;
+        volatile java.util.List<String> spoken = java.util.List.of();
+        double scale = 1;
+        int width = 1, height = 1;
+
+        Phone(File png, PrintWriter out) {
+            this.png = png;
+            this.out = out;
+            load();
+            setFocusable(true);
+            MouseAdapter mouse = new MouseAdapter() {
+                boolean down;
+                public void mousePressed(MouseEvent e) {
+                    requestFocusInWindow();
+                    if (e.getY() < height && e.getX() < width) { down = true; send("down", e); }
+                }
+                public void mouseDragged(MouseEvent e) { if (down) send("move", e); }
+                public void mouseReleased(MouseEvent e) {
+                    if (down) { down = false; send("up", e); }
+                    else if (e.getY() >= height && e.getX() < width) out.println("back"); // the bar's Back button
+                    else {
+                        int b = buttonAt(e.getX(), e.getY());
+                        // Real time, then 0.85 s per action, then 0.3 s, then real time again.
+                        if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
+                        else if (b >= 0) { out.println(BUTTONS[b][0]); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
+                    }
+                }
+                public void mouseWheelMoved(MouseWheelEvent e) {
+                    if (e.getY() < height && e.getX() < width) out.println("scroll " + px(e.getX()) + " " + px(e.getY()) + " " + e.getWheelRotation());
+                    // Over the screen reader's list: scrolls the list.
+                    else if (e.getX() >= width) { readFrom = Math.max(0, readFrom + 3 * e.getWheelRotation()); repaint(); }
+                }
+            };
+            addMouseListener(mouse);
+            addMouseMotionListener(mouse);
+            addMouseWheelListener(mouse);
+            addKeyListener(new KeyAdapter() {
+                public void keyPressed(KeyEvent e) {
+                    switch (e.getKeyCode()) {
+                        case KeyEvent.VK_ESCAPE -> out.println("back");
+                        case KeyEvent.VK_ENTER -> out.println("key ENTER");
+                        case KeyEvent.VK_BACK_SPACE -> out.println("key DEL");
+                        case KeyEvent.VK_DELETE -> out.println("key FORWARD_DEL");
+                        case KeyEvent.VK_TAB -> out.println("key TAB");
+                        case KeyEvent.VK_UP -> out.println("key DPAD_UP");
+                        case KeyEvent.VK_DOWN -> out.println("key DPAD_DOWN");
+                        case KeyEvent.VK_LEFT -> out.println("key DPAD_LEFT");
+                        case KeyEvent.VK_RIGHT -> out.println("key DPAD_RIGHT");
+                        default -> { }
+                    }
+                }
+                public void keyTyped(KeyEvent e) {
+                    char c = e.getKeyChar();
+                    if (c != KeyEvent.CHAR_UNDEFINED && !Character.isISOControl(c)) out.println("text " + c);
+                }
+            });
+        }
+
+        void hear(File file) {
+            try {
+                java.util.List<String> said = java.nio.file.Files.readAllLines(file.toPath(), StandardCharsets.UTF_8);
+                if (!said.equals(spoken)) { spoken = said; readFrom = 0; repaint(); }
+            }
+            catch (IOException e) { /* being replaced */ }
+        }
+
+        volatile int readFrom; // the first line of the screen reader's list shown, as scrolled
+        volatile String region = "en-US";
+        volatile boolean week;
+        volatile int step; // ms per action of the step clock, 0 for real time
+
+        void status(File file) {
+            try {
+                String[] words = java.nio.file.Files.readString(file.toPath(), StandardCharsets.UTF_8).trim().split(" ");
+                region = words[0];
+                week = words.length > 2 && words[2].equals("week");
+                step = words.length > 1 && words[1].matches("\\d+") ? Integer.parseInt(words[1]) : 0;
+                repaint();
+            } catch (IOException e) { /* being replaced */ }
+        }
+
+        int buttonLeft(int i) { int x = width + 10; for (int j = 0; j < i; j++) x += WIDTHS[j] + 6; return x; }
+
+        int buttonWidth(int i) { return WIDTHS[i]; }
+
+        /** Which of [BUTTONS], at the foot of the screen reader's list beside the Back bar, is at x, y; -1 for none. */
+        int buttonAt(int x, int y) {
+            if (y < height + 6 || y > height + BAR - 6) return -1;
+            for (int i = 0; i < BUTTONS.length; i++) if (x >= buttonLeft(i) && x <= buttonLeft(i) + buttonWidth(i)) return i;
+            return -1;
+        }
+
+        int px(int windowCoordinate) { return (int) Math.round(windowCoordinate / scale); }
+
+        void send(String what, MouseEvent e) { out.println(what + " " + px(e.getX()) + " " + px(Math.min(e.getY(), height - 1))); }
+
+        void load() {
+            try {
+                BufferedImage next = ImageIO.read(png);
+                if (next == null) return;
+                image = next;
+                scale = (double) SCREEN_HEIGHT / next.getHeight();
+                width = (int) Math.round(next.getWidth() * scale);
+                height = SCREEN_HEIGHT;
+                repaint();
+            } catch (IOException e) { /* being replaced: the next look reads it */ }
+        }
+
+        public Dimension getPreferredSize() { return new Dimension(width + PANEL, height + BAR); }
+
+        protected void paintComponent(Graphics g) {
+            Graphics2D g2 = (Graphics2D) g;
+            g2.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BICUBIC);
+            g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+            BufferedImage shown = image;
+            if (shown != null) g2.drawImage(shown, 0, 0, width, height, null);
+            // Android's navigation bar: Back.
+            g2.setColor(new Color(0x10, 0x10, 0x10));
+            g2.fillRect(0, height, width, BAR);
+            g2.setColor(new Color(0xE0, 0xE0, 0xE0));
+            int cx = width / 2, cy = height + BAR / 2;
+            g2.fillPolygon(new int[] {cx - 9, cx + 7, cx + 7}, new int[] {cy, cy - 9, cy + 9}, 3);
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
+            g2.drawString("Back", cx + 14, cy + 4);
+            // Beside it, in the panel: a fresh install (the app's data gone, the app started again).
+            g2.setColor(new Color(0x1c, 0x1c, 0x1c));
+            g2.fillRect(width, height, PANEL, BAR);
+            g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
+            for (int i = 0; i < BUTTONS.length; i++) {
+                String label = i == CLOCK ? (step > 0 ? "Clock: " + (step / 1000.0) + " s per action" : "Clock: real time") : BUTTONS[i][1];
+                boolean on = i == CLOCK ? step > 0 : BUTTONS[i][0].equals("reset " + region + (week ? " week" : ""));
+                g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
+                g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
+                g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+                g2.drawString(label, buttonLeft(i) + (buttonWidth(i) - g2.getFontMetrics().stringWidth(label)) / 2, cy + 4);
+            }
+            // What the buttons do, and what this phone lacks, so it is not taken for the app's doing.
+            int ny = height - 78;
+            g2.setColor(new Color(0x2a, 0x2a, 0x2a));
+            g2.fillRect(width, ny - 16, PANEL, 94);
+            g2.setColor(new Color(0xff, 0xd0, 0x80));
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
+            g2.drawString("New: the app as just installed, no data (or the last 9 days logged), on a phone in that region (~10 s). Lit: now.", width + 16, ny);
+            g2.drawString("Clock (tap to change: real time, 0.85 s, 0.3 s per action): stepped, the phone's time stands still between", width + 16, ny + 16);
+            g2.drawString("your actions (until New), for quick sequences (taps within 2 s; 0.3 s for within 600 ms); a tap on an empty", width + 16, ny + 32);
+            g2.drawString("spot lets one step go by. Test phone (Robolectric): no Play services or watch app, so the top bar's", width + 16, ny + 48);
+            g2.drawString("\"Couldn't save · Tap to retry\" is the phone's, not the app's.", width + 16, ny + 64);
+            // The screen reader's list.
+            int x = width + 16, y = 24, right = width + PANEL - 12;
+            g2.setColor(new Color(0x1c, 0x1c, 0x1c));
+            g2.fillRect(width, 0, PANEL, height - 94);
+            g2.setColor(new Color(0x9a, 0xc8, 0xff));
+            g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
+            g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 12));
+            g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+            FontMetrics fm = g2.getFontMetrics();
+            y += 20;
+            // Wrapped to the panel's width, then shown from where the list is scrolled to.
+            java.util.List<String> rows = new java.util.ArrayList<>();
+            for (String line : spoken) {
+                String rest = "• " + line;
+                while (!rest.isEmpty()) {
+                    int n = rest.length();
+                    while (n > 1 && fm.stringWidth(rest.substring(0, n)) > right - x) n--;
+                    if (n < rest.length()) { int sp = rest.lastIndexOf(' ', n); if (sp > 2) n = sp; }
+                    rows.add(rest.substring(0, n));
+                    rest = "   " + rest.substring(n).trim();
+                    if (rest.isBlank()) rest = "";
+                }
+            }
+            int fit = (height - 100 - y) / 16;
+            if (rows.size() > fit) fit -= 2; // room for the hints above and below
+            int from = Math.min(readFrom, Math.max(0, rows.size() - fit));
+            readFrom = from;
+            if (from > 0) {
+                g2.setColor(new Color(0xff, 0xd0, 0x80));
+                g2.drawString("▲ " + lines(from) + " above: turn the wheel up over this list", x, y);
+                g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+                y += 16;
+            }
+            for (int i = from; i < rows.size() && i < from + fit; i++, y += 16) g2.drawString(rows.get(i), x, y);
+            int below = rows.size() - from - fit;
+            if (below > 0) {
+                g2.setColor(new Color(0xff, 0xd0, 0x80));
+                g2.drawString("▼ " + lines(below) + " more: turn the wheel down over this list", x, y);
+            }
+        }
+    }
+
+    static String lines(int n) { return n == 1 ? "1 line" : n + " lines"; }
+}

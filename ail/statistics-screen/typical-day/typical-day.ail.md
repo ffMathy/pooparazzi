@@ -5,7 +5,7 @@ sleeps, feeds and gets a diaper, and the usual time between them, by day and
 by night.
 
 ```ail
-node TypicalDay : flow   level: experience
+node TypicalDay : flow   level: 2-experience
   why   A parent planning a day, or asked "when does she usually nap?", needs the
         usual rhythm rather than one day's.   <- StatisticsScreen
   what

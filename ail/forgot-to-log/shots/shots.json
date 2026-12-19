@@ -3,27 +3,1334 @@
   "shots": [
     {
       "test": "a forgotten feed is offered its expected time",
-      "file": "01-a-forgotten-feed-is-offered-its-expected-time.png"
+      "dir": "01-a-forgotten-feed-is-offered-its-expected",
+      "file": "01-a-forgotten-feed-is-offered-its-expected/final.png",
+      "doc": "01-a-forgotten-feed-is-offered-its-expected/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-01.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-03.png"
+        },
+        {
+          "action": "click at 204,27",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-04.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-05.png"
+        },
+        {
+          "action": "click at 259,252",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-06.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-07.png"
+        },
+        {
+          "action": "click at 159,281",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-08.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-09.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-10.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-11.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-12.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-13.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-14.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-15.png"
+        },
+        {
+          "action": "click at 146,308",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-16.png"
+        },
+        {
+          "action": "click at 230,191",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-17.png"
+        },
+        {
+          "action": "click at 159,315",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-18.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-19.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-20.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-21.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-22.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-23.png"
+        },
+        {
+          "action": "click at 124,367",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-24.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-25.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-26.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-27.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-28.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-29.png"
+        },
+        {
+          "action": "click at 230,191",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-30.png"
+        },
+        {
+          "action": "click at 159,315",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-31.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-32.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-33.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-34.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-35.png"
+        },
+        {
+          "action": "click at 146,308",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-36.png"
+        },
+        {
+          "action": "click at 241,233",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-37.png"
+        },
+        {
+          "action": "click at 159,315",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-38.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-39.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-40.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-41.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-42.png"
+        },
+        {
+          "action": "click at 146,308",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-43.png"
+        },
+        {
+          "action": "click at 230,191",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-44.png"
+        },
+        {
+          "action": "click at 159,315",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-45.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-46.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-47.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-48.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-49.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-50.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-51.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-52.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-53.png"
+        },
+        {
+          "action": "click at 241,233",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-54.png"
+        },
+        {
+          "action": "click at 159,315",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-55.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-56.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-57.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-58.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-59.png"
+        }
+      ]
     },
     {
       "test": "picking the expected time moves the feed there",
-      "file": "02-picking-the-expected-time-moves-the-feed-there.png"
+      "dir": "02-picking-the-expected-time-moves-the-feed",
+      "file": "02-picking-the-expected-time-moves-the-feed/final.png",
+      "doc": "02-picking-the-expected-time-moves-the-feed/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-03.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-04.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-05.png"
+        },
+        {
+          "action": "click at 259,253",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-06.png"
+        },
+        {
+          "action": "click at 237,337",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-07.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-08.png"
+        },
+        {
+          "action": "click at 35,78",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-09.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-10.png"
+        },
+        {
+          "action": "click at 53,366",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-11.png"
+        },
+        {
+          "action": "click at 53,364",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-12.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-13.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-14.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-15.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-16.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-17.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-18.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-19.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-20.png"
+        },
+        {
+          "action": "click at 145,307",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-21.png"
+        },
+        {
+          "action": "click at 230,192",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-22.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-23.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-24.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-25.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-26.png"
+        },
+        {
+          "action": "click at 249,253",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-27.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-28.png"
+        },
+        {
+          "action": "click at 198,281",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-29.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-30.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-31.png"
+        },
+        {
+          "action": "click at 35,78",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-32.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-33.png"
+        },
+        {
+          "action": "click at 145,305",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-34.png"
+        },
+        {
+          "action": "click at 230,192",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-35.png"
+        },
+        {
+          "action": "click at 89,274",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-36.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-37.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-38.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-39.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-40.png"
+        },
+        {
+          "action": "click at 145,307",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-41.png"
+        },
+        {
+          "action": "click at 230,192",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-42.png"
+        },
+        {
+          "action": "click at 230,190",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-43.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-44.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-45.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-46.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-47.png"
+        },
+        {
+          "action": "click at 245,255",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-48.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-49.png"
+        },
+        {
+          "action": "click at 159,281",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-50.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-51.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-52.png"
+        },
+        {
+          "action": "click at 35,78",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-53.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-54.png"
+        },
+        {
+          "action": "click at 145,307",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-55.png"
+        },
+        {
+          "action": "click at 230,192",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-56.png"
+        },
+        {
+          "action": "click at 89,274",
+          "file": "02-picking-the-expected-time-moves-the-feed/step-57.png"
+        }
+      ]
     },
     {
       "test": "a second tap goes back",
-      "file": "03-a-second-tap-goes-back.png"
+      "dir": "03-a-second-tap-goes-back",
+      "file": "03-a-second-tap-goes-back/final.png",
+      "doc": "03-a-second-tap-goes-back/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 195,377",
+          "file": "03-a-second-tap-goes-back/step-01.png"
+        },
+        {
+          "action": "click at 383,712",
+          "file": "03-a-second-tap-goes-back/step-02.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-a-second-tap-goes-back/step-03.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-a-second-tap-goes-back/step-04.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "03-a-second-tap-goes-back/step-05.png"
+        },
+        {
+          "action": "click at 264,322",
+          "file": "03-a-second-tap-goes-back/step-06.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "03-a-second-tap-goes-back/step-07.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-a-second-tap-goes-back/step-08.png"
+        },
+        {
+          "action": "click at 280,252",
+          "file": "03-a-second-tap-goes-back/step-09.png"
+        },
+        {
+          "action": "0.6 s after click at 280,252",
+          "file": "03-a-second-tap-goes-back/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 280,252",
+          "file": "03-a-second-tap-goes-back/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 237,337",
+          "file": "03-a-second-tap-goes-back/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 233,614",
+          "file": "03-a-second-tap-goes-back/step-13.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "03-a-second-tap-goes-back/step-14.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-a-second-tap-goes-back/step-15.png"
+        },
+        {
+          "action": "click at 52,366",
+          "file": "03-a-second-tap-goes-back/step-16.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-17.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-18.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-19.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-20.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-21.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "03-a-second-tap-goes-back/step-22.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-a-second-tap-goes-back/step-23.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-24.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-25.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-26.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-27.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-28.png"
+        },
+        {
+          "action": "click at 195,364",
+          "file": "03-a-second-tap-goes-back/step-29.png"
+        },
+        {
+          "action": "click at 195,364",
+          "file": "03-a-second-tap-goes-back/step-30.png"
+        },
+        {
+          "action": "click at 195,364",
+          "file": "03-a-second-tap-goes-back/step-31.png"
+        },
+        {
+          "action": "click at 195,364",
+          "file": "03-a-second-tap-goes-back/step-32.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "03-a-second-tap-goes-back/step-33.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-a-second-tap-goes-back/step-34.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-a-second-tap-goes-back/step-35.png"
+        },
+        {
+          "action": "click at 249,256",
+          "file": "03-a-second-tap-goes-back/step-36.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "03-a-second-tap-goes-back/step-37.png"
+        },
+        {
+          "action": "click at 198,281",
+          "file": "03-a-second-tap-goes-back/step-38.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "03-a-second-tap-goes-back/step-39.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-40.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-41.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-42.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "03-a-second-tap-goes-back/step-43.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "03-a-second-tap-goes-back/step-44.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-a-second-tap-goes-back/step-45.png"
+        },
+        {
+          "action": "click at 52,366",
+          "file": "03-a-second-tap-goes-back/step-46.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-47.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-48.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-49.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-50.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "03-a-second-tap-goes-back/step-51.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-52.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-53.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-54.png"
+        },
+        {
+          "action": "click at 124,364",
+          "file": "03-a-second-tap-goes-back/step-55.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "03-a-second-tap-goes-back/step-56.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-a-second-tap-goes-back/step-57.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-58.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "03-a-second-tap-goes-back/step-59.png"
+        }
+      ]
     },
     {
       "test": "an expected time close to now is not offered",
-      "file": "04-an-expected-time-close-to-now-is-not-offered.png"
+      "dir": "04-an-expected-time-close-to-now-is-not-off",
+      "file": "04-an-expected-time-close-to-now-is-not-off/final.png",
+      "doc": "04-an-expected-time-close-to-now-is-not-off/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,711",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-03.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-04.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-05.png"
+        },
+        {
+          "action": "click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-06.png"
+        },
+        {
+          "action": "0.6 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click at 237,336",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-10.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-11.png"
+        },
+        {
+          "action": "click at 259,253",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-12.png"
+        },
+        {
+          "action": "click at 237,336",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-13.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-14.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-15.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-16.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-17.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-18.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-19.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-20.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-21.png"
+        },
+        {
+          "action": "click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-22.png"
+        },
+        {
+          "action": "0.6 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "click at 237,336",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "click at 267,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-29.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-30.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-31.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-32.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-33.png"
+        },
+        {
+          "action": "click at 267,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-34.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-35.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-36.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-37.png"
+        },
+        {
+          "action": "click at 259,253",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-38.png"
+        },
+        {
+          "action": "0.6 s after click at 259,253",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,253",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,376",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "click at 198,281",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-42.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-43.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-44.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-45.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-46.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-47.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-48.png"
+        },
+        {
+          "action": "click at 52,364",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-49.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-50.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-51.png"
+        },
+        {
+          "action": "click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-52.png"
+        },
+        {
+          "action": "0.6 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "click at 252,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 252,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 252,252",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,376",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "click at 198,281",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-59.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-60.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-61.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-62.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-63.png"
+        },
+        {
+          "action": "click at 259,254",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-64.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-65.png"
+        },
+        {
+          "action": "click at 198,281",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-66.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "04-an-expected-time-close-to-now-is-not-off/step-67.png"
+        }
+      ]
     },
     {
       "test": "without a week to go on there is no Expected",
-      "file": "05-without-a-week-to-go-on-there-is-no-expected.png"
+      "dir": "05-without-a-week-to-go-on-there-is-no-expe",
+      "file": "05-without-a-week-to-go-on-there-is-no-expe/final.png",
+      "doc": "05-without-a-week-to-go-on-there-is-no-expe/README.md",
+      "ok": true,
+      "why": "On a fresh install with Food logged at 2:46 PM (\"Last fed … 1 h 00 m\"), tapping Feed opens the sheet \"Feed 3:46 PM\". Under the nudges (−15m, −10m, −5m, +5m) come Breast, Bottle, Food and Just the time, with no \"Expected\" chip. The screen reader list has no Expected either.",
+      "data": [
+        "on a fresh US install, one Food feed logged at 2:46 PM, an hour before now, by nudging the Feed sheet back 4 × 15 minutes"
+      ],
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-03.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-04.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-05.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-06.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-07.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-08.png"
+        },
+        {
+          "action": "click at 159,575",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-09.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-10.png"
+        }
+      ]
     },
     {
       "test": "a late Start sleep is offered its expected start",
-      "file": "06-a-late-start-sleep-is-offered-its-expected-start.png"
+      "dir": "06-a-late-start-sleep-is-offered-its-expect",
+      "file": "06-a-late-start-sleep-is-offered-its-expect/final.png",
+      "doc": "06-a-late-start-sleep-is-offered-its-expect/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "data": [
+        "typed “02”",
+        "typed “2”",
+        "typed “17”",
+        "typed “7”",
+        "typed “04”",
+        "typed “4”",
+        "typed “0”"
+      ],
+      "steps": [
+        {
+          "action": "click at 264,322",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-01.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-02.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-03.png"
+        },
+        {
+          "action": "click at 66,128",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-04.png"
+        },
+        {
+          "action": "click at 259,171",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-05.png"
+        },
+        {
+          "action": "0.6 s after click at 259,171",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,171",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 237,256",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click at 259,330",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-09.png"
+        },
+        {
+          "action": "click at 237,415",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-10.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-11.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-12.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-13.png"
+        },
+        {
+          "action": "click at 66,126",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-14.png"
+        },
+        {
+          "action": "click at 145,224",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-15.png"
+        },
+        {
+          "action": "click at 64,376",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-16.png"
+        },
+        {
+          "action": "type “02” at 182,63",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-17.png"
+        },
+        {
+          "action": "type “2”",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-18.png"
+        },
+        {
+          "action": "click at 250,147",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-19.png"
+        },
+        {
+          "action": "click at 145,383",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-20.png"
+        },
+        {
+          "action": "click at 64,376",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-21.png"
+        },
+        {
+          "action": "type “17” at 182,63",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-22.png"
+        },
+        {
+          "action": "type “7”",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-23.png"
+        },
+        {
+          "action": "click at 250,147",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-24.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-25.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-26.png"
+        },
+        {
+          "action": "click at 66,124",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-27.png"
+        },
+        {
+          "action": "click at 145,224",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-28.png"
+        },
+        {
+          "action": "click at 64,376",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-29.png"
+        },
+        {
+          "action": "type “04” at 83,63",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-30.png"
+        },
+        {
+          "action": "type “4” at 83,63",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-31.png"
+        },
+        {
+          "action": "type “02” at 182,63",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-32.png"
+        },
+        {
+          "action": "press BackSpace",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-33.png"
+        },
+        {
+          "action": "type “02”",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-34.png"
+        },
+        {
+          "action": "type “2”",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-35.png"
+        },
+        {
+          "action": "click at 250,147",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-36.png"
+        },
+        {
+          "action": "click at 52,283",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-37.png"
+        },
+        {
+          "action": "click at 52,283",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-38.png"
+        },
+        {
+          "action": "click at 52,283",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-39.png"
+        },
+        {
+          "action": "click at 124,283",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-40.png"
+        },
+        {
+          "action": "click at 124,283",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-41.png"
+        },
+        {
+          "action": "click at 124,283",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-42.png"
+        },
+        {
+          "action": "click at 267,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-43.png"
+        },
+        {
+          "action": "click at 267,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-44.png"
+        },
+        {
+          "action": "click at 267,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-45.png"
+        },
+        {
+          "action": "click at 267,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-46.png"
+        },
+        {
+          "action": "click at 267,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-47.png"
+        },
+        {
+          "action": "click at 196,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-48.png"
+        },
+        {
+          "action": "click at 196,442",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-49.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-50.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-51.png"
+        },
+        {
+          "action": "click at 66,124",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-52.png"
+        },
+        {
+          "action": "click at 249,171",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-53.png"
+        },
+        {
+          "action": "0.6 s after click at 249,171",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 249,171",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,295",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-56.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

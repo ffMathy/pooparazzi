@@ -4,7 +4,7 @@ A tap on the widget's sleep button logs at once; the status row then says what
 was logged and when, with Undo, until the next widget log or for ten seconds.
 
 ```ail
-node WidgetReceipt : flow   level: experience
+node WidgetReceipt : flow   level: 2-experience
   why   A tap on a widget logs without opening the app, so the widget itself must
         say what it logged and take a wrong tap back.   <- LogWidget
   what

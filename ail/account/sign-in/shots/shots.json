@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the account screen signed out",
-      "file": "01-the-account-screen-signed-out.png"
+      "dir": "01-the-account-screen-signed-out",
+      "file": "01-the-account-screen-signed-out/final.png",
+      "doc": "01-the-account-screen-signed-out/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "asking for a sign-in link",
-      "file": "02-asking-for-a-sign-in-link.png"
+      "dir": "02-asking-for-a-sign-in-link",
+      "file": "02-asking-for-a-sign-in-link/final.png",
+      "doc": "02-asking-for-a-sign-in-link/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an address that doesn't look right",
-      "file": "03-an-address-that-doesn-t-look-right.png"
+      "dir": "03-an-address-that-doesn-t-look-right",
+      "file": "03-an-address-that-doesn-t-look-right/final.png",
+      "doc": "03-an-address-that-doesn-t-look-right/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

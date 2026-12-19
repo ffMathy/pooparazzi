@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "what your baby asks",
-      "file": "01-what-your-baby-asks.png"
+      "dir": "01-what-your-baby-asks",
+      "file": "01-what-your-baby-asks/final.png",
+      "doc": "01-what-your-baby-asks/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "naming the baby and giving a birth date",
-      "file": "02-naming-the-baby-and-giving-a-birth-date.png"
+      "dir": "02-naming-the-baby-and-giving-a-birth-date",
+      "file": "02-naming-the-baby-and-giving-a-birth-date/final.png",
+      "doc": "02-naming-the-baby-and-giving-a-birth-date/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a birth date can't be in the future",
-      "file": "03-a-birth-date-can-t-be-in-the-future.png"
+      "dir": "03-a-birth-date-can-t-be-in-the-future",
+      "file": "03-a-birth-date-can-t-be-in-the-future/final.png",
+      "doc": "03-a-birth-date-can-t-be-in-the-future/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "continuing with nothing given",
-      "file": "04-continuing-with-nothing-given.png"
+      "dir": "04-continuing-with-nothing-given",
+      "file": "04-continuing-with-nothing-given/final.png",
+      "doc": "04-continuing-with-nothing-given/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "going back skips your baby",
-      "file": "05-going-back-skips-your-baby.png"
+      "dir": "05-going-back-skips-your-baby",
+      "file": "05-going-back-skips-your-baby/final.png",
+      "doc": "05-going-back-skips-your-baby/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

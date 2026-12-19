@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "the side screen",
-      "file": "01-the-side-screen.png"
+      "dir": "01-the-side-screen",
+      "file": "01-the-side-screen/final.png",
+      "doc": "01-the-side-screen/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "ticking both sides records their order",
-      "file": "02-ticking-both-sides-records-their-order.png"
+      "dir": "02-ticking-both-sides-records-their-order",
+      "file": "02-ticking-both-sides-records-their-order/final.png",
+      "doc": "02-ticking-both-sides-records-their-order/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "unticking a side moves the other one first",
-      "file": "03-unticking-a-side-moves-the-other-one-first.png"
+      "dir": "03-unticking-a-side-moves-the-other-one-first",
+      "file": "03-unticking-a-side-moves-the-other-one-first/final.png",
+      "doc": "03-unticking-a-side-moves-the-other-one-first/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "saving a breast feed with no side",
-      "file": "04-saving-a-breast-feed-with-no-side.png"
+      "dir": "04-saving-a-breast-feed-with-no-side",
+      "file": "04-saving-a-breast-feed-with-no-side/final.png",
+      "doc": "04-saving-a-breast-feed-with-no-side/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "swiping back from side returns to feed type",
-      "file": "05-swiping-back-from-side-returns-to-feed-type.png"
+      "dir": "05-swiping-back-from-side-returns-to-feed-type",
+      "file": "05-swiping-back-from-side-returns-to-feed-type/final.png",
+      "doc": "05-swiping-back-from-side-returns-to-feed-type/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

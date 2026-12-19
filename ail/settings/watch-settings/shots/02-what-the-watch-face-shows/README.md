@@ -1,0 +1,43 @@
+# WatchSettings · what the watch face shows
+
+✅ **Holds.** Under "On the watch face" the app lists "Next feed", "Next poop" and "Next sleep and wake-up", all ticked before the tap, with the hint "The watch face shows the earliest of these, while the baby sleeps and while awake." under them. After tapping "Next poop" its box is empty, and "Next feed" and "Next sleep and wake-up" are still ticked.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: what the watch face shows
+Given Settings on a new install
+Then "On the watch face" lists "Next feed", "Next poop" and "Next sleep and wake-up", all ticked
+And under them "The watch face shows the earliest of these, while the baby sleeps and while awake."
+When the parent taps "Next poop"
+Then "Next poop" is no longer ticked, and the other two still are
+```
+
+**Test data**
+
+- nothing typed or made beyond what the steps below show
+
+**Steps** (5)
+
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
+
+2. after: click at 370,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 370,712">
+
+3. after: click at 288,22<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 288,22">
+
+4. after: click at 289,26<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 289,26">
+
+5. after: scroll down at 160,450<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 160,450">
+
+**The screen it ended on**, after: click at 160,585
+
+<img src="final.png" width="512" alt="what the watch face shows: the final screen">

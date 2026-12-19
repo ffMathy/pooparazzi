@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "the woke-up notification",
-      "file": "01-the-woke-up-notification.png"
+      "dir": "01-the-woke-up-notification",
+      "file": "01-the-woke-up-notification/final.png",
+      "doc": "01-the-woke-up-notification/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an Earlier offset moves the wake-up",
-      "file": "02-an-earlier-offset-moves-the-wake-up.png"
+      "dir": "02-an-earlier-offset-moves-the-wake-up",
+      "file": "02-an-earlier-offset-moves-the-wake-up/final.png",
+      "doc": "02-an-earlier-offset-moves-the-wake-up/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the selected offset tapped again goes back to the tapped time",
-      "file": "03-the-selected-offset-tapped-again-goes-back-to-the-tapped-tim.png"
+      "dir": "03-the-selected-offset-tapped-again-goes-back-to-the-tapped-tim",
+      "file": "03-the-selected-offset-tapped-again-goes-back-to-the-tapped-tim/final.png",
+      "doc": "03-the-selected-offset-tapped-again-goes-back-to-the-tapped-tim/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "offsets before the start are left out",
-      "file": "04-offsets-before-the-start-are-left-out.png"
+      "dir": "04-offsets-before-the-start-are-left-out",
+      "file": "04-offsets-before-the-start-are-left-out/final.png",
+      "doc": "04-offsets-before-the-start-are-left-out/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

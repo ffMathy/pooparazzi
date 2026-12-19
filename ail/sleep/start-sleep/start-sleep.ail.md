@@ -4,7 +4,7 @@ Start sleep logs a sleep from now and brings up its receipt, where a late tap
 is fixed with the nudges and a wrong one taken back with Undo.
 
 ```ail
-node StartSleep : flow   level: experience
+node StartSleep : flow   level: 2-experience
   why   The parent often taps Start sleep a while after the baby fell asleep, or by
         mistake; both must be fixed right there, with one more tap.   <- Sleep
   what

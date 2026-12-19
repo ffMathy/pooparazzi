@@ -6,7 +6,7 @@ back with Undo. A running sleep's start is also fixed later, from Main's
 "Asleep" title or the crown. A second tap within two seconds changes nothing.
 
 ```ail
-node WatchSleep : flow   level: experience
+node WatchSleep : flow   level: 2-experience
   why   A parent logs when the baby fell asleep and woke up with one tap on the
         wrist, in the dark, and a double tap must never toggle a sleep twice.   <- Watch
   what

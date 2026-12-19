@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "the sections of settings",
-      "file": "01-the-sections-of-settings.png"
+      "dir": "01-the-sections-of-settings",
+      "file": "01-the-sections-of-settings/final.png",
+      "doc": "01-the-sections-of-settings/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "back returns to home",
-      "file": "02-back-returns-to-home.png"
+      "dir": "02-back-returns-to-home",
+      "file": "02-back-returns-to-home/final.png",
+      "doc": "02-back-returns-to-home/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

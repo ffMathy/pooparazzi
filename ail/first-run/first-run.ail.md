@@ -16,7 +16,7 @@ introduction/introduction.ail.md  Introduction: the six pages, Next, Back, Skip,
 ```
 
 ```ail
-node FirstRun : flow   level: experience
+node FirstRun : flow   level: 2-experience
   why   A parent who has just installed the app should be able to start logging at
         once, yet be offered the baby's name and a short tour once, never again.   <- Pooparazzi
   what

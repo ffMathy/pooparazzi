@@ -3,35 +3,67 @@
   "shots": [
     {
       "test": "Start sleep on the widget logs at once",
-      "file": "01-start-sleep-on-the-widget-logs-at-once.png"
+      "dir": "01-start-sleep-on-the-widget-logs-at-once",
+      "file": "01-start-sleep-on-the-widget-logs-at-once/final.png",
+      "doc": "01-start-sleep-on-the-widget-logs-at-once/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Undo on the widget takes the sleep back",
-      "file": "02-undo-on-the-widget-takes-the-sleep-back.png"
+      "dir": "02-undo-on-the-widget-takes-the-sleep-back",
+      "file": "02-undo-on-the-widget-takes-the-sleep-back/final.png",
+      "doc": "02-undo-on-the-widget-takes-the-sleep-back/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a second tap within two seconds changes nothing",
-      "file": "03-a-second-tap-within-two-seconds-changes-nothing.png"
+      "dir": "03-a-second-tap-within-two-seconds-changes-nothing",
+      "file": "03-a-second-tap-within-two-seconds-changes-nothing/final.png",
+      "doc": "03-a-second-tap-within-two-seconds-changes-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the receipt goes after ten seconds",
-      "file": "04-the-receipt-goes-after-ten-seconds.png"
+      "dir": "04-the-receipt-goes-after-ten-seconds",
+      "file": "04-the-receipt-goes-after-ten-seconds/final.png",
+      "doc": "04-the-receipt-goes-after-ten-seconds/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Woke up on the widget",
-      "file": "05-woke-up-on-the-widget.png"
+      "dir": "05-woke-up-on-the-widget",
+      "file": "05-woke-up-on-the-widget/final.png",
+      "doc": "05-woke-up-on-the-widget/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the background opens the receipt in the app",
-      "file": "06-the-background-opens-the-receipt-in-the-app.png"
+      "dir": "06-the-background-opens-the-receipt-in-the-app",
+      "file": "06-the-background-opens-the-receipt-in-the-app/final.png",
+      "doc": "06-the-background-opens-the-receipt-in-the-app/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a sleep ended within a minute is cancelled on the widget",
-      "file": "07-a-sleep-ended-within-a-minute-is-cancelled-on-the-widget.png"
+      "dir": "07-a-sleep-ended-within-a-minute-is-cancelled-on-the-widget",
+      "file": "07-a-sleep-ended-within-a-minute-is-cancelled-on-the-widget/final.png",
+      "doc": "07-a-sleep-ended-within-a-minute-is-cancelled-on-the-widget/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a feed logged from the widget's sheet leaves the receipt",
-      "file": "08-a-feed-logged-from-the-widget-s-sheet-leaves-the-receipt.png"
+      "dir": "08-a-feed-logged-from-the-widget-s-sheet-leaves-the-receipt",
+      "file": "08-a-feed-logged-from-the-widget-s-sheet-leaves-the-receipt/final.png",
+      "doc": "08-a-feed-logged-from-the-widget-s-sheet-leaves-the-receipt/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

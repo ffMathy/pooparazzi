@@ -3,27 +3,1383 @@
   "shots": [
     {
       "test": "no forecast without a week to go on",
-      "file": "01-no-forecast-without-a-week-to-go-on.png"
+      "dir": "01-no-forecast-without-a-week-to-go-on",
+      "file": "01-no-forecast-without-a-week-to-go-on/final.png",
+      "doc": "01-no-forecast-without-a-week-to-go-on/README.md",
+      "ok": true,
+      "why": "After a new install and one feed logged with Just the time (Last fed 1m, 4:07 PM; Today 1 feed), the Feed, Diaper and Start sleep buttons each show only their label with no second line, and TalkBack reads just \"Feed · button\", \"Diaper · button\", \"Start sleep · button\" with no forecast.",
+      "data": [
+        "one feed logged with Just the time at 4:07 PM on a new US install"
+      ],
+      "steps": [
+        {
+          "action": "click at 382,711",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-03.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-04.png"
+        },
+        {
+          "action": "click at 159,642",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-05.png"
+        }
+      ]
     },
     {
       "test": "Feed says when the next feed is expected",
-      "file": "02-feed-says-when-the-next-feed-is-expected.png"
+      "dir": "02-feed-says-when-the-next-feed-is-expected",
+      "file": "02-feed-says-when-the-next-feed-is-expected/final.png",
+      "doc": "02-feed-says-when-the-next-feed-is-expected/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-03.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-04.png"
+        },
+        {
+          "action": "click at 264,322",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-05.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-06.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-07.png"
+        },
+        {
+          "action": "click at 259,252",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-08.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-09.png"
+        },
+        {
+          "action": "click at 120,281",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-10.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-11.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-12.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-13.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-14.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-15.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-16.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-17.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-18.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-19.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-20.png"
+        },
+        {
+          "action": "click at 120,281",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-21.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-22.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-23.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-24.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-25.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-26.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-27.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-28.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-29.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-30.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-31.png"
+        },
+        {
+          "action": "click at 159,281",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-32.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-33.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-34.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-35.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-36.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-37.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-38.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-39.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-40.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-41.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-42.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-43.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-44.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-45.png"
+        },
+        {
+          "action": "click at 245,255",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-46.png"
+        },
+        {
+          "action": "click at 247,375",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-47.png"
+        },
+        {
+          "action": "click at 159,281",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-48.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-49.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-50.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-51.png"
+        }
+      ]
     },
     {
       "test": "the feed forecast reads soon in its last minutes",
-      "file": "03-the-feed-forecast-reads-soon-in-its-last-minutes.png"
+      "dir": "03-the-feed-forecast-reads-soon-in-its-last",
+      "file": "03-the-feed-forecast-reads-soon-in-its-last/final.png",
+      "doc": "03-the-feed-forecast-reads-soon-in-its-last/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-03.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-04.png"
+        },
+        {
+          "action": "click at 264,322",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-05.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-06.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-07.png"
+        },
+        {
+          "action": "click at 259,254",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-08.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-09.png"
+        },
+        {
+          "action": "click at 119,281",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-10.png"
+        },
+        {
+          "action": "click at 277,438",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-11.png"
+        },
+        {
+          "action": "click at 160,305",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-12.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-13.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-14.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-15.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-16.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-17.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-18.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-19.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-20.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-21.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-22.png"
+        },
+        {
+          "action": "click at 160,310",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-23.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-24.png"
+        },
+        {
+          "action": "click at 159,146",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-25.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-26.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-27.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-28.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-29.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-30.png"
+        },
+        {
+          "action": "click at 160,305",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-31.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-32.png"
+        },
+        {
+          "action": "click at 159,146",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-33.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-34.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-35.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-36.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-37.png"
+        },
+        {
+          "action": "click at 160,307",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-38.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-39.png"
+        },
+        {
+          "action": "click at 159,148",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-40.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-41.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-42.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-43.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-44.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-45.png"
+        },
+        {
+          "action": "click at 160,307",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-46.png"
+        },
+        {
+          "action": "click at 231,192",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-47.png"
+        },
+        {
+          "action": "click at 159,150",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-48.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-49.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-50.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-51.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-52.png"
+        },
+        {
+          "action": "click at 160,307",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-53.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-54.png"
+        },
+        {
+          "action": "click at 159,150",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-55.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-56.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-57.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-58.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-59.png"
+        }
+      ]
     },
     {
       "test": "the feed forecast reads now once it is due",
-      "file": "04-the-feed-forecast-reads-now-once-it-is-due.png"
+      "dir": "04-the-feed-forecast-reads-now-once-it-is-d",
+      "file": "04-the-feed-forecast-reads-now-once-it-is-d/final.png",
+      "doc": "04-the-feed-forecast-reads-now-once-it-is-d/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-03.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-04.png"
+        },
+        {
+          "action": "click at 46,333",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-05.png"
+        },
+        {
+          "action": "click at 264,322",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-06.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-07.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-08.png"
+        },
+        {
+          "action": "click at 259,253",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-09.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-10.png"
+        },
+        {
+          "action": "click at 120,281",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-11.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-12.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-13.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-14.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-15.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-16.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-17.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-18.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-19.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-20.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-21.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-22.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-23.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-24.png"
+        },
+        {
+          "action": "click at 159,309",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-25.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-26.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-27.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-28.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-29.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-30.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-31.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-32.png"
+        },
+        {
+          "action": "click at 245,254",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-33.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-34.png"
+        },
+        {
+          "action": "click at 159,281",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-35.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-36.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-37.png"
+        },
+        {
+          "action": "click at 88,274",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-38.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-39.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-40.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-41.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-42.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-43.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-44.png"
+        },
+        {
+          "action": "click at 159,309",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-45.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-46.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-47.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-48.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-49.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-50.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-51.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-52.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-53.png"
+        },
+        {
+          "action": "click at 230,192",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-54.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-55.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-56.png"
+        },
+        {
+          "action": "click at 234,614",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-57.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-58.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-59.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-60.png"
+        }
+      ]
     },
     {
       "test": "Diaper says when the next poop is expected",
-      "file": "05-diaper-says-when-the-next-poop-is-expected.png"
+      "dir": "05-diaper-says-when-the-next-poop-is-expect",
+      "file": "05-diaper-says-when-the-next-poop-is-expect/final.png",
+      "doc": "05-diaper-says-when-the-next-poop-is-expect/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,711",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-01.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-03.png"
+        },
+        {
+          "action": "click at 204,27",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-04.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-05.png"
+        },
+        {
+          "action": "click at 253,124",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-06.png"
+        },
+        {
+          "action": "click at 231,362",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-07.png"
+        },
+        {
+          "action": "click at 259,171",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-08.png"
+        },
+        {
+          "action": "0.6 s after click at 259,171",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,171",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 259,171",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 77,233",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,151",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-16.png"
+        },
+        {
+          "action": "click at 250,376",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-17.png"
+        },
+        {
+          "action": "scroll down at 159,480",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-18.png"
+        },
+        {
+          "action": "click at 244,558",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-19.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-20.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-21.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-22.png"
+        },
+        {
+          "action": "click at 253,124",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-23.png"
+        },
+        {
+          "action": "click at 231,362",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-24.png"
+        },
+        {
+          "action": "click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-25.png"
+        },
+        {
+          "action": "click at 77,233",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-26.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-27.png"
+        },
+        {
+          "action": "click at 252,49",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-28.png"
+        },
+        {
+          "action": "click at 250,376",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-29.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-30.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-31.png"
+        },
+        {
+          "action": "click at 249,255",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-32.png"
+        },
+        {
+          "action": "0.6 s after click at 249,255",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 249,255",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,376",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "click at 198,281",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-36.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-37.png"
+        },
+        {
+          "action": "click at 253,124",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-38.png"
+        },
+        {
+          "action": "click at 231,362",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-39.png"
+        },
+        {
+          "action": "click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-40.png"
+        },
+        {
+          "action": "click at 77,233",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-41.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-42.png"
+        },
+        {
+          "action": "click at 252,49",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-43.png"
+        },
+        {
+          "action": "click at 250,376",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-44.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-45.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-46.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-47.png"
+        },
+        {
+          "action": "click at 253,125",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-48.png"
+        },
+        {
+          "action": "click at 231,362",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-49.png"
+        },
+        {
+          "action": "click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-50.png"
+        },
+        {
+          "action": "click at 77,233",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-51.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-52.png"
+        },
+        {
+          "action": "click at 250,376",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-53.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-54.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-55.png"
+        },
+        {
+          "action": "click at 244,251",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-56.png"
+        },
+        {
+          "action": "0.6 s after click at 244,251",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 244,251",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 244,251",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "click at 249,255",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-60.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 249,255",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-61.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 249,255",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-62.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,376",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-63.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,281",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-64.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-65.png"
+        },
+        {
+          "action": "click at 253,124",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-66.png"
+        },
+        {
+          "action": "click at 231,362",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-67.png"
+        },
+        {
+          "action": "click at 146,224",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-68.png"
+        }
+      ]
     },
     {
       "test": "Woke up says when the baby is expected to wake",
-      "file": "06-woke-up-says-when-the-baby-is-expected-to-wake.png"
+      "dir": "06-woke-up-says-when-the-baby-is-expected-t",
+      "file": "06-woke-up-says-when-the-baby-is-expected-t/final.png",
+      "doc": "06-woke-up-says-when-the-baby-is-expected-t/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-03.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-04.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-05.png"
+        },
+        {
+          "action": "click at 66,128",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-06.png"
+        },
+        {
+          "action": "click at 259,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-07.png"
+        },
+        {
+          "action": "click at 247,295",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-08.png"
+        },
+        {
+          "action": "click at 120,281",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-09.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-10.png"
+        },
+        {
+          "action": "click at 146,225",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-11.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-12.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-13.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-14.png"
+        },
+        {
+          "action": "click at 259,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-15.png"
+        },
+        {
+          "action": "0.6 s after click at 259,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 259,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,454",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "click at 120,281",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-24.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-25.png"
+        },
+        {
+          "action": "click at 146,384",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-26.png"
+        },
+        {
+          "action": "click at 201,162",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-27.png"
+        },
+        {
+          "action": "click at 158,315",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-28.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-29.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-30.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-31.png"
+        },
+        {
+          "action": "click at 66,124",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-32.png"
+        },
+        {
+          "action": "click at 281,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-33.png"
+        },
+        {
+          "action": "0.6 s after click at 281,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 281,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "click at 255,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 255,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 255,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 255,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,295",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "click at 120,281",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-42.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-43.png"
+        },
+        {
+          "action": "click at 146,225",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-44.png"
+        },
+        {
+          "action": "click at 241,233",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-45.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-46.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-47.png"
+        },
+        {
+          "action": "click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-48.png"
+        },
+        {
+          "action": "0.6 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,454",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-52.png",
+          "watched": true
+        },
+        {
+          "action": "click at 120,281",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-53.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-54.png"
+        },
+        {
+          "action": "click at 52,442",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-55.png"
+        },
+        {
+          "action": "click at 124,442",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-56.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-57.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-58.png"
+        },
+        {
+          "action": "click at 66,124",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-59.png"
+        },
+        {
+          "action": "click at 259,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-60.png"
+        },
+        {
+          "action": "0.6 s after click at 259,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-61.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 259,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-62.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 259,171",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-63.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,295",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-64.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,281",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-65.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-66.png"
+        },
+        {
+          "action": "click at 146,225",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-67.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-68.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-69.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-70.png"
+        },
+        {
+          "action": "click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-71.png"
+        },
+        {
+          "action": "0.6 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-72.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-73.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-74.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 281,330",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-75.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

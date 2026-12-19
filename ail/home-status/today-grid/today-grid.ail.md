@@ -5,7 +5,7 @@ The whole block is a link to History. A notice or a prompt takes its place for
 a moment (ail/sleep).
 
 ```ail
-node TodayGrid : flow   level: experience
+node TodayGrid : flow   level: 2-experience
   why   "How many feeds today, and how much sleep?" is what a parent is asked by a
         partner or a health visitor, and the answer should be on Home.   <- HomeStatus
   what

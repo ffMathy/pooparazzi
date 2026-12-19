@@ -16,7 +16,7 @@ wake-up/wake-up.ail.md          WakeUp: Woke up, its receipt, a cancelled sleep,
 ```
 
 ```ail
-node Sleep : flow   level: experience
+node Sleep : flow   level: 2-experience
   why   A parent should log when the baby fell asleep and woke up with one tap of
         one hand, in the dark, and be able to fix a late or wrong tap at once.   <- Pooparazzi
   what

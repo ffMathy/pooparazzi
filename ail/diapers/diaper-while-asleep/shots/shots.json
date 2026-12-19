@@ -3,15 +3,152 @@
   "shots": [
     {
       "test": "the Diaper sheet says the sleep will end",
-      "file": "01-the-diaper-sheet-says-the-sleep-will-end.png"
+      "dir": "01-the-diaper-sheet-says-the-sleep-will-end",
+      "file": "01-the-diaper-sheet-says-the-sleep-will-end/final.png",
+      "doc": "01-the-diaper-sheet-says-the-sleep-will-end/README.md",
+      "ok": true,
+      "why": "The Diaper sheet (3:05 PM) of a sleep running since 2:45 PM (the Lamp reads 'Asleep 20m') shows 'Woke up will be logged too' right under the nudges −15m, −10m, −5m, +5m.",
+      "data": [
+        "a sleep started via Start sleep, back-dated by −15m and −5m to 2:45 PM, 20 minutes before now (3:05 PM)"
+      ],
+      "steps": [
+        {
+          "action": "wait 1.5 s",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-01.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-02.png"
+        },
+        {
+          "action": "click at 174,711",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-03.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-04.png"
+        },
+        {
+          "action": "click at 52,591",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-05.png"
+        },
+        {
+          "action": "click at 196,591",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-06.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-07.png"
+        },
+        {
+          "action": "click at 263,539",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-08.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-09.png"
+        }
+      ]
     },
     {
       "test": "saving the diaper ends the sleep",
-      "file": "02-saving-the-diaper-ends-the-sleep.png"
+      "dir": "02-saving-the-diaper-ends-the-sleep",
+      "file": "02-saving-the-diaper-ends-the-sleep/final.png",
+      "doc": "02-saving-the-diaper-ends-the-sleep/README.md",
+      "ok": true,
+      "why": "After Save, Home reads \"Awake\" with \"1m · 3:05 PM\", the same time as the change. The sleep button reads \"Start sleep\". The diaper row reads \"Pee\" with \"1m · 3:05 PM\". Today counts \"20m\" of sleep. So the sleep ended at the change's time, 20 minutes after it started.",
+      "steps": [
+        {
+          "action": "click at 86,566",
+          "file": "02-saving-the-diaper-ends-the-sleep/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-saving-the-diaper-ends-the-sleep/step-02.png"
+        }
+      ]
     },
     {
       "test": "a diaper before the sleep began leaves it running",
-      "file": "03-a-diaper-before-the-sleep-began-leaves-it-running.png"
+      "dir": "03-a-diaper-before-the-sleep-began-leaves-i",
+      "file": "03-a-diaper-before-the-sleep-began-leaves-i/final.png",
+      "doc": "03-a-diaper-before-the-sleep-began-leaves-i/README.md",
+      "ok": true,
+      "why": "After −15m and −10m the Diaper sheet's time was 2:43 PM, before the 2:47 PM sleep start, and \"Woke up will be logged too\" was no longer shown. After Save, Home's Lamp reads \"Asleep\", 21 m since 2:47 PM (the sleep's start), and the sleep button reads \"Woke up\". The diaper row shows 2:43 PM.",
+      "data": [
+        "a sleep started at 3:07 PM and moved back to 2:47 PM (20 minutes ago) on a fresh US install",
+        "a diaper logged at 2:43 PM, before the sleep's start"
+      ],
+      "steps": [
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-01.png"
+        },
+        {
+          "action": "click at 52,592",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-02.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-03.png"
+        },
+        {
+          "action": "click at 54,592",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-04.png"
+        },
+        {
+          "action": "click at 63,647",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-05.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-06.png"
+        },
+        {
+          "action": "click at 382,712",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-07.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-08.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-09.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-10.png"
+        },
+        {
+          "action": "click at 52,591",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-11.png"
+        },
+        {
+          "action": "click at 196,591",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-12.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-13.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-14.png"
+        },
+        {
+          "action": "click at 52,466",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-15.png"
+        },
+        {
+          "action": "click at 124,466",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-16.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-17.png"
+        }
+      ]
     }
   ]
 }

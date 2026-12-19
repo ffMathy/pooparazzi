@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "the cover widget shows the three buttons",
-      "file": "01-the-cover-widget-shows-the-three-buttons.png"
+      "dir": "01-the-cover-widget-shows-the-three-buttons",
+      "file": "01-the-cover-widget-shows-the-three-buttons/final.png",
+      "doc": "01-the-cover-widget-shows-the-three-buttons/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "Start sleep on the cover widget logs at once",
-      "file": "02-start-sleep-on-the-cover-widget-logs-at-once.png"
+      "dir": "02-start-sleep-on-the-cover-widget-logs-at-once",
+      "file": "02-start-sleep-on-the-cover-widget-logs-at-once/final.png",
+      "doc": "02-start-sleep-on-the-cover-widget-logs-at-once/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

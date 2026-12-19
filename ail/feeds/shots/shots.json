@@ -3,19 +3,109 @@
   "shots": [
     {
       "test": "opening the Feed sheet",
-      "file": "01-opening-the-feed-sheet.png"
+      "dir": "01-opening-the-feed-sheet",
+      "file": "01-opening-the-feed-sheet/final.png",
+      "doc": "01-opening-the-feed-sheet/README.md",
+      "ok": true,
+      "why": "Home showed the baby awake (\"Start sleep\" offered) with nothing logged (\"No feeds yet\", Today 0 feeds). After tapping Feed, a bottom sheet titled \"Feed\" opened, with the time now (7:26 PM) on its own line under the title and Cancel beside it. It offers the nudges −15m, −10m, −5m and +5m, and +5m is greyed and read as disabled. Below them are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and Just the time.",
+      "steps": [
+        {
+          "action": "click at 370,712",
+          "file": "01-opening-the-feed-sheet/step-01.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "01-opening-the-feed-sheet/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-opening-the-feed-sheet/step-03.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "01-opening-the-feed-sheet/step-04.png"
+        }
+      ]
     },
     {
       "test": "nudging the feed earlier",
-      "file": "02-nudging-the-feed-earlier.png"
+      "dir": "02-nudging-the-feed-earlier",
+      "file": "02-nudging-the-feed-earlier/final.png",
+      "doc": "02-nudging-the-feed-earlier/README.md",
+      "ok": true,
+      "why": "After tapping −15m and then −5m, the Feed sheet's time line reads \"7:06 PM · was 7:26 PM\": 20 minutes before the 7:26 PM stamp, followed by \"was\" and the time the sheet opened. The +5m chip has the same enabled look as −15m, −10m and −5m, and TalkBack reads it as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
+      "steps": [
+        {
+          "action": "click at 264,322",
+          "file": "02-nudging-the-feed-earlier/step-01.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "02-nudging-the-feed-earlier/step-02.png"
+        },
+        {
+          "action": "click at 53,371",
+          "file": "02-nudging-the-feed-earlier/step-03.png"
+        },
+        {
+          "action": "click at 195,371",
+          "file": "02-nudging-the-feed-earlier/step-04.png"
+        }
+      ]
     },
     {
       "test": "logging food",
-      "file": "03-logging-food.png"
+      "dir": "03-logging-food",
+      "file": "03-logging-food/final.png",
+      "doc": "03-logging-food/README.md",
+      "ok": true,
+      "why": "After tapping Food the Feed sheet closed and no receipt appeared. The Lamp reads \"Last fed\" over \"15 m\" with \"7:12 PM · Food\", and TalkBack reads \"Last feed, food, 15 minutes ago, at 7:12 PM\". Today shows \"1 feed\". The top bar's \"Couldn't save · Tap to retry\" belongs to the test phone, as the panel notes.",
+      "data": [
+        "a food feed logged from the Feed sheet, nudged back 15 minutes with −15m to 7:12 PM"
+      ],
+      "steps": [
+        {
+          "action": "click at 265,322",
+          "file": "03-logging-food/step-01.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "03-logging-food/step-02.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "03-logging-food/step-03.png"
+        },
+        {
+          "action": "click at 98,575",
+          "file": "03-logging-food/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-logging-food/step-05.png"
+        }
+      ]
     },
     {
       "test": "logging just the time",
-      "file": "04-logging-just-the-time.png"
+      "dir": "04-logging-just-the-time",
+      "file": "04-logging-just-the-time/final.png",
+      "doc": "04-logging-just-the-time/README.md",
+      "ok": true,
+      "why": "After tapping Just the time, the sheet closed and Home shows the Lamp reading \"Last fed\" over \"1 m\" (clock minutes since the feed) with \"7:27 PM\" and no type after it. The screen reader reads \"Last feed, 1 minute ago, at 7:27 PM\", with no type.",
+      "data": [
+        "a feed logged with Just the time at 7:27 PM, with no type"
+      ],
+      "steps": [
+        {
+          "action": "click at 85,553",
+          "file": "04-logging-just-the-time/step-01.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "04-logging-just-the-time/step-02.png"
+        }
+      ]
     }
   ]
 }

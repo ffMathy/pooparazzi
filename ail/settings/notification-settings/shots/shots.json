@@ -3,7 +3,44 @@
   "shots": [
     {
       "test": "notifications not allowed yet",
-      "file": "01-notifications-not-allowed-yet.png"
+      "dir": "01-notifications-not-allowed-yet",
+      "file": "01-notifications-not-allowed-yet/final.png",
+      "doc": "01-notifications-not-allowed-yet/README.md",
+      "ok": true,
+      "why": "In Settings, the Notifications row reads \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\", the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Under them is the hint \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "data": [
+        "a new US install (New: US), not allowed to notify, its first run skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 370,712",
+          "file": "01-notifications-not-allowed-yet/step-01.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-notifications-not-allowed-yet/step-02.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "01-notifications-not-allowed-yet/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-notifications-not-allowed-yet/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-notifications-not-allowed-yet/step-05.png"
+        },
+        {
+          "action": "scroll down at 160,400",
+          "file": "01-notifications-not-allowed-yet/step-06.png"
+        },
+        {
+          "action": "scroll up at 160,300",
+          "file": "01-notifications-not-allowed-yet/step-07.png"
+        }
+      ]
     }
   ]
 }

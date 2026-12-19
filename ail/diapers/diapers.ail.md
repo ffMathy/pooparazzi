@@ -12,7 +12,7 @@ repeat-diaper/repeat-diaper.ail.md              RepeatDiaper: the same diaper tw
 ```
 
 ```ail
-node Diapers : flow   level: experience
+node Diapers : flow   level: 2-experience
   why   A diaper change is logged with one hand while the other holds the baby; what
         it held is worth a tap, but only the time is required.   <- Pooparazzi
   what

@@ -4,7 +4,7 @@ A feed or diaper logged during a sleep ends it at its time. The phone then
 says so in the woke-up notification, wherever the log was made.
 
 ```ail
-node WokenByLog : flow   level: experience
+node WokenByLog : flow   level: 2-experience
   why   A sleep ended by a feed or diaper log was not ended by the parent's own tap,
         so the phone says why the sleep stopped, and lets its end be moved.   <- Notifications
   what

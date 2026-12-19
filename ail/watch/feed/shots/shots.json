@@ -3,23 +3,43 @@
   "shots": [
     {
       "test": "the feed type screen",
-      "file": "01-the-feed-type-screen.png"
+      "dir": "01-the-feed-type-screen",
+      "file": "01-the-feed-type-screen/final.png",
+      "doc": "01-the-feed-type-screen/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logging food on the watch",
-      "file": "02-logging-food-on-the-watch.png"
+      "dir": "02-logging-food-on-the-watch",
+      "file": "02-logging-food-on-the-watch/final.png",
+      "doc": "02-logging-food-on-the-watch/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "logging just the time of a feed",
-      "file": "03-logging-just-the-time-of-a-feed.png"
+      "dir": "03-logging-just-the-time-of-a-feed",
+      "file": "03-logging-just-the-time-of-a-feed/final.png",
+      "doc": "03-logging-just-the-time-of-a-feed/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the same feed twice within five seconds",
-      "file": "04-the-same-feed-twice-within-five-seconds.png"
+      "dir": "04-the-same-feed-twice-within-five-seconds",
+      "file": "04-the-same-feed-twice-within-five-seconds/final.png",
+      "doc": "04-the-same-feed-twice-within-five-seconds/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "swiping back from feed type logs nothing",
-      "file": "05-swiping-back-from-feed-type-logs-nothing.png"
+      "dir": "05-swiping-back-from-feed-type-logs-nothing",
+      "file": "05-swiping-back-from-feed-type-logs-nothing/final.png",
+      "doc": "05-swiping-back-from-feed-type-logs-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

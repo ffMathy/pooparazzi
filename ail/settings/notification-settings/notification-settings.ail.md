@@ -4,7 +4,7 @@ A link to the system's notification settings, and one row per prediction
 notification, each saying whether it is on.
 
 ```ail
-node NotificationSettings : flow   level: experience
+node NotificationSettings : flow   level: 2-experience
   why   A running sleep and what comes next can be seen outside the app, but only
         as the parent allows in Android's own settings; Settings says what is on
         and takes them there.   <- Settings

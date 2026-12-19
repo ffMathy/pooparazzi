@@ -189,7 +189,7 @@ catalog
 ---
 
 ```ail
-node Pooparazzi : system   level: product
+node Pooparazzi : system   level: 1-product
   why   A parent alone with a baby at 3am needs to know when the baby last slept
         and ate, with one hand and without waking up properly.
   what
