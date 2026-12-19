@@ -39,11 +39,11 @@
       ]
     },
     "Appearance": {
-      "key": "460bdf9f9adbc8ef770ca302470138717812065be6575e10e07dd89c16ae9f09",
-      "e2e": [
-        "choosing day",
+      "key": "9efee32744b0e863852a9785248c4d3024cf160cb3c9816bccc11915d1ac1c18",
+      "tests": [
+        "a new install follows auto",
         "choosing night",
-        "a new install follows auto"
+        "choosing day"
       ]
     },
     "Babies": {
@@ -249,13 +249,13 @@
       ]
     },
     "Introduction": {
-      "key": "e00d1e3597f1b0a71098a1f118a7f5354129c8196f58a17f9356d9a16c042cb5",
-      "e2e": [
+      "key": "65dbec17efa628c08402928bd6a829af9263bde11fcde8dd488e26182caec461",
+      "tests": [
         "the six pages",
         "back on the first page can't be tapped",
+        "back turns to the page before",
         "skipping the introduction",
         "getting started",
-        "back turns to the page before",
         "the introduction from settings"
       ]
     },
@@ -272,8 +272,8 @@
       ]
     },
     "Language": {
-      "key": "5f64a47be67193eee04baee0a6ea8f2f94a0258af498662832c630bc849af612",
-      "e2e": [
+      "key": "59b372590c4ac61b25060c38fe5b5ea370b4897a88d6c13455a09ac740e08e61",
+      "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
       ]
@@ -358,8 +358,8 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "51b7a998b7e540138e4983dcfcf6bb9165a6acde4936954f89373668a2b136b4",
-      "e2e": [
+      "key": "e0edbac95ff543e7b45b4326e09c5ead6a6ef21aa44e132c110f964843414892",
+      "tests": [
         "a new install is not asked"
       ]
     },

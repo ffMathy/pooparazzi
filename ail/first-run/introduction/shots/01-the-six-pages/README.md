@@ -1,6 +1,6 @@
 # Introduction · the six pages
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Tapping Next five times from the first page showed, in order, "Welcome to Pooparazzi", "Sleep", "Feeds and diapers", "Fix anything", "What comes next" and "Always at hand", each with its paragraph. The dots read "Page 1 of 6" through "Page 6 of 6". The last page shows "Get started" in place of Next, and no Skip, either at the top or in the TalkBack reading (Always at hand, paragraph, Page 6 of 6, Get started, Back).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,36 @@ And the last page offers "Get started" in place of Next, and no Skip
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (8)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the six pages: the final screen">
+2. after: click at 290,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 290,27">
+
+3. after: scroll down at 159,500<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 159,500">
+
+4. after: click at 159,557<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,557">
+
+5. after: click at 159,605<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,605">
+
+6. after: click at 159,605<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,605">
+
+7. after: click at 159,605<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,605">
+
+8. after: click at 159,605<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,605">
+
+**The screen it ended on**, after: click at 159,605
+
+<img src="final.png" width="512" alt="the six pages: the final screen">

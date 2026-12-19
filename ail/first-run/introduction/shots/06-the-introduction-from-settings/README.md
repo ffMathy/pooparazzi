@@ -1,6 +1,6 @@
 # Introduction · the introduction from settings
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Tapping Introduction under About opened the introduction on "Welcome to Pooparazzi". Back on that first page returned to Settings, and I reopened Introduction from there. After reopening, Next showed "Sleep" and Back showed "Welcome to Pooparazzi" again: the screen reader reads "Page 1 of 6" and Back is disabled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,12 +18,39 @@ Then the first page shows again
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (9)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the introduction from settings: the final screen">
+2. after: click at 289,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
+
+3. after: wait 1 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
+
+4. after: scroll down at 159,500<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 159,500">
+
+5. after: click at 159,541<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,541">
+
+6. after: click at 175,711<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 175,711">
+
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+
+8. after: click at 159,541<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,541">
+
+9. after: click at 159,604<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 159,604">
+
+**The screen it ended on**, after: click at 175,711
+
+<img src="final.png" width="512" alt="the introduction from settings: the final screen">
