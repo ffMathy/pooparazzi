@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** After tapping −15m and then −5m, the time line under "Feed" reads "11:33 AM · was 11:53 AM": 20 minutes before the stamp, then "was" and the time the sheet opened (the pane reads "Feed · 11:33 AM"). The +5m chip is drawn as brightly as the other nudges, not dimmed. TalkBack lists it as "5 minutes later · button" with no disabled state, so it can be tapped again.
+✅ **Holds.** After -15m and then -5m, the time line under "Feed" reads "1:00 PM · was 1:20 PM", 20 minutes before the stamp, followed by "was" and the time the sheet opened. The +5m chip is drawn like the other nudges, and the screen reader lists it as "5 minutes later · button" with no disabled state, so it can be tapped again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,11 +25,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 264,322<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 264,322">
+2. after: click at 265,322<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 265,322">
 
-3. after: wait 1 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
+3. after: click at 85,553<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
 4. after: click at 52,371<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 52,371">

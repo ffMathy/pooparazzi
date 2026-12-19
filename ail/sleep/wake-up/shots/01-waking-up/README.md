@@ -1,6 +1,6 @@
 # WakeUp · waking up
 
-✅ **Holds.** After tapping Woke up the receipt reads "Woke up" over "11:50 AM · Slept 21m" (start 11:29 AM to now, 11:50 AM), with Undo. It offers −15m, −10m, −5m and +5m, and +5m is disabled (greyed out; TalkBack reads it "button, disabled"). TalkBack reads the sleep button "Start sleep · Awake since 11:50 AM". Home behind the receipt reads "Awake" with "&lt;1m · 11:50 AM".
+✅ **Holds.** Receipt reads "Woke up" over "1:16 PM · Slept 21m" (sleep from 12:55 PM to 1:16 PM = 21 clock minutes), with Undo; nudges −15m, −10m, −5m, +5m shown with +5m disabled; the sleep button reads "Start sleep · Awake since 1:16 PM"; Home reads "Awake" "&lt;1m · 1:16 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,29 +18,35 @@ And Home reads "Awake" since the time now
 
 **Test data**
 
-- a sleep started on Home, its start nudged back to 11:29 AM with −5m four times and saved, then ended with Woke up at 11:50 AM
+- a sleep started via Start sleep, its start moved back to 12:55 PM (about 20 minutes before the wake-up) with the receipt's nudges and saved
 
-**Steps** (6)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 53,234<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 53,234">
+2. after: click at 52,234<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 52,234">
 
-3. after: click at 53,234<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 53,234">
+3. after: click at 52,234<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 52,234">
 
-4. after: click at 53,234<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 53,234">
+4. after: click at 52,234<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 52,234">
 
-5. after: click at 53,234<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 53,234">
+5. after: click at 52,234<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 52,234">
 
-6. after: click at 233,614<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 233,614">
+6. after: click at 195,234<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 195,234">
+
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+
+8. after: click at 159,641<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,641">
 
 **The screen it ended on**, after: wait 1.5 s
 

@@ -1,6 +1,6 @@
 # Feeds · opening the Feed sheet
 
-✅ **Holds.** After a fresh install and skipping onboarding, Home showed 'No feeds yet' and 'Start sleep', so the baby was awake with nothing logged. Tapping Feed opened a bottom sheet titled "Feed" with the time line "11:52 AM" under it and Cancel at the end; the screen reader lists its window as "Feed · 11:52 AM". Under them are the nudges −15m, −10m, −5m and +5m, and +5m is greyed and read as "5 minutes later · button, disabled". The rows are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food, and an outlined Just the time.
+✅ **Holds.** After tapping Feed on Home, where the baby was awake (Start sleep offered), the Lamp read "No feeds yet" and Today read 0 feeds: a bottom sheet opened. Its title is "Feed", with the time now (1:19 PM) on its own line and Cancel at the end; the pane is read as "Feed · 1:19 PM". It shows the nudges −15m, −10m, −5m and +5m, and +5m is greyed out and reported as "5 minutes later · button, disabled". Below them are the rows Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food and Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -26,15 +26,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 394,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 394,711">
+2. after: click at 383,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 383,712">
 
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-**The screen it ended on**, after: click at 85,552
+**The screen it ended on**, after: click at 85,553
 
 <img src="final.png" width="512" alt="opening the Feed sheet: the final screen">

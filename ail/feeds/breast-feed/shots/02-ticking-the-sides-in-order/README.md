@@ -1,6 +1,6 @@
 # BreastFeed · ticking the sides in order
 
-✅ **Holds.** After ticking Right and then Left, both tiles are ticked. Right shows badge "1" (spoken "Right, first") and Left shows badge "2" (spoken "Left, second"). The order under the tiles reads "Right → Left" (spoken "Right then left").
+✅ **Holds.** After ticking Right and then Left in the Breast step, Right is ticked with badge "1" and Left is ticked with badge "2". The order line reads "Right → Left", and TalkBack reads "Right, first · checked", "Left, second · checked" and "Right then left".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

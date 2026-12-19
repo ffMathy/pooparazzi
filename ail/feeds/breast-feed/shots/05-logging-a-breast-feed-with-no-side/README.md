@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with no side
 
-✅ **Holds.** After tapping Log feed on the Breast step with neither side ticked, the sheet is gone and the Lamp reads "Last fed" over "just now" with "11:59 AM · Breast". That is the feed's time and the word "Breast", with no side order. TalkBack reads it as "Last feed, breast, just now, at 11:59 AM".
+✅ **Holds.** After Log feed with no side ticked, the sheet closed and the Lamp reads "Last fed" over "just now", with the feed's time and "Breast" ("1:24 PM · Breast"). The screen reader also reads "Last feed, breast, just now, at 1:24 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the Lamp reads "Last fed" over the clock minutes since the feed ("just now"
 
 **Test data**
 
-- a breast feed logged at 11:59 AM with no side ticked
+- a breast feed logged at 1:24 PM with no side ticked
 
 **Steps** (3)
 
