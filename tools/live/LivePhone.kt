@@ -139,7 +139,9 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                     // `reset en-US logs food 1d 08:00; …`: with the logs a scenario's Given names.
                     val logs = command.substringAfter(" logs ", "").trim()
                     if (logs.isNotEmpty()) System.setProperty("live.logs", logs) else System.clearProperty("live.logs")
-                    // The step clock stays as it was: it is how the window drives the phone, not the phone's state.
+                    // A new install starts on real time: on a stepped clock its first calls to the watch (which this
+                    // phone lacks) would never time out, and what the app saves waits for them.
+                    System.clearProperty("live.clock")
                     println("live: a fresh install after $frames frames")
                     return
                 }
