@@ -1,6 +1,6 @@
 # PoopDetails · poop reveals its colour and texture
 
-✅ **Holds.** After ticking Poop on the freshly opened Diaper sheet, "Colour" offers Yellow, Green, Brown, Black, Red and Pale chips, and "Texture" offers Watery, Seedy, Mushy, Formed and Hard. None is filled or checked, and no "Pale, red or black poop…" hint is shown.
+✅ **Holds.** With Poop ticked, "Colour" shows the chips Yellow, Green, Brown, Black, Red and Pale, and "Texture" shows Watery, Seedy, Mushy, Formed and Hard. None is filled or checked: the screen reader reads them as plain buttons with no selected state. No hint text shows under the chips.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1.5 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
+2. after: click at 233,553<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 233,553">
 
 **The screen it ended on**, after: click at 231,566
 

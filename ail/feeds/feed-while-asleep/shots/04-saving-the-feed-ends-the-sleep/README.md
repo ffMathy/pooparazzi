@@ -1,6 +1,6 @@
 # FeedWhileAsleep · saving the feed ends the sleep
 
-✅ **Holds.** After tapping Food on the Feed sheet nudged back 10 minutes (to 11:58 AM, with the sleep started at 11:48 AM), Home reads "Awake" with "11m · 11:58 AM", the feed's own time ("Last fed 11:58 AM · Food"). The sleep button reads "Start sleep", and Today shows "10m" sleep, from the start at 11:48 to the feed at 11:58.
+✅ **Holds.** After tapping Food, Home reads "Awake · 10m · 1:28 PM", which is the feed's time (Last fed 1:28 PM · Food). The sleep button reads "Start sleep". Today shows "10m" sleep, from the start at 1:18 to the feed at 1:28.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,18 +16,18 @@ And Today counts the sleep from its start to the feed in clock minutes ("10m", o
 
 **Test data**
 
-- a sleep started at 11:48 AM (nudged back 20 minutes on the Sleep started sheet)
-- a Food feed at 11:58 AM (the Feed sheet nudged back 10 minutes)
+- a sleep started on a fresh US install and nudged back 20 minutes to 1:18 PM (now 1:38 PM)
+- a feed (Food) nudged back 10 minutes to 1:28 PM
 
-**Steps** (13)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 394,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 394,711">
+2. after: click at 382,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 382,712">
 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
@@ -38,29 +38,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 159,641<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click at 53,591<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 53,591">
 
-7. after: click at 52,591<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 52,591">
+7. after: click at 195,591<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 195,591">
 
-8. after: click at 195,591<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 195,591">
+8. after: click at 233,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 233,647">
 
-9. after: click at 233,647<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 233,647">
+9. after: click at 85,553<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 85,553">
 
-10. after: click at 268,540<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 268,540">
-
-11. after: click at 264,417<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 264,417">
-
-12. after: click at 85,552<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 85,552">
-
-13. after: click at 124,347<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 124,347">
+10. after: click at 124,347<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 124,347">
 
 **The screen it ended on**, after: click at 159,575
 

@@ -1,6 +1,6 @@
 # PoopDetails · red poop shows the doctor hint
 
-✅ **Holds.** The first tap on Red picked it and the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." showed. After the second tap no chip is picked, Red included, and the hint is gone; nothing reads it below the chips.
+✅ **Holds.** Picking Red on the Diaper sheet with Poop ticked showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." under the chips (seen on the screen after the first tap). After the second tap no colour chip is picked: Red reads just "Red · button" and Green is not picked either. No hint text shows anywhere on the sheet or in the screen reader list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed seconds after the sleep began cancels it
 
-❌ **Does not hold.** not decided after 60 actions
+✅ **Holds.** After tapping Food on the Feed sheet nudged back to the sleep's start minute (1:22 PM, was 1:42 PM), Home shows "Last fed 20m, 1:22 PM · Food". The sleep button reads "Start sleep", and there is no "Awake" row. Today reads 1 feed, 0 pee, 0 poop and "&lt;1m" sleep, as with nothing slept. The screen-reader list on the right still names the Feed sheet, but the screenshot shows it closed, so I took that list to be from before the tap.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,144 +15,103 @@ Then the sleep is gone: the sleep button reads "Start sleep", Home shows no "Awa
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a sleep started at 1:22 PM, nudged back 20 minutes from 1:42 PM (clock standing still)
+- a food feed at 1:22 PM, nudged back 20 minutes on the Feed sheet, logged during that sleep
 
-**Steps** (44)
+**Steps** (30)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,641<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,641">
+2. after: click at 382,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 382,712">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 52,592<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 52,592">
+4. after: click at 288,22<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 52,591<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 52,591">
+5. after: click at 159,641<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click at 52,592<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 52,592">
 
-7. after: click at 63,647<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 63,647">
+7. after: click at 196,592<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 196,592">
 
-8. after: click at 52,234<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 52,234">
+8. after: click at 266,592<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 266,592">
 
-9. after: click at 394,711<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 394,711">
+9. after: click at 233,647<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 233,647">
 
-10. after: click at 159,429<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 159,429">
+10. after: click at 85,552<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 85,552">
 
-11. after: click at 288,22<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 288,22">
+11. after: click at 382,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 382,712">
 
-12. after: click at 159,641<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 159,641">
+12. after: click at 160,429<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 160,429">
 
-13. after: click at 63,647<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 63,647">
+13. after: click at 288,22<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 288,22">
 
-14. after: click at 52,463<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 52,463">
+14. after: click at 159,641<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 159,641">
 
-15. after: click at 52,234<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 52,234">
+15. after: wait 1 s<br>
+   <img src="step-15.png" width="512" alt="step 15: after: wait 1 s">
 
-16. after: click at 52,234<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 52,234">
+16. after: click at 196,592<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 196,592">
 
-17. after: click at 52,234<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 52,234">
+17. after: click at 233,647<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 233,647">
 
-18. after: click at 233,614<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 233,614">
+18. after: click at 85,552<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 85,552">
 
-19. after: click at 159,641<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click at 159,641">
+19. after: click at 52,347<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click at 52,347">
 
-20. after: click at 394,711<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click at 394,711">
+20. after: click at 776,712<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click at 776,712">
 
-21. after: click at 159,429<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 159,429">
+21. after: click at 382,712<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click at 382,712">
 
-22. after: click at 288,22<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click at 288,22">
+22. after: click at 160,429<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click at 160,429">
 
-23. after: click at 159,641<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click at 159,641">
+23. after: click at 288,22<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click at 288,22">
 
-24. after: wait 1.5 s<br>
-   <img src="step-24.png" width="512" alt="step 24: after: wait 1.5 s">
+24. after: click at 159,641<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click at 159,641">
 
-25. after: click at 63,647<br>
-   <img src="step-25.png" width="512" alt="step 25: after: click at 63,647">
+25. after: click at 52,592<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click at 52,592">
 
-26. after: click at 52,391<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click at 52,391">
+26. after: click at 196,592<br>
+   <img src="step-26.png" width="512" alt="step 26: after: click at 196,592">
 
-27. after: click at 52,234<br>
-   <img src="step-27.png" width="512" alt="step 27: after: click at 52,234">
+27. after: click at 233,647<br>
+   <img src="step-27.png" width="512" alt="step 27: after: click at 233,647">
 
-28. after: click at 52,234<br>
-   <img src="step-28.png" width="512" alt="step 28: after: click at 52,234">
+28. after: click at 85,552<br>
+   <img src="step-28.png" width="512" alt="step 28: after: click at 85,552">
 
-29. after: click at 52,234<br>
-   <img src="step-29.png" width="512" alt="step 29: after: click at 52,234">
+29. after: click at 52,347<br>
+   <img src="step-29.png" width="512" alt="step 29: after: click at 52,347">
 
-30. after: click at 233,614<br>
-   <img src="step-30.png" width="512" alt="step 30: after: click at 233,614">
+30. after: click at 196,347<br>
+   <img src="step-30.png" width="512" alt="step 30: after: click at 196,347">
 
-31. after: click at 264,539<br>
-   <img src="step-31.png" width="512" alt="step 31: after: click at 264,539">
-
-32. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
-   <img src="step-32.png" width="512" alt="step 32: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">
-
-33. after: wait 15 s<br>
-   <img src="step-33.png" width="512" alt="step 33: after: wait 15 s">
-
-34. after: wait 15 s<br>
-   <img src="step-34.png" width="512" alt="step 34: after: wait 15 s">
-
-35. after: wait 15 s<br>
-   <img src="step-35.png" width="512" alt="step 35: after: wait 15 s">
-
-36. after: wait 1.5 s<br>
-   <img src="step-36.png" width="512" alt="step 36: after: wait 1.5 s">
-
-37. after: click at 264,539<br>
-   <img src="step-37.png" width="512" alt="step 37: after: click at 264,539">
-
-38. after: click at 85,552<br>
-   <img src="step-38.png" width="512" alt="step 38: after: click at 85,552">
-
-39. after: click at 52,347<br>
-   <img src="step-39.png" width="512" alt="step 39: after: click at 52,347">
-
-40. after: click at 124,347<br>
-   <img src="step-40.png" width="512" alt="step 40: after: click at 124,347">
-
-41. after: click at 264,322<br>
-   <img src="step-41.png" width="512" alt="step 41: after: click at 264,322">
-
-42. after: wait 15 s<br>
-   <img src="step-42.png" width="512" alt="step 42: after: wait 15 s">
-
-43. after: wait 15 s<br>
-   <img src="step-43.png" width="512" alt="step 43: after: wait 15 s">
-
-44. after: wait 15 s<br>
-   <img src="step-44.png" width="512" alt="step 44: after: wait 15 s">
-
-**The screen it ended on**, after: wait 15 s
+**The screen it ended on**, after: click at 159,575
 
 <img src="final.png" width="512" alt="a feed seconds after the sleep began cancels it: the final screen">
