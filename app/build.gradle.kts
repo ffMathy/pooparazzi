@@ -88,6 +88,9 @@ android {
     // (checks/derived) drive the real app on Robolectric, like these tests.
     sourceSets.getByName("test").kotlin.directories.add(rootProject.file("checks/e2e").path)
     sourceSets.getByName("test").kotlin.directories.add(rootProject.file("checks/derived").path)
+    // The live phone (tools/live/LivePhone.kt): the app on Robolectric, kept running for a window to use
+    // (scripts/ail/run-live.sh). Only that script runs it, with -Plive.dir.
+    sourceSets.getByName("test").kotlin.directories.add(rootProject.file("tools/live").path)
     testOptions {
         unitTests.isIncludeAndroidResources = true
         // Hermetic unit tests: Firebase never starts in them, even on a machine with app/google-services.json
@@ -106,6 +109,16 @@ android {
         // The plain test task, CI's, and the screenshot recording that runs it, leave them out.
         val ailChecks = ailDerived || providers.gradleProperty("ail.checks").isPresent
         unitTests.all { if (!ailChecks) it.exclude("com/ffmathy/pooparazzi/checks/**") }
+        val liveDir = providers.gradleProperty("live.dir").orElse("").get()
+        unitTests.all {
+            if (liveDir.isEmpty()) {
+                it.exclude("com/ffmathy/pooparazzi/live/**")
+            } else {
+                it.systemProperty("live.dir", liveDir)
+                it.systemProperty("live.port", providers.gradleProperty("live.port").orElse("47811").get())
+                it.outputs.upToDateWhen { false }
+            }
+        }
     }
 }
 
