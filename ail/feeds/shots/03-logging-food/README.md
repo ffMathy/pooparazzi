@@ -1,6 +1,6 @@
 # Feeds · logging food
 
-✅ **Holds.** After tapping Food the sheet closed and no receipt appeared; Home is shown directly. The Lamp reads "Last fed" over "16 m" and the line "1:05 PM · Food". 1:05 PM is the feed's time: the Feed stamp was 1:20 PM, backdated 15 minutes. The Lamp shows 16 rather than 15 only because the real-time clock moved past the next minute during the steps. Today reads "1 feed".
+✅ **Holds.** After tapping Food the sheet closed and Home shows no receipt. The Lamp reads "Last fed" with "16 m" over "2:02 PM · Food". The feed's time, 2:02 PM, is 15 minutes before the 2:17 PM stamp from when Feed was tapped; it reads 16m only because the clock runs in real time and a minute passed. Today shows "1 feed".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Today counts 1 feed
 
 **Test data**
 
-- one Food feed logged from the Feed sheet, backdated with −15m to 1:05 PM
+- a Food feed logged from the Feed sheet, nudged back 15 minutes to 2:02 PM, on a fresh US install
 
 **Steps** (6)
 
@@ -41,6 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 52,371<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 159,575
 
 <img src="final.png" width="512" alt="logging food: the final screen">

@@ -7,7 +7,7 @@
       "file": "01-the-breast-step/final.png",
       "doc": "01-the-breast-step/README.md",
       "ok": true,
-      "why": "After tapping Breast the sheet's title reads \"Breast\" over \"1:01 PM · was 1:21 PM\", which is 20 minutes before the time the sheet opened. The nudges −15m, −10m, −5m and +5m are still there. Below them it reads \"Tick the sides in the order you fed. Optional.\" over the Left and Right tiles, both unticked (the screen reader says \"not checked\"). The order reads \"No side\", next to a \"Log feed\" button.",
+      "why": "After tapping Breast the sheet's title reads \"Breast\" over \"1:59 PM · was 2:19 PM\" (20 minutes back), and the −15m/−10m/−5m/+5m nudges stay. Below them it reads \"Tick the sides in the order you fed. Optional.\" over the Left and Right tiles, both not checked. The order reads \"No side\", with the Log feed button beside it.",
       "steps": [
         {
           "action": "click at 85,553",
@@ -33,7 +33,7 @@
       "file": "02-ticking-the-sides-in-order/final.png",
       "doc": "02-ticking-the-sides-in-order/README.md",
       "ok": true,
-      "why": "After ticking Right and then Left in the Breast step, Right is ticked with badge \"1\" and Left is ticked with badge \"2\". The order line reads \"Right → Left\", and TalkBack reads \"Right, first · checked\", \"Left, second · checked\" and \"Right then left\".",
+      "why": "After ticking Right and then Left, Right's tile shows the badge \"1\" and Left's shows \"2\", both checked (spoken \"Right, first\" and \"Left, second\"). The order under the tiles reads \"Right → Left\" (spoken \"Right then left\"), next to Log feed.",
       "steps": [
         {
           "action": "click at 231,566",
@@ -51,14 +51,14 @@
       "file": "03-unticking-a-side-takes-it-out-of-the-ord/final.png",
       "doc": "03-unticking-a-side-takes-it-out-of-the-ord/README.md",
       "ok": true,
-      "why": "After Right was unticked and ticked again, the Left tile carries badge \"1\" and the Right tile badge \"2\", both ticked. The order under the tiles reads \"Left → Right\", and the screen reader reads \"Left, first\", \"Right, second\" and \"Left then right\".",
+      "why": "Starting from Right then Left ticked (left by the previous scenario), I unticked Right and ticked it again. Left now has the \"1\" badge and Right the \"2\" badge, both ticked, and the order under the tiles reads \"Left → Right\" (spoken \"Left then right\"). The Right → Left starting state was carried over from the earlier scenario and wasn't re-shown in this run.",
       "steps": [
         {
-          "action": "click at 231,566",
+          "action": "click at 232,575",
           "file": "03-unticking-a-side-takes-it-out-of-the-ord/step-01.png"
         },
         {
-          "action": "click at 231,566",
+          "action": "click at 232,575",
           "file": "03-unticking-a-side-takes-it-out-of-the-ord/step-02.png"
         }
       ]
@@ -69,13 +69,13 @@
       "file": "04-logging-a-breast-feed-with-its-order/final.png",
       "doc": "04-logging-a-breast-feed-with-its-order/README.md",
       "ok": true,
-      "why": "After tapping Log feed the sheet closed. None of the four screens watched over 3 s showed a receipt, only the home screen. The Lamp reads \"Last fed\" over \"21 m\" with \"1:03 PM · Left → Right\", and TalkBack reads \"Last feed, breast, left then right, 21 minutes ago, at 1:03 PM\". 1:03 PM is the stamp nudged back 20 minutes from the 1:23 PM the sheet opened at. It reads 21 m rather than 20 because the phone's clock has since passed into the next minute, so this is still the feed nudged 20 minutes back.",
+      "why": "After Log feed the sheet closed: it was gone by 1.2 s and no receipt or snackbar showed in any of the watched screens. The top bar's \"Couldn't save · Tap to retry\" is the test phone's own message, as its note says. The Lamp reads \"Last fed\" over \"21 m\" with \"2:00 PM · Left → Right\", which TalkBack speaks as \"Last feed, breast, left then right, 21 minutes ago, at 2:00 PM\". The feed's time, 2:00 PM, is 20 minutes before the sheet opened (\"was 2:20 PM\"). It reads 21 m only because the clock runs in real time and about a minute passed while I ticked the sides.",
       "data": [
-        "a breast feed stamped 1:03 PM (the Feed sheet opened at 1:23 PM, nudged -15m and -5m), with Left then Right ticked"
+        "one breast feed at 2:00 PM (nudged back 20 minutes from 2:20 PM), Left then Right"
       ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "click at 382,712",
           "file": "04-logging-a-breast-feed-with-its-order/step-01.png"
         },
         {
@@ -87,7 +87,7 @@
           "file": "04-logging-a-breast-feed-with-its-order/step-03.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 85,553",
           "file": "04-logging-a-breast-feed-with-its-order/step-04.png"
         },
         {
@@ -115,23 +115,33 @@
           "file": "04-logging-a-breast-feed-with-its-order/step-10.png"
         },
         {
-          "action": "0.9 s after click at 233,647",
+          "action": "0.7 s after click at 233,647",
           "file": "04-logging-a-breast-feed-with-its-order/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 233,647",
+          "action": "1.2 s after click at 233,647",
           "file": "04-logging-a-breast-feed-with-its-order/step-12.png",
           "watched": true
         },
         {
-          "action": "2.4 s after click at 233,647",
+          "action": "1.7 s after click at 233,647",
           "file": "04-logging-a-breast-feed-with-its-order/step-13.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 233,647",
+          "action": "2.2 s after click at 233,647",
           "file": "04-logging-a-breast-feed-with-its-order/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.7 s after click at 233,647",
+          "file": "04-logging-a-breast-feed-with-its-order/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "3.2 s after click at 233,647",
+          "file": "04-logging-a-breast-feed-with-its-order/step-16.png",
           "watched": true
         }
       ]
@@ -142,9 +152,9 @@
       "file": "05-logging-a-breast-feed-with-no-side/final.png",
       "doc": "05-logging-a-breast-feed-with-no-side/README.md",
       "ok": true,
-      "why": "After Log feed with no side ticked, the sheet closed and the Lamp reads \"Last fed\" over \"just now\", with the feed's time and \"Breast\" (\"1:24 PM · Breast\"). The screen reader also reads \"Last feed, breast, just now, at 1:24 PM\".",
+      "why": "After Log feed was tapped with no side ticked, the sheet closed. The Lamp reads \"Last fed\" over \"just now\", with the feed's time and \"Breast\": \"2:22 PM · Breast\". The screen reader also reads \"Last feed, breast, just now, at 2:22 PM\".",
       "data": [
-        "a breast feed logged at 1:24 PM with no side ticked"
+        "a breast feed logged at 2:22 PM with no side ticked"
       ],
       "steps": [
         {
@@ -156,7 +166,7 @@
           "file": "05-logging-a-breast-feed-with-no-side/step-02.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "wait 1.5 s",
           "file": "05-logging-a-breast-feed-with-no-side/step-03.png"
         }
       ]

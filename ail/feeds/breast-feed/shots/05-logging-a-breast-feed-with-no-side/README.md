@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with no side
 
-✅ **Holds.** After Log feed with no side ticked, the sheet closed and the Lamp reads "Last fed" over "just now", with the feed's time and "Breast" ("1:24 PM · Breast"). The screen reader also reads "Last feed, breast, just now, at 1:24 PM".
+✅ **Holds.** After Log feed was tapped with no side ticked, the sheet closed. The Lamp reads "Last fed" over "just now", with the feed's time and "Breast": "2:22 PM · Breast". The screen reader also reads "Last feed, breast, just now, at 2:22 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the Lamp reads "Last fed" over the clock minutes since the feed ("just now"
 
 **Test data**
 
-- a breast feed logged at 1:24 PM with no side ticked
+- a breast feed logged at 2:22 PM with no side ticked
 
 **Steps** (3)
 
@@ -30,6 +30,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 159,431<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,431">
 
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="logging a breast feed with no side: the final screen">

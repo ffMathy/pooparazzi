@@ -1,6 +1,6 @@
 # BreastFeed · the Breast step
 
-✅ **Holds.** After tapping Breast the sheet's title reads "Breast" over "1:01 PM · was 1:21 PM", which is 20 minutes before the time the sheet opened. The nudges −15m, −10m, −5m and +5m are still there. Below them it reads "Tick the sides in the order you fed. Optional." over the Left and Right tiles, both unticked (the screen reader says "not checked"). The order reads "No side", next to a "Log feed" button.
+✅ **Holds.** After tapping Breast the sheet's title reads "Breast" over "1:59 PM · was 2:19 PM" (20 minutes back), and the −15m/−10m/−5m/+5m nudges stay. Below them it reads "Tick the sides in the order you fed. Optional." over the Left and Right tiles, both not checked. The order reads "No side", with the Log feed button beside it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
