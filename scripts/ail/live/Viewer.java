@@ -2,7 +2,8 @@
 // scripts/ail/run-live.sh: it shows the phone's screen (screen.png in the live dir, rewritten whenever the screen
 // changes), scaled to fit, over a bar with Android's Back button, and sends the mouse and the keyboard to the phone as
 // a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
-// right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir).
+// right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir), and under
+// that list a "Fresh install" button starts the app again with no data, as a new install.
 import java.awt.*;
 import java.awt.event.*;
 import java.awt.image.BufferedImage;
@@ -13,6 +14,7 @@ import javax.imageio.ImageIO;
 import javax.swing.*;
 
 public class Viewer {
+    static final int RESET_WIDTH = 120;
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
     static final int PANEL = 660; // the screen reader's list, to the right of the phone
@@ -67,15 +69,16 @@ public class Viewer {
                 boolean down;
                 public void mousePressed(MouseEvent e) {
                     requestFocusInWindow();
-                    if (e.getY() < height) { down = true; send("down", e); }
+                    if (e.getY() < height && e.getX() < width) { down = true; send("down", e); }
                 }
                 public void mouseDragged(MouseEvent e) { if (down) send("move", e); }
                 public void mouseReleased(MouseEvent e) {
                     if (down) { down = false; send("up", e); }
-                    else if (e.getY() >= height) out.println("back"); // the bar's Back button
+                    else if (e.getY() >= height && e.getX() < width) out.println("back"); // the bar's Back button
+                    else if (onFreshInstall(e.getX(), e.getY())) { out.println("reset"); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
                 }
                 public void mouseWheelMoved(MouseWheelEvent e) {
-                    if (e.getY() < height) out.println("scroll " + px(e.getX()) + " " + px(e.getY()) + " " + e.getWheelRotation());
+                    if (e.getY() < height && e.getX() < width) out.println("scroll " + px(e.getX()) + " " + px(e.getY()) + " " + e.getWheelRotation());
                 }
             };
             addMouseListener(mouse);
@@ -107,6 +110,9 @@ public class Viewer {
             try { spoken = java.nio.file.Files.readAllLines(file.toPath(), StandardCharsets.UTF_8); repaint(); }
             catch (IOException e) { /* being replaced */ }
         }
+
+        /** The "Fresh install" button, at the foot of the screen reader's list, beside the Back bar. */
+        boolean onFreshInstall(int x, int y) { return x >= width + 16 && x <= width + 16 + RESET_WIDTH && y >= height + 6 && y <= height + BAR - 6; }
 
         int px(int windowCoordinate) { return (int) Math.round(windowCoordinate / scale); }
 
@@ -140,10 +146,28 @@ public class Viewer {
             g2.fillPolygon(new int[] {cx - 9, cx + 7, cx + 7}, new int[] {cy, cy - 9, cy + 9}, 3);
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             g2.drawString("Back", cx + 14, cy + 4);
+            // Beside it, in the panel: a fresh install (the app's data gone, the app started again).
+            g2.setColor(new Color(0x1c, 0x1c, 0x1c));
+            g2.fillRect(width, height, PANEL, BAR);
+            g2.setColor(new Color(0x3a, 0x3a, 0x3a));
+            g2.fillRoundRect(width + 16, height + 6, RESET_WIDTH, BAR - 12, 14, 14);
+            g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+            g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
+            g2.drawString("Fresh install", width + 16 + 22, cy + 4);
+            g2.setColor(new Color(0xa0, 0xa0, 0xa0));
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
+            g2.drawString("the app as just installed, with no data (takes ~10 s)", width + 16 + RESET_WIDTH + 12, cy + 4);
+            // What this phone lacks, so it is not taken for the app's doing.
+            int ny = height - 30;
+            g2.setColor(new Color(0x2a, 0x2a, 0x2a));
+            g2.fillRect(width, ny - 16, PANEL, 46);
+            g2.setColor(new Color(0xff, 0xd0, 0x80));
+            g2.drawString("Test phone (Robolectric): no Google Play services and no watch app, so the top bar's", width + 16, ny);
+            g2.drawString("\"Couldn't save · Tap to retry\" comes from this phone, not the app. No widgets, no notification shade.", width + 16, ny + 16);
             // The screen reader's list.
             int x = width + 16, y = 24, right = width + PANEL - 12;
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
-            g2.fillRect(width, 0, PANEL, height + BAR);
+            g2.fillRect(width, 0, PANEL, height - 46);
             g2.setColor(new Color(0x9a, 0xc8, 0xff));
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
             g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
@@ -153,7 +177,7 @@ public class Viewer {
             y += 20;
             for (String line : spoken) {
                 String rest = "• " + line;
-                while (!rest.isEmpty() && y < height + BAR - 6) {
+                while (!rest.isEmpty() && y < height - 50) {
                     int n = rest.length();
                     while (n > 1 && fm.stringWidth(rest.substring(0, n)) > right - x) n--;
                     if (n < rest.length()) { int sp = rest.lastIndexOf(' ', n); if (sp > 2) n = sp; }

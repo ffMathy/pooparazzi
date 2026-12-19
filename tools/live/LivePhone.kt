@@ -18,14 +18,11 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.IdlingPolicies
 import androidx.test.platform.app.InstrumentationRegistry
 import com.ffmathy.pooparazzi.phone.MainActivity
-import com.github.takahirom.roborazzi.ExperimentalRoborazziApi
-import com.github.takahirom.roborazzi.captureScreenRoboImage
 import java.io.BufferedReader
 import java.io.File
 import java.io.InputStreamReader
 import java.net.InetAddress
 import java.net.ServerSocket
-import java.net.SocketTimeoutException
 import java.nio.file.Files
 import java.nio.file.StandardCopyOption
 import java.util.concurrent.ConcurrentLinkedQueue
@@ -33,62 +30,78 @@ import java.util.concurrent.TimeUnit
 import org.junit.Assume.assumeTrue
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.robolectric.RobolectricTestRunner
+import com.ffmathy.pooparazzi.core.Core
+import com.ffmathy.pooparazzi.phone.account.AppAccounts
+import org.robolectric.ParameterizedRobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
-import org.robolectric.shadows.ShadowLooper
+import org.robolectric.shadows.ShadowChoreographer
+import org.robolectric.shadows.ShadowLog
+import org.robolectric.shadows.ShadowSystemClock
 
 /**
  * The phone app, live: the real app (PooparazziApp and MainActivity) on Robolectric, as the app's tests run it, kept
  * running for a person or an agent to use through a window (scripts/ail/live/Viewer.java, started by
  * scripts/ail/run-live.sh). It is a test only to run on the test classpath: Gradle runs it when asked
- * (-Plive.phone, which scripts/ail/run-live.sh passes), never with the other tests.
+ * (-Plive.dir, which scripts/ail/run-live.sh passes), never with the other tests. The app's log goes to logcat.txt.
  *
  * Each turn of its loop it lets the real time that went by pass on the phone (its clocks move with the wall clock),
  * carries out what the window sent, and, when the screen changed, writes it (every window, a sheet or dialog over the
  * app included) to screen.png in live.dir. The window sends one command per line on a local socket (live.port):
  * `down x y`, `move x y`, `up x y` (a finger, in the phone's pixels), `scroll x y dy` (a swipe of dy notches),
- * `back`, `key <KEYCODE name>`, `text <characters>`. Beside the screen it writes spoken.txt, what a screen reader
- * reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
+ * `back`, `key <KEYCODE name>`, `text <characters>`, and `reset`: a fresh install (the app's data gone, the app
+ * started again, as each run of this test is a new install). Beside the screen it writes spoken.txt, what a screen
+ * reader reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
+ *
+ * Unlike a test it never waits for the main thread to go idle: with a popup open (a dropdown menu) that never happens,
+ * so it runs what is due for a bounded while ([idle]), keeps frames on the clock, and draws the screen itself.
  */
-@OptIn(ExperimentalRoborazziApi::class)
-@RunWith(RobolectricTestRunner::class)
+@RunWith(ParameterizedRobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [36], qualifiers = "w390dp-h844dp-night-hdpi")
-class LivePhone {
+class LivePhone(@Suppress("unused") private val install: Int) {
     private val dir = File(System.getProperty("live.dir").orEmpty())
-    private val commands = ConcurrentLinkedQueue<String>()
     private var downTime = 0L
 
     @Test
     fun run() {
         assumeTrue("run by scripts/ail/run-live.sh", System.getProperty("live.dir").orEmpty().isNotBlank())
+        // Each run is one install. At a stop the rest (a thousand fresh installs, each a new app) would only take
+        // time: the process ends, and Gradle's report of an unfinished run does not matter here.
+        if (File(dir, "stop").exists()) Runtime.getRuntime().halt(0)
         dir.mkdirs()
-        File(dir, "stop").delete()
+        ShadowLog.stream = java.io.PrintStream(java.io.FileOutputStream(File(dir, "logcat.txt"), true), true)
         IdlingPolicies.setMasterPolicyTimeout(1, TimeUnit.DAYS)
-        // Roborazzi writes images only while recording.
-        System.setProperty("roborazzi.test.record", "true")
-        val port = System.getProperty("live.port")?.toIntOrNull() ?: 47811
-        ActivityScenario.launch(MainActivity::class.java).use {
-            ServerSocket(port, 4, InetAddress.getLoopbackAddress()).use { server ->
-                server.soTimeout = 1
-                loop(server)
+        listen()
+        commands().clear()
+        try {
+            ActivityScenario.launch(MainActivity::class.java).use {
+                // From here frames come as the phone's clock passes their vsync, as on a phone, never by themselves: an
+                // animation that asks for frame after frame (a popup's) would otherwise move the clock on with each
+                // one and keep an idle main thread (which the screenshot waits for) from ever coming.
+                ShadowChoreographer.setPaused(true)
+                loop()
             }
+        } finally {
+            // As the app's tests do between installs.
+            Core.reset()
+            AppAccounts.reset()
         }
+        if (File(dir, "stop").exists()) Runtime.getRuntime().halt(0)
     }
 
-    private fun loop(server: ServerSocket) {
+    private fun loop() {
         // Real time, which Robolectric leaves alone (it moves the phone's own clocks only as the looper idles).
         var last = System.nanoTime() / 1_000_000
         var lastShot = 0L
         var previous: ByteArray? = null
         var frames = 0
         while (!File(dir, "stop").exists()) {
-            accept(server)
             var acted = false
             while (true) {
-                val command = commands.poll() ?: break
+                val command = commands().poll() ?: break
+                if (command.trim() == "reset") { println("live: a fresh install after $frames frames"); return }
                 runCatching { act(command) }.onFailure { System.err.println("live: $command: $it") }
                 acted = true
                 idle(0)
@@ -107,26 +120,32 @@ class LivePhone {
         println("live: stopped after $frames frames")
     }
 
-    /** Lets [millis] of the phone's time go by, and runs what is due. */
+    /**
+     * Lets [millis] of the phone's time go by, and runs what is due, for at most a fifth of a second of real time.
+     * Robolectric's own idle runs until nothing is due, which never happens while a popup (a dropdown menu) is open:
+     * its window keeps posting work for the same instant.
+     */
     private fun idle(millis: Long) {
-        if (millis > 0) ShadowLooper.idleMainLooper(millis, TimeUnit.MILLISECONDS)
-        shadowOf(Looper.getMainLooper()).idle()
-    }
-
-    /** Takes the next window that connects: its lines become commands. */
-    private fun accept(server: ServerSocket) {
-        val socket = try { server.accept() } catch (_: SocketTimeoutException) { return }
-        Thread {
-            socket.use { s ->
-                BufferedReader(InputStreamReader(s.getInputStream(), Charsets.UTF_8)).lineSequence().forEach { commands.add(it) }
-            }
-        }.apply { isDaemon = true }.start()
+        val looper = shadowOf(Looper.getMainLooper())
+        val target = SystemClock.uptimeMillis() + millis
+        val deadline = System.nanoTime() + 200_000_000
+        while (System.nanoTime() < deadline) {
+            val next = looper.nextScheduledTaskTime.toMillis()
+            if (next == 0L || next > target) break
+            looper.runOneTask()
+        }
+        val now = SystemClock.uptimeMillis()
+        if (now < target) ShadowSystemClock.advanceBy(target - now, TimeUnit.MILLISECONDS)
     }
 
     /** Writes screen.png when it differs from [previous]; returns what it wrote, or null when nothing changed. */
     private fun shoot(previous: ByteArray?): ByteArray? {
         val next = File(dir, "screen.next.png")
-        captureScreenRoboImage(next.path)
+        // Every window, as the system composes them (Robolectric draws each root view where it sits). Not Roborazzi's
+        // screen capture: that waits for the main thread to go idle and for a frame, which never come from here.
+        val shot = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return null
+        next.outputStream().use { shot.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+        shot.recycle()
         val bytes = next.readBytes()
         if (previous != null && bytes.contentEquals(previous)) return null
         Files.move(next.toPath(), File(dir, "screen.png").toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
@@ -239,5 +258,38 @@ class LivePhone {
     /** As the system delivers it: to the window on top where it lands (a sheet, a dialog), or the focused one for a key. */
     private fun inject(event: android.view.InputEvent) {
         InstrumentationRegistry.getInstrumentation().uiAutomation.injectInputEvent(event, true)
+    }
+
+    companion object {
+        /** Each run is a fresh install; a `reset` ends one and the next begins. */
+        @JvmStatic
+        @ParameterizedRobolectricTestRunner.Parameters(name = "install {0}")
+        fun installs(): List<Array<Any>> = (1..1000).map { arrayOf<Any>(it) }
+
+        /**
+         * The commands from the window, kept outside Robolectric's sandbox (in the system properties) so that they and
+         * the socket outlive each install.
+         */
+        @Suppress("UNCHECKED_CAST")
+        private fun commands(): ConcurrentLinkedQueue<String> =
+            System.getProperties().computeIfAbsent("live.commands") { ConcurrentLinkedQueue<String>() } as ConcurrentLinkedQueue<String>
+
+        /** Listens once on live.port: each line from a window that connects becomes a command. */
+        private fun listen() {
+            if (System.getProperties().putIfAbsent("live.listening", "yes") != null) return
+            val queue = commands()
+            val port = System.getProperty("live.port")?.toIntOrNull() ?: 47811
+            val server = ServerSocket(port, 4, InetAddress.getLoopbackAddress())
+            Thread {
+                while (true) {
+                    val socket = server.accept()
+                    Thread {
+                        socket.use { s ->
+                            BufferedReader(InputStreamReader(s.getInputStream(), Charsets.UTF_8)).lineSequence().forEach { queue.add(it) }
+                        }
+                    }.apply { isDaemon = true }.start()
+                }
+            }.apply { isDaemon = true; name = "live phone commands" }.start()
+        }
     }
 }
