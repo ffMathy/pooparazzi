@@ -6,35 +6,12 @@
       "dir": "01-a-diaper-shows-in-the-second-row",
       "file": "01-a-diaper-shows-in-the-second-row/final.png",
       "doc": "01-a-diaper-shows-in-the-second-row/README.md",
-      "ok": true,
-      "why": "Row 2, the diaper row, reads \"Pee\" over \"just now · 9:08 PM\", the time the pee was saved. The screen reader reads it as \"Last diaper, pee, just now, at 9:08 PM · button\". There is no row 1 because no sleep has ended yet, as the spec decides.",
-      "data": [
-        "a fresh US install (onboarding skipped) with one pee diaper logged at 9:08 PM"
-      ],
+      "ok": false,
+      "why": "The app never drew its interface. For about 15 seconds of waiting, and after a hover to force a repaint, the only window was a black, untitled, full-screen one. There was no Home status, top bar, Lamp or since-rows, so no pee diaper could be logged and no second row could be checked.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "wait 5 s",
           "file": "01-a-diaper-shows-in-the-second-row/step-01.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-a-diaper-shows-in-the-second-row/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-a-diaper-shows-in-the-second-row/step-03.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "01-a-diaper-shows-in-the-second-row/step-04.png"
-        },
-        {
-          "action": "click at 87,566",
-          "file": "01-a-diaper-shows-in-the-second-row/step-05.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "01-a-diaper-shows-in-the-second-row/step-06.png"
         }
       ]
     },
@@ -43,27 +20,12 @@
       "dir": "02-tapping-the-diaper-row-opens-the-diaper",
       "file": "02-tapping-the-diaper-row-opens-the-diaper/final.png",
       "doc": "02-tapping-the-diaper-row-opens-the-diaper/README.md",
-      "ok": true,
-      "why": "After tapping the diaper row (it read \"Last diaper, poop, 1 minute ago, at 9:08 PM\"), the \"Edit diaper\" sheet opened. It shows Time (9:08 PM, with −5m/−1m/+1m/+5m), Pee (not checked), Poop (checked), Colour (Yellow, Green, Brown, Black, Red, Pale) and Texture (Watery, Seedy, Mushy, Formed, Hard).",
-      "data": [
-        "a poop diaper logged at 9:08 PM today"
-      ],
+      "ok": false,
+      "why": "The app's only window (untitled, 1024×768 at 0,0) stayed fully black for over 10 seconds of waiting and after a click in it. It never drew Home or any screen, so the diaper row and \"Edit diaper\" could not be reached.",
       "steps": [
         {
-          "action": "click at 233,553",
+          "action": "wait 5 s",
           "file": "02-tapping-the-diaper-row-opens-the-diaper/step-01.png"
-        },
-        {
-          "action": "click at 232,566",
-          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-02.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-03.png"
-        },
-        {
-          "action": "click at 160,356",
-          "file": "02-tapping-the-diaper-row-opens-the-diaper/step-04.png"
         }
       ]
     },
@@ -72,47 +34,12 @@
       "dir": "03-after-waking-the-first-row-reads-awake",
       "file": "03-after-waking-the-first-row-reads-awake/final.png",
       "doc": "03-after-waking-the-first-row-reads-awake/README.md",
-      "ok": true,
-      "why": "The first row reads \"Awake\" over \"<1m · 9:10 PM\" (the wake-up's time, still within its minute). TalkBack reads it as \"Awake less than a minute, since 9:10 PM · button\".",
-      "data": [
-        "a sleep started at 8:49 PM (moved 20 minutes earlier), ended with Woke up and Done at 9:10 PM, on a fresh US install"
-      ],
+      "ok": false,
+      "why": "The app's only window (untitled, at 0,0, 1024 × 768) stayed fully black after waiting about 6 seconds and clicking its centre. Home's status and its since-rows never appeared, so the Given (a sleep that started 20 minutes ago, ended with Woke up and Done) couldn't be set up and the \"Awake\" row couldn't be checked.",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 512,384",
           "file": "03-after-waking-the-first-row-reads-awake/step-01.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "03-after-waking-the-first-row-reads-awake/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "03-after-waking-the-first-row-reads-awake/step-03.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "03-after-waking-the-first-row-reads-awake/step-04.png"
-        },
-        {
-          "action": "click at 52,592",
-          "file": "03-after-waking-the-first-row-reads-awake/step-05.png"
-        },
-        {
-          "action": "click at 195,592",
-          "file": "03-after-waking-the-first-row-reads-awake/step-06.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "03-after-waking-the-first-row-reads-awake/step-07.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "03-after-waking-the-first-row-reads-awake/step-08.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "03-after-waking-the-first-row-reads-awake/step-09.png"
         }
       ]
     },
@@ -121,47 +48,12 @@
       "dir": "04-tapping-the-awake-row-opens-the-last-sle",
       "file": "04-tapping-the-awake-row-opens-the-last-sle/final.png",
       "doc": "04-tapping-the-awake-row-opens-the-last-sle/README.md",
-      "ok": true,
-      "why": "Tapping the Awake row opened the \"Edit sleep\" sheet. It shows Fell asleep at 8:50 PM, the sleep's start set 20 minutes back, and Woke up at 9:11 PM, the end recorded by Woke up and Done. Duration reads 21m.",
-      "data": [
-        "a sleep from 8:50 PM to 9:11 PM today: started, moved back 20 minutes with -15m and -5m, then ended with Woke up and Done"
-      ],
+      "ok": false,
+      "why": "The app never drew anything. The only window, a full-screen untitled one at 0,0 (1024 × 768), stayed completely black through waits of about 10 s and a hover over its middle. Home, the Awake row and 'Edit sleep' never appeared, so the Given couldn't be set up and the When couldn't be done.",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "hover over at 512,384",
           "file": "04-tapping-the-awake-row-opens-the-last-sle/step-01.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-03.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-04.png"
-        },
-        {
-          "action": "click at 52,592",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-05.png"
-        },
-        {
-          "action": "click at 195,592",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-06.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-07.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-08.png"
-        },
-        {
-          "action": "click at 160,310",
-          "file": "04-tapping-the-awake-row-opens-the-last-sle/step-09.png"
         }
       ]
     },
@@ -170,48 +62,12 @@
       "dir": "05-while-asleep-the-first-row-is-the-last-f",
       "file": "05-while-asleep-the-first-row-is-the-last-f/final.png",
       "doc": "05-while-asleep-the-first-row-is-the-last-f/README.md",
-      "ok": true,
-      "why": "With the sleep running (Asleep since 9:12 PM), the first row read \"Last fed\" over \"16m · 8:56 PM\", the minutes since the feed after the minute had turned. Tapping that row opened \"Edit feed\" with Time 8:56 PM, the feed's time. Its spoken form reads \"Last feed, 16 minutes ago, at 8:56 PM\".",
-      "data": [
-        "a feed logged at 8:56 PM (15 minutes back) with Just the time",
-        "a sleep started at 9:12 PM, still running"
-      ],
+      "ok": false,
+      "why": "The app never drew anything. After waiting 2 s and 4 s and then clicking the centre, the whole 1024×768 screen is still black. The only window is a full-screen one with no title, and no Home status, rows or controls ever appeared, so the Given (a feed 15 minutes ago, then a sleep) could not be set up and the \"Last fed\" row could not be checked.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 512,384",
           "file": "05-while-asleep-the-first-row-is-the-last-f/step-01.png"
-        },
-        {
-          "action": "click at 159,429",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-03.png"
-        },
-        {
-          "action": "click at 85,552",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-04.png"
-        },
-        {
-          "action": "click at 52,371",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-05.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-06.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-07.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-08.png"
-        },
-        {
-          "action": "click at 160,311",
-          "file": "05-while-asleep-the-first-row-is-the-last-f/step-09.png"
         }
       ]
     }

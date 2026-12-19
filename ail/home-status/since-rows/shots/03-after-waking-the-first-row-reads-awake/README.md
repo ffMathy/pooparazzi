@@ -1,6 +1,6 @@
 # SinceRows · after waking the first row reads Awake
 
-✅ **Holds.** The first row reads "Awake" over "&lt;1m · 9:10 PM" (the wake-up's time, still within its minute). TalkBack reads it as "Awake less than a minute, since 9:10 PM · button".
+❌ **Does not hold.** The app's only window (untitled, at 0,0, 1024 × 768) stayed fully black after waiting about 6 seconds and clicking its centre. Home's status and its since-rows never appeared, so the Given (a sleep that started 20 minutes ago, ended with Woke up and Done) couldn't be set up and the "Awake" row couldn't be checked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,39 +15,15 @@ And it is spoken "Awake less than a minute, since" the wake-up's time
 
 **Test data**
 
-- a sleep started at 8:49 PM (moved 20 minutes earlier), ended with Woke up and Done at 9:10 PM, on a fresh US install
+- nothing typed or made beyond what the steps below show
 
-**Steps** (9)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
-
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
-
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
-
-5. after: click at 159,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
-
-6. after: click at 52,592<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 52,592">
-
-7. after: click at 195,592<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 195,592">
-
-8. after: click at 233,647<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 233,647">
-
-9. after: click at 159,641<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 159,641">
-
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: click at 512,384
 
 <img src="final.png" width="512" alt="after waking the first row reads Awake: the final screen">

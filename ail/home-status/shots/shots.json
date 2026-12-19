@@ -6,20 +6,12 @@
       "dir": "01-a-new-install-has-nothing-to-show-yet",
       "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
-      "ok": true,
-      "why": "The top bar reads \"Baby\" with the History, Statistics and Settings buttons (the screen reader lists all three). The Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\". No since-rows are shown between the Lamp and Today. Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep. Feed, Diaper and Start sleep carry only their labels, with no forecast line.",
+      "ok": false,
+      "why": "The app's only window (untitled, full screen at 0,0, 1024 × 768) stayed entirely black for about 12 s of waiting and a hover. No top bar, Lamp, Today or Feed/Diaper/Start sleep buttons ever drew, so no Then line could be checked. The app opened a window but never rendered Home.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "wait 5 s",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-03.png"
         }
       ]
     }

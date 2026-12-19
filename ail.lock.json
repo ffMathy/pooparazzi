@@ -119,7 +119,7 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "d1d5672008b14f042381c1d1940eb9da73727875a069b2dad328c20966c6f6f6",
+      "key": "b0f8ff85cbd8cc0277daaa4689a2d33929fa24c0e66874f3c13f7dc7de939525",
       "tests": [
         "the Diaper sheet says the sleep will end",
         "saving the diaper ends the sleep",

@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** The Lamp reads "Last fed" over "1h 16m" (the minute has turned since the feed was logged at 75 minutes ago), and under it "7:49 PM · Left → Right". The screen reader reads "Last feed, breast, left then right, 1 hour 16 minutes ago, at 7:49 PM · button", the spoken form the scenario states for that duration.
+❌ **Does not hold.** The app never showed anything. The screen stayed all black after about 12 s of waiting and a click in the middle; the only window (untitled, 1024 × 768 at 0,0) is black. So the Lamp, the Home status and any way to log a breast feed are never shown, and the Given can't be set up.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,51 +15,15 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 
 **Test data**
 
-- a breast feed, Left then Right, logged at 7:49 PM while the clock read 9:04 PM (75 minutes earlier)
+- nothing typed or made beyond what the steps below show
 
-**Steps** (13)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
-
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
-
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
-
-5. after: click at 85,553<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
-
-6. after: click at 52,371<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
-
-7. after: click at 52,371<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 52,371">
-
-8. after: click at 52,371<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 52,371">
-
-9. after: click at 52,371<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 52,371">
-
-10. after: click at 52,371<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 52,371">
-
-11. after: click at 159,431<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 159,431">
-
-12. after: click at 86,566<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 86,566">
-
-13. after: click at 231,566<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 231,566">
-
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="the Lamp counts the time since the last feed: the final screen">

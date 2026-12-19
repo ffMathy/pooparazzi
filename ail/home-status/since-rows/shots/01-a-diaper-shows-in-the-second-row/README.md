@@ -1,6 +1,6 @@
 # SinceRows · a diaper shows in the second row
 
-✅ **Holds.** Row 2, the diaper row, reads "Pee" over "just now · 9:08 PM", the time the pee was saved. The screen reader reads it as "Last diaper, pee, just now, at 9:08 PM · button". There is no row 1 because no sleep has ended yet, as the spec decides.
+❌ **Does not hold.** The app never drew its interface. For about 15 seconds of waiting, and after a hover to force a repaint, the only window was a black, untitled, full-screen one. There was no Home status, top bar, Lamp or since-rows, so no pee diaper could be logged and no second row could be checked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,30 +15,15 @@ And it is spoken "Last diaper, pee, just now, at" the diaper's time
 
 **Test data**
 
-- a fresh US install (onboarding skipped) with one pee diaper logged at 9:08 PM
+- nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
-
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
-
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
-
-5. after: click at 233,553<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
-
-6. after: click at 87,566<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
-
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="a diaper shows in the second row: the final screen">

@@ -1,6 +1,6 @@
 # SinceRows · tapping the diaper row opens the diaper
 
-✅ **Holds.** After tapping the diaper row (it read "Last diaper, poop, 1 minute ago, at 9:08 PM"), the "Edit diaper" sheet opened. It shows Time (9:08 PM, with −5m/−1m/+1m/+5m), Pee (not checked), Poop (checked), Colour (Yellow, Green, Brown, Black, Red, Pale) and Texture (Watery, Seedy, Mushy, Formed, Hard).
+❌ **Does not hold.** The app's only window (untitled, 1024×768 at 0,0) stayed fully black for over 10 seconds of waiting and after a click in it. It never drew Home or any screen, so the diaper row and "Edit diaper" could not be reached.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,24 +15,15 @@ Then "Edit diaper" opens with its Time, Pee, Poop, Colour and Texture
 
 **Test data**
 
-- a poop diaper logged at 9:08 PM today
+- nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 233,553<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 233,553">
-
-3. after: click at 232,566<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 232,566">
-
-4. after: click at 233,647<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 233,647">
-
-**The screen it ended on**, after: click at 160,356
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="tapping the diaper row opens the diaper: the final screen">
