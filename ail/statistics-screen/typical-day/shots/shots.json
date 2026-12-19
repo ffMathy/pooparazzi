@@ -7,15 +7,368 @@
       "file": "01-a-typical-day-needs-three-logged-days/final.png",
       "doc": "01-a-typical-day-needs-three-logged-days/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "On Statistics, the Typical day card (Last 30 days) reads \"A typical day shows once 3 days in this range are logged.\" TalkBack reads that line too.",
+      "data": [
+        "a pee diaper at 9:00 AM on Fri 18 Dec (yesterday)",
+        "a pee diaper at 9:00 AM on Thu 17 Dec (two days ago)",
+        "set up on a fresh US install with onboarding skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 382,711",
+          "file": "01-a-typical-day-needs-three-logged-days/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-typical-day-needs-three-logged-days/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-a-typical-day-needs-three-logged-days/step-03.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "01-a-typical-day-needs-three-logged-days/step-04.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-typical-day-needs-three-logged-days/step-05.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-typical-day-needs-three-logged-days/step-06.png"
+        },
+        {
+          "action": "click at 253,126",
+          "file": "01-a-typical-day-needs-three-logged-days/step-07.png"
+        },
+        {
+          "action": "click at 87,362",
+          "file": "01-a-typical-day-needs-three-logged-days/step-08.png"
+        },
+        {
+          "action": "click at 259,171",
+          "file": "01-a-typical-day-needs-three-logged-days/step-09.png"
+        },
+        {
+          "action": "click at 237,256",
+          "file": "01-a-typical-day-needs-three-logged-days/step-10.png"
+        },
+        {
+          "action": "click at 146,225",
+          "file": "01-a-typical-day-needs-three-logged-days/step-11.png"
+        },
+        {
+          "action": "click at 77,233",
+          "file": "01-a-typical-day-needs-three-logged-days/step-12.png"
+        },
+        {
+          "action": "click at 159,152",
+          "file": "01-a-typical-day-needs-three-logged-days/step-13.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "01-a-typical-day-needs-three-logged-days/step-14.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-typical-day-needs-three-logged-days/step-15.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-typical-day-needs-three-logged-days/step-16.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-typical-day-needs-three-logged-days/step-17.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "01-a-typical-day-needs-three-logged-days/step-18.png"
+        },
+        {
+          "action": "click at 253,126",
+          "file": "01-a-typical-day-needs-three-logged-days/step-19.png"
+        },
+        {
+          "action": "click at 87,362",
+          "file": "01-a-typical-day-needs-three-logged-days/step-20.png"
+        },
+        {
+          "action": "click at 249,171",
+          "file": "01-a-typical-day-needs-three-logged-days/step-21.png"
+        },
+        {
+          "action": "click at 247,295",
+          "file": "01-a-typical-day-needs-three-logged-days/step-22.png"
+        },
+        {
+          "action": "click at 198,281",
+          "file": "01-a-typical-day-needs-three-logged-days/step-23.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "01-a-typical-day-needs-three-logged-days/step-24.png"
+        },
+        {
+          "action": "click at 146,225",
+          "file": "01-a-typical-day-needs-three-logged-days/step-25.png"
+        },
+        {
+          "action": "click at 77,233",
+          "file": "01-a-typical-day-needs-three-logged-days/step-26.png"
+        },
+        {
+          "action": "click at 159,152",
+          "file": "01-a-typical-day-needs-three-logged-days/step-27.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "01-a-typical-day-needs-three-logged-days/step-28.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-typical-day-needs-three-logged-days/step-29.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-typical-day-needs-three-logged-days/step-30.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-typical-day-needs-three-logged-days/step-31.png"
+        },
+        {
+          "action": "click at 263,26",
+          "file": "01-a-typical-day-needs-three-logged-days/step-32.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-typical-day-needs-three-logged-days/step-33.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "01-a-typical-day-needs-three-logged-days/step-34.png"
+        }
+      ]
     },
     {
       "test": "the usual time between feeds and the usual sleep",
-      "dir": "02-the-usual-time-between-feeds-and-the-usual-sleep",
-      "file": "02-the-usual-time-between-feeds-and-the-usual-sleep/final.png",
-      "doc": "02-the-usual-time-between-feeds-and-the-usual-sleep/README.md",
-      "ok": true,
-      "why": "it held when it was last performed"
+      "dir": "02-the-usual-time-between-feeds-and-the-usu",
+      "file": "02-the-usual-time-between-feeds-and-the-usu/final.png",
+      "doc": "02-the-usual-time-between-feeds-and-the-usu/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "steps": [
+        {
+          "action": "click at 382,712",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-03.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-04.png"
+        },
+        {
+          "action": "click at 264,322",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-05.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-06.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-07.png"
+        },
+        {
+          "action": "click at 259,252",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-08.png"
+        },
+        {
+          "action": "click at 237,337",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-09.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-10.png"
+        },
+        {
+          "action": "click at 87,274",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-11.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-12.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-13.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-14.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-15.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-16.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-17.png"
+        },
+        {
+          "action": "click at 146,310",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-18.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-19.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-20.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-21.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-22.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-23.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-24.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-25.png"
+        },
+        {
+          "action": "click at 52,126",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-26.png"
+        },
+        {
+          "action": "click at 146,224",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-27.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-28.png"
+        },
+        {
+          "action": "click at 159,150",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-29.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-30.png"
+        },
+        {
+          "action": "click at 146,383",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-31.png"
+        },
+        {
+          "action": "click at 200,162",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-32.png"
+        },
+        {
+          "action": "click at 159,316",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-33.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-34.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-35.png"
+        },
+        {
+          "action": "click at 243,654",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-36.png"
+        },
+        {
+          "action": "click at 250,252",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-37.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-38.png"
+        },
+        {
+          "action": "click at 198,281",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-39.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-40.png"
+        },
+        {
+          "action": "click at 146,305",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-41.png"
+        },
+        {
+          "action": "click at 87,274",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-42.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-43.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-44.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-45.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-46.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-47.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-48.png"
+        },
+        {
+          "action": "click at 249,252",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-49.png"
+        },
+        {
+          "action": "click at 247,376",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-50.png"
+        },
+        {
+          "action": "click at 198,281",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-51.png"
+        },
+        {
+          "action": "click at 278,438",
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-52.png"
+        }
+      ]
     }
   ]
 }

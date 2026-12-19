@@ -7,7 +7,84 @@
       "file": "01-a-bottle-feed-s-sheet/final.png",
       "doc": "01-a-bottle-feed-s-sheet/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Tapping the 11:00 AM Bottle row on yesterday opened \"Edit feed\" (Yesterday · Fri 18 Dec). It shows \"Type · Optional\" with Breast | Bottle | Food, and Bottle is picked with a check. It also shows \"Contents · Optional\" with Milk and Formula, and \"Amount · Optional\" with \"No amount\" and a slider. There is a single Time block, with the day reading \"Yesterday\" and the time 11:00 AM.",
+      "data": [
+        "a Bottle feed logged today, then moved to yesterday at 11:00 AM through its edit sheet"
+      ],
+      "steps": [
+        {
+          "action": "click at 160,429",
+          "file": "01-a-bottle-feed-s-sheet/step-01.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-a-bottle-feed-s-sheet/step-02.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-bottle-feed-s-sheet/step-03.png"
+        },
+        {
+          "action": "click at 160,503",
+          "file": "01-a-bottle-feed-s-sheet/step-04.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-a-bottle-feed-s-sheet/step-05.png"
+        },
+        {
+          "action": "click at 263,539",
+          "file": "01-a-bottle-feed-s-sheet/step-06.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "01-a-bottle-feed-s-sheet/step-07.png"
+        },
+        {
+          "action": "click at 159,297",
+          "file": "01-a-bottle-feed-s-sheet/step-08.png"
+        },
+        {
+          "action": "click at 259,202",
+          "file": "01-a-bottle-feed-s-sheet/step-09.png"
+        },
+        {
+          "action": "click at 237,288",
+          "file": "01-a-bottle-feed-s-sheet/step-10.png"
+        },
+        {
+          "action": "click at 128,256",
+          "file": "01-a-bottle-feed-s-sheet/step-11.png"
+        },
+        {
+          "action": "click at 117,162",
+          "file": "01-a-bottle-feed-s-sheet/step-12.png"
+        },
+        {
+          "action": "click at 159,151",
+          "file": "01-a-bottle-feed-s-sheet/step-13.png"
+        },
+        {
+          "action": "click at 252,50",
+          "file": "01-a-bottle-feed-s-sheet/step-14.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "01-a-bottle-feed-s-sheet/step-15.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "01-a-bottle-feed-s-sheet/step-16.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-bottle-feed-s-sheet/step-17.png"
+        },
+        {
+          "action": "click at 159,297",
+          "file": "01-a-bottle-feed-s-sheet/step-18.png"
+        }
+      ]
     },
     {
       "test": "changing a feed's type to breast",
@@ -15,7 +92,21 @@
       "file": "02-changing-a-feed-s-type-to-breast/final.png",
       "doc": "02-changing-a-feed-s-type-to-breast/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Breast, ticking Left and tapping Save, the History screen for Yesterday (Fri 18 Dec) lists one row reading \"Breast · Left\" with \"11:00 AM\" beneath it. The summary shows 1 feed.",
+      "steps": [
+        {
+          "action": "click at 66,156",
+          "file": "02-changing-a-feed-s-type-to-breast/step-01.png"
+        },
+        {
+          "action": "click at 86,428",
+          "file": "02-changing-a-feed-s-type-to-breast/step-02.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-changing-a-feed-s-type-to-breast/step-03.png"
+        }
+      ]
     },
     {
       "test": "tapping the picked type clears it",
@@ -23,7 +114,36 @@
       "file": "03-tapping-the-picked-type-clears-it/final.png",
       "doc": "03-tapping-the-picked-type-clears-it/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping the picked Bottle to clear it and tapping Save, the edit sheet closed. Yesterday's list shows one row, \"Feed\" at 11:00 AM, and TalkBack reads \"Feed, 11:00 AM · button\".",
+      "data": [
+        "the feed yesterday at 11:00 AM, made a Bottle feed through its edit sheet (Bottle picked, then Save) before the scenario"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,297",
+          "file": "03-tapping-the-picked-type-clears-it/step-01.png"
+        },
+        {
+          "action": "click at 159,156",
+          "file": "03-tapping-the-picked-type-clears-it/step-02.png"
+        },
+        {
+          "action": "click at 233,615",
+          "file": "03-tapping-the-picked-type-clears-it/step-03.png"
+        },
+        {
+          "action": "click at 159,297",
+          "file": "03-tapping-the-picked-type-clears-it/step-04.png"
+        },
+        {
+          "action": "click at 159,156",
+          "file": "03-tapping-the-picked-type-clears-it/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-tapping-the-picked-type-clears-it/step-06.png"
+        }
+      ]
     },
     {
       "test": "moving a feed's time",
@@ -31,7 +151,36 @@
       "file": "04-moving-a-feed-s-time/final.png",
       "doc": "04-moving-a-feed-s-time/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping +5m the Time showed \"11:05 AM, was 11:00 AM\". After Save, yesterday (Fri 18 Dec) lists one row, \"Bottle\" at 11:05 AM.",
+      "data": [
+        "a feed yesterday at 11:00 AM, set to Bottle through its edit sheet"
+      ],
+      "steps": [
+        {
+          "action": "click at 160,297",
+          "file": "04-moving-a-feed-s-time/step-01.png"
+        },
+        {
+          "action": "click at 159,158",
+          "file": "04-moving-a-feed-s-time/step-02.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "04-moving-a-feed-s-time/step-03.png"
+        },
+        {
+          "action": "click at 160,297",
+          "file": "04-moving-a-feed-s-time/step-04.png"
+        },
+        {
+          "action": "click at 266,314",
+          "file": "04-moving-a-feed-s-time/step-05.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "04-moving-a-feed-s-time/step-06.png"
+        }
+      ]
     }
   ]
 }

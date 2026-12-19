@@ -100,11 +100,11 @@
       ]
     },
     "DeleteEntry": {
-      "key": "eb8792e81491bbaf583840df50561093a8e900ba09f90d42f42a6af0f29c1f84",
-      "e2e": [
+      "key": "adf05c65dad6750d32cd458f35e028dfbf193aa7a418161b91b762a24b984772",
+      "tests": [
+        "deleting from History, and Undo",
         "deleting from Home, and Undo",
-        "Done keeps the delete",
-        "deleting from History, and Undo"
+        "Done keeps the delete"
       ]
     },
     "Diapers": {
@@ -127,20 +127,20 @@
       ]
     },
     "EditDiaper": {
-      "key": "b84bcd6bc9ee216c5462760e7c9912d89b4fee0e7d9d585f8d7c3c675c10bbb8",
-      "e2e": [
+      "key": "0e74fc29a5f7fc0352bbae7f119f7c9e7b57d4d0239e191cd946ee41aa3fed88",
+      "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
         "a diaper with nothing ticked is a plain change"
       ]
     },
     "EditFeed": {
-      "key": "fc3c4f70ed6c3c5ecedec0311425ca27e9ba6da1ed002101f446e067af745346",
-      "e2e": [
-        "moving a feed's time",
-        "tapping the picked type clears it",
+      "key": "69a3ea2ef79f85e5a9284cd142885c3e6f63f6ce885fde89c643ab6f68161839",
+      "tests": [
         "a bottle feed's sheet",
-        "changing a feed's type to breast"
+        "changing a feed's type to breast",
+        "tapping the picked type clears it",
+        "moving a feed's time"
       ]
     },
     "EditSheet": {
