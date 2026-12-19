@@ -1,6 +1,6 @@
 # HomeStatus · a new install has nothing to show yet
 
-✅ **Holds.** Home's status shows everything the scenario lists. The top bar reads "Baby" with History, Statistics and Settings buttons. The Lamp reads "Last fed" over "–" and "No feeds yet". There are no since-rows between the Lamp and Today. Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep. The Feed, Diaper and Start sleep buttons show only their labels, with no forecast line, which the TalkBack readout confirms.
+✅ **Holds.** The top bar reads "Baby" with the History, Statistics and Settings buttons (the screen reader lists all three). The Lamp reads "Last fed" over "–" and "No feeds yet". No since-rows are shown between the Lamp and Today. Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep. Feed, Diaper and Start sleep carry only their labels, with no forecast line.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 382,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 382,712">
+2. after: click at 364,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">

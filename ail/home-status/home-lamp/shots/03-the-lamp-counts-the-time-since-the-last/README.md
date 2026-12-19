@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** The Lamp reads "Last fed" over "1h 16m" (the minute has turned since the feed was logged at 3:57 PM, set back to 2:42 PM) and "2:42 PM · Left → Right". The screen reader reads it as one sentence: "Last feed, breast, left then right, 1 hour 16 minutes ago, at 2:42 PM".
+✅ **Holds.** The Lamp reads "Last fed" over "1h 16m" (the minute has turned since the feed was logged at 75 minutes ago), and under it "7:49 PM · Left → Right". The screen reader reads "Last feed, breast, left then right, 1 hour 16 minutes ago, at 7:49 PM · button", the spoken form the scenario states for that duration.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 
 **Test data**
 
-- a breast feed, Left then Right, logged at 2:42 PM: 75 minutes before the time shown when logging (3:57 PM), on a new US install
+- a breast feed, Left then Right, logged at 7:49 PM while the clock read 9:04 PM (75 minutes earlier)
 
 **Steps** (13)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 382,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 382,711">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">

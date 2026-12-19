@@ -7,10 +7,10 @@
       "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
       "ok": true,
-      "why": "Home's status shows everything the scenario lists. The top bar reads \"Baby\" with History, Statistics and Settings buttons. The Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\". There are no since-rows between the Lamp and Today. Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep. The Feed, Diaper and Start sleep buttons show only their labels, with no forecast line, which the TalkBack readout confirms.",
+      "why": "The top bar reads \"Baby\" with the History, Statistics and Settings buttons (the screen reader lists all three). The Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\". No since-rows are shown between the Lamp and Today. Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep. Feed, Diaper and Start sleep carry only their labels, with no forecast line.",
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "click at 364,712",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
         },
         {
