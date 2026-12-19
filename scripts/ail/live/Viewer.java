@@ -1,7 +1,8 @@
 // The window of the live phone (tools/live/LivePhone.kt), run with `java Viewer.java <live dir> <port>` by
 // scripts/ail/run-live.sh: it shows the phone's screen (screen.png in the live dir, rewritten whenever the screen
 // changes), scaled to fit, over a bar with Android's Back button, and sends the mouse and the keyboard to the phone as
-// a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back.
+// a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
+// right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir).
 import java.awt.*;
 import java.awt.event.*;
 import java.awt.image.BufferedImage;
@@ -14,6 +15,7 @@ import javax.swing.*;
 public class Viewer {
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
+    static final int PANEL = 660; // the screen reader's list, to the right of the phone
 
     public static void main(String[] args) throws Exception {
         File dir = new File(args[0]);
@@ -37,10 +39,13 @@ public class Viewer {
             frame.setVisible(true);
             phone.requestFocusInWindow();
         });
-        long seen = 0;
+        File spoken = new File(dir, "spoken.txt");
+        long seen = 0, heard = 0;
         while (true) {
             long modified = png.lastModified();
             if (modified != seen) { seen = modified; phone.load(); }
+            long said = spoken.lastModified();
+            if (said != heard) { heard = said; phone.hear(spoken); }
             Thread.sleep(50);
         }
     }
@@ -49,6 +54,7 @@ public class Viewer {
         final File png;
         final PrintWriter out;
         volatile BufferedImage image;
+        volatile java.util.List<String> spoken = java.util.List.of();
         double scale = 1;
         int width = 1, height = 1;
 
@@ -97,6 +103,11 @@ public class Viewer {
             });
         }
 
+        void hear(File file) {
+            try { spoken = java.nio.file.Files.readAllLines(file.toPath(), StandardCharsets.UTF_8); repaint(); }
+            catch (IOException e) { /* being replaced */ }
+        }
+
         int px(int windowCoordinate) { return (int) Math.round(windowCoordinate / scale); }
 
         void send(String what, MouseEvent e) { out.println(what + " " + px(e.getX()) + " " + px(Math.min(e.getY(), height - 1))); }
@@ -113,7 +124,7 @@ public class Viewer {
             } catch (IOException e) { /* being replaced: the next look reads it */ }
         }
 
-        public Dimension getPreferredSize() { return new Dimension(width, height + BAR); }
+        public Dimension getPreferredSize() { return new Dimension(width + PANEL, height + BAR); }
 
         protected void paintComponent(Graphics g) {
             Graphics2D g2 = (Graphics2D) g;
@@ -129,6 +140,29 @@ public class Viewer {
             g2.fillPolygon(new int[] {cx - 9, cx + 7, cx + 7}, new int[] {cy, cy - 9, cy + 9}, 3);
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             g2.drawString("Back", cx + 14, cy + 4);
+            // The screen reader's list.
+            int x = width + 16, y = 24, right = width + PANEL - 12;
+            g2.setColor(new Color(0x1c, 0x1c, 0x1c));
+            g2.fillRect(width, 0, PANEL, height + BAR);
+            g2.setColor(new Color(0x9a, 0xc8, 0xff));
+            g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
+            g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
+            g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 12));
+            g2.setColor(new Color(0xe8, 0xe8, 0xe8));
+            FontMetrics fm = g2.getFontMetrics();
+            y += 20;
+            for (String line : spoken) {
+                String rest = "• " + line;
+                while (!rest.isEmpty() && y < height + BAR - 6) {
+                    int n = rest.length();
+                    while (n > 1 && fm.stringWidth(rest.substring(0, n)) > right - x) n--;
+                    if (n < rest.length()) { int sp = rest.lastIndexOf(' ', n); if (sp > 2) n = sp; }
+                    g2.drawString(rest.substring(0, n), x, y);
+                    rest = "   " + rest.substring(n).trim();
+                    if (rest.isBlank()) rest = "";
+                    y += 16;
+                }
+            }
         }
     }
 }

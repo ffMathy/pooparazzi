@@ -4,23 +4,23 @@
   "migrate": "node-by-node",
   "run": {
     "legacy": {
-      "start": "scripts/ail/run-app.sh",
+      "start": "scripts/ail/start-app.sh",
       "cwd": ".",
-      "ready": "test -f .ail/app/ready",
+      "ready": "test -f .ail/app/ready || test -f .ail/live/ready",
       "timeout": 2700,
       "actions": 60,
       "env": {
-        "AIL_APP": "the phone app (window \"Pooparazzi phone\", left) and the watch app (window \"Pooparazzi watch\", right), on Android emulators mirrored with scrcpy"
+        "AIL_APP": "the phone app in the window \"Pooparazzi phone\" (with KVM also the watch app, window \"Pooparazzi watch\"): on Android emulators mirrored with scrcpy where KVM runs them, else on Robolectric with a Back bar under the screen"
       }
     },
     "app": {
-      "start": "scripts/ail/run-app.sh",
+      "start": "scripts/ail/start-app.sh",
       "cwd": ".",
-      "ready": "test -f .ail/app/ready",
+      "ready": "test -f .ail/app/ready || test -f .ail/live/ready",
       "timeout": 2700,
       "actions": 60,
       "env": {
-        "AIL_APP": "the phone app (window \"Pooparazzi phone\", left) and the watch app (window \"Pooparazzi watch\", right), on Android emulators mirrored with scrcpy"
+        "AIL_APP": "the phone app in the window \"Pooparazzi phone\" (with KVM also the watch app, window \"Pooparazzi watch\"): on Android emulators mirrored with scrcpy where KVM runs them, else on Robolectric with a Back bar under the screen"
       }
     }
   }

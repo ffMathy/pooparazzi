@@ -6,6 +6,14 @@ import android.view.InputDevice
 import android.view.KeyCharacterMap
 import android.view.KeyEvent
 import android.view.MotionEvent
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.ui.platform.ViewRootForTest
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsNode
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getAllSemanticsNodes
+import androidx.compose.ui.semantics.getOrNull
 import androidx.test.core.app.ActivityScenario
 import androidx.test.espresso.IdlingPolicies
 import androidx.test.platform.app.InstrumentationRegistry
@@ -41,7 +49,8 @@ import org.robolectric.shadows.ShadowLooper
  * carries out what the window sent, and, when the screen changed, writes it (every window, a sheet or dialog over the
  * app included) to screen.png in live.dir. The window sends one command per line on a local socket (live.port):
  * `down x y`, `move x y`, `up x y` (a finger, in the phone's pixels), `scroll x y dy` (a swipe of dy notches),
- * `back`, `key <KEYCODE name>`, `text <characters>`. It stops when live.dir/stop appears.
+ * `back`, `key <KEYCODE name>`, `text <characters>`. Beside the screen it writes spoken.txt, what a screen reader
+ * reads there ([writeSpoken]), which the window shows next to the phone. It stops when live.dir/stop appears.
  */
 @OptIn(ExperimentalRoborazziApi::class)
 @RunWith(RobolectricTestRunner::class)
@@ -91,6 +100,7 @@ class LivePhone {
             if (acted || now - lastShot >= 250) {
                 lastShot = now
                 previous = shoot(previous)?.also { frames++ } ?: previous
+                runCatching { writeSpoken() }.onFailure { System.err.println("live: screen reader: $it") }
             }
             Thread.sleep(15)
         }
@@ -121,6 +131,67 @@ class LivePhone {
         if (previous != null && bytes.contentEquals(previous)) return null
         Files.move(next.toPath(), File(dir, "screen.png").toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
         return bytes
+    }
+
+    /**
+     * What a screen reader (TalkBack) reads on the screen now, as spoken.txt in live.dir: one line per thing it stops
+     * at, top to bottom, the way Compose merges a button with its text, with its role when it can be tapped. Every
+     * window (a sheet or dialog over the app) is read, the one on top last.
+     */
+    private fun writeSpoken() {
+        val lines = rootViews().flatMap { composeViews(it) }.flatMap { view ->
+            view.semanticsOwner.getAllSemanticsNodes(mergingEnabled = true)
+                .mapNotNull { node -> spoken(node)?.let { node.boundsInWindow to it } }
+                .sortedWith(compareBy({ it.first.top.toInt() / 8 }, { it.first.left }))
+                .map { it.second }
+        }.distinct()
+        val text = lines.joinToString("\n")
+        val file = File(dir, "spoken.txt")
+        if (!file.exists() || file.readText() != text) {
+            val next = File(dir, "spoken.next.txt").apply { writeText(text) }
+            Files.move(next.toPath(), file.toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
+        }
+    }
+
+    private fun spoken(node: SemanticsNode): String? {
+        val config = node.config
+        if (config.contains(SemanticsProperties.InvisibleToUser) || config.contains(SemanticsProperties.HideFromAccessibility)) return null
+        val described = config.getOrNull(SemanticsProperties.ContentDescription).orEmpty()
+        val texts = config.getOrNull(SemanticsProperties.Text).orEmpty().map { it.text }
+        val editable = config.getOrNull(SemanticsProperties.EditableText)?.text
+        val label = (described.ifEmpty { texts } + listOfNotNull(editable?.takeIf { it.isNotEmpty() }))
+            .filter { it.isNotBlank() }.joinToString(", ")
+        val state = config.getOrNull(SemanticsProperties.StateDescription)
+        val pane = config.getOrNull(SemanticsProperties.PaneTitle)
+        val role = when {
+            editable != null -> "text field"
+            config.getOrNull(SemanticsProperties.Role) != null -> config[SemanticsProperties.Role].toString().lowercase()
+            config.contains(SemanticsActions.OnClick) -> "button"
+            else -> null
+        }
+        val disabled = config.contains(SemanticsProperties.Disabled)
+        val parts = listOfNotNull(
+            pane?.let { "window: $it" },
+            label.ifBlank { null },
+            state,
+            role?.takeIf { label.isNotBlank() || state != null }?.let { if (disabled) "$it, disabled" else it },
+        )
+        return parts.takeIf { it.isNotEmpty() && (label.isNotBlank() || state != null || pane != null) }?.joinToString(" · ")
+    }
+
+    /** Every window's root view, the one on top last (WindowManagerGlobal's own list). */
+    @Suppress("UNCHECKED_CAST")
+    private fun rootViews(): List<View> {
+        val global = Class.forName("android.view.WindowManagerGlobal")
+        val instance = global.getMethod("getInstance").invoke(null)
+        val views = global.getDeclaredField("mViews").apply { isAccessible = true }.get(instance) as List<View>
+        return views.filter { it.isShown }
+    }
+
+    private fun composeViews(view: View): List<ViewRootForTest> = when {
+        view is ViewRootForTest -> listOf(view)
+        view is ViewGroup -> (0 until view.childCount).flatMap { composeViews(view.getChildAt(it)) }
+        else -> emptyList()
     }
 
     private fun act(command: String) {
