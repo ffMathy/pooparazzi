@@ -35,7 +35,8 @@ for ((i = 0; i < ${#nodes[@]}; i += BATCH)); do
   echo "::endgroup::"
   git add -A ail ail.lock.json checks
   if ! git diff --cached --quiet; then
-    git commit -q -m "AIL: check ${batch[*]}" -m "Recorded by the AIL workflow in GitHub Actions."
+    git commit -q -m "AIL: check ${batch[*]}" -m "Recorded by scripts/ail/ci-build.sh${GITHUB_ACTIONS:+ in GitHub Actions}." \
+      ${AIL_COMMIT_TRAILER:+-m "$AIL_COMMIT_TRAILER"}
     for attempt in 1 2 3; do
       git pull -q --no-rebase --no-edit origin "$(git branch --show-current)" && git push -q && break
       sleep $((attempt * 5))
