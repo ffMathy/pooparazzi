@@ -7,23 +7,87 @@
       "file": "01-the-sheet-says-the-sleep-will-end/final.png",
       "doc": "01-the-sheet-says-the-sleep-will-end/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "During a sleep that started at 10:44 (21 minutes ago), tapping Feed opened the Feed sheet (11:05 AM). It reads \"Woke up will be logged too\" with the wake icon, in the row right under the −15m/−10m/−5m/+5m nudges. TalkBack also lists it there.",
+      "data": [
+        "a sleep started at 10:44 AM, about 20 minutes before Feed was tapped, set with the Sleep started sheet's nudges"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,641",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-01.png"
+        },
+        {
+          "action": "click at 52,592",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-02.png"
+        },
+        {
+          "action": "click at 196,592",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-03.png"
+        },
+        {
+          "action": "click at 266,592",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-04.png"
+        },
+        {
+          "action": "click at 196,592",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-05.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-06.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-07.png"
+        }
+      ]
     },
     {
       "test": "a nudge to before the sleep began hides the note",
-      "dir": "02-a-nudge-to-before-the-sleep-began-hides-the-note",
-      "file": "02-a-nudge-to-before-the-sleep-began-hides-the-note/final.png",
-      "doc": "02-a-nudge-to-before-the-sleep-began-hides-the-note/README.md",
+      "dir": "02-a-nudge-to-before-the-sleep-began-hides",
+      "file": "02-a-nudge-to-before-the-sleep-began-hides/final.png",
+      "doc": "02-a-nudge-to-before-the-sleep-began-hides/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "The sleep started at 10:44 AM and the Feed sheet opened at 11:05 AM. After −15m and −10m the time read 10:40 AM, 25 minutes back and before the sleep began, and the note \"Woke up will be logged too\" was gone. A tap on +5m makes the sheet read \"10:45 AM · was 11:05 AM\", and \"Woke up will be logged too\" shows again under the nudges, as TalkBack also reads it.",
+      "data": [
+        "a sleep running since 10:44 AM, with the Feed sheet opened at 11:05 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 52,347",
+          "file": "02-a-nudge-to-before-the-sleep-began-hides/step-01.png"
+        },
+        {
+          "action": "click at 124,347",
+          "file": "02-a-nudge-to-before-the-sleep-began-hides/step-02.png"
+        },
+        {
+          "action": "click at 267,371",
+          "file": "02-a-nudge-to-before-the-sleep-began-hides/step-03.png"
+        }
+      ]
     },
     {
       "test": "a feed before the sleep began leaves it running",
-      "dir": "03-a-feed-before-the-sleep-began-leaves-it-running",
-      "file": "03-a-feed-before-the-sleep-began-leaves-it-running/final.png",
-      "doc": "03-a-feed-before-the-sleep-began-leaves-it-running/README.md",
+      "dir": "03-a-feed-before-the-sleep-began-leaves-it",
+      "file": "03-a-feed-before-the-sleep-began-leaves-it/final.png",
+      "doc": "03-a-feed-before-the-sleep-began-leaves-it/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Just the time with the feed nudged to 10:40 AM, before the sleep began at 10:44 AM, Home still shows the sleep running. The Lamp reads \"Asleep\", 22m, since 10:44 AM, which is the sleep's start, and the sleep button reads \"Woke up\" (TalkBack: \"Woke up, end sleep · Asleep since 10:44 AM\"). A \"Couldn't save · Tap to retry\" indicator is also showing under the title; the scenario doesn't mention it.",
+      "data": [
+        "a sleep started at 10:44 AM, about 20 minutes before the Feed sheet was opened",
+        "a food feed logged with Just the time, nudged back 25 minutes to 10:40 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 196,347",
+          "file": "03-a-feed-before-the-sleep-began-leaves-it/step-01.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "03-a-feed-before-the-sleep-began-leaves-it/step-02.png"
+        }
+      ]
     },
     {
       "test": "saving the feed ends the sleep",
@@ -31,15 +95,160 @@
       "file": "04-saving-the-feed-ends-the-sleep/final.png",
       "doc": "04-saving-the-feed-ends-the-sleep/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Food on the Feed sheet nudged back 10 minutes (to 10:57 AM), the sleep that started at 10:47 AM has ended at the feed's time. Home shows the Lamp as \"Awake\", \"10m · 10:57 AM\" (read aloud as \"Awake 10 minutes, since 10:57 AM\"). The sleep button reads \"Start sleep\". Today shows \"10m sleep\", which is 10:47 to 10:57 in clock minutes. The \"Last fed 11:04\" tile shows a feed left by an earlier scenario, later than this one. The \"Couldn't save · Tap to retry\" banner was already there before setup, and the scenario doesn't cover it.",
+      "data": [
+        "a sleep whose start was nudged to 10:47 AM, 20 minutes before the feed sheet was opened",
+        "a Food feed nudged back 10 minutes to 10:57 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 160,131",
+          "file": "04-saving-the-feed-ends-the-sleep/step-01.png"
+        },
+        {
+          "action": "click at 195,234",
+          "file": "04-saving-the-feed-ends-the-sleep/step-02.png"
+        },
+        {
+          "action": "click at 195,234",
+          "file": "04-saving-the-feed-ends-the-sleep/step-03.png"
+        },
+        {
+          "action": "click at 195,234",
+          "file": "04-saving-the-feed-ends-the-sleep/step-04.png"
+        },
+        {
+          "action": "click at 233,614",
+          "file": "04-saving-the-feed-ends-the-sleep/step-05.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "04-saving-the-feed-ends-the-sleep/step-06.png"
+        },
+        {
+          "action": "click at 124,347",
+          "file": "04-saving-the-feed-ends-the-sleep/step-07.png"
+        },
+        {
+          "action": "click at 160,575",
+          "file": "04-saving-the-feed-ends-the-sleep/step-08.png"
+        }
+      ]
     },
     {
       "test": "a feed seconds after the sleep began cancels it",
-      "dir": "05-a-feed-seconds-after-the-sleep-began-cancels-it",
-      "file": "05-a-feed-seconds-after-the-sleep-began-cancels-it/final.png",
-      "doc": "05-a-feed-seconds-after-the-sleep-began-cancels-it/README.md",
+      "dir": "05-a-feed-seconds-after-the-sleep-began-can",
+      "file": "05-a-feed-seconds-after-the-sleep-began-can/final.png",
+      "doc": "05-a-feed-seconds-after-the-sleep-began-can/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Food on the Feed sheet nudged back to the sleep's own minute (10:50), Home's sleep button reads \"Start sleep\", there is no \"Awake\" row (the screen reader lists only Last feed, Today, Feed, Diaper and Start sleep), and Today reads \"<1m\" sleep. History showed the 10:50 AM food feed and no sleep starting at 10:50, so the sleep was cancelled. A \"Couldn't save · Tap to retry\" banner is also on Home; the scenario doesn't mention it.",
+      "data": [
+        "deleted an earlier 10:47–10:57 sleep from History, which blocked moving the start back",
+        "a sleep started on Home and its start moved back to 10:50 AM in Edit",
+        "a food feed at 10:50 AM (the sleep's own minute), logged with the Feed sheet after −15m and −5m"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,641",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-01.png"
+        },
+        {
+          "action": "click at 24,50",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-02.png"
+        },
+        {
+          "action": "click at 159,130",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-03.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-04.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-05.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-06.png"
+        },
+        {
+          "action": "click at 60,614",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-07.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-08.png"
+        },
+        {
+          "action": "click at 159,489",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-09.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-10.png"
+        },
+        {
+          "action": "click at 128,297",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-11.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-12.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-13.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-14.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-15.png"
+        },
+        {
+          "action": "click at 195,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-16.png"
+        },
+        {
+          "action": "click at 195,234",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-17.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-18.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-19.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-20.png"
+        },
+        {
+          "action": "click at 52,347",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-21.png"
+        },
+        {
+          "action": "click at 196,347",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-22.png"
+        },
+        {
+          "action": "click at 159,575",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-23.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-24.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "05-a-feed-seconds-after-the-sleep-began-can/step-25.png"
+        }
+      ]
     }
   ]
 }

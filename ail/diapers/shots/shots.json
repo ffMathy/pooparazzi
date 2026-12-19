@@ -7,7 +7,44 @@
       "file": "01-opening-the-diaper-sheet/final.png",
       "doc": "01-opening-the-diaper-sheet/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Diaper on Home (which showed 'No feeds yet' and 'Today: 0 feeds, 0 pee, 0 poop'), a sheet opened titled \"Diaper\" over \"11:15 AM\" (pane \"Diaper · 11:15 AM\", the time it was tapped), with a Cancel button. It offers the nudges −15m, −10m, −5m and +5m, and +5m is disabled (\"5 minutes later · button, disabled\"). The Pee and Poop tiles have empty checkboxes (both unticked), and the Save button is there.",
+      "data": [
+        "deleted the two feeds an earlier scenario had logged, through History, so Home had nothing logged"
+      ],
+      "steps": [
+        {
+          "action": "click at 264,322",
+          "file": "01-opening-the-diaper-sheet/step-01.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "01-opening-the-diaper-sheet/step-02.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "01-opening-the-diaper-sheet/step-03.png"
+        },
+        {
+          "action": "click at 262,59",
+          "file": "01-opening-the-diaper-sheet/step-04.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "01-opening-the-diaper-sheet/step-05.png"
+        },
+        {
+          "action": "click at 262,59",
+          "file": "01-opening-the-diaper-sheet/step-06.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "01-opening-the-diaper-sheet/step-07.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "01-opening-the-diaper-sheet/step-08.png"
+        }
+      ]
     },
     {
       "test": "saving a pee",
@@ -15,7 +52,50 @@
       "file": "02-saving-a-pee/final.png",
       "doc": "02-saving-a-pee/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After Save the Diaper sheet closed and no receipt appeared in 3 s of watched screens. Home's diaper row reads \"Pee\" over \"just now · 11:15 AM\" (spoken \"Last diaper, pee, just now, at 11:15 AM\"). Today reads 0 feeds, 1 pee, 0 poop. The \"Couldn't save · Tap to retry\" marker under the title was already there before this scenario's steps.",
+      "data": [
+        "a pee diaper change logged at 11:15 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 87,565",
+          "file": "02-saving-a-pee/step-01.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "02-saving-a-pee/step-02.png"
+        },
+        {
+          "action": "0.6 s after click at 233,647",
+          "file": "02-saving-a-pee/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 233,647",
+          "file": "02-saving-a-pee/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 233,647",
+          "file": "02-saving-a-pee/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 233,647",
+          "file": "02-saving-a-pee/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 233,647",
+          "file": "02-saving-a-pee/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 233,647",
+          "file": "02-saving-a-pee/step-08.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "saving pee and poop, nudged earlier",
@@ -23,15 +103,123 @@
       "file": "03-saving-pee-and-poop-nudged-earlier/final.png",
       "doc": "03-saving-pee-and-poop-nudged-earlier/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Before Save the sheet's time read \"11:07 AM · was 11:17 AM\", which is 10 minutes ago followed by \"was\" and the time it opened. After Save, Home's diaper row reads \"Both\" over \"10m · 11:07 AM\" (spoken \"Last diaper, pee and poop, 10 minutes ago, at 11:07 AM\"), and Today shows 1 pee and 1 poop. A \"Couldn't save · Tap to retry\" item is in the screen-reader list; the scenario says nothing about it.",
+      "data": [
+        "deleted two earlier diaper entries in History (11:15 AM Pee, 11:06 AM Pee+poop) to start from a Home with no diaper row",
+        "a diaper change with Pee and Poop ticked, backdated from 11:17 AM to 11:07 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 233,553",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-01.png"
+        },
+        {
+          "action": "click at 87,565",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-02.png"
+        },
+        {
+          "action": "click at 231,565",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-03.png"
+        },
+        {
+          "action": "click at 195,272",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-04.png"
+        },
+        {
+          "action": "click at 195,272",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-05.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-06.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-07.png"
+        },
+        {
+          "action": "click at 159,298",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-08.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-09.png"
+        },
+        {
+          "action": "click at 159,298",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-10.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-11.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-12.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-13.png"
+        },
+        {
+          "action": "click at 87,565",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-14.png"
+        },
+        {
+          "action": "click at 231,565",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-15.png"
+        },
+        {
+          "action": "click at 195,272",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-16.png"
+        },
+        {
+          "action": "click at 195,272",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-17.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-18.png"
+        }
+      ]
     },
     {
       "test": "saving with nothing ticked logs a plain change",
-      "dir": "04-saving-with-nothing-ticked-logs-a-plain-change",
-      "file": "04-saving-with-nothing-ticked-logs-a-plain-change/final.png",
-      "doc": "04-saving-with-nothing-ticked-logs-a-plain-change/README.md",
+      "dir": "04-saving-with-nothing-ticked-logs-a-plain",
+      "file": "04-saving-with-nothing-ticked-logs-a-plain/final.png",
+      "doc": "04-saving-with-nothing-ticked-logs-a-plain/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Save on the Diaper sheet with nothing ticked, Home's diaper row reads \"Diaper\" over \"just now · 11:18 AM\" (spoken \"Last diaper, just now, at 11:18 AM\"). Today reads 0 pee and 0 poop. To get there, the earlier scenario's 11:07 Pee + poop entry was deleted in History, which left only the plain 11:18 change. A \"Couldn't save · Tap to retry\" banner is also up; this scenario says nothing about it.",
+      "data": [
+        "a plain diaper change at 11:18 AM, saved with nothing ticked",
+        "deleted the 11:07 AM Pee + poop entry an earlier scenario had logged, so Today counts only this change"
+      ],
+      "steps": [
+        {
+          "action": "click at 233,553",
+          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-01.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-02.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-03.png"
+        },
+        {
+          "action": "click at 159,346",
+          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-04.png"
+        },
+        {
+          "action": "click at 264,59",
+          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-05.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-06.png"
+        }
+      ]
     },
     {
       "test": "cancel logs nothing",
@@ -39,7 +227,44 @@
       "file": "05-cancel-logs-nothing/final.png",
       "doc": "05-cancel-logs-nothing/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After Pee was ticked and Cancel tapped, Home showed no diaper row; the tree lists only Last fed, Today, Feed, Diaper and Start sleep. Tapping Diaper reopened the \"Diaper\" sheet at once at 11:19 AM with the Pee and Poop checkboxes both unticked. Home also shows a \"Couldn't save · Tap to retry\" banner, which this scenario doesn't cover.",
+      "data": [
+        "deleted the diaper change an earlier scenario left in History, so Home started with no diaper row"
+      ],
+      "steps": [
+        {
+          "action": "click at 204,27",
+          "file": "05-cancel-logs-nothing/step-01.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "05-cancel-logs-nothing/step-02.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "05-cancel-logs-nothing/step-03.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "05-cancel-logs-nothing/step-04.png"
+        },
+        {
+          "action": "click at 233,552",
+          "file": "05-cancel-logs-nothing/step-05.png"
+        },
+        {
+          "action": "click at 87,565",
+          "file": "05-cancel-logs-nothing/step-06.png"
+        },
+        {
+          "action": "click at 265,441",
+          "file": "05-cancel-logs-nothing/step-07.png"
+        },
+        {
+          "action": "click at 233,552",
+          "file": "05-cancel-logs-nothing/step-08.png"
+        }
+      ]
     },
     {
       "test": "going back logs nothing",
@@ -47,7 +272,17 @@
       "file": "06-going-back-logs-nothing/final.png",
       "doc": "06-going-back-logs-nothing/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After ticking Pee on the open Diaper sheet and pressing Back, the sheet closed and Home is back. There is no diaper row (only \"Last fed\" / \"No feeds yet\"), and Today reads 0 pee and 0 poop, so nothing was logged.",
+      "steps": [
+        {
+          "action": "click at 87,566",
+          "file": "06-going-back-logs-nothing/step-01.png"
+        },
+        {
+          "action": "click at 175,712",
+          "file": "06-going-back-logs-nothing/step-02.png"
+        }
+      ]
     }
   ]
 }

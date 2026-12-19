@@ -1,6 +1,6 @@
 # PoopDetails · unticking poop clears its details
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** When Poop was unticked, the Colour and Texture sections went away and the sheet got shorter, so the Poop tile moved down. After ticking Poop again, Colour (Yellow…Pale) and Texture (Watery…Hard) show with no chip filled or checked; Pale and Seedy are both unpicked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,24 @@ And when Poop is ticked again, neither Pale nor Seedy is picked
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a Diaper sheet with Poop ticked, Pale and Seedy picked, then Poop unticked and ticked again (not saved)
 
-**Steps** (0)
+**Steps** (4)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="unticking poop clears its details: the final screen">
+2. after: click at 202,483<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 202,483">
+
+3. after: click at 144,511<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 144,511">
+
+4. after: click at 231,306<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 231,306">
+
+**The screen it ended on**, after: click at 231,565
+
+<img src="final.png" width="512" alt="unticking poop clears its details: the final screen">

@@ -108,14 +108,14 @@
       ]
     },
     "Diapers": {
-      "key": "2b619da32d545edbc9245473e26bff713d2f6c3967d3c511e3db589bbaea1f84",
-      "e2e": [
-        "cancel logs nothing",
-        "going back logs nothing",
+      "key": "de4717daa28dec8699b574dd353642e6e4722ad8720c2655097250f83ab062bf",
+      "tests": [
         "opening the Diaper sheet",
+        "saving a pee",
         "saving pee and poop, nudged earlier",
         "saving with nothing ticked logs a plain change",
-        "saving a pee"
+        "cancel logs nothing",
+        "going back logs nothing"
       ]
     },
     "DiaperWhileAsleep": {
@@ -173,13 +173,13 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "4f33f69280c9af57d20aba0a8bda193dbf28016c93f3d9248b382e5aa14c594a",
-      "e2e": [
+      "key": "4de04ee1dabd018ab43fa4067f90be23abb8dbd921e90cd63c514d62ce9859c5",
+      "tests": [
         "the sheet says the sleep will end",
-        "a feed before the sleep began leaves it running",
-        "a feed seconds after the sleep began cancels it",
         "a nudge to before the sleep began hides the note",
-        "saving the feed ends the sleep"
+        "a feed before the sleep began leaves it running",
+        "saving the feed ends the sleep",
+        "a feed seconds after the sleep began cancels it"
       ]
     },
     "FirstRun": {
@@ -279,11 +279,11 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "e71c93d1bb7f2906e888931fb35a648444f6e42e8964e51c0f841cf0b4732915",
-      "e2e": [
-        "a tap outside the sheet logs nothing",
+      "key": "9a2b6fc2a93697bfdb67620ad8768b173afd9700c199a887ad4f46451c8c8b94",
+      "tests": [
         "cancel logs nothing",
         "going back logs nothing",
+        "a tap outside the sheet logs nothing",
         "Home rests a moment after a feed is logged"
       ]
     },
@@ -317,13 +317,13 @@
       "key": "e1f034e3de304c262f7598dac83271aeca23798093e8a1d64e8f4f0db443b888"
     },
     "PoopDetails": {
-      "key": "f5f4563763ff620ff6f24f62e29ecb1e32e444001501efbf512747c142b3f3fb",
-      "e2e": [
+      "key": "58070cba8b8722875605a60b7280f982e721917b666fb8d5d0751c25a4b90d72",
+      "tests": [
         "poop reveals its colour and texture",
-        "black and pale poop show the hint, other colours don't",
-        "saving a poop with its details",
         "red poop shows the doctor hint",
-        "unticking poop clears its details"
+        "black and pale poop show the hint, other colours don't",
+        "unticking poop clears its details",
+        "saving a poop with its details"
       ]
     },
     "QuickWidget": {
