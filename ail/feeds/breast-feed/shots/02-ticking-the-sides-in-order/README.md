@@ -1,6 +1,6 @@
 # BreastFeed · ticking the sides in order
 
-✅ **Holds.** After ticking Right and then Left, Right's tile shows the badge "1" and Left's shows "2", both checked (spoken "Right, first" and "Left, second"). The order under the tiles reads "Right → Left" (spoken "Right then left"), next to Log feed.
+✅ **Holds.** After ticking Right then Left, both tiles are ticked: Right has badge "1", Left has badge "2", and the order under the tiles reads "Right → Left" (spoken "Right then left").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

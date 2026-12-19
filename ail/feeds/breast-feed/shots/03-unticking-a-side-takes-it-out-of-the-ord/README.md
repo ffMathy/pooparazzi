@@ -1,6 +1,6 @@
 # BreastFeed · unticking a side takes it out of the order
 
-✅ **Holds.** Starting from Right then Left ticked (left by the previous scenario), I unticked Right and ticked it again. Left now has the "1" badge and Right the "2" badge, both ticked, and the order under the tiles reads "Left → Right" (spoken "Left then right"). The Right → Left starting state was carried over from the earlier scenario and wasn't re-shown in this run.
+✅ **Holds.** After unticking Right and ticking it again, the Left tile shows badge "1" and the Right tile badge "2", both ticked. The order under the tiles reads "Left → Right". The screen reader also reads "Left, first", "Right, second" and "Left then right".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,9 +24,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 232,575<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 232,575">
+2. after: click at 278,541<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 278,541">
 
-**The screen it ended on**, after: click at 232,575
+**The screen it ended on**, after: click at 278,541
 
 <img src="final.png" width="512" alt="unticking a side takes it out of the order: the final screen">

@@ -1,6 +1,6 @@
 # WakeUp · a sleep ended within a minute is cancelled
 
-✅ **Holds.** After tapping Woke up a few seconds after the sleep started (its receipt closed with Done), the receipt reads "Sleep cancelled" over "Slept &lt;1m". It shows only an Undo button and a Done button, which stands alone in the last row: there are no nudges and no Edit. The screen reader lists the sleep button as "Start sleep · Awake since 2:14 PM".
+✅ **Holds.** After tapping Woke up a few seconds after the start, the receipt reads "Sleep cancelled" over "Slept &lt;1m". It has an Undo button and a Done button. It shows no −15m/−10m/−5m/+5m nudges and no Edit, so Done stands alone in the last row. The screen reader reads the sleep button as "Start sleep · Awake since 7:23 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,21 +17,24 @@ And the sleep button reads "Start sleep"
 
 **Test data**
 
-- a sleep started and then ended with Woke up within a few seconds
+- a sleep started and ended within a minute (started via Start sleep, receipt closed with Done, then Woke up tapped)
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1.5 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
+2. after: click at 159,641<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,641">
 
 3. after: click at 233,647<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 233,647">
 
-**The screen it ended on**, after: click at 159,641
+4. after: click at 159,641<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,641">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a sleep ended within a minute is cancelled: the final screen">
