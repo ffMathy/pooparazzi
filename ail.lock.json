@@ -74,7 +74,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "df9de491bb219504c558629a4f22e0893b7bee8d0de70173e38ba14aff78687d",
+      "key": "377d4903de686e5086823ebb9852cd1faad9e71435e5332e893bd9347f1322a1",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -314,7 +314,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "bda44bdddbfcab38d80f528d27909ef4ef52a6490d63b8c6d9e0e5fa682a172b"
+      "key": "60878356f9d32778c93ec2f10d9e26d0f0acf7b304f65fc48b36eb65beca80ea"
     },
     "PoopDetails": {
       "key": "4e4f04a0f02ce23affc14106524e17a33ed46c580bd0a51d79e767c518cf6947",
@@ -406,8 +406,8 @@
       ]
     },
     "Sleep": {
-      "key": "0d2fa1cef1405d0329fa293336c810060af51a159e496186dee092cf41135d16",
-      "e2e": [
+      "key": "2d7e3f94bee6955974783d877eae63cf0b1b2430ac6c1c94f646290a25002894",
+      "tests": [
         "a second tap within two seconds changes nothing"
       ]
     },

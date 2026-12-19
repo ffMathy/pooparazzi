@@ -7,14 +7,14 @@
       "file": "01-opening-the-feed-sheet/final.png",
       "doc": "01-opening-the-feed-sheet/README.md",
       "ok": true,
-      "why": "The sheet titled \"Feed\" shows the time \"7:58 PM\" on its own line, with \"Cancel\" at the end. Its pane is \"Feed · 7:58 PM\". Under them are the nudges −15m, −10m, −5m and +5m; +5m is greyed out and read as \"5 minutes later · button, disabled\". The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and Just the time. Before the tap, Home showed the baby awake (Start sleep) with \"No feeds yet\" and Today at 0 feeds.",
+      "why": "The Feed sheet opened over Home, which shows \"No feeds yet\" and Today at 0 feeds. Its title is \"Feed\", with the time \"10:02 PM\" on its own line under the title and Cancel at the end. Its pane is named \"Feed · 10:02 PM\". It offers the nudges −15m, −10m, −5m and +5m; +5m is greyed out and reads \"5 minutes later · button, disabled\". Its rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and Just the time (outlined).",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-opening-the-feed-sheet/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "01-opening-the-feed-sheet/step-02.png"
         },
         {
@@ -22,7 +22,7 @@
           "file": "01-opening-the-feed-sheet/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 917,712",
           "file": "01-opening-the-feed-sheet/step-04.png"
         }
       ]
@@ -33,15 +33,27 @@
       "file": "02-nudging-the-feed-earlier/final.png",
       "doc": "02-nudging-the-feed-earlier/README.md",
       "ok": true,
-      "why": "After tapping −15m and then −5m, the time line under \"Feed\" reads \"7:38 PM · was 7:58 PM\", 20 minutes before the stamp (7:58 PM, the time the sheet opened). +5m is drawn like the other enabled nudges, and the reader lists \"5 minutes later · button\" as not disabled.",
+      "why": "After −15m and −5m the time line reads \"9:42 PM · was 10:02 PM\": 20 minutes before the 10:02 PM stamp, followed by \"was\" and the stamp. The +5m chip is shown enabled like the other nudges, and the screen reader lists \"5 minutes later · button\". The first −15m tap changed nothing, so it was tapped again; only one −15m took effect, as the 20-minute total shows.",
       "steps": [
         {
-          "action": "click at 52,371",
+          "action": "click at 265,322",
           "file": "02-nudging-the-feed-earlier/step-01.png"
         },
         {
-          "action": "click at 195,371",
+          "action": "click at 85,553",
           "file": "02-nudging-the-feed-earlier/step-02.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "02-nudging-the-feed-earlier/step-03.png"
+        },
+        {
+          "action": "click at 52,371",
+          "file": "02-nudging-the-feed-earlier/step-04.png"
+        },
+        {
+          "action": "click at 195,371",
+          "file": "02-nudging-the-feed-earlier/step-05.png"
         }
       ]
     },
@@ -51,9 +63,9 @@
       "file": "03-logging-food/final.png",
       "doc": "03-logging-food/README.md",
       "ok": true,
-      "why": "After tapping Food the Feed sheet closed (gone by 1.2 s) and no receipt followed. The Lamp reads \"Last fed\" over \"15 m\" with \"7:44 PM · Food\" (spoken \"Last feed, food, 15 minutes ago, at 7:44 PM\"), and Today shows 1 feed.",
+      "why": "After tapping Food, the sheet closed and no receipt appeared. Home's Lamp reads \"Last fed\" over \"15 m\" with \"9:49 PM · Food\" (the screen reader reads \"Last feed, food, 15 minutes ago, at 9:49 PM\"). Today shows \"1 feed\". The \"Couldn't save\" mark is the phone's lack of Play services, as the harness notes, and is outside this scenario.",
       "data": [
-        "a fresh US install (New: US), with one food feed logged from the Feed sheet nudged back 15 minutes to 7:44 PM"
+        "a fresh US install with onboarding skipped, then one Food feed logged from the Feed sheet, nudged back 15 minutes (9:49 PM, was 10:04 PM)"
       ],
       "steps": [
         {
@@ -61,7 +73,7 @@
           "file": "03-logging-food/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 159,429",
           "file": "03-logging-food/step-02.png"
         },
         {
@@ -69,7 +81,7 @@
           "file": "03-logging-food/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "wait 1 s",
           "file": "03-logging-food/step-04.png"
         },
         {
@@ -77,28 +89,8 @@
           "file": "03-logging-food/step-05.png"
         },
         {
-          "action": "click at 160,575",
+          "action": "wait 1.5 s",
           "file": "03-logging-food/step-06.png"
-        },
-        {
-          "action": "0.7 s after click at 160,575",
-          "file": "03-logging-food/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 160,575",
-          "file": "03-logging-food/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 160,575",
-          "file": "03-logging-food/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 160,575",
-          "file": "03-logging-food/step-10.png",
-          "watched": true
         }
       ]
     },
@@ -107,19 +99,32 @@
       "dir": "04-logging-just-the-time",
       "file": "04-logging-just-the-time/final.png",
       "doc": "04-logging-just-the-time/README.md",
-      "ok": true,
-      "why": "After tapping Just the time the sheet closed and Home shows again. The Lamp reads \"Last fed\" over \"just now\" with \"7:59 PM\" and no type (the screen reader reads \"Last feed, just now, at 7:59 PM\"). No receipt appeared and no sleep started.",
-      "data": [
-        "a feed with no type logged at 7:59 PM via Just the time"
-      ],
+      "ok": false,
+      "why": "After tapping Just the time once (and waiting), the Feed sheet is still open over Home (\"Feed\", \"10:05 PM\", Cancel and the rows are still shown). The Lamp still reads \"Last fed\" over \"No feeds yet\", and a \"Couldn't save · Tap to retry\" button has appeared. The scenario says the sheet closes and the Lamp reads \"Last fed\" over \"just now\" with the feed's time (10:05 PM) and no type.",
       "steps": [
         {
-          "action": "click at 85,553",
+          "action": "click at 363,712",
           "file": "04-logging-just-the-time/step-01.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 160,429",
           "file": "04-logging-just-the-time/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "04-logging-just-the-time/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-logging-just-the-time/step-04.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "04-logging-just-the-time/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-logging-just-the-time/step-06.png"
         }
       ]
     }

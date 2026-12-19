@@ -1,6 +1,6 @@
 # WakeUp · going back from the receipt keeps the log
 
-✅ **Holds.** After pressing Back on the Woke up receipt, the receipt is gone. Home shows "Awake" with "1m · 7:55 PM", the time the sleep ended. The sleep button reads "Start sleep", and Today counts 21m of sleep, so the ended sleep stayed in the log.
+✅ **Holds.** After pressing Back on the Woke up receipt, the receipt is gone. Home reads "Awake" with "&lt;1m · 9:57 PM" (the time now, 21:57). The sleep button reads "Start sleep", and Today keeps the 20m of sleep, so the log was kept.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,18 +15,15 @@ Then the receipt closes and Home reads "Awake"
 
 **Test data**
 
-- a sleep started about 21 minutes earlier, ended with Woke up at 7:55 PM
+- a sleep started 20 minutes ago (21:37) via "sleep 20m to now", ended with Woke up at 21:57
 
-**Steps** (2)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,641<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,641">
-
-**The screen it ended on**, after: click at 174,711
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="going back from the receipt keeps the log: the final screen">
