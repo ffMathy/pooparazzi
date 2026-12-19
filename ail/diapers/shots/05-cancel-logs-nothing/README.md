@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** After Cancel, Home showed no diaper row: only "Last fed / No feeds yet" is shown, and Today reads "0 feeds, 0 pee, 0 poop". Tapping Diaper again opened the "Diaper" sheet right away, with Pee and Poop both "not checked".
+✅ **Holds.** After Cancel the sheet closed and Home showed only "Last fed / No feeds yet", with no diaper row. Tapping Diaper reopened the "Diaper" sheet at once (8:29 PM), and the screen reader reads "Pee · not checked" and "Poop · not checked".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 382,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 382,712">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: click at 264,441<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 264,441">
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
 
 **The screen it ended on**, after: click at 233,553
 

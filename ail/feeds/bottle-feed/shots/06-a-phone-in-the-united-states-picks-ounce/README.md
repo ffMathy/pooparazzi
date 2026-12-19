@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On the Bottle step of a US phone, sliding the amount 8 steps made it read "4 fl oz", one half ounce per step. At the slider's end it now reads "10 fl oz", and the screen reader reads it as "Amount · 10 fl oz".
+✅ **Holds.** On a new US phone, the Bottle step's slider read "4 fl oz" at 8 steps (½ fl oz each, seen after step 11). At the slider's end the amount reads "10 fl oz", which this screen shows under "Amount · Optional", with Log feed below.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the amount reads "4 fl oz", and at the slider's end "10 fl oz"
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a new phone in the United States (New: US), onboarding skipped, with the Feed sheet opened at 8:08 PM and moved to its Bottle step
 
 **Steps** (9)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 382,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 382,712">
+2. after: click at 364,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -39,15 +39,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 159,502<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,502">
 
-7. after: drag from 21,592 to 131,592<br>
-   <img src="step-07.png" width="512" alt="step 7: after: drag from 21,592 to 131,592">
+7. after: drag from 21,591 to 129,591<br>
+   <img src="step-07.png" width="512" alt="step 7: after: drag from 21,591 to 129,591">
 
-8. after: click at 128,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 128,592">
+8. after: click at 131,591<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 131,591">
 
-9. after: drag from 132,592 to 300,592<br>
-   <img src="step-09.png" width="512" alt="step 9: after: drag from 132,592 to 300,592">
+9. after: drag from 132,591 to 296,591<br>
+   <img src="step-09.png" width="512" alt="step 9: after: drag from 132,591 to 296,591">
 
-**The screen it ended on**, after: click at 291,592
+**The screen it ended on**, after: drag from 278,591 to 312,591
 
 <img src="final.png" width="512" alt="a phone in the United States picks ounces: the final screen">

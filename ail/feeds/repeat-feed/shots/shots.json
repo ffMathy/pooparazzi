@@ -7,21 +7,21 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": false,
-      "why": "I logged Food from the Feed sheet, then reopened the sheet and tapped Food again under a second later on the stepped clock. No notice reading \"Food\" over \"Already logged at 2:29 PM\" appeared on any watched screen. From 0.7 s to 3.7 s the Today area kept showing \"2 feeds\" (TalkBack: \"Today: 2 feeds, 0 pee, 0 poop\"). The spec says Today still counts 1 feed and the repeat notice shows in place of Today.",
+      "why": "After Feed > Food a second time, within five seconds of the first Food, no notice appeared on any of the 7 watched screens or the current one. The Today row still shows and reads \"2 feeds\"; TalkBack reads \"Today: 2 feeds, 0 pee, 0 poop\". The spec says a notice reading \"Food\" over \"Already logged at 8:11 PM\" should show in place of Today, and Today should still count 1 feed.",
       "data": [
-        "a fresh US install with two Food feeds logged from the Feed sheet, under a second apart, around 2:29 PM"
+        "a fresh US install (New: US, stepped clock) with one Food feed logged from the Feed sheet at 8:11 PM, then Food logged again from the Feed sheet straight after"
       ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "click at 264,338",
           "file": "01-the-same-feed-again-within-five-seconds/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 85,553",
           "file": "01-the-same-feed-again-within-five-seconds/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 159,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-03.png"
         },
         {
@@ -29,50 +29,74 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-04.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "click at 264,322",
           "file": "01-the-same-feed-again-within-five-seconds/step-05.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 788,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-06.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "click at 364,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-07.png"
         },
         {
+          "action": "click at 159,429",
+          "file": "01-the-same-feed-again-within-five-seconds/step-08.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-the-same-feed-again-within-five-seconds/step-09.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "01-the-same-feed-again-within-five-seconds/step-10.png"
+        },
+        {
+          "action": "click at 159,575",
+          "file": "01-the-same-feed-again-within-five-seconds/step-11.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "01-the-same-feed-again-within-five-seconds/step-12.png"
+        },
+        {
+          "action": "click at 159,575",
+          "file": "01-the-same-feed-again-within-five-seconds/step-13.png"
+        },
+        {
           "action": "0.7 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-08.png",
+          "file": "01-the-same-feed-again-within-five-seconds/step-14.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-09.png",
+          "action": "1.2 s after click at 159,575",
+          "file": "01-the-same-feed-again-within-five-seconds/step-15.png",
           "watched": true
         },
         {
           "action": "1.7 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-10.png",
+          "file": "01-the-same-feed-again-within-five-seconds/step-16.png",
           "watched": true
         },
         {
           "action": "2.2 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-11.png",
+          "file": "01-the-same-feed-again-within-five-seconds/step-17.png",
           "watched": true
         },
         {
           "action": "2.7 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-12.png",
+          "file": "01-the-same-feed-again-within-five-seconds/step-18.png",
           "watched": true
         },
         {
           "action": "3.2 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-13.png",
+          "file": "01-the-same-feed-again-within-five-seconds/step-19.png",
           "watched": true
         },
         {
           "action": "3.7 s after click at 159,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-14.png",
+          "file": "01-the-same-feed-again-within-five-seconds/step-20.png",
           "watched": true
         }
       ]
@@ -83,43 +107,50 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After logging Food and then 'Just the time' from the Feed sheet within a few stepped actions (under 5 s, both at 2:30 PM), no 'Already logged at' notice shows. The Today row reads '2 feeds', and Last fed says 'just now · 2:30 PM'.",
+      "why": "After logging Food and then Just the time from the Feed sheet within the stepped-clock window, there is no \"Already logged at\" notice. The Today section shows \"2 feeds\" (the screen reader reads \"Today: 2 feeds, 0 pee, 0 poop\").",
       "data": [
-        "a fresh US install with onboarding skipped and the clock at 0.85 s per action",
-        "a Food feed at 2:30 PM, then a 'Just the time' feed seconds later"
+        "a Food feed logged from the Feed sheet, then a Just the time feed logged from the Feed sheet a few stepped seconds later (Last fed 8:12 PM)"
       ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "click at 363,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 787,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,429",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png"
         },
         {
-          "action": "click at 776,712",
+          "action": "click at 288,23",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 85,553",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-05.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "click at 175,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-06.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 917,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-07.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 917,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-08.png"
+        },
+        {
+          "action": "click at 917,712",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-09.png"
+        },
+        {
+          "action": "click at 917,712",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-10.png"
         }
       ]
     }

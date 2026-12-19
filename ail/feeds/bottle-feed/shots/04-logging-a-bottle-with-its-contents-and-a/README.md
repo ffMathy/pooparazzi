@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with its contents and amount
 
-✅ **Holds.** After Log feed the sheet closed and no receipt appeared. The Lamp read "Last fed" over the minutes since the feed, with "14:25 · Bottle", and was spoken with "bottle, formula". History now lists "Bottle · Formula" over "14:25 · 120 ml", which the screen reader reads as "Bottle, Formula, 14:25, 120 ml".
+✅ **Holds.** After Log feed the sheet closed and no receipt followed. The Lamp read "Last fed" over the minutes since the feed, with "20:06 · Bottle", and was spoken with "bottle, formula". History now lists "Bottle · Formula" over "20:06 · 120 ml", and TalkBack reads it as "Bottle, Formula, 20:06, 120 ml".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,17 +17,17 @@ And History lists it as "Bottle · Formula" over the feed's time and "120 ml"
 
 **Test data**
 
-- on a new UK phone, a bottle feed logged at 14:25 with Formula and 120 ml
+- a fresh UK phone with one bottle feed logged at 20:06: Formula, 120 ml
 
-**Steps** (15)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 494,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 494,711">
+2. after: click at 439,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 439,711">
 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
@@ -35,11 +35,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 85,552<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 85,552">
+5. after: click at 85,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+6. after: click at 918,711<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 918,711">
 
 7. after: click at 159,502<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,502">
@@ -50,24 +50,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: drag from 22,591 to 130,591<br>
    <img src="step-09.png" width="512" alt="step 9: after: drag from 22,591 to 130,591">
 
-10. after: drag from 115,591 to 134,591<br>
-   <img src="step-10.png" width="512" alt="step 10: after: drag from 115,591 to 134,591">
+10. after: click at 134,591<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 134,591">
 
-11. after: click at 136,591<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 136,591">
+11. 👁 watched, 1.2 s after click at 233,647<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.2 s after click at 233,647">
 
-12. after: click at 234,647<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 234,647">
+12. 👁 watched, 2.1 s after click at 233,647<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 233,647">
 
-13. 👁 watched, 0.6 s after click at 204,26<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 204,26">
+13. 👁 watched, click at 204,26<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 204,26">
 
-14. 👁 watched, 1.1 s after click at 204,26<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 204,26">
-
-15. 👁 watched, 1.6 s after click at 204,26<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click at 204,26">
-
-**The screen it ended on**, after: click at 204,26
+**The screen it ended on**, after: click at 233,647
 
 <img src="final.png" width="512" alt="logging a bottle with its contents and amount: the final screen">
