@@ -108,7 +108,7 @@
       ]
     },
     "Diapers": {
-      "key": "4631a39f907ec52f96d1bc1523bb0a009bf51622e2ab5b1363806fa77486c1a7",
+      "key": "e4581c767fc11c88e8f18343e08a8356cdbf63e6351056fde5a8afc1ecd98be5",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -173,7 +173,7 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "90947205775b2f4b1cbd2df52f87495ec2699ed42d615ce307104f6e4ac6bf05",
+      "key": "ba0790766d1835cc71e0bc7276cd3fe2a57a8a60b0a1171023580fe26782e1a7",
       "tests": [
         "the sheet says the sleep will end",
         "a nudge to before the sleep began hides the note",
@@ -279,7 +279,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "63af7f9081c43b9343f5a996962d50cc21cc98eeaa3a101280551ab983a6ceff",
+      "key": "f8e5e0e40cdf75a4f86eadb0b80e2540b9511abe71275d28c94e56e84a016df0",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -317,7 +317,7 @@
       "key": "bec79df1fb6de89d03eb6fc1d78e9f9d8fc7953d086442332abd1d89bc9dae92"
     },
     "PoopDetails": {
-      "key": "4e4f04a0f02ce23affc14106524e17a33ed46c580bd0a51d79e767c518cf6947",
+      "key": "c60458f5161cf8d3db169aa953637bb9b8d0dc5df8cc667c6f1e903741af1a79",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
@@ -351,10 +351,10 @@
       ]
     },
     "RepeatFeed": {
-      "key": "f62a5bc4da77dfdffaea42b7a65e7963dd7956d90fe7044d4ab8df3dd5d74681",
-      "e2e": [
-        "another type within five seconds is a feed of its own",
-        "the same feed again within five seconds"
+      "key": "bde4b5fd8a2cf8909d89ff7983af9c29bf5ecb33e698a32c0eef037f065c5ed7",
+      "tests": [
+        "the same feed again within five seconds",
+        "another type within five seconds is a feed of its own"
       ]
     },
     "ReviewPrompt": {

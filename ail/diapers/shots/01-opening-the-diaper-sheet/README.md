@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** After tapping Diaper on an empty Home, a sheet titled "Diaper" opened with the time now (8:23 PM) under the title and a Cancel button. It offers the nudges −15m, −10m, −5m and +5m, and +5m is greyed out (the screen reader reads it as "5 minutes later · button, disabled"). Below are the Pee and Poop tiles, both read as "not checked", and a Save button.
+✅ **Holds.** After tapping Diaper on an empty Home (Today: 0 feeds, 0 pee, 0 poop; the baby is awake, since "Start sleep" is offered), the bottom sheet opened. It is titled "Diaper" over the time "11:04 PM", with a Cancel button. It offers −15m, −10m, −5m and +5m; the screen reader reads "5 minutes later · button, disabled" and +5m is shown greyed. Below are the Pee and Poop tiles, both read "not checked", and a Save button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

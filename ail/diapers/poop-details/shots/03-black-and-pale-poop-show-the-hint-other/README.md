@@ -1,6 +1,6 @@
 # PoopDetails · black and pale poop show the hint, other colours don't
 
-✅ **Holds.** When Black was picked, and again when Pale was picked, the sheet read "Pale, red or black poop can be a reason to call your doctor or health visitor." under the colour chips. After Yellow, then Green, then Brown, no hint showed. On this screen Brown is selected and "Texture" follows the chips directly, with no hint text between them.
+✅ **Holds.** The hint "Pale, red or black poop can be a reason to call your doctor or health visitor." showed after picking Black and after picking Pale. It did not show after Yellow or Green. Now, with Brown picked (checked on its swatch), the sheet shows Colour, then Texture, with no hint.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -30,12 +30,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 202,441<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 202,441">
 
-4. after: click at 59,402<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 59,402">
+4. after: click at 58,402<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 58,402">
 
-5. after: click at 140,443<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 140,443">
+5. after: click at 147,443<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 147,443">
 
-**The screen it ended on**, after: click at 230,443
+**The screen it ended on**, after: click at 229,443
 
 <img src="final.png" width="512" alt="black and pale poop show the hint, other colours don't: the final screen">

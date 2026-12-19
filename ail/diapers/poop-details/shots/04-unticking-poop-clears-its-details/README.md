@@ -1,6 +1,6 @@
 # PoopDetails · unticking poop clears its details
 
-✅ **Holds.** After Pale and Seedy were picked, unticking Poop removed the Colour and Texture sections. After ticking Poop again (the tile now shows 'Poop · checked'), Colour and Texture are back with no chip picked: Pale and Seedy are plain, with no fill and no check.
+✅ **Holds.** After Poop was unticked, the Colour and Texture sections were gone (the sheet shrank and the Poop tile moved). After Poop was ticked again, Colour and Texture are back and no chip is picked. Pale shows only its plain swatch and no fill or check, Seedy has no fill or check, and the screen reader reads the chips as plain buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And when Poop is ticked again, neither Pale nor Seedy is picked
 
 **Test data**
 
-- a Diaper sheet with Poop ticked, Pale and Seedy picked, then Poop unticked and ticked again (not saved)
+- a Diaper sheet with Poop ticked, Pale and Seedy picked, then Poop unticked and ticked again (nothing saved)
 
 **Steps** (4)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 200,482<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 200,482">
+2. after: click at 202,482<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 202,482">
 
 3. after: click at 144,511<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 144,511">

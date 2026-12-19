@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** After Cancel the sheet closed and Home showed only "Last fed / No feeds yet", with no diaper row. Tapping Diaper reopened the "Diaper" sheet at once (8:29 PM), and the screen reader reads "Pee · not checked" and "Poop · not checked".
+✅ **Holds.** After Cancel, Home showed no diaper row: only "Last fed · No feeds yet" and Today reading 0 pee and 0 poop. The next tap on Diaper opened the sheet "Diaper" again at once (11:08 PM, with Cancel), and Pee and Poop are both "not checked". Had the sheet stayed open, that tap would have landed on the Poop tile and ticked it, so Cancel had closed the sheet.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the sheet closes, Home shows no diaper row, and Diaper opens the sheet agai
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,8 +39,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+7. after: click at 264,441<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 264,441">
+
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
 **The screen it ended on**, after: click at 233,553
 

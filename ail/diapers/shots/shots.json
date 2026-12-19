@@ -7,7 +7,7 @@
       "file": "01-opening-the-diaper-sheet/final.png",
       "doc": "01-opening-the-diaper-sheet/README.md",
       "ok": true,
-      "why": "After tapping Diaper on an empty Home, a sheet titled \"Diaper\" opened with the time now (8:23 PM) under the title and a Cancel button. It offers the nudges −15m, −10m, −5m and +5m, and +5m is greyed out (the screen reader reads it as \"5 minutes later · button, disabled\"). Below are the Pee and Poop tiles, both read as \"not checked\", and a Save button.",
+      "why": "After tapping Diaper on an empty Home (Today: 0 feeds, 0 pee, 0 poop; the baby is awake, since \"Start sleep\" is offered), the bottom sheet opened. It is titled \"Diaper\" over the time \"11:04 PM\", with a Cancel button. It offers −15m, −10m, −5m and +5m; the screen reader reads \"5 minutes later · button, disabled\" and +5m is shown greyed. Below are the Pee and Poop tiles, both read \"not checked\", and a Save button.",
       "steps": [
         {
           "action": "click at 364,712",
@@ -33,37 +33,53 @@
       "file": "02-saving-a-pee/final.png",
       "doc": "02-saving-a-pee/README.md",
       "ok": true,
-      "why": "After Save the Diaper sheet closed and no receipt appeared in any of the watched screens. Home's diaper row reads \"Pee\" over \"just now · 8:23 PM\" (spoken \"Last diaper, pee, just now, at 8:23 PM\"). Today reads 0 feeds, 1 pee, 0 poop. The \"Couldn't save · Tap to retry\" in the top bar is the test phone's (no Play services), as the harness note says, not the app's.",
+      "why": "After Save the Diaper sheet is gone and no receipt shows on any of the four screens watched (0.6–2.1 s). Home's diaper row reads \"Pee\" over \"just now · 11:05 PM\" (spoken \"Last diaper, pee, just now, at 11:05 PM\"). Today reads 0 feeds, 1 pee, 0 poop. The \"Couldn't save\" item is the phone's sync indicator, which the harness explains, not a receipt.",
       "data": [
-        "one diaper change logged at 8:23 PM with Pee ticked"
+        "a fresh US install with onboarding skipped, then one diaper change logged with only Pee ticked at 11:05 PM"
       ],
       "steps": [
         {
-          "action": "click at 87,566",
+          "action": "click at 363,712",
           "file": "02-saving-a-pee/step-01.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 160,429",
           "file": "02-saving-a-pee/step-02.png"
         },
         {
-          "action": "0.7 s after click at 233,647",
-          "file": "02-saving-a-pee/step-03.png",
+          "action": "click at 288,23",
+          "file": "02-saving-a-pee/step-03.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "02-saving-a-pee/step-04.png"
+        },
+        {
+          "action": "click at 87,566",
+          "file": "02-saving-a-pee/step-05.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "02-saving-a-pee/step-06.png"
+        },
+        {
+          "action": "0.6 s after click at 233,647",
+          "file": "02-saving-a-pee/step-07.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 233,647",
-          "file": "02-saving-a-pee/step-04.png",
+          "action": "1.1 s after click at 233,647",
+          "file": "02-saving-a-pee/step-08.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 233,647",
-          "file": "02-saving-a-pee/step-05.png",
+          "action": "1.6 s after click at 233,647",
+          "file": "02-saving-a-pee/step-09.png",
           "watched": true
         },
         {
-          "action": "2.2 s after click at 233,647",
-          "file": "02-saving-a-pee/step-06.png",
+          "action": "2.1 s after click at 233,647",
+          "file": "02-saving-a-pee/step-10.png",
           "watched": true
         }
       ]
@@ -74,9 +90,9 @@
       "file": "03-saving-pee-and-poop-nudged-earlier/final.png",
       "doc": "03-saving-pee-and-poop-nudged-earlier/README.md",
       "ok": true,
-      "why": "With Pee and Poop ticked and −5m tapped twice, the open sheet's time read \"8:15 PM · was 8:25 PM\": 10 minutes ago, then \"was\" and the time now. After Save, Home's diaper row reads \"Both\" over \"10m · 8:15 PM\", and Today shows 1 pee and 1 poop (0 feeds). The top bar's \"Couldn't save\" comes from the test phone having no Play services, not from the app.",
+      "why": "Before Save, the sheet read 10:55 PM with \"was\" the time now, after two −5m taps. Home's diaper row now reads \"Both\" over \"11m · 10:55 PM\" and Today shows 1 pee and 1 poop. The change is stamped 10:55 PM, 10 minutes before the sheet opened. The row says 11m only because the clock runs in real time and a minute passed since then.",
       "data": [
-        "a diaper change with pee and poop, logged at 8:25 PM and backdated to 8:15 PM"
+        "a fresh US install, then a diaper change with pee and poop, backdated 10 minutes to 10:55 PM"
       ],
       "steps": [
         {
@@ -100,7 +116,7 @@
           "file": "03-saving-pee-and-poop-nudged-earlier/step-05.png"
         },
         {
-          "action": "click at 232,566",
+          "action": "click at 231,566",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-06.png"
         },
         {
@@ -114,54 +130,6 @@
         {
           "action": "click at 233,647",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-09.png"
-        },
-        {
-          "action": "click at 787,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-10.png"
-        },
-        {
-          "action": "click at 363,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-11.png"
-        },
-        {
-          "action": "click at 787,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-12.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-13.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-14.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-15.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-16.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-17.png"
-        },
-        {
-          "action": "click at 232,566",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-18.png"
-        },
-        {
-          "action": "click at 195,272",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-19.png"
-        },
-        {
-          "action": "click at 195,272",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-20.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "03-saving-pee-and-poop-nudged-earlier/step-21.png"
         }
       ]
     },
@@ -171,13 +139,13 @@
       "file": "04-saving-with-nothing-ticked-logs-a-plain/final.png",
       "doc": "04-saving-with-nothing-ticked-logs-a-plain/README.md",
       "ok": true,
-      "why": "After saving the Diaper sheet with nothing ticked, Home's diaper row reads \"Diaper\" over \"1m · 8:27 PM\" (it read \"just now · 8:27 PM\" right after the save). That is the clock minutes since the change and the change's time. Today counts 0 pee and 0 poop. The screen reader reads \"Last diaper, 1 minute ago, at 8:27 PM\".",
+      "why": "After tapping Save with nothing ticked, Home's diaper row reads \"Diaper\" over \"just now · 11:07 PM\" (spoken \"Last diaper, just now, at 11:07 PM\"), and Today shows 0 pee and 0 poop.",
       "data": [
-        "one plain diaper change (nothing ticked) at 8:27 PM on a fresh US install"
+        "a plain diaper change (nothing ticked) logged at 11:07 PM on a fresh US install"
       ],
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "04-saving-with-nothing-ticked-logs-a-plain/step-01.png"
         },
         {
@@ -195,10 +163,6 @@
         {
           "action": "click at 233,647",
           "file": "04-saving-with-nothing-ticked-logs-a-plain/step-05.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "04-saving-with-nothing-ticked-logs-a-plain/step-06.png"
         }
       ]
     },
@@ -208,7 +172,7 @@
       "file": "05-cancel-logs-nothing/final.png",
       "doc": "05-cancel-logs-nothing/README.md",
       "ok": true,
-      "why": "After Cancel the sheet closed and Home showed only \"Last fed / No feeds yet\", with no diaper row. Tapping Diaper reopened the \"Diaper\" sheet at once (8:29 PM), and the screen reader reads \"Pee · not checked\" and \"Poop · not checked\".",
+      "why": "After Cancel, Home showed no diaper row: only \"Last fed · No feeds yet\" and Today reading 0 pee and 0 poop. The next tap on Diaper opened the sheet \"Diaper\" again at once (11:08 PM, with Cancel), and Pee and Poop are both \"not checked\". Had the sheet stayed open, that tap would have landed on the Poop tile and ticked it, so Cancel had closed the sheet.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -231,12 +195,16 @@
           "file": "05-cancel-logs-nothing/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 264,441",
           "file": "05-cancel-logs-nothing/step-06.png"
         },
         {
-          "action": "click at 233,553",
+          "action": "wait 1 s",
           "file": "05-cancel-logs-nothing/step-07.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "05-cancel-logs-nothing/step-08.png"
         }
       ]
     },
@@ -246,7 +214,7 @@
       "file": "06-going-back-logs-nothing/final.png",
       "doc": "06-going-back-logs-nothing/README.md",
       "ok": true,
-      "why": "After pressing Back with Pee ticked on the Diaper sheet, the sheet is gone. Home shows only the Last fed card (\"No feeds yet\") and the Today row (0 feeds, 0 pee, 0 poop), with no diaper row. The screen reader list also has no diaper entry, so nothing was logged.",
+      "why": "After ticking Pee on the Diaper sheet and pressing Back, the sheet is gone. Home shows only 'Last fed · No feeds yet' and Today '0 feeds, 0 pee, 0 poop'. The screen reader lists no 'Last diaper' row, so no diaper row is shown.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -269,7 +237,7 @@
           "file": "06-going-back-logs-nothing/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 175,712",
           "file": "06-going-back-logs-nothing/step-06.png"
         }
       ]
