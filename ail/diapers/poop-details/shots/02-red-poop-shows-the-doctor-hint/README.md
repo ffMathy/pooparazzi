@@ -1,6 +1,6 @@
 # PoopDetails · red poop shows the doctor hint
 
-✅ **Holds.** With Poop ticked, the first tap on Red picked it and the sheet showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." A second tap on Red cleared it. The sheet now shows no colour chip picked (Red is unfilled, with no check) and no hint text, and the screen-reader list has no hint line.
+✅ **Holds.** The first tap on Red picked it and the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." showed. After the second tap no chip is picked, Red included, and the hint is gone; nothing reads it below the chips.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

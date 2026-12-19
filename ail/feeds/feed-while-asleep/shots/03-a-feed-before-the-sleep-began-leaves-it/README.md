@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed before the sleep began leaves it running
 
-✅ **Holds.** After tapping Just the time with the feed nudged to 10:40 AM, before the sleep began at 10:44 AM, Home still shows the sleep running. The Lamp reads "Asleep", 22m, since 10:44 AM, which is the sleep's start, and the sleep button reads "Woke up" (TalkBack: "Woke up, end sleep · Asleep since 10:44 AM"). A "Couldn't save · Tap to retry" indicator is also showing under the title; the scenario doesn't mention it.
+✅ **Holds.** After tapping Just the time on the Feed sheet, which was nudged to 11:41 AM (before the sleep's 11:44 AM start), Home still shows the Lamp reading "Asleep" for 23m since 11:44 AM, its start. The sleep button still reads "Woke up", and TalkBack reads "Woke up, end sleep · Asleep since 11:44 AM". The sleep was not ended.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sleep keeps running: the Lamp reads "Asleep" since its start, and the s
 
 **Test data**
 
-- a sleep started at 10:44 AM, about 20 minutes before the Feed sheet was opened
-- a food feed logged with Just the time, nudged back 25 minutes to 10:40 AM
+- a sleep started at 11:44 AM, still running
+- a feed logged with Just the time at 11:41 AM, nudged back before the sleep's start
 
 **Steps** (2)
 

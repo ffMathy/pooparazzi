@@ -1,6 +1,6 @@
 # PoopDetails · black and pale poop show the hint, other colours don't
 
-✅ **Holds.** Picking Black and then Pale each showed "Pale, red or black poop can be a reason to call your doctor or health visitor." under the chips. After Yellow, then Green, and now Brown (picked, with its check), no hint shows on screen or in the screen reader's list.
+✅ **Holds.** With Poop ticked I picked each colour in turn. Black and Pale each showed "Pale, red or black poop can be a reason to call your doctor or health visitor." under the chips. Yellow and Green showed no hint. On this screen Brown is picked (checked swatch) and no hint shows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,18 +24,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 57,483<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 57,483">
+2. after: wait 1 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 1 s">
 
-3. after: click at 202,441<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 202,441">
+3. after: wait 1 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
 
-4. after: click at 58,402<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 58,402">
+4. after: click at 60,402<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 60,402">
 
-5. after: click at 147,443<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 147,443">
+5. after: click at 142,443<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 142,443">
 
-**The screen it ended on**, after: click at 230,443
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="black and pale poop show the hint, other colours don't: the final screen">

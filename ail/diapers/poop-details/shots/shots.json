@@ -7,10 +7,10 @@
       "file": "01-poop-reveals-its-colour-and-texture/final.png",
       "doc": "01-poop-reveals-its-colour-and-texture/README.md",
       "ok": true,
-      "why": "After opening the Diaper sheet and ticking Poop, \"Colour\" offers Yellow, Green, Brown, Black, Red, Pale and \"Texture\" offers Watery, Seedy, Mushy, Formed, Hard. None of the chips is filled or checked, and no doctor hint is shown under them.",
+      "why": "After ticking Poop on the freshly opened Diaper sheet, \"Colour\" offers Yellow, Green, Brown, Black, Red and Pale chips, and \"Texture\" offers Watery, Seedy, Mushy, Formed and Hard. None is filled or checked, and no \"Pale, red or black poop…\" hint is shown.",
       "steps": [
         {
-          "action": "click at 233,552",
+          "action": "wait 1.5 s",
           "file": "01-poop-reveals-its-colour-and-texture/step-01.png"
         },
         {
@@ -25,7 +25,7 @@
       "file": "02-red-poop-shows-the-doctor-hint/final.png",
       "doc": "02-red-poop-shows-the-doctor-hint/README.md",
       "ok": true,
-      "why": "With Poop ticked, the first tap on Red picked it and the sheet showed the hint \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" A second tap on Red cleared it. The sheet now shows no colour chip picked (Red is unfilled, with no check) and no hint text, and the screen-reader list has no hint line.",
+      "why": "The first tap on Red picked it and the hint \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" showed. After the second tap no chip is picked, Red included, and the hint is gone; nothing reads it below the chips.",
       "steps": [
         {
           "action": "click at 131,482",
@@ -43,26 +43,26 @@
       "file": "03-black-and-pale-poop-show-the-hint-other/final.png",
       "doc": "03-black-and-pale-poop-show-the-hint-other/README.md",
       "ok": true,
-      "why": "Picking Black and then Pale each showed \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" under the chips. After Yellow, then Green, and now Brown (picked, with its check), no hint shows on screen or in the screen reader's list.",
+      "why": "With Poop ticked I picked each colour in turn. Black and Pale each showed \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" under the chips. Yellow and Green showed no hint. On this screen Brown is picked (checked swatch) and no hint shows.",
       "steps": [
         {
-          "action": "click at 57,483",
+          "action": "wait 1 s",
           "file": "03-black-and-pale-poop-show-the-hint-other/step-01.png"
         },
         {
-          "action": "click at 202,441",
+          "action": "wait 1 s",
           "file": "03-black-and-pale-poop-show-the-hint-other/step-02.png"
         },
         {
-          "action": "click at 58,402",
+          "action": "click at 60,402",
           "file": "03-black-and-pale-poop-show-the-hint-other/step-03.png"
         },
         {
-          "action": "click at 147,443",
+          "action": "click at 142,443",
           "file": "03-black-and-pale-poop-show-the-hint-other/step-04.png"
         },
         {
-          "action": "click at 230,443",
+          "action": "wait 1 s",
           "file": "03-black-and-pale-poop-show-the-hint-other/step-05.png"
         }
       ]
@@ -73,13 +73,13 @@
       "file": "04-unticking-poop-clears-its-details/final.png",
       "doc": "04-unticking-poop-clears-its-details/README.md",
       "ok": true,
-      "why": "When Poop was unticked, the Colour and Texture sections went away and the sheet got shorter, so the Poop tile moved down. After ticking Poop again, Colour (Yellow…Pale) and Texture (Watery…Hard) show with no chip filled or checked; Pale and Seedy are both unpicked.",
+      "why": "After unticking Poop, the Colour and Texture sections went away (seen after step 9). With Poop ticked again (checkbox ticked), Colour and Texture show their chips with none picked: Pale has only its plain swatch and Seedy has no check or fill.",
       "data": [
-        "a Diaper sheet with Poop ticked, Pale and Seedy picked, then Poop unticked and ticked again (not saved)"
+        "a Diaper sheet with Poop ticked and Pale and Seedy picked, then Poop unticked and ticked again"
       ],
       "steps": [
         {
-          "action": "click at 202,483",
+          "action": "click at 201,483",
           "file": "04-unticking-poop-clears-its-details/step-01.png"
         },
         {
@@ -91,8 +91,24 @@
           "file": "04-unticking-poop-clears-its-details/step-03.png"
         },
         {
-          "action": "click at 231,565",
+          "action": "click at 233,552",
           "file": "04-unticking-poop-clears-its-details/step-04.png"
+        },
+        {
+          "action": "click at 201,483",
+          "file": "04-unticking-poop-clears-its-details/step-05.png"
+        },
+        {
+          "action": "click at 144,511",
+          "file": "04-unticking-poop-clears-its-details/step-06.png"
+        },
+        {
+          "action": "click at 231,306",
+          "file": "04-unticking-poop-clears-its-details/step-07.png"
+        },
+        {
+          "action": "click at 231,565",
+          "file": "04-unticking-poop-clears-its-details/step-08.png"
         }
       ]
     },
@@ -102,9 +118,9 @@
       "file": "05-saving-a-poop-with-its-details/final.png",
       "doc": "05-saving-a-poop-with-its-details/README.md",
       "ok": true,
-      "why": "After Save, Home's diaper row read \"Both\" with only the time (2m · 11:20 AM), no colour or texture. History now lists one entry, \"Pee + poop\" over \"11:20 AM · Pale · Seedy\", as the spec's history.line says. Home also showed a \"Couldn't save · Tap to retry\" notice, which the scenario doesn't mention; it had shown before this save too, and the entry did save.",
+      "why": "After saving, Home's diaper row read \"Both · 2m · 12:32 PM\", with no colour or texture. History now lists one entry, \"Pee + poop\", with \"12:32 PM · Pale · Seedy\" under it. The screen reader reads it as \"Pee and poop, 12:32 PM, Pale, Seedy\".",
       "data": [
-        "a diaper change with Pee and Poop, colour Pale, texture Seedy, saved at 11:20 AM today"
+        "a diaper change at 12:32 PM with Pee and Poop ticked, colour Pale and texture Seedy"
       ],
       "steps": [
         {
@@ -112,7 +128,7 @@
           "file": "05-saving-a-poop-with-its-details/step-01.png"
         },
         {
-          "action": "click at 202,483",
+          "action": "click at 187,482",
           "file": "05-saving-a-poop-with-its-details/step-02.png"
         },
         {
@@ -126,6 +142,10 @@
         {
           "action": "click at 204,26",
           "file": "05-saving-a-poop-with-its-details/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "05-saving-a-poop-with-its-details/step-06.png"
         }
       ]
     }

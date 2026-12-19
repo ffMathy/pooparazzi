@@ -279,7 +279,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "9a2b6fc2a93697bfdb67620ad8768b173afd9700c199a887ad4f46451c8c8b94",
+      "key": "a4c66ddc80fc95158b08b67688ae3c92bbe61f2b0b3ce01b3ce230e8739b48aa",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -317,7 +317,7 @@
       "key": "48f0c6d7b6cb2b8470417f3afc7c7bb6b00261518bd88f7e8f87527c3ead6204"
     },
     "PoopDetails": {
-      "key": "58070cba8b8722875605a60b7280f982e721917b666fb8d5d0751c25a4b90d72",
+      "key": "60557f223cb73a220e6e575b7ab559e84696f5a98198384eba3332f0240cd13e",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",

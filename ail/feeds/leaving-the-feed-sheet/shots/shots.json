@@ -7,78 +7,99 @@
       "file": "01-cancel-logs-nothing/final.png",
       "doc": "01-cancel-logs-nothing/README.md",
       "ok": true,
-      "why": "After tapping Cancel the sheet closed and Home's Lamp read \"No feeds yet\" (the screen before step 17). One tap on Feed then opened the sheet again at once: \"Feed · 11:13 AM\" shows with its Breast, Bottle, Food and Just the time rows. The Lamp behind it still reads \"No feeds yet\". Home also shows a \"Couldn't save · Tap to retry\" notice, which this scenario doesn't cover.",
-      "data": [
-        "deleted all 5 earlier feed entries in History (Food ×4 and one Feed) so the Lamp read \"No feeds yet\""
-      ],
+      "why": "After tapping Cancel the sheet closed and Home showed the Lamp still reading \"No feeds yet\" with Today at 0 feeds (watched screen 1). Tapping Feed straight away opened the Feed sheet again within 0.7 s (watched screens 2–4, and the screen now shows the sheet \"Feed · 12:22 PM\").",
       "steps": [
         {
-          "action": "click at 289,27",
+          "action": "click at 394,711",
           "file": "01-cancel-logs-nothing/step-01.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 159,429",
           "file": "01-cancel-logs-nothing/step-02.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 288,22",
           "file": "01-cancel-logs-nothing/step-03.png"
         },
         {
-          "action": "click at 159,297",
+          "action": "click at 26,26",
           "file": "01-cancel-logs-nothing/step-04.png"
         },
         {
-          "action": "click at 263,59",
+          "action": "click at 85,553",
           "file": "01-cancel-logs-nothing/step-05.png"
         },
         {
-          "action": "click at 159,297",
+          "action": "click at 264,498",
           "file": "01-cancel-logs-nothing/step-06.png"
         },
         {
-          "action": "click at 263,59",
+          "action": "wait 1 s",
           "file": "01-cancel-logs-nothing/step-07.png"
         },
         {
-          "action": "click at 159,297",
+          "action": "click at 85,553",
           "file": "01-cancel-logs-nothing/step-08.png"
         },
         {
-          "action": "click at 263,59",
-          "file": "01-cancel-logs-nothing/step-09.png"
+          "action": "0.4 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-09.png",
+          "watched": true
         },
         {
-          "action": "click at 159,297",
-          "file": "01-cancel-logs-nothing/step-10.png"
+          "action": "0.6 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-10.png",
+          "watched": true
         },
         {
-          "action": "click at 263,59",
-          "file": "01-cancel-logs-nothing/step-11.png"
-        },
-        {
-          "action": "click at 159,297",
-          "file": "01-cancel-logs-nothing/step-12.png"
-        },
-        {
-          "action": "click at 263,59",
-          "file": "01-cancel-logs-nothing/step-13.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "01-cancel-logs-nothing/step-14.png"
-        },
-        {
-          "action": "click at 85,552",
-          "file": "01-cancel-logs-nothing/step-15.png"
+          "action": "0.8 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-11.png",
+          "watched": true
         },
         {
           "action": "click at 264,322",
-          "file": "01-cancel-logs-nothing/step-16.png"
+          "file": "01-cancel-logs-nothing/step-12.png",
+          "watched": true
         },
         {
-          "action": "click at 85,552",
-          "file": "01-cancel-logs-nothing/step-17.png"
+          "action": "0.4 s after click at 264,322",
+          "file": "01-cancel-logs-nothing/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 264,322",
+          "file": "01-cancel-logs-nothing/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 264,322",
+          "file": "01-cancel-logs-nothing/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 85,553",
+          "file": "01-cancel-logs-nothing/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "0.4 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-20.png",
+          "watched": true
         }
       ]
     },
@@ -88,19 +109,15 @@
       "file": "02-going-back-logs-nothing/final.png",
       "doc": "02-going-back-logs-nothing/README.md",
       "ok": true,
-      "why": "After pressing Back once with the Feed sheet open, the sheet is gone and Home shows again. The Lamp reads \"Last fed\" over \"No feeds yet\", and Today shows 0 feeds, so nothing was logged.",
+      "why": "After pressing Back with the Feed sheet open, the sheet closed. The screen and the screen-reader list show only Home, the Lamp reads \"No feeds yet\" and Today shows 0 feeds, so nothing was logged.",
       "steps": [
         {
-          "action": "click at 173,711",
+          "action": "click at 174,711",
           "file": "02-going-back-logs-nothing/step-01.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "wait 1.5 s",
           "file": "02-going-back-logs-nothing/step-02.png"
-        },
-        {
-          "action": "click at 173,711",
-          "file": "02-going-back-logs-nothing/step-03.png"
         }
       ]
     },
@@ -110,14 +127,14 @@
       "file": "03-a-tap-outside-the-sheet-logs-nothing/final.png",
       "doc": "03-a-tap-outside-the-sheet-logs-nothing/README.md",
       "ok": true,
-      "why": "After tapping the dimmed Home above the open Feed sheet, the sheet is gone and Home shows again. The Lamp still reads \"Last fed —\" with \"No feeds yet\", and Today shows 0 feeds, so nothing was logged.",
+      "why": "After tapping the dimmed Home above the open Feed sheet, the sheet closed. The Home screen shows the Lamp reading \"No feeds yet\", and Today shows 0 feeds, so nothing was logged.",
       "steps": [
         {
           "action": "click at 85,553",
           "file": "03-a-tap-outside-the-sheet-logs-nothing/step-01.png"
         },
         {
-          "action": "click at 160,255",
+          "action": "click at 160,300",
           "file": "03-a-tap-outside-the-sheet-logs-nothing/step-02.png"
         }
       ]
@@ -128,9 +145,9 @@
       "file": "04-home-rests-a-moment-after-a-feed-is-logg/final.png",
       "doc": "04-home-rests-a-moment-after-a-feed-is-logg/README.md",
       "ok": true,
-      "why": "The double tap on the Food row logged a feed: the Lamp read 'just now · Food' and Today went to 2 feeds. Its second tap fell on Feed during the rest, and nothing opened on the watched screens. Tapping Feed again a moment later opened the Feed sheet ('Feed · 11:14 AM' with Breast, Bottle, Food and Just the time). Separately, Home shows 'Couldn't save · Tap to retry'; the scenario doesn't mention it.",
+      "why": "The double tap's first tap logged Food: Home reads \"just now · 12:23 PM · Food\" and Today shows 1 feed. Its second tap, landing on Feed at once, opened nothing. A second later, tapping Feed opened the Feed sheet (\"Feed 12:23 PM\" with Breast, Bottle, Food, Just the time).",
       "data": [
-        "two feeds logged with Food at 11:14 AM, the second by a double tap on the Food row"
+        "a feed logged with Food at 12:23 PM"
       ],
       "steps": [
         {
@@ -138,54 +155,55 @@
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-01.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "wait 1 s",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-02.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "double-click at 85,565",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-03.png"
         },
         {
-          "action": "double-click at 85,560",
-          "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-04.png"
+          "action": "0.4 s after double-click at 85,565",
+          "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-04.png",
+          "watched": true
         },
         {
-          "action": "0.4 s after double-click at 85,560",
+          "action": "0.6 s after double-click at 85,565",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-05.png",
           "watched": true
         },
         {
-          "action": "0.6 s after double-click at 85,560",
+          "action": "0.9 s after double-click at 85,565",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-06.png",
           "watched": true
         },
         {
-          "action": "0.9 s after double-click at 85,560",
+          "action": "1.1 s after double-click at 85,565",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after double-click at 85,560",
+          "action": "1.4 s after double-click at 85,565",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-08.png",
           "watched": true
         },
         {
-          "action": "1.4 s after double-click at 85,560",
+          "action": "click at 85,553",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-09.png",
           "watched": true
         },
         {
-          "action": "1.6 s after double-click at 85,560",
+          "action": "0.6 s after click at 85,553",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-10.png",
           "watched": true
         },
         {
-          "action": "1.9 s after double-click at 85,560",
+          "action": "1.1 s after click at 85,553",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
+          "action": "1.6 s after click at 85,553",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-12.png",
           "watched": true
         }
