@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** After tapping Undo, the receipt closed. At 0.7 s the notice card "Undone" (with the undo icon) showed where Today was, and the sleep button read "Start sleep". The notice was still there at 2.2 s and gone at 2.7 s, with Today back (0 feeds, 0 pee, 0 poop, &lt;1m sleep), so it lasted about two seconds. The screen now shows Today and "Start sleep".
+✅ **Holds.** After tapping Undo the receipt closed. From 0.7 s to 2.2 s after the tap, a card with the undo icon and "Undone" showed where Today goes, and TalkBack read "Undone". The sleep button read "Start sleep" again. By 2.7 s the notice was gone and the Today row (0 feeds, 0 pee, 0 poop, &lt;1m sleep) was back. That is about two seconds after it appeared, and the screen now still shows Today and "Start sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,20 +17,20 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a fresh US install with onboarding skipped, then one sleep started from Home and undone from its receipt
+- a sleep started from Home on a fresh US install, then undone from its receipt
 
-**Steps** (11)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 370,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 370,712">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
@@ -55,6 +55,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 11. 👁 watched, 3.2 s after click at 263,539<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.2 s after click at 263,539">
+
+12. 👁 watched, 3.6 s after click at 263,539<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.6 s after click at 263,539">
 
 **The screen it ended on**, after: click at 263,539
 

@@ -1,6 +1,6 @@
 # Feeds · logging just the time
 
-✅ **Holds.** After tapping Just the time, the sheet closed and Home shows the Lamp reading "Last fed" over "1 m" (clock minutes since the feed) with "7:27 PM" and no type after it. The screen reader reads "Last feed, 1 minute ago, at 7:27 PM", with no type.
+✅ **Holds.** After tapping Just the time the sheet closed and Home shows again. The Lamp reads "Last fed" over "just now" with "7:59 PM" and no type (the screen reader reads "Last feed, just now, at 7:59 PM"). No receipt appeared and no sleep started.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sheet closes, and the Lamp reads "Last fed" over the clock minutes sinc
 
 **Test data**
 
-- a feed logged with Just the time at 7:27 PM, with no type
+- a feed with no type logged at 7:59 PM via Just the time
 
 **Steps** (2)
 

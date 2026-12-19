@@ -1,6 +1,6 @@
 # Feeds · opening the Feed sheet
 
-✅ **Holds.** Home showed the baby awake ("Start sleep" offered) with nothing logged ("No feeds yet", Today 0 feeds). After tapping Feed, a bottom sheet titled "Feed" opened, with the time now (7:26 PM) on its own line under the title and Cancel beside it. It offers the nudges −15m, −10m, −5m and +5m, and +5m is greyed and read as disabled. Below them are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food, and Just the time.
+✅ **Holds.** The sheet titled "Feed" shows the time "7:58 PM" on its own line, with "Cancel" at the end. Its pane is "Feed · 7:58 PM". Under them are the nudges −15m, −10m, −5m and +5m; +5m is greyed out and read as "5 minutes later · button, disabled". The rows are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food, and Just the time. Before the tap, Home showed the baby awake (Start sleep) with "No feeds yet" and Today at 0 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 370,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 370,712">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">

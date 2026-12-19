@@ -74,7 +74,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "46a65274824a6fdc171f63d3c91f5c280c27bcd58b52f885554274f91f8d9782",
+      "key": "df9de491bb219504c558629a4f22e0893b7bee8d0de70173e38ba14aff78687d",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -164,7 +164,7 @@
       ]
     },
     "Feeds": {
-      "key": "4e3028edb832408334ea0de84c1c02410d78072287a9e6571f67d3aadee91ba5",
+      "key": "b8a8433deb51c6472f3f1708cf735a88c5ae501b7f8aa37286ac7a8ce42fc4d4",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",
@@ -314,7 +314,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "30a053ace66b6bef0b7d9f325a8140bc805d3caa8c1bc68f3f9983adcb2cb607"
+      "key": "bda44bdddbfcab38d80f528d27909ef4ef52a6490d63b8c6d9e0e5fa682a172b"
     },
     "PoopDetails": {
       "key": "1c80b30b88657d8268ad4d1f606098cd4e11604d09268ee8694a58806d37e076",
@@ -421,7 +421,7 @@
       ]
     },
     "StartSleep": {
-      "key": "4bce67b8eb32343d16df9af315fc280e86209251bd2533e5f2fabd8e518ac492",
+      "key": "60d9fe0456573d07de23d15977adbc471eeea452f589267b71e7961ac377e906",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
@@ -483,7 +483,7 @@
       ]
     },
     "WakeUp": {
-      "key": "fd9b473202ceedc3a5a714c27694abb5bdb5c0ae249465ddd2486b801b5c9fb0",
+      "key": "c10f734d2e85703b1242a62aef24621863037368526fe62456482143e81f1770",
       "tests": [
         "waking up",
         "undoing a wake-up",
