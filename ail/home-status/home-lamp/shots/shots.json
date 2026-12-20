@@ -7,7 +7,7 @@
       "file": "01-the-lamp-before-the-first-feed/final.png",
       "doc": "01-the-lamp-before-the-first-feed/README.md",
       "ok": true,
-      "why": "The Lamp shows \"Last fed\" over \"–\" and \"No feeds yet\", and the screen reader list reads \"Last fed, No feeds yet\" with no \"button\" role. After tapping the Lamp, nothing opened: Home is unchanged, with no edit sheet or dialog.",
+      "why": "After a new install, the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\". The screen-reader list reads \"Last fed, No feeds yet\". After tapping the Lamp the screen is still Home with no sheet or editor open, and the Lamp shows no chevron.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -22,7 +22,7 @@
           "file": "01-the-lamp-before-the-first-feed/step-03.png"
         },
         {
-          "action": "click at 158,179",
+          "action": "click at 158,178",
           "file": "01-the-lamp-before-the-first-feed/step-04.png"
         }
       ]
@@ -33,9 +33,9 @@
       "file": "02-the-lamp-just-after-a-feed/final.png",
       "doc": "02-the-lamp-just-after-a-feed/README.md",
       "ok": true,
-      "why": "After logging a feed with Just the time, the Lamp reads \"Last fed\" over the hero \"just now\" and the line \"12:45 AM\" (the feed's time, after the history icon). The TalkBack list reads it as \"Last feed, just now, at 12:45 AM · button\".",
+      "why": "After logging a feed now with Just the time, the Lamp shows the label \"Last fed\" over the hero \"just now\" and the line \"3:04 AM\" (the feed's time, after the history icon). TalkBack reads it as \"Last feed, just now, at 3:04 AM · button\".",
       "data": [
-        "a feed logged now (12:45 AM) with Just the time"
+        "a feed logged now (3:04 AM) with Just the time"
       ],
       "steps": [
         {
@@ -43,8 +43,12 @@
           "file": "02-the-lamp-just-after-a-feed/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 159,641",
           "file": "02-the-lamp-just-after-a-feed/step-02.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-lamp-just-after-a-feed/step-03.png"
         }
       ]
     },
@@ -54,10 +58,10 @@
       "file": "03-the-lamp-counts-the-time-since-the-last/final.png",
       "doc": "03-the-lamp-counts-the-time-since-the-last/README.md",
       "ok": true,
-      "why": "Right after the breast feed was logged 75 minutes ago (Sat 23:30, now Sun 00:45), the Lamp reads \"Last fed\" over \"1h 15m\", over \"11:30 PM · Left → Right\". The screen reader reads it as \"Last feed, breast, left then right, 1 hour 15 minutes ago, at 11:30 PM\".",
+      "why": "Now is 03:04 and the breast feed was logged at 01:49, 75 minutes ago. The Lamp reads \"Last fed\" over \"1h 15m\", and under it \"1:49 AM · Left → Right\". The screen reader reads \"Last feed, breast, left then right, 1 hour 15 minutes ago, at 1:49 AM · button\". The clock is stepped and \"Wait one step\" can't be used, so I could not see the minute turn to \"1h 16m\".",
       "data": [
         "typed “breast 1h15m”",
-        "a breast feed logged Sat 20 Dec 23:30, 1h 15m before now (Sun 00:45), Left then Right, on a new US install"
+        "a breast feed, Left then Right, logged 75 minutes ago at 1:49 AM on a new US install"
       ],
       "steps": [
         {
@@ -76,10 +80,10 @@
       "file": "04-tapping-the-lamp-opens-the-last-feed/final.png",
       "doc": "04-tapping-the-lamp-opens-the-last-feed/README.md",
       "ok": true,
-      "why": "After tapping the Lamp (spoken \"Last feed, 15 minutes ago, at 12:31 AM\"), the \"Edit feed\" sheet opened. It shows Time \"12:31 AM\", the feed's logged time 00:31, with a Delete button at the top right and Cancel and Save at the bottom.",
+      "why": "After tapping the Lamp, the \"Edit feed\" sheet opened. Its Time reads \"2:50 AM\", which is the feed's time (logged at 02:50, with now at 03:05). It shows \"Delete\" at the top right, with \"Cancel\" and \"Save\" at the bottom.",
       "data": [
         "typed “feed 15m”",
-        "a fresh US install with one feed (just the time) logged 15 minutes ago, at Sun 20 Dec 00:31"
+        "a fresh US install with one feed logged 15 minutes ago with just the time (Sun 20 Dec 02:50, now 03:05)"
       ],
       "steps": [
         {
@@ -91,7 +95,7 @@
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-02.png"
         },
         {
-          "action": "type “feed 15m” at 640,526",
+          "action": "type “feed 15m” at 640,527",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-03.png"
         },
         {
@@ -99,7 +103,7 @@
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-04.png"
         },
         {
-          "action": "click at 160,180",
+          "action": "click at 168,180",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-05.png"
         }
       ]
@@ -110,11 +114,11 @@
       "file": "05-tapping-the-lamp-while-asleep-opens-the/final.png",
       "doc": "05-tapping-the-lamp-while-asleep-opens-the/README.md",
       "ok": true,
-      "why": "After tapping the Lamp (which read 'Asleep, 20 minutes, since 12:27 AM'), the 'Edit sleep' sheet opened with Fell asleep at 12:27 AM, the sleep's start (logged 00:27, now 00:47), and Woke up reading 'Still asleep' with an 'End now' button.",
+      "why": "Tapping the Lamp, which read Asleep 20 minutes since 2:46 AM, opened the \"Edit sleep\" sheet. Fell asleep shows 2:46 AM, the start of the running sleep. Woke up reads \"Still asleep\" with an \"End now\" button.",
       "data": [
         "typed “sleep 20m”",
         "typed “sleep 20m to now”",
-        "a new US install with a sleep started 20 minutes ago and still running (sleep 20m to now)"
+        "a new US install with one running sleep started at 02:46, 20 minutes before now (03:06)"
       ],
       "steps": [
         {
@@ -126,28 +130,16 @@
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-02.png"
         },
         {
-          "action": "type “sleep 20m” at 640,527",
+          "action": "type “sleep 20m to now” at 640,527",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-03.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 363,711",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-04.png"
         },
         {
-          "action": "click at 956,527",
+          "action": "click at 160,180",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-05.png"
-        },
-        {
-          "action": "type “sleep 20m to now” at 640,527",
-          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-06.png"
-        },
-        {
-          "action": "click at 364,712",
-          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-07.png"
-        },
-        {
-          "action": "click at 159,175",
-          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-08.png"
         }
       ]
     }

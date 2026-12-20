@@ -1,6 +1,6 @@
 # HomeStatus · a new install has nothing to show yet
 
-✅ **Holds.** Home after a fresh US install with the first run skipped. The top bar reads "Baby" with History, Statistics and Settings. The Lamp reads "Last fed" over "–" and "No feeds yet". There are no since-rows between the Lamp and Today. Today shows 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep. Feed, Diaper and Start sleep show only their labels, with no forecast line. The screen reader list agrees: "Last fed, No feeds yet" and "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep".
+✅ **Holds.** Home after a fresh install with the first run skipped. The top bar reads "Baby" with the History, Statistics and Settings buttons. The Lamp reads "Last fed" over "–" and "No feeds yet". There are no since-rows between the Lamp and Today; the screen reader list confirms none. Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep. Feed, Diaper and Start sleep show only their labels, with no forecast line.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 956,527<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
 
-3. after: click at 364,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
+3. after: click at 363,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">

@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** Right after the breast feed was logged 75 minutes ago (Sat 23:30, now Sun 00:45), the Lamp reads "Last fed" over "1h 15m", over "11:30 PM · Left → Right". The screen reader reads it as "Last feed, breast, left then right, 1 hour 15 minutes ago, at 11:30 PM".
+✅ **Holds.** Now is 03:04 and the breast feed was logged at 01:49, 75 minutes ago. The Lamp reads "Last fed" over "1h 15m", and under it "1:49 AM · Left → Right". The screen reader reads "Last feed, breast, left then right, 1 hour 15 minutes ago, at 1:49 AM · button". The clock is stepped and "Wait one step" can't be used, so I could not see the minute turn to "1h 16m".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 **Test data**
 
 - typed “breast 1h15m”
-- a breast feed logged Sat 20 Dec 23:30, 1h 15m before now (Sun 00:45), Left then Right, on a new US install
+- a breast feed, Left then Right, logged 75 minutes ago at 1:49 AM on a new US install
 
 **Steps** (2)
 

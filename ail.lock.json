@@ -119,7 +119,7 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "7d3b28e442897c9446b20be72b204255c91c501b220f757c6c0a70677073eb43",
+      "key": "f22db0a22bd44a3ffc0abae0ced8118c7c6139aad731fc1e6d7afb14d91c47bd",
       "tests": [
         "the Diaper sheet says the sleep will end",
         "saving the diaper ends the sleep",
@@ -212,7 +212,7 @@
       ]
     },
     "ForgotToLog": {
-      "key": "6200855c365ea681c58537bfcab80852043f7d8ce01af85c31bb5e08bc6e200b",
+      "key": "d1be16f903dc6d098c8ea78a62d3cb3748e84e0c4f18b5f68a272021d876192b",
       "tests": [
         "a forgotten feed is offered its expected time",
         "picking the expected time moves the feed there",
@@ -233,7 +233,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "371c6db403493451b32fbd11e6823861fec4b13f51db0506a531c675734c8741",
+      "key": "2cad99f86d55202022db80ee64d3afcff481d3d6ee77505e962628691b112847",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -243,7 +243,7 @@
       ]
     },
     "HomeStatus": {
-      "key": "8823a93ada76332ad026b614542735f6dd9a70dbf60353827d05637f771f7672",
+      "key": "a6fd0f14d5fc8b85dd342db22b158a4b7bb9df371cafc05c8303ebb622bf7400",
       "tests": [
         "a new install has nothing to show yet"
       ]
@@ -345,7 +345,7 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "001d5f66de64a6e6fb65a2382764118dfdfa422be6b44b7172d1c809dd22611e",
+      "key": "c21503c3c4c6e20047fe3130c72a5a5d03c2ee86d2e274ef3a68e13e8a1548cb",
       "tests": [
         "the same diaper again within five seconds"
       ]
@@ -396,7 +396,7 @@
       ]
     },
     "SinceRows": {
-      "key": "95935c2eff725058921d4e701273620de9eefd576bda3e48b52254247bfc0bb4",
+      "key": "fbfb517a84056a8f746b6f868f4abbafebfa7c87c4a06735b6b6735292abcf47",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",

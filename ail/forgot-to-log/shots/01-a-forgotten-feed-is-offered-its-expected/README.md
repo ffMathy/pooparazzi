@@ -1,6 +1,6 @@
 # ForgotToLog · a forgotten feed is offered its expected time
 
-✅ **Holds.** With Food logged at 11:38 PM (1h 01m ago), the Feed sheet offered "Expected 12:10 AM" under the nudges, not picked. That is 11:38 PM + 30 minutes, to the nearest 5. The Diaper sheet now shows only the nudges, Pee, Poop and Save, with no Expected.
+✅ **Holds.** The Feed sheet (step 4) offered "Expected 2:25 AM" under the nudges, not picked. That is 30 minutes after the last feed at 1:57 AM, to the nearest 5 minutes. The Diaper sheet now shows the nudges, Pee and Poop checkboxes and Save, with no Expected chip, and the TalkBack list has no Expected either.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,8 @@ And the Diaper sheet offers no Expected
 
 **Test data**
 
-- typed “feed 1d 00:00; feed 1d 00:30; feed 1d 0…”
-- feeds 30 minutes apart at 00:00, 00:30 and 01:00 one and two days ago, and at 00:15 and 00:45 three days ago
-- Food logged an hour before now (11:38 PM)
+- typed “food 3d 02:30; food 3d 03:00; food 2d 0…”
+- feeds at 02:30 and 03:00 on each of 3 and 2 days ago, at 02:00, 02:30 and 03:00 on 2 and 1 days ago, and Food 1 hour ago (1:57 AM), on a new US install
 
 **Steps** (5)
 
@@ -27,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 1d 00:00; feed 1d 00:30; feed 1d 0…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 1d 00:00; feed 1d 00:30; feed 1d 0…” at 640,526">
+2. after: type “food 3d 02:30; food 3d 03:00; food 2d 0…” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 02:30; food 3d 03:00; food 2d 0…” at 640,519">
 
 3. after: click at 363,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
