@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp just after a feed
 
-❌ **Does not hold.** The app's only window (untitled, full screen at 0,0, 1024 × 768) stayed entirely black. I waited about 10 seconds and clicked its centre, and it never drew. Home and the Lamp never appeared, so I couldn't log a feed or check the Lamp.
+✅ **Holds.** After logging a feed with Just the time, the Lamp reads "Last fed" over the hero "just now" and the line "12:45 AM" (the feed's time, after the history icon). The TalkBack list reads it as "Last feed, just now, at 12:45 AM · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,15 +15,18 @@ And it is spoken "Last feed, just now, at" the feed's time
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a feed logged now (12:45 AM) with Just the time
 
-**Steps** (1)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: click at 512,384
+2. after: click at 85,553<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 85,553">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="the Lamp just after a feed: the final screen">

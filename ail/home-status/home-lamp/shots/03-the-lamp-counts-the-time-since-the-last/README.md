@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-❌ **Does not hold.** The app never showed anything. The screen stayed all black after about 12 s of waiting and a click in the middle; the only window (untitled, 1024 × 768 at 0,0) is black. So the Lamp, the Home status and any way to log a breast feed are never shown, and the Given can't be set up.
+✅ **Holds.** Right after the breast feed was logged 75 minutes ago (Sat 23:30, now Sun 00:45), the Lamp reads "Last fed" over "1h 15m", over "11:30 PM · Left → Right". The screen reader reads it as "Last feed, breast, left then right, 1 hour 15 minutes ago, at 11:30 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,15 +15,19 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- typed “breast 1h15m”
+- a breast feed logged Sat 20 Dec 23:30, 1h 15m before now (Sun 00:45), Left then Right, on a new US install
 
-**Steps** (1)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: wait 5 s
+2. after: type “breast 1h15m” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “breast 1h15m” at 640,519">
+
+**The screen it ended on**, after: click at 363,712
 
 <img src="final.png" width="512" alt="the Lamp counts the time since the last feed: the final screen">

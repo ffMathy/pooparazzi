@@ -1,6 +1,6 @@
 # ForgotToLog · a forgotten feed is offered its expected time
 
-✅ **Holds.** With Food logged at 10:19 PM (1h 01m ago), the Feed sheet offered "Expected 10:50 PM" under the nudges, unchecked (not picked). 10:19 + 30 min is 10:49, which rounds to 10:50. The Diaper sheet now shows only the nudges, Pee, Poop and Save, with no Expected.
+✅ **Holds.** With Food logged at 11:38 PM (1h 01m ago), the Feed sheet offered "Expected 12:10 AM" under the nudges, not picked. That is 11:38 PM + 30 minutes, to the nearest 5. The Diaper sheet now shows only the nudges, Pee, Poop and Save, with no Expected.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And the Diaper sheet offers no Expected
 
 **Test data**
 
-- typed “feed 3d 22:30; feed 3d 23:00; feed 2d 2…”
-- feeds at 22:30, 23:00 and 23:30 on each of the two days before today, and at 22:30 and 23:00 three days ago, on a fresh US install
-- Food logged 1 hour ago (10:19 PM)
+- typed “feed 1d 00:00; feed 1d 00:30; feed 1d 0…”
+- feeds 30 minutes apart at 00:00, 00:30 and 01:00 one and two days ago, and at 00:15 and 00:45 three days ago
+- Food logged an hour before now (11:38 PM)
 
 **Steps** (5)
 
@@ -27,11 +27,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 3d 22:30; feed 3d 23:00; feed 2d 2…” at 640,519<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 3d 22:30; feed 3d 23:00; feed 2d 2…” at 640,519">
+2. after: type “feed 1d 00:00; feed 1d 00:30; feed 1d 0…” at 640,526<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 1d 00:00; feed 1d 00:30; feed 1d 0…” at 640,526">
 
-3. after: click at 364,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
+3. after: click at 363,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
 
 4. after: click at 85,553<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">

@@ -1,6 +1,6 @@
 # HomeStatus · a new install has nothing to show yet
 
-❌ **Does not hold.** The app's only window (untitled, full screen at 0,0, 1024 × 768) stayed entirely black for about 12 s of waiting and a hover. No top bar, Lamp, Today or Feed/Diaper/Start sleep buttons ever drew, so no Then line could be checked. The app opened a window but never rendered Home.
+✅ **Holds.** Home after a fresh US install with the first run skipped. The top bar reads "Baby" with History, Statistics and Settings. The Lamp reads "Last fed" over "–" and "No feeds yet". There are no since-rows between the Lamp and Today. Today shows 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep. Feed, Diaper and Start sleep show only their labels, with no forecast line. The screen reader list agrees: "Last fed, No feeds yet" and "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,13 +20,22 @@ And Feed, Diaper and Start sleep have no forecast line
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (1)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: wait 5 s
+2. after: click at 956,527<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
+
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
+
+4. after: click at 160,429<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
+
+**The screen it ended on**, after: click at 288,22
 
 <img src="final.png" width="512" alt="a new install has nothing to show yet: the final screen">

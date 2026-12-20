@@ -6,12 +6,12 @@
       "dir": "01-the-same-diaper-again-within-five-second",
       "file": "01-the-same-diaper-again-within-five-second/final.png",
       "doc": "01-the-same-diaper-again-within-five-second/README.md",
-      "ok": false,
-      "why": "The notice part holds. On the retry the card read \"Pee\" over \"Already logged at 11:16 PM\", and about two seconds later it was gone with Today back in its place. But Today now shows \"0 feeds, 2 pee, 0 poop, <1m sleep\", and the scenario says it should still count 1 pee. In the first try the first Pee save made Today read 1 pee. A second Pee save from the Diaper sheet a few clock steps later (about 2 s of app time, well under 5 s) was counted as a new diaper: Today went to 2 pee. The spec says two same-kind diapers less than 5 s apart are one, with only the first kept.",
+      "ok": true,
+      "why": "After the second Pee save, within a few stepped seconds of the first, the notice read \"Pee\" over \"Already logged at 12:35 AM\", which is the first change's time. About seven 0.3 s steps later (about 2 s) it was gone. Today is back in its place, still showing 0 feeds, 1 pee, 0 poop, and the last diaper is Pee at 12:35 AM.",
       "data": [
-        "a fresh US install, onboarding skipped, stepped clock",
-        "a Pee saved from the Diaper sheet at 11:16 PM, then a second Pee saved a few steps later (both counted, Today 2 pee)",
-        "a third Pee save, which showed the 'Already logged at 11:16 PM' notice"
+        "a fresh US app (onboarding skipped) on the stepped 0.3 s clock",
+        "a pee saved from the Diaper sheet at 12:35 AM",
+        "a second pee saved within five seconds of it"
       ],
       "steps": [
         {
@@ -35,7 +35,7 @@
           "file": "01-the-same-diaper-again-within-five-second/step-05.png"
         },
         {
-          "action": "click at 87,565",
+          "action": "click at 87,566",
           "file": "01-the-same-diaper-again-within-five-second/step-06.png"
         },
         {
@@ -43,7 +43,7 @@
           "file": "01-the-same-diaper-again-within-five-second/step-07.png"
         },
         {
-          "action": "wait 0.5 s",
+          "action": "click at 363,712",
           "file": "01-the-same-diaper-again-within-five-second/step-08.png"
         },
         {
@@ -51,15 +51,15 @@
           "file": "01-the-same-diaper-again-within-five-second/step-09.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-10.png"
         },
         {
-          "action": "click at 787,712",
+          "action": "click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-11.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-12.png"
         },
         {
@@ -83,73 +83,207 @@
           "file": "01-the-same-diaper-again-within-five-second/step-17.png"
         },
         {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-18.png"
+          "action": "0.5 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-18.png",
+          "watched": true
         },
         {
-          "action": "click at 233,647",
-          "file": "01-the-same-diaper-again-within-five-second/step-19.png"
+          "action": "0.9 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-19.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 233,647",
+          "action": "1.3 s after click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-20.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 233,647",
+          "action": "1.7 s after click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-21.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 233,647",
+          "action": "2.1 s after click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-22.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 233,647",
+          "action": "2.5 s after click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-23.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 233,647",
+          "action": "2.9 s after click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-24.png",
           "watched": true
         },
         {
-          "action": "click at 918,712",
+          "action": "3.3 s after click at 918,712",
           "file": "01-the-same-diaper-again-within-five-second/step-25.png",
           "watched": true
         },
         {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-26.png"
+          "action": "3.7 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-26.png",
+          "watched": true
         },
         {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-27.png"
+          "action": "click at 363,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-27.png",
+          "watched": true
         },
         {
-          "action": "click at 918,712",
+          "action": "click at 787,712",
           "file": "01-the-same-diaper-again-within-five-second/step-28.png"
         },
         {
-          "action": "0.6 s after click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-29.png",
+          "action": "click at 787,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-29.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-the-same-diaper-again-within-five-second/step-30.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-the-same-diaper-again-within-five-second/step-31.png"
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-32.png"
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-33.png"
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-34.png"
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-35.png"
+        },
+        {
+          "action": "click at 87,566",
+          "file": "01-the-same-diaper-again-within-five-second/step-36.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-the-same-diaper-again-within-five-second/step-37.png"
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-38.png"
+        },
+        {
+          "action": "0.5 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-39.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-30.png",
+          "action": "0.9 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-40.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-31.png",
+          "action": "1.3 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-42.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-32.png",
+          "file": "01-the-same-diaper-again-within-five-second/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "2.9 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "3.7 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-52.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 918,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-60.png",
           "watched": true
         }
       ]

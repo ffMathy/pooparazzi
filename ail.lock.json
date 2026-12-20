@@ -119,7 +119,7 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "b0f8ff85cbd8cc0277daaa4689a2d33929fa24c0e66874f3c13f7dc7de939525",
+      "key": "7d3b28e442897c9446b20be72b204255c91c501b220f757c6c0a70677073eb43",
       "tests": [
         "the Diaper sheet says the sleep will end",
         "saving the diaper ends the sleep",
@@ -212,14 +212,14 @@
       ]
     },
     "ForgotToLog": {
-      "key": "907b784e601824a388df1d2fc90c574725e744969fff943959e1a4740436ee0d",
-      "e2e": [
-        "a late Start sleep is offered its expected start",
-        "picking the expected time moves the feed there",
+      "key": "6200855c365ea681c58537bfcab80852043f7d8ce01af85c31bb5e08bc6e200b",
+      "tests": [
         "a forgotten feed is offered its expected time",
-        "an expected time close to now is not offered",
+        "picking the expected time moves the feed there",
         "a second tap goes back",
-        "without a week to go on there is no Expected"
+        "an expected time close to now is not offered",
+        "without a week to go on there is no Expected",
+        "a late Start sleep is offered its expected start"
       ]
     },
     "HistoryScreen": {
@@ -233,7 +233,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "95826b319f8fd9d6e798a5307e488d8a1571980b19c65511864577074bbd4a6f",
+      "key": "371c6db403493451b32fbd11e6823861fec4b13f51db0506a531c675734c8741",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -243,7 +243,7 @@
       ]
     },
     "HomeStatus": {
-      "key": "2ca5a750b2da5c9b8185da968249c331d91000935528239899121a5a91a612d9",
+      "key": "8823a93ada76332ad026b614542735f6dd9a70dbf60353827d05637f771f7672",
       "tests": [
         "a new install has nothing to show yet"
       ]
@@ -345,7 +345,7 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "062808bb83587fad32180c3b8086135503ed9f84926e7fc799be571fb11bcc59",
+      "key": "001d5f66de64a6e6fb65a2382764118dfdfa422be6b44b7172d1c809dd22611e",
       "tests": [
         "the same diaper again within five seconds"
       ]
@@ -396,7 +396,7 @@
       ]
     },
     "SinceRows": {
-      "key": "b549bdeb52cff3a170226815368eccfa0c9cbc8d53a0f6a07cfd0d3f17843d7e",
+      "key": "95935c2eff725058921d4e701273620de9eefd576bda3e48b52254247bfc0bb4",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",

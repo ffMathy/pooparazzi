@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · saving the diaper ends the sleep
 
-✅ **Holds.** After Save, Home reads "Awake" with "1m · 11:12 PM", so the sleep ended at the change's time. The sleep button reads "Start sleep". The diaper row reads "Pee" at 11:12 PM. Today shows "20m" sleep, from the 22:52 start to the 23:12 change.
+✅ **Holds.** After Save, Home reads "Awake" with "1m · 12:30 AM", the time of the change. The sleep button reads "Start sleep". The diaper row reads "Pee" at 12:30 AM. Today counts "20m" sleep, from the 12:10 start to the 12:30 change.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And Home's diaper row reads "Pee", and Today counts the sleep from its start to 
 
 **Test data**
 
-- a sleep logged from Sat 19 Dec 22:52, still running, on a fresh US install at 23:12
-- a Pee diaper saved at 23:12 from the Diaper sheet
+- a running sleep logged as started at 00:10 on Sun 20 Dec, with now at 00:30 ("sleep 20m to now")
+- a Pee diaper saved at 00:30 from the Diaper sheet
 
 **Steps** (2)
 

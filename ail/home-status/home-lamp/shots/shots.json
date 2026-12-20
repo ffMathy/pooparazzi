@@ -6,12 +6,24 @@
       "dir": "01-the-lamp-before-the-first-feed",
       "file": "01-the-lamp-before-the-first-feed/final.png",
       "doc": "01-the-lamp-before-the-first-feed/README.md",
-      "ok": false,
-      "why": "The app's only window (untitled, 0,0, 1024 × 768) stayed entirely black after about 10 s of waiting and a click at its centre. Nothing of Home renders: no top bar, no Lamp, no \"Last fed\", \"–\" or \"No feeds yet\". The app has not opened its UI, so the Lamp before the first feed can't be seen or tapped.",
+      "ok": true,
+      "why": "The Lamp shows \"Last fed\" over \"–\" and \"No feeds yet\", and the screen reader list reads \"Last fed, No feeds yet\" with no \"button\" role. After tapping the Lamp, nothing opened: Home is unchanged, with no edit sheet or dialog.",
       "steps": [
         {
-          "action": "click at 512,384",
+          "action": "click at 363,712",
           "file": "01-the-lamp-before-the-first-feed/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-the-lamp-before-the-first-feed/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-the-lamp-before-the-first-feed/step-03.png"
+        },
+        {
+          "action": "click at 158,179",
+          "file": "01-the-lamp-before-the-first-feed/step-04.png"
         }
       ]
     },
@@ -20,12 +32,19 @@
       "dir": "02-the-lamp-just-after-a-feed",
       "file": "02-the-lamp-just-after-a-feed/final.png",
       "doc": "02-the-lamp-just-after-a-feed/README.md",
-      "ok": false,
-      "why": "The app's only window (untitled, full screen at 0,0, 1024 × 768) stayed entirely black. I waited about 10 seconds and clicked its centre, and it never drew. Home and the Lamp never appeared, so I couldn't log a feed or check the Lamp.",
+      "ok": true,
+      "why": "After logging a feed with Just the time, the Lamp reads \"Last fed\" over the hero \"just now\" and the line \"12:45 AM\" (the feed's time, after the history icon). The TalkBack list reads it as \"Last feed, just now, at 12:45 AM · button\".",
+      "data": [
+        "a feed logged now (12:45 AM) with Just the time"
+      ],
       "steps": [
         {
-          "action": "click at 512,384",
+          "action": "click at 85,553",
           "file": "02-the-lamp-just-after-a-feed/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-lamp-just-after-a-feed/step-02.png"
         }
       ]
     },
@@ -34,12 +53,20 @@
       "dir": "03-the-lamp-counts-the-time-since-the-last",
       "file": "03-the-lamp-counts-the-time-since-the-last/final.png",
       "doc": "03-the-lamp-counts-the-time-since-the-last/README.md",
-      "ok": false,
-      "why": "The app never showed anything. The screen stayed all black after about 12 s of waiting and a click in the middle; the only window (untitled, 1024 × 768 at 0,0) is black. So the Lamp, the Home status and any way to log a breast feed are never shown, and the Given can't be set up.",
+      "ok": true,
+      "why": "Right after the breast feed was logged 75 minutes ago (Sat 23:30, now Sun 00:45), the Lamp reads \"Last fed\" over \"1h 15m\", over \"11:30 PM · Left → Right\". The screen reader reads it as \"Last feed, breast, left then right, 1 hour 15 minutes ago, at 11:30 PM\".",
+      "data": [
+        "typed “breast 1h15m”",
+        "a breast feed logged Sat 20 Dec 23:30, 1h 15m before now (Sun 00:45), Left then Right, on a new US install"
+      ],
       "steps": [
         {
-          "action": "wait 5 s",
+          "action": "type “breast 1h15m” at 640,519",
           "file": "03-the-lamp-counts-the-time-since-the-last/step-01.png"
+        },
+        {
+          "action": "click at 363,712",
+          "file": "03-the-lamp-counts-the-time-since-the-last/step-02.png"
         }
       ]
     },
@@ -48,12 +75,32 @@
       "dir": "04-tapping-the-lamp-opens-the-last-feed",
       "file": "04-tapping-the-lamp-opens-the-last-feed/final.png",
       "doc": "04-tapping-the-lamp-opens-the-last-feed/README.md",
-      "ok": false,
-      "why": "The app never drew. The only window, untitled and 1024×768 at 0,0, stayed entirely black after about 10 s of waiting and a hover to prompt a redraw. No Lamp, top bar or any Home content appeared, so no feed could be logged and the Lamp couldn't be tapped.",
+      "ok": true,
+      "why": "After tapping the Lamp (spoken \"Last feed, 15 minutes ago, at 12:31 AM\"), the \"Edit feed\" sheet opened. It shows Time \"12:31 AM\", the feed's logged time 00:31, with a Delete button at the top right and Cancel and Save at the bottom.",
+      "data": [
+        "typed “feed 15m”",
+        "a fresh US install with one feed (just the time) logged 15 minutes ago, at Sun 20 Dec 00:31"
+      ],
       "steps": [
         {
-          "action": "hover over at 512,700",
+          "action": "type “feed 15m” at 640,519",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-01.png"
+        },
+        {
+          "action": "click at 956,527",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-02.png"
+        },
+        {
+          "action": "type “feed 15m” at 640,526",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-03.png"
+        },
+        {
+          "action": "click at 363,712",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-04.png"
+        },
+        {
+          "action": "click at 160,180",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-05.png"
         }
       ]
     },
@@ -62,12 +109,45 @@
       "dir": "05-tapping-the-lamp-while-asleep-opens-the",
       "file": "05-tapping-the-lamp-while-asleep-opens-the/final.png",
       "doc": "05-tapping-the-lamp-while-asleep-opens-the/README.md",
-      "ok": false,
-      "why": "The app never rendered: the only window (untitled, 1024 × 768 at 0,0) stayed entirely black after about 11 s of waiting and a click. There is no Lamp to tap and no \"Edit sheet\" to open, so the Given (a sleep started 20 minutes ago) could not be set up.",
+      "ok": true,
+      "why": "After tapping the Lamp (which read 'Asleep, 20 minutes, since 12:27 AM'), the 'Edit sleep' sheet opened with Fell asleep at 12:27 AM, the sleep's start (logged 00:27, now 00:47), and Woke up reading 'Still asleep' with an 'End now' button.",
+      "data": [
+        "typed “sleep 20m”",
+        "typed “sleep 20m to now”",
+        "a new US install with a sleep started 20 minutes ago and still running (sleep 20m to now)"
+      ],
       "steps": [
         {
-          "action": "click at 1010,760",
+          "action": "type “sleep 20m” at 640,519",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-01.png"
+        },
+        {
+          "action": "click at 956,527",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-02.png"
+        },
+        {
+          "action": "type “sleep 20m” at 640,527",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-03.png"
+        },
+        {
+          "action": "click at 364,712",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-04.png"
+        },
+        {
+          "action": "click at 956,527",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-05.png"
+        },
+        {
+          "action": "type “sleep 20m to now” at 640,527",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-06.png"
+        },
+        {
+          "action": "click at 364,712",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-07.png"
+        },
+        {
+          "action": "click at 159,175",
+          "file": "05-tapping-the-lamp-while-asleep-opens-the/step-08.png"
         }
       ]
     }
