@@ -1,6 +1,6 @@
 # SinceRows · tapping the diaper row opens the diaper
 
-✅ **Holds.** Tapping the diaper row (spoken "Last diaper, poop, just now, at 3:07 AM") opened the "Edit diaper" sheet. It shows Time 3:07 AM with its -5m/-1m/+1m/+5m buttons, a Pee box (unchecked), a Poop box (checked), Colour choices (Yellow to Pale) and Texture choices (Watery to Hard).
+✅ **Holds.** After tapping the diaper row, the "Edit diaper" sheet is open. It shows Time 5:48 AM (the poop's time, logged Sun 20 Dec 05:48) with the -5m, -1m, +1m and +5m buttons. It shows Pee unchecked and Poop checked, the Colour section (Yellow, Green, Brown, Black, Red, Pale) and the Texture section (Watery, Seedy, Mushy, Formed, Hard).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then "Edit diaper" opens with its Time, Pee, Poop, Colour and Texture
 **Test data**
 
 - typed “poop now”
-- a poop diaper logged now (Sun 20 Dec 03:07) through the log box 'poop now' and New: US
+- a poop diaper logged now (Sun 20 Dec 05:48) on a new US install
 
 **Steps** (5)
 
@@ -25,17 +25,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “poop now” at 640,519<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “poop now” at 640,519">
+2. after: type “poop now” at 640,526<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “poop now” at 640,526">
 
 3. after: click at 956,527<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
 
-4. after: type “poop now” at 640,527<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “poop now” at 640,527">
+4. after: type “poop now” at 640,526<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “poop now” at 640,526">
 
-5. after: click at 364,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 364,712">
+5. after: click at 363,711<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 363,711">
 
 **The screen it ended on**, after: click at 160,356
 

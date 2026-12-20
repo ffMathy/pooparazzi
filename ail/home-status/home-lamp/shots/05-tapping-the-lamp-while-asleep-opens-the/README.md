@@ -1,6 +1,6 @@
 # HomeLamp · tapping the Lamp while asleep opens the running sleep
 
-✅ **Holds.** Tapping the Lamp, which read Asleep 20 minutes since 2:46 AM, opened the "Edit sleep" sheet. Fell asleep shows 2:46 AM, the start of the running sleep. Woke up reads "Still asleep" with an "End now" button.
+✅ **Holds.** After tapping the Lamp (Asleep, 20 minutes, since 5:27 AM), the "Edit sleep" sheet opened. Fell asleep reads 5:27 AM, the logged sleep's start. Woke up reads "Still asleep" with an "End now" button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then "Edit sleep" opens with Fell asleep at the sleep's start, and Woke up readi
 
 - typed “sleep 20m”
 - typed “sleep 20m to now”
-- a new US install with one running sleep started at 02:46, 20 minutes before now (03:06)
+- a new US install with a running sleep started 20 minutes before now (Sun 20 Dec 05:27, now 05:47)
 
-**Steps** (5)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,11 +32,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 956,527<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
 
-4. after: type “sleep 20m to now” at 640,527<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 20m to now” at 640,527">
+4. after: type “sleep 20m” at 640,527<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 20m” at 640,527">
 
-5. after: click at 363,711<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 363,711">
+5. after: click at 363,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
+
+6. after: type “sleep 20m to now” at 640,519<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “sleep 20m to now” at 640,519">
+
+7. after: click at 956,527<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 956,527">
+
+8. after: type “sleep 20m to now” at 640,527<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “sleep 20m to now” at 640,527">
+
+9. after: click at 363,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 363,712">
 
 **The screen it ended on**, after: click at 160,180
 

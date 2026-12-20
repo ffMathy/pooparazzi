@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp before the first feed
 
-✅ **Holds.** After a new install, the Lamp reads "Last fed" over "–" and "No feeds yet". The screen-reader list reads "Last fed, No feeds yet". After tapping the Lamp the screen is still Home with no sheet or editor open, and the Lamp shows no chevron.
+✅ **Holds.** After a new install the Lamp shows "Last fed" over "–" and "No feeds yet". The screen reader list reads "Last fed, No feeds yet" with no button role. Tapping the Lamp at its centre opened no sheet: Home shows the same Lamp and nothing else.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -33,6 +33,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-**The screen it ended on**, after: click at 158,178
+**The screen it ended on**, after: click at 159,180
 
 <img src="final.png" width="512" alt="the Lamp before the first feed: the final screen">
