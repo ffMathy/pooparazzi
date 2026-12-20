@@ -7,23 +7,27 @@
       "file": "01-waking-up/final.png",
       "doc": "01-waking-up/README.md",
       "ok": true,
-      "why": "After tapping Woke up, the receipt reads \"Woke up\" over \"2:11 AM · Slept 20m\" (sleep 01:51 to 02:11) with Undo. It offers nudges −15m, −10m, −5m and +5m, and +5m is disabled. The sleep button reads \"Start sleep · Awake since 2:11 AM\". Home's row under the Lamp reads \"Awake\" over \"<1m · 2:11 AM\".",
+      "why": "After tapping Woke up on a sleep logged as starting 20 minutes ago (4:34 AM), every Then holds. The receipt reads \"Woke up\" over \"4:54 AM · Slept 20m\" with Undo. It offers −15m, −10m, −5m and +5m, and only +5m is disabled. The sleep button reads \"Start sleep · Awake since 4:54 AM\". Home reads \"Awake\" over \"<1m · 4:54 AM\", the time now.",
       "data": [
         "typed “sleep 20m to now”",
-        "a fresh US install with one sleep logged from Sun 20 Dec 01:51, still running at 02:11"
+        "a sleep logged from 4:34 AM still running, via the harness log \"sleep 20m to now\" on a fresh US install"
       ],
       "steps": [
         {
-          "action": "type “sleep 20m to now” at 640,526",
+          "action": "type “sleep 20m to now” at 640,519",
           "file": "01-waking-up/step-01.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "01-waking-up/step-02.png"
         },
         {
           "action": "click at 159,641",
           "file": "01-waking-up/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-waking-up/step-04.png"
         }
       ]
     },
@@ -33,9 +37,9 @@
       "file": "02-undoing-a-wake-up/final.png",
       "doc": "02-undoing-a-wake-up/README.md",
       "ok": true,
-      "why": "Right after tapping Undo the notice \"Undone\" shows (watched screens 1–5, about two seconds, then Today returns). The Lamp reads \"Asleep\" since 1:51 AM, the original start (21m now that a minute has passed), and the sleep button reads \"Woke up\" again.",
+      "why": "After tapping Undo, the notice 'Undone' showed for about two seconds (watched screens 1–4). The Lamp reads 'Asleep' with 21m since 4:34 AM, the sleep's original start (logged at 04:34, about 20 minutes before the wake-up). The sleep button reads 'Woke up' again.",
       "data": [
-        "a sleep logged as started 20 minutes ago (1:51 AM, now 2:11 AM), ended with Woke up"
+        "a running sleep started 20 minutes ago (Sun 20 Dec 04:34), ended with Woke up, then undone"
       ],
       "steps": [
         {
@@ -47,42 +51,32 @@
           "file": "02-undoing-a-wake-up/step-02.png"
         },
         {
-          "action": "click at 263,539",
+          "action": "click at 264,540",
           "file": "02-undoing-a-wake-up/step-03.png"
         },
         {
-          "action": "0.5 s after click at 263,539",
+          "action": "1.2 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-04.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click at 263,539",
+          "action": "1.6 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-05.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 263,539",
+          "action": "1.8 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-06.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 263,539",
+          "action": "2.2 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-07.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 263,539",
+          "action": "2.6 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click at 263,539",
-          "file": "02-undoing-a-wake-up/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.9 s after click at 263,539",
-          "file": "02-undoing-a-wake-up/step-10.png",
           "watched": true
         }
       ]
@@ -93,9 +87,9 @@
       "file": "03-going-back-from-the-receipt-keeps-the-lo/final.png",
       "doc": "03-going-back-from-the-receipt-keeps-the-lo/README.md",
       "ok": true,
-      "why": "After pressing Back, the receipt is gone and Home shows the Lamp at \"Last fed\" with \"Awake\" over \"<1m · 2:12 AM\" beneath it. The sleep button reads \"Start sleep\" and Today still shows 20m sleep, so the ended sleep stayed in the log.",
+      "why": "After going back, the receipt is closed. Home's row reads \"Awake\" with \"<1m · 4:55 AM\", the time the sleep was ended. The sleep button reads \"Start sleep\", and Today still shows 20m sleep, so the ended sleep stayed in the log.",
       "data": [
-        "a fresh US install with a sleep logged from 20 minutes ago to now (still running), then ended with Woke up"
+        "a sleep logged from 4:35 AM running to now (4:55 AM), ended with Woke up"
       ],
       "steps": [
         {
@@ -118,9 +112,9 @@
       "file": "04-a-sleep-ended-within-a-minute-is-cancell/final.png",
       "doc": "04-a-sleep-ended-within-a-minute-is-cancell/README.md",
       "ok": true,
-      "why": "After tapping Woke up a few seconds after the sleep started (receipt closed with Done first), the receipt reads \"Sleep cancelled\" over \"Slept <1m\", with Undo and Done. It has no nudges and no Edit; Done stands alone in the last row. The screen reader lists the sleep button as \"Start sleep\".",
+      "why": "Tapping Woke up a few seconds after starting a sleep (whose receipt was closed with Done) brought up a receipt titled \"Sleep cancelled\" over \"Slept <1m\". It has Undo and Done, and Done stands alone in the last row, with no −15m/−10m/−5m/+5m nudges and no Edit. The screen reader lists the sleep button behind the sheet as \"Start sleep · Awake since 4:55 AM\".",
       "data": [
-        "a sleep started at 2:13 AM, its receipt closed with Done, then ended with Woke up within the minute"
+        "a sleep started and, a few seconds later, ended with Woke up (after an earlier 20-minute sleep that ended at 4:55 AM)"
       ],
       "steps": [
         {
@@ -128,28 +122,12 @@
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-01.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 233,648",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-02.png"
         },
         {
-          "action": "click at 263,539",
+          "action": "click at 159,641",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-03.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-04.png"
-        },
-        {
-          "action": "click at 233,648",
-          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-05.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-06.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-07.png"
         }
       ]
     },
@@ -159,9 +137,9 @@
       "file": "05-undoing-a-cancelled-sleep/final.png",
       "doc": "05-undoing-a-cancelled-sleep/README.md",
       "ok": true,
-      "why": "After tapping Undo on the \"Sleep cancelled\" receipt, the notice reads \"Undone\" and the Lamp reads \"Asleep\" since 2:14 AM (\"just now\"), so the sleep runs again from its original start. The sleep button reads \"Woke up\".",
+      "why": "After Undo on the 'Sleep cancelled' receipt, the notice reads \"Undone\". The Lamp reads \"Asleep\" at 1 m since 4:56 AM, the original start of the sleep, so it runs again from its start. The sleep button reads \"Woke up\".",
       "data": [
-        "a fresh US install with onboarding skipped, a sleep started at 2:14 AM and ended with Woke up within a minute, so it was cancelled"
+        "a sleep started from the Start sleep button, its receipt closed with Done, then ended with Woke up within seconds (cancelled)"
       ],
       "steps": [
         {
@@ -169,7 +147,7 @@
           "file": "05-undoing-a-cancelled-sleep/step-01.png"
         },
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "05-undoing-a-cancelled-sleep/step-02.png"
         },
         {
@@ -181,15 +159,15 @@
           "file": "05-undoing-a-cancelled-sleep/step-04.png"
         },
         {
-          "action": "click at 160,641",
+          "action": "click at 159,641",
           "file": "05-undoing-a-cancelled-sleep/step-05.png"
         },
         {
-          "action": "click at 233,648",
+          "action": "click at 233,647",
           "file": "05-undoing-a-cancelled-sleep/step-06.png"
         },
         {
-          "action": "click at 160,641",
+          "action": "click at 159,641",
           "file": "05-undoing-a-cancelled-sleep/step-07.png"
         },
         {

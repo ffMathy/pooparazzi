@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with its order
 
-✅ **Holds.** After tapping Log feed the sheet closed and no receipt appeared in 4 s of watching. The Lamp reads "Last fed" over "20 m" with "1:59 AM · Left → Right", which is the feed's time, nudged 20 minutes back from 2:19 AM. The screen reader also reads "Last feed, breast, left then right, 20 minutes ago, at 1:59 AM". The only other mark, "Couldn't save", is the phone's missing Play services as the harness notes, not a receipt.
+✅ **Holds.** After Log feed the sheet closed and no receipt or snackbar appeared on any of the watched screens. The Lamp reads "Last fed" over "20 m" with "4:42 AM · Left → Right" (screen 1). TalkBack reads "Last feed, breast, left then right, 20 minutes ago, at 4:42 AM". About a second later the count moved on to 21 m as real time passed. The "Couldn't save · Tap to retry" line is the harness's missing Play services, as its legend says, not a receipt.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,17 +16,17 @@ And the Lamp reads "Last fed" 20 minutes ago, with the feed's time and "Left →
 
 **Test data**
 
-- a breast feed logged at 1:59 AM (20 minutes back), Left then Right
+- a breast feed logged at 4:42 AM (the sheet opened at 5:02 and nudged back 20 minutes), sides Left then Right
 
-**Steps** (14)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 363,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -46,23 +46,29 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 159,431<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 159,431">
 
-9. after: click at 86,566<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 86,566">
+9. after: click at 86,565<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 86,565">
 
-10. after: click at 231,566<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 231,566">
+10. after: click at 231,565<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 231,565">
 
-11. 👁 watched, 1.1 s after click at 233,647<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 233,647">
+11. 👁 watched, 0.6 s after click at 233,647<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 233,647">
 
-12. 👁 watched, 2.1 s after click at 233,647<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 233,647">
+12. 👁 watched, 1.1 s after click at 233,647<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 233,647">
 
-13. 👁 watched, 3.1 s after click at 233,647<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 233,647">
+13. 👁 watched, 1.7 s after click at 233,647<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.7 s after click at 233,647">
 
-14. 👁 watched, 4.1 s after click at 233,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 4.1 s after click at 233,647">
+14. 👁 watched, 2.1 s after click at 233,647<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click at 233,647">
+
+15. 👁 watched, 2.6 s after click at 233,647<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.6 s after click at 233,647">
+
+16. 👁 watched, 3.1 s after click at 233,647<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 233,647">
 
 **The screen it ended on**, after: click at 233,647
 

@@ -1,6 +1,6 @@
 # WakeUp · a sleep ended within a minute is cancelled
 
-✅ **Holds.** After tapping Woke up a few seconds after the sleep started (receipt closed with Done first), the receipt reads "Sleep cancelled" over "Slept &lt;1m", with Undo and Done. It has no nudges and no Edit; Done stands alone in the last row. The screen reader lists the sleep button as "Start sleep".
+✅ **Holds.** Tapping Woke up a few seconds after starting a sleep (whose receipt was closed with Done) brought up a receipt titled "Sleep cancelled" over "Slept &lt;1m". It has Undo and Done, and Done stands alone in the last row, with no −15m/−10m/−5m/+5m nudges and no Edit. The screen reader lists the sleep button behind the sheet as "Start sleep · Awake since 4:55 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And the sleep button reads "Start sleep"
 
 **Test data**
 
-- a sleep started at 2:13 AM, its receipt closed with Done, then ended with Woke up within the minute
+- a sleep started and, a few seconds later, ended with Woke up (after an earlier 20-minute sleep that ended at 4:55 AM)
 
-**Steps** (7)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,21 +29,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 159,641<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 159,641">
 
-3. after: wait 1 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
+3. after: click at 233,648<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 233,648">
 
-4. after: click at 263,539<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 263,539">
-
-5. after: click at 159,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
-
-6. after: click at 233,648<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 233,648">
-
-7. after: click at 159,641<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,641">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 159,641
 
 <img src="final.png" width="512" alt="a sleep ended within a minute is cancelled: the final screen">

@@ -1,6 +1,6 @@
 # StartSleep · starting a sleep
 
-✅ **Holds.** The receipt reads "Sleep started" over "2:07 AM", with Undo. The nudges read −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed and the screen reader reads it as disabled. The sleep button reads "Woke up, end sleep · Asleep since 2:07 AM". The Lamp reads "Asleep", "just now", since 2:07 AM.
+✅ **Holds.** After one tap on Start sleep, the bottom sheet reads "Sleep started" over "4:51 AM" with Undo. It offers −15m, −10m, −5m and +5m (dimmed; the screen reader reads it "5 minutes later · button, disabled"), then Edit and Done. The sleep button behind the sheet reads "Woke up, end sleep · Asleep since 4:51 AM". The Lamp shows "Asleep", "just now" and 4:51 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And the Lamp reads "Asleep" since the time now, "just now" while the minute hasn
 
 **Test data**
 
-- a fresh US install with onboarding skipped, and one sleep started at 2:07 AM
+- nothing typed or made beyond what the steps below show
 
 **Steps** (4)
 

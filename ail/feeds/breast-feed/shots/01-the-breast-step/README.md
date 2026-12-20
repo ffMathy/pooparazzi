@@ -1,6 +1,6 @@
 # BreastFeed · the Breast step
 
-✅ **Holds.** After tapping Breast the sheet's title reads "Breast" over "1:57 AM · was 2:17 AM". That is 20 minutes back, with "was" the time now. The −15m, −10m, −5m and +5m nudges are still there. Under them it reads "Tick the sides in the order you fed. Optional." over the Left and Right tiles. Both of their boxes are empty, and the screen reader reads them as "not checked". Below the tiles the order reads "No side" next to the "Log feed" button.
+✅ **Holds.** After tapping Breast the sheet's title reads "Breast" over "4:40 AM · was 5:00 AM" (20 minutes back, 'was' the time now), and the nudges −15m/−10m/−5m/+5m are still there. Under them it reads "Tick the sides in the order you fed. Optional." over the Left and Right tiles, both unticked (empty boxes, read as 'not checked'). The order reads "No side", next to the Log feed button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -32,9 +32,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 52,371<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 52,371">
 
-4. after: click at 196,371<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 196,371">
+4. after: click at 195,371<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 195,371">
 
-**The screen it ended on**, after: click at 160,431
+**The screen it ended on**, after: click at 159,431
 
 <img src="final.png" width="512" alt="the Breast step: the final screen">

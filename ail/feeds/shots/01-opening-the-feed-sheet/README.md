@@ -1,6 +1,6 @@
 # Feeds · opening the Feed sheet
 
-✅ **Holds.** After tapping Feed on Home ("No feeds yet", Today 0 feeds), a bottom sheet titled "Feed" opened. Its time line reads 2:15 AM, the time it was stamped, and Cancel sits at the end. It offers the chips −15m, −10m and −5m, and +5m is dimmed (TalkBack reads it as "5 minutes later · button, disabled"). It offers the rows Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food, and the outlined Just the time.
+✅ **Holds.** After tapping Feed on a fresh Home (No feeds yet, Today 0 feeds, Start sleep offered), the sheet titled "Feed" shows 4:57 AM on its own line, with the pane "Feed · 4:57 AM" and Cancel. The nudges −15m, −10m and −5m can be tapped and +5m is disabled. The rows are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food and Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -35,6 +35,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-**The screen it ended on**, after: click at 85,553
+**The screen it ended on**, after: click at 85,552
 
 <img src="final.png" width="512" alt="opening the Feed sheet: the final screen">

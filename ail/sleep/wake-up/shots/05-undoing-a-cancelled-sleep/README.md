@@ -1,6 +1,6 @@
 # WakeUp · undoing a cancelled sleep
 
-✅ **Holds.** After tapping Undo on the "Sleep cancelled" receipt, the notice reads "Undone" and the Lamp reads "Asleep" since 2:14 AM ("just now"), so the sleep runs again from its original start. The sleep button reads "Woke up".
+✅ **Holds.** After Undo on the 'Sleep cancelled' receipt, the notice reads "Undone". The Lamp reads "Asleep" at 1 m since 4:56 AM, the original start of the sleep, so it runs again from its start. The sleep button reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sleep runs again from its start, and the sleep button reads "Woke up"
 
 **Test data**
 
-- a fresh US install with onboarding skipped, a sleep started at 2:14 AM and ended with Woke up within a minute, so it was cancelled
+- a sleep started from the Start sleep button, its receipt closed with Done, then ended with Woke up within seconds (cancelled)
 
 **Steps** (8)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 956,527<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
 
-3. after: click at 363,711<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,711">
+3. after: click at 363,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
@@ -36,14 +36,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 288,22<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 288,22">
 
-6. after: click at 160,641<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 160,641">
+6. after: click at 159,641<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,641">
 
-7. after: click at 233,648<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 233,648">
+7. after: click at 233,647<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 233,647">
 
-8. after: click at 160,641<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,641">
+8. after: click at 159,641<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,641">
 
 **The screen it ended on**, after: click at 263,589
 

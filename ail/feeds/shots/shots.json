@@ -7,7 +7,7 @@
       "file": "01-opening-the-feed-sheet/final.png",
       "doc": "01-opening-the-feed-sheet/README.md",
       "ok": true,
-      "why": "After tapping Feed on Home (\"No feeds yet\", Today 0 feeds), a bottom sheet titled \"Feed\" opened. Its time line reads 2:15 AM, the time it was stamped, and Cancel sits at the end. It offers the chips −15m, −10m and −5m, and +5m is dimmed (TalkBack reads it as \"5 minutes later · button, disabled\"). It offers the rows Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and the outlined Just the time.",
+      "why": "After tapping Feed on a fresh Home (No feeds yet, Today 0 feeds, Start sleep offered), the sheet titled \"Feed\" shows 4:57 AM on its own line, with the pane \"Feed · 4:57 AM\" and Cancel. The nudges −15m, −10m and −5m can be tapped and +5m is disabled. The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food and Just the time.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -22,7 +22,7 @@
           "file": "01-opening-the-feed-sheet/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 85,552",
           "file": "01-opening-the-feed-sheet/step-04.png"
         }
       ]
@@ -33,27 +33,23 @@
       "file": "02-nudging-the-feed-earlier/final.png",
       "doc": "02-nudging-the-feed-earlier/README.md",
       "ok": true,
-      "why": "After tapping −15m and then −5m, the sheet's time line reads \"1:55 AM · was 2:15 AM\": 20 minutes before the stamp, followed by \"was\" and the time the sheet opened (now, 2:15 AM). The +5m chip is drawn like the other nudges, and TalkBack lists it as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
+      "why": "After −15m then −5m the time line reads \"4:38 AM · was 4:58 AM\", which is 20 minutes before the time the sheet opened, followed by \"was\" and that time. The +5m chip now looks the same as the other nudges, and TalkBack reads it as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
       "steps": [
         {
-          "action": "click at 264,322",
+          "action": "click at 265,322",
           "file": "02-nudging-the-feed-earlier/step-01.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 85,553",
           "file": "02-nudging-the-feed-earlier/step-02.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 52,371",
           "file": "02-nudging-the-feed-earlier/step-03.png"
         },
         {
-          "action": "click at 52,371",
-          "file": "02-nudging-the-feed-earlier/step-04.png"
-        },
-        {
           "action": "click at 195,371",
-          "file": "02-nudging-the-feed-earlier/step-05.png"
+          "file": "02-nudging-the-feed-earlier/step-04.png"
         }
       ]
     },
@@ -63,7 +59,10 @@
       "file": "03-logging-food/final.png",
       "doc": "03-logging-food/README.md",
       "ok": true,
-      "why": "After tapping Food, the Feed sheet closed and no receipt appeared: Home shows with no sheet over it. The Lamp reads \"Last fed\" over \"15 m\" with \"2:01 AM · Food\", which is the nudged feed time (the sheet had read 2:01 AM, was 2:16 AM). Today shows 1 feed, 0 pee, 0 poop.",
+      "why": "After tapping Food the sheet closed and no receipt appeared. The Lamp reads \"Last fed\" over \"15 m\" with \"4:44 AM · Food\" (spoken \"Last feed, food, 15 minutes ago, at 4:44 AM\"), and Today shows 1 feed.",
+      "data": [
+        "a food feed logged from the Feed sheet, nudged back 15 minutes to 4:44 AM"
+      ],
       "steps": [
         {
           "action": "click at 363,712",
@@ -86,8 +85,12 @@
           "file": "03-logging-food/step-05.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "click at 98,575",
           "file": "03-logging-food/step-06.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-logging-food/step-07.png"
         }
       ]
     },
@@ -97,10 +100,7 @@
       "file": "04-logging-just-the-time/final.png",
       "doc": "04-logging-just-the-time/README.md",
       "ok": true,
-      "why": "After tapping Just the time the sheet closed and Home shows again. The Lamp reads \"Last fed\" over \"just now\" with the time line \"2:17 AM\" and no type. TalkBack reads \"Last feed, just now, at 2:17 AM\", also with no type.",
-      "data": [
-        "a feed logged with Just the time at 2:17 AM (Today now counts 2 feeds, including one left by an earlier scenario)"
-      ],
+      "why": "After tapping Just the time the Feed sheet is gone and Home shows the Lamp. It reads \"Last fed\" over \"just now\" with the time line \"5:00 AM\" and no type after it. The screen reader also reads \"Last feed, just now, at 5:00 AM\". Today now counts 2 feeds, which includes the one this scenario logged.",
       "steps": [
         {
           "action": "click at 85,553",

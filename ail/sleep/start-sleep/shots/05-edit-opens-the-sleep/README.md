@@ -1,6 +1,6 @@
 # StartSleep · edit opens the sleep
 
-✅ **Holds.** After tapping Edit on the receipt, the receipt is gone and the "Edit sleep" sheet is open. Fell asleep reads 2:10 AM, matching Home's 'Asleep, less than a minute, since 2:10 AM', so that is the time now. Woke up reads "Still asleep" with End now.
+✅ **Holds.** After tapping Edit, the receipt is gone and the "Edit sleep" sheet is open. Fell asleep reads 4:53 AM, the time the sleep was started on the receipt (the time now). Woke up reads "Still asleep" and the duration shows &lt;1m.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,17 +15,20 @@ Then the receipt closes and "Edit sleep" opens, with Fell asleep at the time now
 
 **Test data**
 
-- a sleep started at 2:10 AM by tapping Start sleep on Home
+- a sleep started now (4:53 AM) with Start sleep on Home
 
-**Steps** (2)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1 s">
+2. after: click at 159,641<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,641">
+
+3. after: wait 0.8 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 0.8 s">
 
 **The screen it ended on**, after: click at 63,647
 

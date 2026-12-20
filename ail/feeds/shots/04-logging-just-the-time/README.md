@@ -1,6 +1,6 @@
 # Feeds · logging just the time
 
-✅ **Holds.** After tapping Just the time the sheet closed and Home shows again. The Lamp reads "Last fed" over "just now" with the time line "2:17 AM" and no type. TalkBack reads "Last feed, just now, at 2:17 AM", also with no type.
+✅ **Holds.** After tapping Just the time the Feed sheet is gone and Home shows the Lamp. It reads "Last fed" over "just now" with the time line "5:00 AM" and no type after it. The screen reader also reads "Last feed, just now, at 5:00 AM". Today now counts 2 feeds, which includes the one this scenario logged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sheet closes, and the Lamp reads "Last fed" over the clock minutes sinc
 
 **Test data**
 
-- a feed logged with Just the time at 2:17 AM (Today now counts 2 feeds, including one left by an earlier scenario)
+- nothing typed or made beyond what the steps below show
 
 **Steps** (2)
 
