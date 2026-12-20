@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep starts as the last 15 minutes
 
-✅ **Holds.** After tapping Add entry then Sleep, "Add past entry" shows Sleep selected. Fell asleep reads "4:38 PM" with day chip "Today" and Woke up reads "4:53 PM" (the phone's time now) with day chip "Today". Below, it reads "Duration 15m": the sleep runs from 15 minutes ago to now.
+✅ **Holds.** After tapping Add entry and then Sleep, "Add past entry" shows Sleep selected. Fell asleep has a "Today" chip and reads 12:52 AM. Woke up has a "Today" chip and reads 1:07 AM, which is the current time when the sheet opened. The time 12:52 AM is 15 minutes earlier, and the sheet reads "Duration 15m".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,21 +24,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 382,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 382,711">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 204,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
+5. after: click at 204,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-**The screen it ended on**, after: click at 66,124
+**The screen it ended on**, after: click at 65,126
 
 <img src="final.png" width="512" alt="a past sleep starts as the last 15 minutes: the final screen">

@@ -28,7 +28,7 @@
       ]
     },
     "AddPastEntry": {
-      "key": "e60ec182347c66ddbdae826aab245506840a3afa0a56ccb43830f79ff99de4ae",
+      "key": "f665ca9f950d28599099364fae8c96efba6f3d0cbc67a0d9146a39fd6b5596ef",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
@@ -144,7 +144,7 @@
       ]
     },
     "EditSheet": {
-      "key": "bf2b480bd3ffa93c428078dd5a1fc6be985f61d493d1e2e64467b0e7ed23aa51",
+      "key": "0523b7ab5c725ea897f89a260b3e852fbf7edafd7b6c6b871986f8a0cb30431d",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -190,14 +190,14 @@
       ]
     },
     "ForecastLines": {
-      "key": "fdc8130a8698fae7291f0958a67af3b83c82654b22d6832fdff4eddbb4c5734b",
-      "e2e": [
+      "key": "12de23b870db9127ec9757b6436e5bb2bd5e9da16a281c778f81827b25f64e55",
+      "tests": [
+        "no forecast without a week to go on",
         "Feed says when the next feed is expected",
-        "Woke up says when the baby is expected to wake",
         "the feed forecast reads soon in its last minutes",
         "the feed forecast reads now once it is due",
         "Diaper says when the next poop is expected",
-        "no forecast without a week to go on"
+        "Woke up says when the baby is expected to wake"
       ]
     },
     "ForecastNotifications": {
@@ -223,7 +223,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "4ffab521670386bf61addda3dcff54b8b611a058196113d28511c9faaf1a85f1",
+      "key": "d4b944ca816a168a3f559feac07f670fcaf6b6a9728a57571bf783103c2fb0be",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
@@ -461,7 +461,7 @@
       ]
     },
     "TodayGrid": {
-      "key": "db39ddc41b1307ff16776b6a205baea0f91bb243be727b4be7bc4462da4dab90",
+      "key": "bb77f73db5d87532aead0aea261c510dd4621a699079493464650bca569e7ca1",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
@@ -469,7 +469,7 @@
       ]
     },
     "TopBar": {
-      "key": "f95c32e342baae785f5c34d5887b69a5716548b0ed8e8475d348935fd9c234c9",
+      "key": "f4499f8a78bcaf908c23748772fd206a97c6e5a9a35b6af11edcc0ebb18b5084",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"
