@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** After Undo the receipt closed (gone by 1.1 s) and the notice card read "Undone" in place of Today. The sleep button reads "Start sleep" again. The notice still showed at 2.1 s after the tap and was gone at 2.6 s, replaced by Today (0 feeds, 0 pee, 0 poop, &lt;1m sleep), about two seconds after it appeared.
+✅ **Holds.** Watched screens 1–4 (0.6 s to 2.1 s after Undo) show the receipt closed and a card reading "Undone" with the undo icon in place of Today. The sleep button reads "Start sleep" again. From watched screen 5 (2.6 s) and on the screen now, the notice is gone and the Today summary is back, so it disappeared about two seconds later.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a fresh US install (New: US), onboarding skipped, then one sleep started from Home and undone
+- a fresh US install with onboarding skipped and the baby awake; one sleep started from Home and then undone
 
-**Steps** (11)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,24 +38,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 159,641<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
 
-6. 👁 watched, 0.6 s after click at 263,539<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 263,539">
+6. 👁 watched, 0.6 s after click at 264,539<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 264,539">
 
-7. 👁 watched, 1.1 s after click at 263,539<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 263,539">
+7. 👁 watched, 1.1 s after click at 264,539<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 264,539">
 
-8. 👁 watched, 1.6 s after click at 263,539<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.6 s after click at 263,539">
+8. 👁 watched, 1.6 s after click at 264,539<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.6 s after click at 264,539">
 
-9. 👁 watched, 2.1 s after click at 263,539<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 263,539">
+9. 👁 watched, 2.1 s after click at 264,539<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 264,539">
 
-10. 👁 watched, 2.6 s after click at 263,539<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.6 s after click at 263,539">
+10. 👁 watched, 2.6 s after click at 264,539<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.6 s after click at 264,539">
 
-11. 👁 watched, 3.1 s after click at 263,539<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click at 263,539">
+11. 👁 watched, 3.1 s after click at 264,539<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click at 264,539">
 
-**The screen it ended on**, after: click at 263,539
+12. 👁 watched, 3.6 s after click at 264,539<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.6 s after click at 264,539">
+
+**The screen it ended on**, after: click at 264,539
 
 <img src="final.png" width="512" alt="undoing a sleep start: the final screen">

@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with its order
 
-✅ **Holds.** After Log feed the sheet closed, and none of the six screens watched over 3 s showed a receipt. The Lamp reads "Last fed" over "21 m" and "11:42 PM · Left → Right". The screen reader line confirms it: "Last feed, breast, left then right, 21 minutes ago, at 11:42 PM". The sheet was nudged from 12:02 AM back 20 minutes to 11:42 PM. The extra minute is real time that passed while ticking the sides. The "Couldn't save" chip comes from the phone having no Play services, as the harness notes; it is not a receipt.
+✅ **Holds.** After tapping Log feed the sheet closed and no receipt appeared in 4 s of watching. The Lamp reads "Last fed" over "20 m" with "1:59 AM · Left → Right", which is the feed's time, nudged 20 minutes back from 2:19 AM. The screen reader also reads "Last feed, breast, left then right, 20 minutes ago, at 1:59 AM". The only other mark, "Couldn't save", is the phone's missing Play services as the harness notes, not a receipt.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And the Lamp reads "Last fed" 20 minutes ago, with the feed's time and "Left →
 
 **Test data**
 
-- a breast feed logged at 11:42 PM (sheet opened at 12:02 AM, nudged back 20 minutes), sides Left then Right
+- a breast feed logged at 1:59 AM (20 minutes back), Left then Right
 
-**Steps** (16)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 52,371<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
 
-7. after: click at 196,371<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 196,371">
+7. after: click at 195,371<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 195,371">
 
 8. after: click at 159,431<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 159,431">
@@ -52,23 +52,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 231,566<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 231,566">
 
-11. 👁 watched, 0.6 s after click at 233,647<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 233,647">
+11. 👁 watched, 1.1 s after click at 233,647<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 233,647">
 
-12. 👁 watched, 1.1 s after click at 233,647<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 233,647">
+12. 👁 watched, 2.1 s after click at 233,647<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 233,647">
 
-13. 👁 watched, 1.6 s after click at 233,647<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click at 233,647">
+13. 👁 watched, 3.1 s after click at 233,647<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 233,647">
 
-14. 👁 watched, 2.1 s after click at 233,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click at 233,647">
-
-15. 👁 watched, 2.6 s after click at 233,647<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.6 s after click at 233,647">
-
-16. 👁 watched, 3.1 s after click at 233,647<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 233,647">
+14. 👁 watched, 4.1 s after click at 233,647<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 4.1 s after click at 233,647">
 
 **The screen it ended on**, after: click at 233,647
 

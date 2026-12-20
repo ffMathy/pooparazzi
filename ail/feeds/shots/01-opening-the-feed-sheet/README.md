@@ -1,6 +1,6 @@
 # Feeds · opening the Feed sheet
 
-✅ **Holds.** Home showed the baby awake ("Start sleep" offered) with nothing logged ("No feeds yet", Today: 0 feeds). After tapping Feed, a bottom sheet opened titled "Feed" over the time line "11:58 PM" (the time now; pane "Feed · 11:58 PM"), with Cancel at the end. It shows the nudges −15m, −10m, −5m and +5m; +5m is greyed and read as "5 minutes later · button, disabled". The rows are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food, and Just the time.
+✅ **Holds.** After tapping Feed on Home ("No feeds yet", Today 0 feeds), a bottom sheet titled "Feed" opened. Its time line reads 2:15 AM, the time it was stamped, and Cancel sits at the end. It offers the chips −15m, −10m and −5m, and +5m is dimmed (TalkBack reads it as "5 minutes later · button, disabled"). It offers the rows Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food, and the outlined Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,26 +17,23 @@ And it offers Breast "Then the sides, if you like", Bottle "Then milk or formula
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged
+- nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 956,527<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 160,429<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
-
-5. after: click at 288,22<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,22">
+4. after: click at 288,22<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
 **The screen it ended on**, after: click at 85,553
 
