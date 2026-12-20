@@ -11,8 +11,8 @@
       ]
     },
     "Account": {
-      "key": "a57d8643d90d1256dfa77733e80eec0a838dae6293a1b8eeded0af478e5f3cae",
-      "e2e": [
+      "key": "fd5d64115c248dcbb2a9aa8ec9a19af00dc9ee7b79400a2af599a896444c79d0",
+      "tests": [
         "a build without a backup"
       ]
     },
@@ -55,11 +55,23 @@
       ]
     },
     "BackupConsent": {
-      "key": "544626c69bcf7bca3da59c46f4a551d67a9c3ac2434a0d863cd417f7c5027b85",
-      "e2e": [
-        "agreeing starts the backup",
-        "the consent after signing in",
-        "not now signs out"
+      "key": "ac8516058e86376bd81dfb8763ea0e98669ddb0198ecf0322a80015940863967",
+      "elsewhere": [
+        {
+          "test": "the consent after signing in",
+          "needs": "An Android phone with Google Play services, a Google account parent@example.com, and the app's Firebase backend (or its Firestore emulator) connected"
+        },
+        {
+          "test": "not now signs out",
+          "needs": "An Android phone with Google Play services and a Google account (parent@example.com), with a Firebase backend or emulator to sign in against"
+        },
+        {
+          "test": "agreeing starts the backup",
+          "needs": "An Android phone with Google Play services and a Google account (parent@example.com), on a new install of the app"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "BottleFeed": {
@@ -371,12 +383,27 @@
       ]
     },
     "SignedIn": {
-      "key": "ce1c24127a3ab839d9e04c2e259cf1b83e092e689f519c0ec9c808e12141881e",
-      "e2e": [
-        "deleting the account asks first",
-        "signing out",
-        "deleting the account with the emailed link",
-        "the account screen signed in"
+      "key": "abf5ebdb8b3a9909784ee1c335ce13b572dce296ebd8d2c2fe1075079e17c90b",
+      "elsewhere": [
+        {
+          "test": "the account screen signed in",
+          "needs": "A build of the app connected to the backend (the local Firebase emulators), where you can sign in by email"
+        },
+        {
+          "test": "signing out",
+          "needs": "A build of the app with backup set up, connected to the local Firebase emulators, so the parent can sign in by email"
+        },
+        {
+          "test": "deleting the account asks first",
+          "needs": "the app built with backup set up, against the local Firebase emulators (email sign-in)"
+        },
+        {
+          "test": "deleting the account with the emailed link",
+          "needs": "a build of the app with the backup set up against the Firebase emulators (Auth with email links), and the emailed sign-in/deletion link openable on the phone"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "SignIn": {
@@ -388,11 +415,23 @@
       ]
     },
     "SignInLink": {
-      "key": "bd0fad1aa993c3965589d1a86fad7c090cc12ed403425377e0e97382aed0fa94",
-      "e2e": [
-        "a link that was used",
-        "the link in the email signs in",
-        "a link opened on a phone that didn't ask for it"
+      "key": "df90c878b22581449d4e8ac4a31908754362de4a419c57a38a48d2d61ec20ad0",
+      "elsewhere": [
+        {
+          "test": "the link in the email signs in",
+          "needs": "a build of the app with backup set up, running against the local Firebase emulators (Authentication, for the sign-in email link)"
+        },
+        {
+          "test": "a link opened on a phone that didn't ask for it",
+          "needs": "An Android phone running a Firebase-enabled build against the local Firebase emulators (Authentication emulator), where an emailed sign-in link can be opened as an App Link"
+        },
+        {
+          "test": "a link that was used",
+          "needs": "an Android phone with Play services, running against the local Firebase emulators, where the email link from the Authentication emulator can be opened as an App Link"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "SinceRows": {
