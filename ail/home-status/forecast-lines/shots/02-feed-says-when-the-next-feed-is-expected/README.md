@@ -1,6 +1,6 @@
 # ForecastLines · Feed says when the next feed is expected
 
-✅ **Holds.** Feed's second line reads "3h 00m" and is spoken "next feed in about 3 hours, around 3:55 AM", 3 hours after the feed logged now at 12:55 AM.
+✅ **Holds.** After New with the logged feeds, Feed's second line reads "3h 00m", and the screen reader reads "next feed in about 3 hours, around 6:14 AM". The last feed was at 3:14 AM, so that is 3 hours from now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,25 +17,18 @@ And it is spoken "next feed in about 3 hours, around" the time 3 hours from now
 **Test data**
 
 - typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”
-- feeds at 8:00 and 11:00 four days ago, and at 8:00, 11:00 and 14:00 three and two days ago (US install)
-- a feed logged now (12:55 AM) with Just the time
+- feeds (just the time) Wed 16 Dec at 08:00 and 11:00; Thu 17 and Fri 18 Dec at 08:00, 11:00 and 14:00; and one now, Sun 20 Dec 03:14
 
-**Steps** (4)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526">
+2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
-
-4. after: click at 85,553<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 363,712
 
 <img src="final.png" width="512" alt="Feed says when the next feed is expected: the final screen">

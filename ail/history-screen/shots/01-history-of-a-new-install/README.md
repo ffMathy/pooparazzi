@@ -1,6 +1,6 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** After a new install (US) and skipping onboarding, tapping History on Home opened "History" with a Back button and a "Statistics" button. The day reads "Today · Sun 20 Dec". The screen reader lists Previous day and Next day as "button, disabled". The counts are 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list under "Today" reads "Nothing logged on this day.", and the "Add entry" button is shown.
+✅ **Holds.** History opened from Home showing "History" with a Back arrow and a "Statistics" button. The day reads "Today · Sun 20 Dec", which is today's short date. The screen reader lists Previous day and Next day as "button, disabled", and both arrows are dimmed. The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day." with the "Add entry" button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -36,6 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-**The screen it ended on**, after: click at 204,26
+**The screen it ended on**, after: click at 205,26
 
 <img src="final.png" width="512" alt="History of a new install: the final screen">

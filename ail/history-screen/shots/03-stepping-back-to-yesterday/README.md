@@ -1,6 +1,6 @@
 # HistoryScreen · stepping back to yesterday
 
-✅ **Holds.** Previous day showed yesterday: "Yesterday · Sat 19 Dec", "1h 00m" sleep, the row "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", and Previous day disabled. I didn't record what was read aloud for that row, so this rests on my turn-5 judgement, not on a screen I can see now. After Next day, the screen now reads "Today · Sun 20 Dec" and "Nothing logged on this day.". The screen-reader list shows "Previous day · button" with no 'disabled', so it can be tapped, while "Next day · button, disabled".
+✅ **Holds.** After Previous day, the day read "Yesterday · Sat 19 Dec" with "1h 00m" sleep. The list showed "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", and Previous day was disabled. After Next day, the day reads "Today · Sun 20 Dec" and the list reads "Nothing logged on this day.". TalkBack reads "Previous day · button" with no "disabled", so it can be tapped again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then the day reads "Today ·" and today's short date again, its list "Nothing lo
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a new US install with one sleep logged yesterday (Sat 19 Dec) from 13:00 to 14:00, nothing before it
+- a new US install with one sleep logged yesterday (Sat 19 Dec) from 13:00 to 14:00 and nothing before it
 
 **Steps** (5)
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 1d 13:00 to 1d 14:00” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 640,526">
+2. after: type “sleep 1d 13:00 to 1d 14:00” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 640,519">
 
 3. after: click at 363,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">

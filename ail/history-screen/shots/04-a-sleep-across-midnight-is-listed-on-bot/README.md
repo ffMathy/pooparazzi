@@ -1,6 +1,6 @@
 # HistoryScreen · a sleep across midnight is listed on both days
 
-✅ **Holds.** Yesterday ("Yesterday · Sat 19 Dec") listed "Sleep · 4h 00m" over "Fri 10:00 PM – 2:00 AM" and counted "2h 00m" sleep. Two days ago is headed "Fri 18 Dec" alone, lists "Sleep · 4h 00m" over "10:00 PM – 2:00 AM" with no weekday, and counts "2h 00m" sleep.
+✅ **Holds.** Yesterday (Sat 19 Dec), seen on the previous step, listed "Sleep · 4h 00m" over "Fri 10:00 PM – 2:00 AM" and counted "2h 00m" sleep. Two days ago is now headed "Fri 18 Dec" alone, with no "Today ·" or "Yesterday ·". It lists "Sleep · 4h 00m" over "10:00 PM – 2:00 AM" and counts "2h 00m" sleep (0 feeds, 0 pee, 0 poop).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And two days ago, headed by its short date alone, lists "10:00 PM – 2:00 AM" a
 **Test data**
 
 - typed “sleep 2d 22:00 to 1d 02:00”
-- a new US install with one sleep logged from Fri 18 Dec 10:00 PM to Sat 19 Dec 2:00 AM (now Sun 20 Dec)
+- a sleep from Fri 18 Dec 10:00 PM to Sat 19 Dec 2:00 AM, logged on a new US install (now Sun 20 Dec 03:22)
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,17 +34,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “sleep 2d 22:00 to 1d 02:00” at 640,527<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “sleep 2d 22:00 to 1d 02:00” at 640,527">
 
-5. after: click at 363,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
+5. after: click at 363,711<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 363,711">
 
 6. after: click at 204,26<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
-
-8. after: click at 36,78<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 36,78">
+7. after: click at 36,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
 **The screen it ended on**, after: click at 36,78
 

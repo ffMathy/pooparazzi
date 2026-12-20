@@ -1,6 +1,6 @@
 # TodayGrid · tapping Today opens History
 
-✅ **Holds.** After tapping Today on Home of a fresh install, History opened with the day header "Today · Sun 20 Dec", today's date (Sunday 20 December), and the next-day button disabled.
+✅ **Holds.** Tapping the Today block on Home opened the History screen. Its header reads "Today · Sun 20 Dec", today's date (Sunday 20 December 2026), and the Previous day and Next day buttons are shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -36,6 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 288,22<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 288,22">
 
-**The screen it ended on**, after: click at 150,428
+**The screen it ended on**, after: click at 150,425
 
 <img src="final.png" width="512" alt="tapping Today opens History: the final screen">

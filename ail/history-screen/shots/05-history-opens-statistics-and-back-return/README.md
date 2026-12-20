@@ -1,6 +1,6 @@
 # HistoryScreen · History opens Statistics, and Back returns
 
-✅ **Holds.** On a new install I opened History and tapped Statistics, which opened the screen titled 'Statistics'. Back returned to History. Back again shows Home: Baby, Last fed, No feeds yet, the Today counts, and Feed, Diaper and Start sleep.
+✅ **Holds.** On a new install on History, tapping Statistics opened the Statistics screen (its empty state). Back returned to History, and Back again returned to Home, which shows "Last fed", "No feeds yet" and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Statistics opens, Back returns to History, and Back again to Home
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (9)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,15 +39,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 204,27<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
 
-7. after: click at 263,27<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 263,27">
+7. after: click at 263,26<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 263,26">
 
-8. after: click at 26,27<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 26,27">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
-9. after: wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
+9. after: click at 26,26<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 26,26">
 
-**The screen it ended on**, after: click at 26,27
+10. after: wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+
+**The screen it ended on**, after: click at 26,26
 
 <img src="final.png" width="512" alt="History opens Statistics, and Back returns: the final screen">

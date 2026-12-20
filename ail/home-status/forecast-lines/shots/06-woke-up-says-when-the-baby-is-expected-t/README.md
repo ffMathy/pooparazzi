@@ -1,6 +1,6 @@
 # ForecastLines · Woke up says when the baby is expected to wake
 
-✅ **Holds.** After Start sleep then Done, the sleep button reads "Woke up" with the second line "1h 30m". TalkBack speaks it as "Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 2:28 AM", which is 90 minutes after the sleep began at 12:58 AM.
+✅ **Holds.** After Start sleep and Done, the sleep button reads "Woke up" with the second line "1h 30m". TalkBack speaks it as "Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 4:47 AM", which is 90 minutes after the sleep began at 3:17 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,7 @@ And it is spoken "wakes up in about 1 hour 30 minutes, around" the time 90 minut
 **Test data**
 
 - typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…”
-- a fresh US install with sleeps 12:00 PM–1:30 PM and 3:00 PM–4:30 PM logged four, three and two days ago
-- a sleep started now (12:58 AM) with Start sleep, then Done
+- sleeps from 12:00 to 13:30 and from 15:00 to 16:30 on each of the days two, three and four days ago (Wed 16 to Fri 18 Dec), logged through the test bar before New: US
 
 **Steps** (7)
 
@@ -27,14 +26,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526">
+2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,525<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,525">
 
 3. after: click at 956,527<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
 
-4. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526">
+4. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,525<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,525">
 
 5. after: click at 364,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 364,712">

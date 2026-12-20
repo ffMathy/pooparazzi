@@ -28,7 +28,7 @@
       ]
     },
     "AddPastEntry": {
-      "key": "f665ca9f950d28599099364fae8c96efba6f3d0cbc67a0d9146a39fd6b5596ef",
+      "key": "1f8451bf7aed2feb9ab39a1c3f59ba115ae7c250aded3df815cdd451bddc3d5a",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
@@ -144,7 +144,7 @@
       ]
     },
     "EditSheet": {
-      "key": "0523b7ab5c725ea897f89a260b3e852fbf7edafd7b6c6b871986f8a0cb30431d",
+      "key": "ebdaef1d7bd8badebd022444f130fdc679f59dd2aa8fad69f7d38bb20f75baac",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -190,7 +190,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "12de23b870db9127ec9757b6436e5bb2bd5e9da16a281c778f81827b25f64e55",
+      "key": "5bc420e7cb18c49bdef63cc408e7e590e2ceb0816bc98bf8c0ab1fc1a2d26b04",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -223,7 +223,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "d4b944ca816a168a3f559feac07f670fcaf6b6a9728a57571bf783103c2fb0be",
+      "key": "512e7919d09a9314c8131761402d7c9bb71c197fbd9c75ce2c86075d48df3195",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
@@ -461,7 +461,7 @@
       ]
     },
     "TodayGrid": {
-      "key": "bb77f73db5d87532aead0aea261c510dd4621a699079493464650bca569e7ca1",
+      "key": "700ab04077d3e6a8a8a423c2aea79f8e5796a13c183e692ea7ebf97f35e64ea8",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
@@ -469,7 +469,7 @@
       ]
     },
     "TopBar": {
-      "key": "f4499f8a78bcaf908c23748772fd206a97c6e5a9a35b6af11edcc0ebb18b5084",
+      "key": "78ff3dad70bab00fa5f5af8929956406a0318f7f7b70eedca6e39c00158c6edb",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"

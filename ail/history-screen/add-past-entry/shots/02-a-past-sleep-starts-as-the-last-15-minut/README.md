@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep starts as the last 15 minutes
 
-✅ **Holds.** After tapping Add entry and then Sleep, "Add past entry" shows Sleep selected. Fell asleep has a "Today" chip and reads 12:52 AM. Woke up has a "Today" chip and reads 1:07 AM, which is the current time when the sheet opened. The time 12:52 AM is 15 minutes earlier, and the sheet reads "Duration 15m".
+✅ **Holds.** After tapping Add entry, then Sleep, the "Add past entry" sheet shows Sleep picked. Fell asleep reads "3:10 AM" and Woke up reads "3:25 AM", which is the time the sheet opened. Both day chips read "Today", and it shows "Duration 15m". The phone's own clock isn't visible on screen, so "now" is taken from the default Woke up time, 15 minutes after Fell asleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -33,12 +33,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 204,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
+5. after: click at 204,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-**The screen it ended on**, after: click at 65,126
+**The screen it ended on**, after: click at 66,126
 
 <img src="final.png" width="512" alt="a past sleep starts as the last 15 minutes: the final screen">
