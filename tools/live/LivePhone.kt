@@ -452,8 +452,15 @@ class LivePhone(@Suppress("unused") private val install: Int) {
     }
 
     private fun touch(action: Int, x: Float, y: Float) {
-        val event = MotionEvent.obtain(downTime, SystemClock.uptimeMillis(), action, x, y, 0)
-        event.source = InputDevice.SOURCE_TOUCHSCREEN
+        // A finger, as a phone's touchscreen reports it: the short obtain() leaves the tool unknown, which Compose
+        // takes for something other than a touch (a chart's second tap on a picked bar, which clears it, counts only a
+        // finger's).
+        val pointer = MotionEvent.PointerProperties().apply { id = 0; toolType = MotionEvent.TOOL_TYPE_FINGER }
+        val coords = MotionEvent.PointerCoords().apply { this.x = x; this.y = y; pressure = 1f; size = 1f }
+        val event = MotionEvent.obtain(
+            downTime, SystemClock.uptimeMillis(), action, 1, arrayOf(pointer), arrayOf(coords),
+            0, 0, 1f, 1f, 0, 0, InputDevice.SOURCE_TOUCHSCREEN, 0,
+        )
         inject(event)
         event.recycle()
     }
