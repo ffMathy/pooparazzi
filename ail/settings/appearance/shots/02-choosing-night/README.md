@@ -1,6 +1,6 @@
 # Appearance · choosing night
 
-✅ **Holds.** After tapping Night, Night was filled with a check and Auto and Day were not. After going back to Home and opening Settings again, Appearance still shows "✓ Night" filled, with Auto and Day unfilled.
+✅ **Holds.** After tapping Night, Night showed the check and fill while Auto and Day were plain. After going Back to Home and reopening Settings, Appearance still shows "✓ Night" filled, with Auto and Day unfilled and without a check.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,431<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,431">
+2. after: click at 159,484<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,484">
 
 3. after: click at 26,26<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 26,26">

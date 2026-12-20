@@ -1,6 +1,6 @@
 # Settings · back returns to home
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After one tap on Settings' Back, Home shows again: the 'Baby' header with History, Statistics and Settings icons, 'Last fed', 'No feeds yet', the Today counts, and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,27 @@ Then Home shows again
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (5)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="back returns to home: the final screen">
+2. after: click at 26,26<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 26,26">
+
+3. after: wait 1 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
+
+4. after: click at 289,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 289,27">
+
+5. after: wait 1 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
+
+**The screen it ended on**, after: wait 1.5 s
+
+<img src="final.png" width="512" alt="back returns to home: the final screen">

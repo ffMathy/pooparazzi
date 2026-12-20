@@ -1,6 +1,6 @@
 # YourBaby · what your baby asks
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After a fresh install (New: US) the app opens on a screen that reads "Your baby" over "Both are optional. You can skip them now and add them later in Settings › Baby." It offers a Name field, an "Add birth date" pill, a Continue button and "Skip for now". It explains "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and says "Names and birth dates stay on this phone and your watch."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,15 @@ And it says why a birth date helps, and that names and birth dates stay on this 
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (1)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="what your baby asks: the final screen">
+**The screen it ended on**, after: click at 363,712
+
+<img src="final.png" width="512" alt="what your baby asks: the final screen">

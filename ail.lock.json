@@ -39,7 +39,7 @@
       ]
     },
     "Appearance": {
-      "key": "9efee32744b0e863852a9785248c4d3024cf160cb3c9816bccc11915d1ac1c18",
+      "key": "4d0a7d767f98b6e40a92c3e125dbaedfe4ee874c8e03b2da877e488497dbb73e",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -249,7 +249,7 @@
       ]
     },
     "Introduction": {
-      "key": "65dbec17efa628c08402928bd6a829af9263bde11fcde8dd488e26182caec461",
+      "key": "2b37f1b5e1304135ecdf5f08cd103c9b75ba769ced35583d10880ffcc1d63105",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -272,7 +272,7 @@
       ]
     },
     "Language": {
-      "key": "59b372590c4ac61b25060c38fe5b5ea370b4897a88d6c13455a09ac740e08e61",
+      "key": "3c71c91db188a3dbf46d1c32b027b5e0a5dbf9b8c01575d32d232f51f0033380",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -358,16 +358,16 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "e0edbac95ff543e7b45b4326e09c5ead6a6ef21aa44e132c110f964843414892",
+      "key": "d4ab1a85ddcf4cdc912e1987d8fa2595f8ba9cb6a761504c7d22977fff59911e",
       "tests": [
         "a new install is not asked"
       ]
     },
     "Settings": {
-      "key": "151eda2049ceb2dbacb94e691fd764509703418d9038e3cc0f876d8a5d83f6d4",
-      "e2e": [
-        "back returns to home",
-        "the sections of settings"
+      "key": "4fd9b70608a9536d42e04c91fef0cc641e55d60640fba5d1fedd11984dca8029",
+      "tests": [
+        "the sections of settings",
+        "back returns to home"
       ]
     },
     "SignedIn": {
@@ -895,13 +895,13 @@
       ]
     },
     "YourBaby": {
-      "key": "f81eb3e1c62033c3280db187575f061a9af6a5c5659bf8b45f28fa71628d167a",
-      "e2e": [
+      "key": "2eac906a9020d9289b3e67b2407cb119b0240f074f5537aee6b5514c1bcdb1fa",
+      "tests": [
+        "what your baby asks",
+        "naming the baby and giving a birth date",
         "a birth date can't be in the future",
         "continuing with nothing given",
-        "going back skips your baby",
-        "naming the baby and giving a birth date",
-        "what your baby asks"
+        "going back skips your baby"
       ]
     }
   }

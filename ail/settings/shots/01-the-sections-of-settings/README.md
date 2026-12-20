@@ -1,6 +1,6 @@
 # Settings · the sections of settings
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Settings opened from Home after a fresh New: US install with the first run skipped. Its top bar reads "Settings" with a Back button. The section headings come in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom are "Made with ❤ by a father in Aarhus, Denmark" and "Pooparazzi is open source", then the GitHub and LinkedIn icon buttons, which the screen reader speaks as "Source code on GitHub · button" and "The maker on LinkedIn · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,33 @@ And at the very bottom "Made with ❤️ by a father in Aarhus, Denmark", "Poopa
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (7)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the sections of settings: the final screen">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+
+6. after: scroll down at 640,300<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 640,300">
+
+7. after: scroll down at 160,500<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,500">
+
+**The screen it ended on**, after: scroll down at 640,300
+
+<img src="final.png" width="512" alt="the sections of settings: the final screen">

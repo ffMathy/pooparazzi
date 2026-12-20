@@ -1,6 +1,6 @@
 # Language · a new install follows the phone's language
 
-✅ **Holds.** After a new US (English) install with its first run skipped, Settings shows the Language section with three rows: "System default", "English" and "Dansk". Only "System default" has its radio filled, so it is the one chosen.
+✅ **Holds.** After a new US install with its first run skipped, Settings shows Language with "System default", "English" and "Dansk" as radio rows. Only "System default" has its radio filled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,24 +15,27 @@ Then Language offers "System default", "English" and "Dansk", with "System defau
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a new install on a US (English) phone, its first run skipped
 
-**Steps** (4)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 370,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 370,711">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 288,22<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 288,22">
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
-4. after: click at 289,26<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 289,26">
+4. after: click at 288,22<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-**The screen it ended on**, after: wait 1 s
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+
+**The screen it ended on**, after: scroll down at 159,500
 
 <img src="final.png" width="512" alt="a new install follows the phone's language: the final screen">
