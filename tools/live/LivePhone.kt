@@ -358,12 +358,15 @@ class LivePhone(@Suppress("unused") private val install: Int) {
      * window (a sheet or dialog over the app) is read, the one on top last.
      */
     private fun writeSpoken() {
-        val lines = rootViews().flatMap { composeViews(it) }.flatMap { view ->
+        // The window on top first (a dialog, a sheet), as TalkBack reads it, then what lies under it.
+        val lines = rootViews().reversed().flatMap { composeViews(it) }.flatMap { view ->
             view.semanticsOwner.getAllSemanticsNodes(mergingEnabled = true)
-                .mapNotNull { node -> spoken(node)?.let { node.boundsInWindow to it } }
-                .sortedWith(compareBy({ it.first.top.toInt() / 8 }, { it.first.left }))
+                // By where each sits on the whole screen, scrolled out of view or not (boundsInWindow is clipped to
+                // what shows, which puts all that is scrolled away at the visible edge, out of order).
+                .mapNotNull { node -> spoken(node)?.let { node.positionInWindow to it } }
+                .sortedWith(compareBy({ it.first.y.toInt() / 8 }, { it.first.x }))
                 .map { it.second }
-        }.distinct()
+        }.let { all -> all.filterIndexed { i, line -> i == 0 || all[i - 1] != line } }
         val text = lines.joinToString("\n")
         val file = File(dir, "spoken.txt")
         if (!file.exists() || file.readText() != text) {
