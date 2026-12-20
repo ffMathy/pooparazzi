@@ -1,6 +1,6 @@
 # PoopDetails · red poop shows the doctor hint
 
-✅ **Holds.** After the first tap on Red, the sheet read "Pale, red or black poop can be a reason to call your doctor or health visitor." After the second tap on Red, no colour chip is picked (Red has no fill or check) and the sheet shows no hint under the chips, only the Texture section.
+✅ **Holds.** With Poop ticked, picking Red showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." (screen before the second tap). Tapping Red again cleared it: Red now shows as unpicked like the other chips, and no hint appears under the chips.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,9 +25,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 130,482<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 130,482">
+2. after: click at 131,482<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 131,482">
 
-**The screen it ended on**, after: click at 130,441
+**The screen it ended on**, after: click at 131,441
 
 <img src="final.png" width="512" alt="red poop shows the doctor hint: the final screen">

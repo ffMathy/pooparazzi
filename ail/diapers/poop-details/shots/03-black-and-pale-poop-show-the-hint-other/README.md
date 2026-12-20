@@ -1,6 +1,6 @@
 # PoopDetails · black and pale poop show the hint, other colours don't
 
-✅ **Holds.** The hint "Pale, red or black poop can be a reason to call your doctor or health visitor." showed after picking Black and after picking Pale. It did not show after Yellow or Green. Now, with Brown picked (checked on its swatch), the sheet shows Colour, then Texture, with no hint.
+✅ **Holds.** Black and Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." under the colour chips. After Yellow, Green and then Brown (now shown "Brown · selected") the hint is gone, and "Texture" follows the chips directly.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -63,7 +63,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "72f857e230118d5d2d965789158c34af1da69ffc496ebf18784e57d9ebc4968c",
+      "key": "1d23626803b3e2faceea7f23d4922a630474ee09bdc6dda54a124c26301c771f",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -108,7 +108,7 @@
       ]
     },
     "Diapers": {
-      "key": "e4581c767fc11c88e8f18343e08a8356cdbf63e6351056fde5a8afc1ecd98be5",
+      "key": "f9c852efc6d9a8b10b9aa4fdbdaf134cbc07aa639deac7da8a09539f018ccf26",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -279,7 +279,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "f8e5e0e40cdf75a4f86eadb0b80e2540b9511abe71275d28c94e56e84a016df0",
+      "key": "73a2218799388afe5ed3c4497d2380b7119e72fa98951a03d332b06332d7eaaf",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -317,7 +317,7 @@
       "key": "f3e14b63d12cbdd82c42aacd768d8a2c790fe45cafa4da30e8343b9ab01c6947"
     },
     "PoopDetails": {
-      "key": "c60458f5161cf8d3db169aa953637bb9b8d0dc5df8cc667c6f1e903741af1a79",
+      "key": "c4ba26453b114954426dbd9dc8fcad6f1e6f9ec2fd5c83455a8a36eab8723722",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
@@ -351,7 +351,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "bde4b5fd8a2cf8909d89ff7983af9c29bf5ecb33e698a32c0eef037f065c5ed7",
+      "key": "40f753f7a8c1a1abb86dd5efaedeb56c9b5f35ab9c558eb0bfaf971efe6abad2",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"

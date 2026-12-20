@@ -1,6 +1,6 @@
 # BottleFeed · picking the contents and the amount
 
-✅ **Holds.** With Formula picked (filled, with a check; read as "Formula · selected"), the amount read "120 ml" after the slider moved 12 steps from "No amount". Dragged to the slider's end, the amount now reads "300 ml" and Formula stays picked.
+✅ **Holds.** Formula shows a check and is filled as the picked choice, with Milk not picked. After sliding the amount 12 steps it read "120 ml" (seen before step 14). With the thumb at the slider's end it now reads "300 ml", and the +5m nudge and the rest of the sheet are unchanged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 439,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 439,712">
+2. after: click at 439,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 439,711">
 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
@@ -34,17 +34,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 85,552<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 85,552">
+5. after: click at 85,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: click at 159,502<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,502">
+6. after: click at 159,503<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,503">
 
 7. after: click at 215,473<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 215,473">
 
-8. after: drag from 21,592 to 129,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,592 to 129,592">
+8. after: drag from 21,592 to 131,592<br>
+   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,592 to 131,592">
 
 9. after: drag from 115,592 to 134,592<br>
    <img src="step-09.png" width="512" alt="step 9: after: drag from 115,592 to 134,592">
@@ -55,6 +55,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: drag from 133,592 to 305,592<br>
    <img src="step-11.png" width="512" alt="step 11: after: drag from 133,592 to 305,592">
 
-**The screen it ended on**, after: drag from 283,592 to 315,592
+**The screen it ended on**, after: drag from 283,592 to 318,592
 
 <img src="final.png" width="512" alt="picking the contents and the amount: the final screen">

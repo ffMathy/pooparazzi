@@ -1,6 +1,6 @@
 # BottleFeed · the Bottle step
 
-✅ **Holds.** After tapping Bottle, the sheet's title reads "Bottle" over "22:46". The nudges are still there: −15m, −10m and −5m, with +5m disabled. Under them, "Contents · Optional" is over Milk and Formula, both outlined and unchecked, and TalkBack reads them as plain radiobuttons. Then "Amount · Optional" is over "No amount" and the full-width slider, followed by the "Log feed" button.
+✅ **Holds.** After tapping Bottle, the sheet's title reads "Bottle" over the time "00:05". The nudges stay: −15m, −10m and −5m, with +5m disabled. "Contents · Optional" sits over Milk and Formula, and neither is filled or checked; TalkBack reads both as plain radio buttons. "Amount · Optional" sits over the amount, which reads "No amount", above the slider, and Log feed comes after it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -32,15 +32,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: wait 2 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 2 s">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
-6. after: click at 85,553<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-**The screen it ended on**, after: click at 159,502
+**The screen it ended on**, after: click at 159,503
 
 <img src="final.png" width="512" alt="the Bottle step: the final screen">

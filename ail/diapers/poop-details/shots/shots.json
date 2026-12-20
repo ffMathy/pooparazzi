@@ -7,14 +7,14 @@
       "file": "01-poop-reveals-its-colour-and-texture/final.png",
       "doc": "01-poop-reveals-its-colour-and-texture/README.md",
       "ok": true,
-      "why": "After ticking Poop, the sheet shows \"Colour\" with Yellow, Green, Brown, Black, Red and Pale chips, and \"Texture\" with Watery, Seedy, Mushy, Formed and Hard. No chip is filled or checked, and no doctor hint appears under the colour chips.",
+      "why": "After ticking Poop, 'Colour' offers Yellow, Green, Brown, Black, Red and Pale chips and 'Texture' offers Watery, Seedy, Mushy, Formed and Hard. None of the chips is filled or checked, and no doctor hint text appears under the chips.",
       "steps": [
         {
           "action": "click at 233,553",
           "file": "01-poop-reveals-its-colour-and-texture/step-01.png"
         },
         {
-          "action": "click at 232,566",
+          "action": "click at 231,566",
           "file": "01-poop-reveals-its-colour-and-texture/step-02.png"
         }
       ]
@@ -25,14 +25,14 @@
       "file": "02-red-poop-shows-the-doctor-hint/final.png",
       "doc": "02-red-poop-shows-the-doctor-hint/README.md",
       "ok": true,
-      "why": "After the first tap on Red, the sheet read \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" After the second tap on Red, no colour chip is picked (Red has no fill or check) and the sheet shows no hint under the chips, only the Texture section.",
+      "why": "With Poop ticked, picking Red showed the hint \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" (screen before the second tap). Tapping Red again cleared it: Red now shows as unpicked like the other chips, and no hint appears under the chips.",
       "steps": [
         {
-          "action": "click at 130,482",
+          "action": "click at 131,482",
           "file": "02-red-poop-shows-the-doctor-hint/step-01.png"
         },
         {
-          "action": "click at 130,441",
+          "action": "click at 131,441",
           "file": "02-red-poop-shows-the-doctor-hint/step-02.png"
         }
       ]
@@ -43,7 +43,7 @@
       "file": "03-black-and-pale-poop-show-the-hint-other/final.png",
       "doc": "03-black-and-pale-poop-show-the-hint-other/README.md",
       "ok": true,
-      "why": "The hint \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" showed after picking Black and after picking Pale. It did not show after Yellow or Green. Now, with Brown picked (checked on its swatch), the sheet shows Colour, then Texture, with no hint.",
+      "why": "Black and Pale each showed the hint \"Pale, red or black poop can be a reason to call your doctor or health visitor.\" under the colour chips. After Yellow, Green and then Brown (now shown \"Brown · selected\") the hint is gone, and \"Texture\" follows the chips directly.",
       "steps": [
         {
           "action": "click at 56,482",
@@ -73,10 +73,7 @@
       "file": "04-unticking-poop-clears-its-details/final.png",
       "doc": "04-unticking-poop-clears-its-details/README.md",
       "ok": true,
-      "why": "After Poop was unticked, the Colour and Texture sections were gone (the sheet shrank and the Poop tile moved). After Poop was ticked again, Colour and Texture are back and no chip is picked. Pale shows only its plain swatch and no fill or check, Seedy has no fill or check, and the screen reader reads the chips as plain buttons.",
-      "data": [
-        "a Diaper sheet with Poop ticked, Pale and Seedy picked, then Poop unticked and ticked again (nothing saved)"
-      ],
+      "why": "After unticking Poop, the sheet showed only the Pee/Poop tiles: no Colour or Texture, which is why the tile sat lower at y≈565. After ticking Poop again, Colour (Yellow…Pale) and Texture (Watery…Hard) are back with nothing picked. Pale shows its plain swatch with no check, Seedy has no check, and no hint is shown.",
       "steps": [
         {
           "action": "click at 202,482",
@@ -87,7 +84,7 @@
           "file": "04-unticking-poop-clears-its-details/step-02.png"
         },
         {
-          "action": "click at 231,306",
+          "action": "click at 232,306",
           "file": "04-unticking-poop-clears-its-details/step-03.png"
         },
         {
@@ -102,9 +99,9 @@
       "file": "05-saving-a-poop-with-its-details/final.png",
       "doc": "05-saving-a-poop-with-its-details/README.md",
       "ok": true,
-      "why": "After Save, Home's diaper row read \"Both\" over \"2m · 11:09 PM\", with no colour or texture. History now lists \"Pee + poop\" over \"11:09 PM · Pale · Seedy\"; TalkBack reads it as \"Pee and poop, 11:09 PM, Pale, Seedy\". The \"Couldn't save\" banner is the phone's, as the harness notes say: there are no Play services on it.",
+      "why": "After Save, Home's diaper row read \"Both\" with only \"2m · 00:27\", and no colour or texture. History for Today lists one entry, \"Pee + poop\", over \"00:27 · Pale · Seedy\". The screen reader reads it as \"Pee and poop, 00:27, Pale, Seedy\".",
       "data": [
-        "a diaper change at 11:09 PM today with pee and poop, colour Pale, texture Seedy"
+        "a diaper change at 00:27 with pee and poop, colour Pale, texture Seedy"
       ],
       "steps": [
         {
@@ -112,7 +109,7 @@
           "file": "05-saving-a-poop-with-its-details/step-01.png"
         },
         {
-          "action": "click at 200,483",
+          "action": "click at 202,483",
           "file": "05-saving-a-poop-with-its-details/step-02.png"
         },
         {
@@ -120,16 +117,20 @@
           "file": "05-saving-a-poop-with-its-details/step-03.png"
         },
         {
-          "action": "click at 233,648",
+          "action": "click at 233,647",
           "file": "05-saving-a-poop-with-its-details/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "05-saving-a-poop-with-its-details/step-05.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "05-saving-a-poop-with-its-details/step-06.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "05-saving-a-poop-with-its-details/step-07.png"
         }
       ]
     }
