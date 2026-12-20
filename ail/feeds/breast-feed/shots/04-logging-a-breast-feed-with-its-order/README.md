@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with its order
 
-✅ **Holds.** After tapping Log feed the sheet closed and no receipt or snackbar appeared in the 5 screens watched over 4.1 s. The Lamp reads "Last fed" over "20 m" with "10:24 PM · Left → Right", which is the feed's time (nudged back from 10:44 PM) and its order. TalkBack reads "Last feed, breast, left then right, 20 minutes ago, at 10:24 PM". The small "Couldn't save" mark is about this machine: the harness says this phone has no Play services or watch. It is not a receipt.
+✅ **Holds.** After Log feed the sheet closed, and none of the six screens watched over 3 s showed a receipt. The Lamp reads "Last fed" over "21 m" and "11:42 PM · Left → Right". The screen reader line confirms it: "Last feed, breast, left then right, 21 minutes ago, at 11:42 PM". The sheet was nudged from 12:02 AM back 20 minutes to 11:42 PM. The extra minute is real time that passed while ticking the sides. The "Couldn't save" chip comes from the phone having no Play services, as the harness notes; it is not a receipt.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And the Lamp reads "Last fed" 20 minutes ago, with the feed's time and "Left →
 
 **Test data**
 
-- a breast feed logged at 10:24 PM (Feed sheet nudged back -15 and -5 from 10:44 PM), Left ticked then Right
+- a breast feed logged at 11:42 PM (sheet opened at 12:02 AM, nudged back 20 minutes), sides Left then Right
 
-**Steps** (15)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,32 +40,35 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 52,371<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
 
-7. after: click at 195,371<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 195,371">
+7. after: click at 196,371<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 196,371">
 
 8. after: click at 159,431<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 159,431">
 
-9. after: click at 86,565<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 86,565">
+9. after: click at 86,566<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 86,566">
 
-10. after: click at 231,565<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 231,565">
+10. after: click at 231,566<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 231,566">
 
-11. 👁 watched, 0.9 s after click at 233,647<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.9 s after click at 233,647">
+11. 👁 watched, 0.6 s after click at 233,647<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 233,647">
 
-12. 👁 watched, 1.7 s after click at 233,647<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.7 s after click at 233,647">
+12. 👁 watched, 1.1 s after click at 233,647<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 233,647">
 
-13. 👁 watched, 2.5 s after click at 233,647<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.5 s after click at 233,647">
+13. 👁 watched, 1.6 s after click at 233,647<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click at 233,647">
 
-14. 👁 watched, 3.3 s after click at 233,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.3 s after click at 233,647">
+14. 👁 watched, 2.1 s after click at 233,647<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click at 233,647">
 
-15. 👁 watched, 4.1 s after click at 233,647<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.1 s after click at 233,647">
+15. 👁 watched, 2.6 s after click at 233,647<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.6 s after click at 233,647">
+
+16. 👁 watched, 3.1 s after click at 233,647<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 233,647">
 
 **The screen it ended on**, after: click at 233,647
 

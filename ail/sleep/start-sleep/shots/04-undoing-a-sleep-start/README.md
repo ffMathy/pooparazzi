@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** 0.6 s after tapping Undo (watched screen 1) the receipt is gone. An "Undone" card with the undo icon stands where Today was, and the sleep button reads "Start sleep" again. The notice is still there at 1.1, 1.6 and 2.1 s. By 2.6 s it is gone and the Today row (0 feeds, 0 pee, 0 poop) is back, as the screen shows now. That fits a notice that lasts two seconds.
+✅ **Holds.** After Undo the receipt closed (gone by 1.1 s) and the notice card read "Undone" in place of Today. The sleep button reads "Start sleep" again. The notice still showed at 2.1 s after the tap and was gone at 2.6 s, replaced by Today (0 feeds, 0 pee, 0 poop, &lt;1m sleep), about two seconds after it appeared.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a sleep started from Home with Start sleep, then undone from its receipt
+- a fresh US install (New: US), onboarding skipped, then one sleep started from Home and undone
 
 **Steps** (11)
 

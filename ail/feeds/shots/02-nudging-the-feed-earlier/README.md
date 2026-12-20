@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** After tapping −15m then −5m, the sheet's time line reads "10:20 PM · was 10:40 PM", 20 minutes before the stamp, followed by "was" and the time the sheet opened. The +5m chip is shown enabled, like the other nudges, and is read as "5 minutes later · button" with no disabled state.
+✅ **Holds.** After tapping −15m and then −5m, the time line under "Feed" reads "11:39 PM · was 11:59 PM", 20 minutes before the stamp, followed by "was" and the time the sheet opened. The +5m chip looks like the other nudges, and the screen reader lists it as an ordinary "5 minutes later · button", not disabled, so it can be tapped again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

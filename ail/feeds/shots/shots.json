@@ -7,23 +7,30 @@
       "file": "01-opening-the-feed-sheet/final.png",
       "doc": "01-opening-the-feed-sheet/README.md",
       "ok": true,
-      "why": "After one tap on Feed, a bottom sheet titled \"Feed\" opened with the time 10:39 PM on its own line and Cancel (pane \"Feed · 10:39 PM\"). It shows the nudges −15m, −10m, −5m and +5m, with +5m disabled. It offers Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food and Just the time. Home behind it showed \"No feeds yet\" and \"Start sleep\" (awake, nothing logged).",
+      "why": "Home showed the baby awake (\"Start sleep\" offered) with nothing logged (\"No feeds yet\", Today: 0 feeds). After tapping Feed, a bottom sheet opened titled \"Feed\" over the time line \"11:58 PM\" (the time now; pane \"Feed · 11:58 PM\"), with Cancel at the end. It shows the nudges −15m, −10m, −5m and +5m; +5m is greyed and read as \"5 minutes later · button, disabled\". The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food, and Just the time.",
+      "data": [
+        "a fresh US install with onboarding skipped and nothing logged"
+      ],
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 956,527",
           "file": "01-opening-the-feed-sheet/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 363,712",
           "file": "01-opening-the-feed-sheet/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,429",
           "file": "01-opening-the-feed-sheet/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 288,22",
           "file": "01-opening-the-feed-sheet/step-04.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "01-opening-the-feed-sheet/step-05.png"
         }
       ]
     },
@@ -33,7 +40,7 @@
       "file": "02-nudging-the-feed-earlier/final.png",
       "doc": "02-nudging-the-feed-earlier/README.md",
       "ok": true,
-      "why": "After tapping −15m then −5m, the sheet's time line reads \"10:20 PM · was 10:40 PM\", 20 minutes before the stamp, followed by \"was\" and the time the sheet opened. The +5m chip is shown enabled, like the other nudges, and is read as \"5 minutes later · button\" with no disabled state.",
+      "why": "After tapping −15m and then −5m, the time line under \"Feed\" reads \"11:39 PM · was 11:59 PM\", 20 minutes before the stamp, followed by \"was\" and the time the sheet opened. The +5m chip looks like the other nudges, and the screen reader lists it as an ordinary \"5 minutes later · button\", not disabled, so it can be tapped again.",
       "steps": [
         {
           "action": "click at 264,322",
@@ -58,18 +65,18 @@
       "dir": "03-logging-food",
       "file": "03-logging-food/final.png",
       "doc": "03-logging-food/README.md",
-      "ok": true,
-      "why": "After tapping Food the sheet closed and no receipt appeared. The Lamp reads \"Last fed\" over \"15m\" with \"10:26 PM · Food\" (spoken \"Last feed, food, 15 minutes ago, at 10:26 PM\"), and Today shows 1 feed.",
+      "ok": false,
+      "why": "After tapping Food the sheet closed with no receipt, and the Lamp reads \"Last fed\" 15m with \"11:45 PM · Food\". But Today still reads \"0 feeds\" (spoken \"Today: 0 feeds, 0 pee, 0 poop\") even after waiting; the scenario says Today counts 1 feed. Home also shows \"Couldn't save · Tap to retry\".",
       "data": [
-        "a food feed logged from the Feed sheet, nudged back 15 minutes with −15m, at 10:26 PM"
+        "a food feed logged from the Feed sheet, nudged back 15 minutes to 11:45 PM"
       ],
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "03-logging-food/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 159,429",
           "file": "03-logging-food/step-02.png"
         },
         {
@@ -77,7 +84,7 @@
           "file": "03-logging-food/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 85,552",
           "file": "03-logging-food/step-04.png"
         },
         {
@@ -87,6 +94,10 @@
         {
           "action": "click at 159,575",
           "file": "03-logging-food/step-06.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-logging-food/step-07.png"
         }
       ]
     },
@@ -96,30 +107,18 @@
       "file": "04-logging-just-the-time/final.png",
       "doc": "04-logging-just-the-time/README.md",
       "ok": true,
-      "why": "After tapping Just the time the Feed sheet closed. The Lamp reads \"Last fed\" over \"1 m\" with \"10:41 PM\" under it and no type (no \"· Food\"); the screen reader reads \"Last feed, 1 minute ago, at 10:41 PM\". The clock's minute had moved past the feed's 10:41, so it shows 1 m rather than \"just now\". Today counts 1 feed. The \"Couldn't save\" banner is the harness's note about missing Play services, which the scenario doesn't mention.",
+      "why": "After tapping Just the time the Feed sheet closed. The Lamp on Home reads \"Last fed\" over \"just now\" with the time line \"12:00 AM\" and no type after it. The screen reader reads it as \"Last feed, just now, at 12:00 AM\", with no type spoken.",
       "data": [
-        "one feed with no type, logged at 10:41 PM from the Feed sheet with Just the time"
+        "a feed logged with Just the time at 12:00 AM"
       ],
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 85,553",
           "file": "04-logging-just-the-time/step-01.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "04-logging-just-the-time/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "04-logging-just-the-time/step-03.png"
-        },
-        {
-          "action": "click at 85,553",
-          "file": "04-logging-just-the-time/step-04.png"
-        },
-        {
           "action": "click at 159,641",
-          "file": "04-logging-just-the-time/step-05.png"
+          "file": "04-logging-just-the-time/step-02.png"
         }
       ]
     }

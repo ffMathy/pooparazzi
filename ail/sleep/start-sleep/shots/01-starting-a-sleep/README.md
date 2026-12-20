@@ -1,6 +1,6 @@
 # StartSleep · starting a sleep
 
-✅ **Holds.** After tapping Start sleep, the receipt shows "Sleep started" over the time now, "10:33 PM", with Undo at the end of that row. Under it are the nudges −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and TalkBack reads it as "5 minutes later · button, disabled". The sleep button now reads "Woke up, end sleep · Asleep since 10:33 PM". The Lamp reads "Asleep", with "just now" and 10:33 PM, the time now.
+✅ **Holds.** After tapping Start sleep, everything the scenario asks for is on screen. The receipt sheet shows "Sleep started" over "11:52 PM" (the time now), with Undo beside it. The nudges −15m, −10m, −5m and +5m sit in one row, with +5m dimmed and read as disabled ("5 minutes later · button, disabled"). Edit and Done are in the last row. The sleep button is read as "Woke up, end sleep · Asleep since 11:52 PM". The Lamp reads "Asleep", "just now", since 11:52 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ And the Lamp reads "Asleep" since the time now, "just now" while the minute hasn
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh install (New: US) with onboarding skipped, then one sleep started at 11:52 PM
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,9 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 159,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 159,641
 
 <img src="final.png" width="512" alt="starting a sleep: the final screen">

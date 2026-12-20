@@ -74,7 +74,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "89b5f6c74f4f09440c709d77b03593a9bb6784ffae3a99f6ebe36bbff74f57bc",
+      "key": "4e3f07fc8bc8a9f5db9133973b87d02066492e5b774fee107f8c8c96b4aa1f54",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -314,7 +314,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "bec79df1fb6de89d03eb6fc1d78e9f9d8fc7953d086442332abd1d89bc9dae92"
+      "key": "f3e14b63d12cbdd82c42aacd768d8a2c790fe45cafa4da30e8343b9ab01c6947"
     },
     "PoopDetails": {
       "key": "c60458f5161cf8d3db169aa953637bb9b8d0dc5df8cc667c6f1e903741af1a79",
@@ -406,7 +406,7 @@
       ]
     },
     "Sleep": {
-      "key": "2278eca61e4842b9ad7dbad4e0b20aa9911cda5b74d4f33ccc2f6a25c746b650",
+      "key": "f8c13b92417e59145271a566f8e22a8612738d0aa73f2fe81b5f9bafece71412",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]
@@ -421,7 +421,7 @@
       ]
     },
     "StartSleep": {
-      "key": "be8105525d3d970488392a42a68e75c4bb3ffcd87e6d02679d78ae17e20f74f2",
+      "key": "62fbca1ecc37991dffddcc40c213cd69b2010ec8e108a2e5f8172f124b962e5e",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
@@ -483,7 +483,7 @@
       ]
     },
     "WakeUp": {
-      "key": "b9cf9d65c225f42041390b9eaf5f7fcc20648cba03f7f3ce0133116f90b43276",
+      "key": "44ede03684d4fb8880b6355206186a54b871b02dbd787866a31e08ee0bb43be6",
       "tests": [
         "waking up",
         "undoing a wake-up",

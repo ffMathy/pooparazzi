@@ -7,7 +7,10 @@
       "file": "01-starting-a-sleep/final.png",
       "doc": "01-starting-a-sleep/README.md",
       "ok": true,
-      "why": "After tapping Start sleep, the receipt shows \"Sleep started\" over the time now, \"10:33 PM\", with Undo at the end of that row. Under it are the nudges −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and TalkBack reads it as \"5 minutes later · button, disabled\". The sleep button now reads \"Woke up, end sleep · Asleep since 10:33 PM\". The Lamp reads \"Asleep\", with \"just now\" and 10:33 PM, the time now.",
+      "why": "After tapping Start sleep, everything the scenario asks for is on screen. The receipt sheet shows \"Sleep started\" over \"11:52 PM\" (the time now), with Undo beside it. The nudges −15m, −10m, −5m and +5m sit in one row, with +5m dimmed and read as disabled (\"5 minutes later · button, disabled\"). Edit and Done are in the last row. The sleep button is read as \"Woke up, end sleep · Asleep since 11:52 PM\". The Lamp reads \"Asleep\", \"just now\", since 11:52 PM.",
+      "data": [
+        "a fresh install (New: US) with onboarding skipped, then one sleep started at 11:52 PM"
+      ],
       "steps": [
         {
           "action": "click at 363,712",
@@ -24,10 +27,6 @@
         {
           "action": "click at 159,641",
           "file": "01-starting-a-sleep/step-04.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-starting-a-sleep/step-05.png"
         }
       ]
     },
@@ -37,26 +36,15 @@
       "file": "02-nudging-the-start-earlier/final.png",
       "doc": "02-nudging-the-start-earlier/README.md",
       "ok": true,
-      "why": "After −15m then −5m, the receipt's time line reads \"10:14 PM · was 10:34 PM\": 20 minutes ago, then \"was\" and the time now. The Lamp reads \"Asleep\" with \"20m\" and \"10:14 PM\" (screen reader: \"Asleep, 20 minutes, since 10:14 PM\").",
-      "data": [
-        "a sleep started at 10:34 PM, then nudged −15m and −5m to 10:14 PM"
-      ],
+      "why": "After −15m then −5m, the receipt's time line reads \"11:32 PM · was 11:52 PM\": 20 minutes before the start time 11:52 PM, then \"was\" and that time. The Lamp reads \"Asleep\" with \"21 m\" since 11:32 PM. The clock minute has turned since the start, which the scenario allows (\"21m\" once the minute turns). The screen reader confirms \"Asleep, 21 minutes, since 11:32 PM\".",
       "steps": [
         {
-          "action": "click at 263,540",
+          "action": "click at 52,591",
           "file": "02-nudging-the-start-earlier/step-01.png"
         },
         {
-          "action": "click at 159,641",
-          "file": "02-nudging-the-start-earlier/step-02.png"
-        },
-        {
-          "action": "click at 52,591",
-          "file": "02-nudging-the-start-earlier/step-03.png"
-        },
-        {
           "action": "click at 196,591",
-          "file": "02-nudging-the-start-earlier/step-04.png"
+          "file": "02-nudging-the-start-earlier/step-02.png"
         }
       ]
     },
@@ -66,22 +54,30 @@
       "file": "03-done-keeps-the-sleep-running/final.png",
       "doc": "03-done-keeps-the-sleep-running/README.md",
       "ok": true,
-      "why": "After tapping Done the receipt sheet is closed: Home shows with no bottom sheet. The sleep button still reads \"Woke up\", and the Lamp shows \"Asleep\", \"just now\", since 10:34 PM, so the sleep keeps running.",
+      "why": "After I tapped Done, the receipt is gone and Home shows again. The sleep button reads \"Woke up\" and the Lamp still reads \"Asleep\" since 11:53 PM, so the sleep keeps running.",
       "data": [
-        "a sleep started at 10:34 PM with Start sleep, after undoing the earlier nudged sleep"
+        "a sleep started at 11:53 PM on a freshly installed US app"
       ],
       "steps": [
         {
-          "action": "click at 263,540",
+          "action": "click at 363,712",
           "file": "03-done-keeps-the-sleep-running/step-01.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 160,429",
           "file": "03-done-keeps-the-sleep-running/step-02.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 288,22",
           "file": "03-done-keeps-the-sleep-running/step-03.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "03-done-keeps-the-sleep-running/step-04.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-done-keeps-the-sleep-running/step-05.png"
         }
       ]
     },
@@ -91,9 +87,9 @@
       "file": "04-undoing-a-sleep-start/final.png",
       "doc": "04-undoing-a-sleep-start/README.md",
       "ok": true,
-      "why": "0.6 s after tapping Undo (watched screen 1) the receipt is gone. An \"Undone\" card with the undo icon stands where Today was, and the sleep button reads \"Start sleep\" again. The notice is still there at 1.1, 1.6 and 2.1 s. By 2.6 s it is gone and the Today row (0 feeds, 0 pee, 0 poop) is back, as the screen shows now. That fits a notice that lasts two seconds.",
+      "why": "After Undo the receipt closed (gone by 1.1 s) and the notice card read \"Undone\" in place of Today. The sleep button reads \"Start sleep\" again. The notice still showed at 2.1 s after the tap and was gone at 2.6 s, replaced by Today (0 feeds, 0 pee, 0 poop, <1m sleep), about two seconds after it appeared.",
       "data": [
-        "a sleep started from Home with Start sleep, then undone from its receipt"
+        "a fresh US install (New: US), onboarding skipped, then one sleep started from Home and undone"
       ],
       "steps": [
         {
@@ -154,9 +150,9 @@
       "file": "05-edit-opens-the-sleep/final.png",
       "doc": "05-edit-opens-the-sleep/README.md",
       "ok": true,
-      "why": "After tapping Edit the receipt is gone and the \"Edit sleep\" sheet is open (Today · Sat 19 Dec). Fell asleep reads 10:35 PM, the time the sleep was started just now, with Duration <1m and the Lamp saying \"Asleep since 10:35 PM\". Woke up reads \"Still asleep\" with an End now button.",
+      "why": "After tapping Edit the receipt is gone and the \"Edit sleep\" sheet is open. Fell asleep reads 11:54 PM, the time the sleep was just started; the Lamp says \"Asleep, less than a minute, since 11:54 PM\". Woke up reads \"Still asleep\".",
       "data": [
-        "a sleep started at 10:35 PM today by tapping Start sleep on Home"
+        "a sleep started just now (11:54 PM) from Home with Start sleep"
       ],
       "steps": [
         {
@@ -168,7 +164,7 @@
           "file": "05-edit-opens-the-sleep/step-02.png"
         },
         {
-          "action": "click at 63,647",
+          "action": "click at 62,647",
           "file": "05-edit-opens-the-sleep/step-03.png"
         }
       ]
