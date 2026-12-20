@@ -493,19 +493,19 @@
       ]
     },
     "Watch": {
-      "key": "21d8dcb031e8d8e83a93f30f43b5df574628bf938ad636f04b20f99c4004d696",
+      "key": "66ada92c87dbfaf09d03a9a5550bb2de20b65dcf28ec45874540f6b578886486",
       "elsewhere": [
         {
           "test": "a fresh watch has nothing logged",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator, freshly installed"
+          "needs": "the Pooparazzi Wear OS watch app on a watch or Wear OS emulator, freshly installed"
         },
         {
           "test": "main shows how long since the last feed and diaper",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
           "test": "main while the baby sleeps",
-          "needs": "the Pooparazzi Wear OS watch app on a Wear OS watch or watch emulator"
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
           "test": "main after waking up",
@@ -605,7 +605,7 @@
       ]
     },
     "WatchFeed": {
-      "key": "dc6ea35d9e5b102cbd96135f88c9504d859d2467cc738adecb74e3cca77f7736",
+      "key": "84e14f3e330a68a061f8d01762aef5d2bb7e0d7555a9b69ce00562f06723db82",
       "elsewhere": [
         {
           "test": "the feed type screen",
@@ -613,19 +613,19 @@
         },
         {
           "test": "logging food on the watch",
-          "needs": "a Wear OS watch (or watch emulator) running the Pooparazzi watch app"
+          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
           "test": "logging just the time of a feed",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app"
         },
         {
           "test": "the same feed twice within five seconds",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
         },
         {
           "test": "swiping back from feed type logs nothing",
-          "needs": "the Pooparazzi Wear OS watch app, running on a Wear OS watch or watch emulator"
+          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app"
         }
       ],
       "on": [
@@ -633,7 +633,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "affdf3e2a30f7f936c81ac4909957f056ddcc8e71b453a842dd868df7738c044",
+      "key": "431e6d28ec78ca6eef90437b26b29fe71c6b4d17a70689509df60f6f939e26f9",
       "elsewhere": [
         {
           "test": "logged closes after five seconds",
@@ -641,11 +641,11 @@
         },
         {
           "test": "logged ignores taps for its first second",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or watch emulator"
         },
         {
           "test": "tapping the background closes logged",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator"
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
           "test": "undo takes a watch log back",
@@ -653,23 +653,23 @@
         },
         {
           "test": "undoing a wake-up resumes the sleep",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator"
         },
         {
           "test": "a feed during a sleep wakes the baby too",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app"
         },
         {
           "test": "undoing a feed during a sleep leaves the sleep running",
-          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or watch emulator) running the Pooparazzi watch app"
         },
         {
           "test": "a log within a minute of falling asleep cancels the sleep",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator"
+          "needs": "a Wear OS watch (or watch emulator) running the Pooparazzi watch app"
         },
         {
           "test": "logged says the log is kept on the watch",
-          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app, with its paired phone out of reach"
+          "needs": "the Pooparazzi Wear OS watch app on a watch or watch emulator, with the paired phone out of reach"
         }
       ],
       "on": [
@@ -704,27 +704,27 @@
       ]
     },
     "WatchSide": {
-      "key": "71d56d26520280e9ba67e0cbf5297a3056fef4bfb38b766973f32347f67db90b",
+      "key": "5a821164d71a52be37d22a01656a0d272cd73a69452fdd2c2dbfb611d183a60e",
       "elsewhere": [
         {
           "test": "the side screen",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, set to US English"
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator set to US English"
         },
         {
           "test": "ticking both sides records their order",
-          "needs": "a Wear OS watch (round, about 227dp) running the Pooparazzi watch app, set to US English"
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, set to US English"
         },
         {
           "test": "unticking a side moves the other one first",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator (227dp round, set to US English)"
+          "needs": "A Wear OS watch (US English) running the Pooparazzi watch app, with TalkBack for the spoken text"
         },
         {
           "test": "saving a breast feed with no side",
-          "needs": "the Pooparazzi Wear OS watch app on a watch or Wear OS emulator (set to US English)"
+          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
         },
         {
           "test": "swiping back from side returns to feed type",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, set to US English"
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or watch emulator set to US English"
         }
       ],
       "on": [
@@ -732,23 +732,23 @@
       ]
     },
     "WatchSleep": {
-      "key": "6152079d2244405876295b3f35b181a2ba4abc1a7f8e589e7ce5bca58d4267b6",
+      "key": "1db0884011f4cf112242d461329edbfaca05848f6653ebd98548d681c3fc6c1d",
       "elsewhere": [
         {
           "test": "starting a sleep on the watch",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator"
+          "needs": "A Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
         },
         {
           "test": "a second tap within two seconds changes nothing on the watch",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "Pooparazzi's Wear OS watch app, on a watch or a Wear OS emulator"
         },
         {
           "test": "waking up on the watch",
-          "needs": "a Wear OS watch (or Wear emulator) running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
           "test": "waking up within a minute cancels the sleep on the watch",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, paired with the phone"
         }
       ],
       "on": [
@@ -788,7 +788,7 @@
       ]
     },
     "WatchTime": {
-      "key": "8fc4b754e19b3904d02ebb878b760d7dab587590fc6370964da83223bf241389",
+      "key": "45a74fe3d04cacea92bae2949f2f9b70dabe9ccb145f67e928b321676e12a18a",
       "elsewhere": [
         {
           "test": "moving a feed's time",
@@ -796,39 +796,39 @@
         },
         {
           "test": "moving a feed's time back ten minutes",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
           "test": "the crown moves the time a minute a step",
-          "needs": "the Pooparazzi Wear OS watch app on a watch (or a Wear OS emulator) with a rotating crown or bezel"
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator with a rotary crown"
         },
         {
           "test": "turning the crown on logged opens time",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator with a rotary crown"
+          "needs": "a Wear OS watch (or Wear OS emulator) with a rotating crown or bezel, running the Pooparazzi watch app"
         },
         {
           "test": "swiping back from time keeps the time",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, with a crown and swipe-back"
-        },
-        {
-          "test": "a feed moved back during a sleep ends it at the moved time",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with its crown and edge button"
-        },
-        {
-          "test": "a feed moved to before the sleep began leaves it running",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or a Wear OS emulator, with a crown"
-        },
-        {
-          "test": "a diaper moved to before the sleep began leaves it running",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator"
-        },
-        {
-          "test": "moving a sleep's start",
           "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
         },
         {
+          "test": "a feed moved back during a sleep ends it at the moved time",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
+        },
+        {
+          "test": "a feed moved to before the sleep began leaves it running",
+          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with a crown"
+        },
+        {
+          "test": "a diaper moved to before the sleep began leaves it running",
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
+        },
+        {
+          "test": "moving a sleep's start",
+          "needs": "the Pooparazzi Wear OS watch app on a watch or Wear OS emulator"
+        },
+        {
           "test": "moving a running sleep's start from main",
-          "needs": "a Wear OS watch (or emulator) running the Pooparazzi watch app"
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator"
         },
         {
           "test": "the crown on main moves a running sleep's start",
@@ -836,11 +836,11 @@
         },
         {
           "test": "the crown on main does nothing while awake",
-          "needs": "the Pooparazzi Wear OS watch app on a Wear OS watch or emulator with a rotary crown"
+          "needs": "a Wear OS watch (or Wear OS emulator) with a rotary crown, running Pooparazzi's watch app"
         },
         {
           "test": "a wake-up stays a minute after the sleep's start",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator with a rotating crown"
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
         }
       ],
       "on": [
