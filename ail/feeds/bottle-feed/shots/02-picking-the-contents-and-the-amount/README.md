@@ -1,6 +1,6 @@
 # BottleFeed · picking the contents and the amount
 
-✅ **Holds.** Formula shows a check and is filled as the picked choice, with Milk not picked. After sliding the amount 12 steps it read "120 ml" (seen before step 14). With the thumb at the slider's end it now reads "300 ml", and the +5m nudge and the rest of the sheet are unchanged.
+❌ **Does not hold.** Formula was picked and the amount read "120 ml" after 12 steps. But at the slider's end the amount reads "290 ml", not "300 ml" as the scenario says. I dragged the thumb past the track's end, tapped the end dot and pressed End, and every time it stayed at 290 ml. The thumb stops short of the track's end dot.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 439,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 439,711">
+2. after: click at 439,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 439,712">
 
 3. after: click at 159,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
@@ -43,18 +43,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 215,473<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 215,473">
 
-8. after: drag from 21,592 to 131,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,592 to 131,592">
+8. after: drag from 21,591 to 129,591<br>
+   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,591 to 129,591">
 
-9. after: drag from 115,592 to 134,592<br>
-   <img src="step-09.png" width="512" alt="step 9: after: drag from 115,592 to 134,592">
+9. after: drag from 115,591 to 133,591<br>
+   <img src="step-09.png" width="512" alt="step 9: after: drag from 115,591 to 133,591">
 
-10. after: click at 133,592<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 133,592">
+10. after: click at 133,591<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 133,591">
 
-11. after: drag from 133,592 to 305,592<br>
-   <img src="step-11.png" width="512" alt="step 11: after: drag from 133,592 to 305,592">
+11. after: drag from 133,591 to 305,591<br>
+   <img src="step-11.png" width="512" alt="step 11: after: drag from 133,591 to 305,591">
 
-**The screen it ended on**, after: drag from 283,592 to 318,592
+**The screen it ended on**, after: press End
 
 <img src="final.png" width="512" alt="picking the contents and the amount: the final screen">

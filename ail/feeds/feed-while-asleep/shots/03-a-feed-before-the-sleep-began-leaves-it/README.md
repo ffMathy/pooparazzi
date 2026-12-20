@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed before the sleep began leaves it running
 
-✅ **Holds.** After tapping Just the time on the Feed sheet nudged back 25 minutes, Home shows "Last fed 26m · 10:33 PM", before the sleep began. The Lamp still reads "Asleep", 21 m, since 10:38 PM, which is the sleep's start. The sleep button reads "Woke up" (TalkBack: "Woke up, end sleep · Asleep since 10:38 PM"). Today counts 1 feed and 21m sleep.
+✅ **Holds.** After Just the time on a sheet nudged to 2:07 AM, Last fed reads "25m · 2:07 AM" and Today counts 1 feed. The sleep keeps running: the Lamp reads "Asleep" 20m with the clock at 2:12 AM, its start, and the sleep button reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sleep keeps running: the Lamp reads "Asleep" since its start, and the s
 
 **Test data**
 
-- a fresh US install with a sleep started 20 minutes before (10:38 PM), still running
-- a feed logged as Just the time at 10:33 PM, nudged back 25 minutes (−15m, −10m)
+- a fresh install with a sleep started 20 minutes ago (2:12 AM, now 2:32 AM), still running
+- a feed logged as just the time at 2:07 AM, before the sleep began
 
 **Steps** (5)
 
@@ -34,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 52,347<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 52,347">
 
-5. after: click at 125,347<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 125,347">
+5. after: click at 124,347<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 124,347">
 
 **The screen it ended on**, after: click at 159,641
 

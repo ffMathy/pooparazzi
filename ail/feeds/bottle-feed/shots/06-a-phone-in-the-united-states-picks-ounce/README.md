@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On a US phone the Bottle step's slider read "4 fl oz" at 8 steps. This was seen after step 9, where the amount went from 3.5 to 4 fl oz. Now that the slider is dragged to its end, the amount reads "10 fl oz" and "5 minutes later" is disabled. Reaching 8 steps took more than one action: a drag landed on 3.5 fl oz, then a tap on the track moved it one step on.
+✅ **Holds.** On a US phone in the Bottle step, the amount read "4 fl oz" after the slider moved 8 steps of ½ fl oz. With the thumb now at the slider's end, the amount reads "10 fl oz", and the screen reader also reads "Amount · 10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -36,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: click at 159,502<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,502">
+6. after: click at 160,503<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 160,503">
 
 7. after: drag from 21,592 to 129,592<br>
    <img src="step-07.png" width="512" alt="step 7: after: drag from 21,592 to 129,592">

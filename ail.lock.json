@@ -173,7 +173,7 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "ba0790766d1835cc71e0bc7276cd3fe2a57a8a60b0a1171023580fe26782e1a7",
+      "key": "152524ec5c7073ecf81aa43d175ad1e5016057d4f79289c2a288aaff1f0a28ae",
       "tests": [
         "the sheet says the sleep will end",
         "a nudge to before the sleep began hides the note",
@@ -279,7 +279,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "73a2218799388afe5ed3c4497d2380b7119e72fa98951a03d332b06332d7eaaf",
+      "key": "aa337401f537a04c6d9d07eaa14e778638e36cfefb91d105cc7e1ed999b076e2",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -317,7 +317,7 @@
       "key": "3a7c36647e51de8a829de3ab07853f72e497d2188a1f33eac9be66ec1deb3105"
     },
     "PoopDetails": {
-      "key": "c4ba26453b114954426dbd9dc8fcad6f1e6f9ec2fd5c83455a8a36eab8723722",
+      "key": "dab0892f60553f71170bf5229068f44c77c525b55bae2509241109dbd3465298",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
@@ -351,7 +351,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "40f753f7a8c1a1abb86dd5efaedeb56c9b5f35ab9c558eb0bfaf971efe6abad2",
+      "key": "87e615639536621ac48372e7655e5efe458f5de8465b806e19f41cc046206792",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"
