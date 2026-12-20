@@ -339,12 +339,31 @@
       ]
     },
     "QuickWidget": {
-      "key": "f73e69a694e15bb16352b90a4b592ac6f25d52acce2f0e2aa6276524695ce1c7",
-      "e2e": [
-        "the sleep button logs in place",
-        "Feed on the quick widget opens the Feed sheet",
-        "the quick widget shows three labelled buttons",
-        "a narrow quick widget shows icons only"
+      "key": "0b8d23524ba0ef7b77be3b0eb1370897378c9b7457cec23c1115fec0eb89de4c",
+      "elsewhere": [
+        {
+          "test": "the quick widget shows three labelled buttons",
+          "needs": "An Android phone (or emulator) with a home-screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget and resize it to 260 × 100"
+        },
+        {
+          "test": "the sleep button logs in place",
+          "needs": "an Android phone (or emulator with a launcher) where the Pooparazzi 3×1 'Feed, diaper and sleep' widget can be placed on the home screen at 260 × 100"
+        },
+        {
+          "test": "the quick widget's background moves a running sleep's start",
+          "needs": "an Android phone or emulator with a home screen, to place the 3×1 \"Feed, diaper and sleep\" widget at 260 × 100"
+        },
+        {
+          "test": "a narrow quick widget shows icons only",
+          "needs": "An Android phone (or emulator) with a home screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget at 180 × 100"
+        },
+        {
+          "test": "Feed on the quick widget opens the Feed sheet",
+          "needs": "An Android phone (or emulator) with a home-screen launcher, to place the 3×1 'Feed, diaper and sleep' widget at 260 × 100"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "RemoveBaby": {
@@ -908,12 +927,27 @@
       ]
     },
     "Widgets": {
-      "key": "ace78a6fe348d4b0350291199d08f0ccbc000fb92932081df406eb6369a46463",
-      "e2e": [
-        "what the sheets log shows on the widget",
-        "Feed on a widget opens the Feed sheet",
-        "the widget's background opens Home",
-        "Diaper on a widget opens the Diaper sheet"
+      "key": "6a9474ed2cfb2275210005f33fee6d3274000d57f67e727384039ab8a95329e6",
+      "elsewhere": [
+        {
+          "test": "Feed on a widget opens the Feed sheet",
+          "needs": "An Android phone (or emulator) with a launcher, with the Pooparazzi \"Log and status\" 4×2 widget placed on its home screen"
+        },
+        {
+          "test": "Diaper on a widget opens the Diaper sheet",
+          "needs": "An Android phone (or emulator) with a launcher, the Pooparazzi 4×2 \"Log and status\" widget placed on its home screen"
+        },
+        {
+          "test": "what the sheets log shows on the widget",
+          "needs": "An Android phone (or emulator) with a launcher, with the app's 4×2 \"Log and status\" widget added to the home screen"
+        },
+        {
+          "test": "the widget's background opens Home",
+          "needs": "An Android phone with a launcher home screen where the Pooparazzi 4×2 \"Log and status\" widget can be added"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WokenByLog": {
