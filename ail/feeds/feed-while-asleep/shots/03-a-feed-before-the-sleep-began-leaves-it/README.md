@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed before the sleep began leaves it running
 
-✅ **Holds.** After Just the time on a sheet nudged to 2:07 AM, Last fed reads "25m · 2:07 AM" and Today counts 1 feed. The sleep keeps running: the Lamp reads "Asleep" 20m with the clock at 2:12 AM, its start, and the sleep button reads "Woke up".
+✅ **Holds.** After tapping Just the time with the sheet at 4:51 AM, Last fed reads "25m · 4:51 AM". The Lamp still reads "Asleep", 21 m since 4:55 AM, which is the sleep's start. The sleep button still reads "Woke up". The screen reader panel still lists the Feed sheet, but no sheet shows on screen, so the panel looks stale.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sleep keeps running: the Lamp reads "Asleep" since its start, and the s
 
 **Test data**
 
-- a fresh install with a sleep started 20 minutes ago (2:12 AM, now 2:32 AM), still running
-- a feed logged as just the time at 2:07 AM, before the sleep began
+- a sleep running since 4:55 AM, logged with "sleep 20m to now"
+- a feed at 4:51 AM, saved through Just the time
 
 **Steps** (5)
 
@@ -25,14 +25,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 264,298<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 264,298">
 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 52,347<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 52,347">
+4. after: click at 53,347<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 53,347">
 
 5. after: click at 124,347<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 124,347">

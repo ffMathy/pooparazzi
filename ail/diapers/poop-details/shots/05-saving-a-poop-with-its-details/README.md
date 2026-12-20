@@ -1,6 +1,6 @@
 # PoopDetails · saving a poop with its details
 
-✅ **Holds.** After Save, Home's diaper row read "Both" (2:43 AM) with no colour or texture shown. History now lists the change as "Pee + poop" over "2:43 AM · Pale · Seedy", which the screen reader also reads as "Pee and poop, 2:43 AM, Pale, Seedy".
+✅ **Holds.** After Save, Home's diaper row read "Both" with only its time (2m · 5:30 AM) and no colour or texture. History now lists "Pee + poop" over "5:30 AM · Pale · Seedy".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And History lists it as "Pee + poop" over the change's time, "Pale" and "Seedy"
 
 **Test data**
 
-- a diaper change logged now with Pee and Poop ticked, colour Pale and texture Seedy
+- a diaper change at 5:30 AM with Pee and Poop ticked, colour Pale, texture Seedy
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,12 +34,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 144,511<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 144,511">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: click at 233,647<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 233,647">
 
-6. after: click at 204,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 204,27
 
 <img src="final.png" width="512" alt="saving a poop with its details: the final screen">

@@ -1,6 +1,6 @@
 # Diapers · saving with nothing ticked logs a plain change
 
-✅ **Holds.** After tapping Save with nothing ticked, Home's diaper row reads "Diaper" over "just now · 2:41 AM". The screen reader also reads it as "Last diaper, just now, at 2:41 AM". Today shows 0 pee and 0 poop. A "Couldn't save · Tap to retry" item comes from the phone having no Play services, as the harness notes; the scenario doesn't mention it.
+✅ **Holds.** After Save with nothing ticked, Home's diaper row reads "Diaper" over "just now · 5:28 AM" (spoken "Last diaper, just now, at 5:28 AM"), and Today shows 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Today counts 0 pee and 0 poop
 
 **Test data**
 
-- a fresh US install, onboarding skipped, with one plain diaper change saved at 2:41 AM with nothing ticked
+- a fresh US install where the only log is a plain diaper change at 5:28 AM, with nothing ticked
 
 **Steps** (5)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 364,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">

@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · cancel logs nothing
 
-✅ **Holds.** After tapping Cancel the sheet closed and the Lamp still read "No feeds yet" (seen before step 8). Tapping Feed right away opened the sheet again: "Feed · 2:35 AM" showed 0.4 s after the tap, and its rows were usable from 0.8 s. The Lamp still reads "Last fed, No feeds yet".
+✅ **Holds.** After Cancel the sheet closed and the Lamp still read "No feeds yet" (step 8's screen), so nothing was logged. Tapping Feed right after brought the Feed sheet back within 0.4 s: the screen reader lists "window: Feed · 5:19 AM". By 0.6 s it was on screen with Cancel, the time nudges, and Breast, Bottle, Food and Just the time. There was no cooldown, so Feed opened the sheet again at once.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 85,553<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
 
 8. 👁 watched, 0.4 s after click at 85,553<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.4 s after click at 85,553">
@@ -49,8 +49,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 0.6 s after click at 85,553<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 85,553">
 
-10. 👁 watched, 0.8 s after click at 85,553<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.8 s after click at 85,553">
+10. 👁 watched, 0.9 s after click at 85,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.9 s after click at 85,553">
 
 11. 👁 watched, 1.1 s after click at 85,553<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 85,553">

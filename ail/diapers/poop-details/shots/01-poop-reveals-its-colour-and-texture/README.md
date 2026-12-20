@@ -1,6 +1,6 @@
 # PoopDetails · poop reveals its colour and texture
 
-✅ **Holds.** With Poop ticked (checkbox shown checked, sheet time is now since +5m is disabled), "Colour" shows Yellow, Green, Brown, Black, Red, Pale and "Texture" shows Watery, Seedy, Mushy, Formed, Hard. No chip is filled or checked (screen reader reads them as plain buttons), and no hint text shows under the chips.
+✅ **Holds.** With Poop ticked, the sheet shows "Colour" over Yellow, Green, Brown, Black, Red and Pale, and "Texture" over Watery, Seedy, Mushy, Formed and Hard. No chip is filled or checked, and no doctor hint shows under the chips.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
