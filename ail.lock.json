@@ -4,7 +4,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "20758afe2ce1c7ee30d04dd61cc2ddd4c6e390662802b55f88d2102d8f48b5af",
+      "key": "4a437d48d97f18f36f5e71871f9ff0ba96c758dd2b0608e8ac8e474264ecc267",
       "tests": [
         "what about offers",
         "the font licences"
@@ -17,14 +17,14 @@
       ]
     },
     "AddBaby": {
-      "key": "892670eefb332bf6d7e0a8b14cd3a95962cbb8a28db6e0024f2e2aa0dc0ca5d8",
-      "e2e": [
-        "adding a baby with a birth date",
-        "adding a second baby",
+      "key": "ea0b3f936e69750eec1a074588c167ccd5cc1745b8310dd64d1cb69c7e957668",
+      "tests": [
         "what add a baby asks",
+        "adding a second baby",
+        "adding a baby with a birth date",
         "cancelling adds nothing",
-        "at most eight babies",
-        "an unnamed second baby"
+        "an unnamed second baby",
+        "at most eight babies"
       ]
     },
     "AddPastEntry": {
@@ -47,7 +47,7 @@
       ]
     },
     "Babies": {
-      "key": "4194cece818c946b23ab17e3054db8d3ce1a53e0578a219a7675283a3fd4a008",
+      "key": "75fd495998d202a7bc3946b78dd5f4cd99cef6904802e35b40bcf025fa5af289",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",
@@ -308,7 +308,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "7b081560252139e6258452372cd3b2b921cf168d0a28dfb6dc9fc7d0b7954ad4",
+      "key": "b0de58b213999a847731335b05fc4aff60a05519acb27989269cc6ad1a2801db",
       "tests": [
         "notifications not allowed yet"
       ]
@@ -451,13 +451,13 @@
       ]
     },
     "SwitchBaby": {
-      "key": "4c5bc25ef673b70dc47be0b0812584002b0fb50e04d90f436c43576bd3209959",
-      "e2e": [
+      "key": "a05dd44925466aea48234e89c96b27679179b0d6c8d27374b2a032e6cefbc292",
+      "tests": [
+        "the switch baby sheet",
         "switching to the other baby",
-        "each baby has its own sleep",
-        "history names the current baby",
         "cancelling keeps the baby",
-        "the switch baby sheet"
+        "each baby has its own sleep",
+        "history names the current baby"
       ]
     },
     "TodayGrid": {

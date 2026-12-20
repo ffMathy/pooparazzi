@@ -7,7 +7,67 @@
       "file": "01-removing-asks-first/final.png",
       "doc": "01-removing-asks-first/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping the trash button spoken \"Remove Ida · button\", a dialog shows the title \"Remove Ida?\" and the body \"Their log is deleted from this phone and your watch. This can't be undone.\", with Cancel and Remove buttons (the screen reader also reads Cancel · button and Remove · button).",
+      "data": [
+        "typed “Noa”",
+        "typed “Ida”",
+        "a fresh US install with the first baby named Noa during onboarding",
+        "a second baby, Ida, added in Settings › Babies"
+      ],
+      "steps": [
+        {
+          "action": "click at 363,712",
+          "file": "01-removing-asks-first/step-01.png"
+        },
+        {
+          "action": "type “Noa” at 159,150",
+          "file": "01-removing-asks-first/step-02.png"
+        },
+        {
+          "action": "click at 159,375",
+          "file": "01-removing-asks-first/step-03.png"
+        },
+        {
+          "action": "click at 159,605",
+          "file": "01-removing-asks-first/step-04.png"
+        },
+        {
+          "action": "click at 159,605",
+          "file": "01-removing-asks-first/step-05.png"
+        },
+        {
+          "action": "click at 159,605",
+          "file": "01-removing-asks-first/step-06.png"
+        },
+        {
+          "action": "click at 159,605",
+          "file": "01-removing-asks-first/step-07.png"
+        },
+        {
+          "action": "click at 159,605",
+          "file": "01-removing-asks-first/step-08.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-removing-asks-first/step-09.png"
+        },
+        {
+          "action": "click at 72,317",
+          "file": "01-removing-asks-first/step-10.png"
+        },
+        {
+          "action": "type “Ida” at 159,89",
+          "file": "01-removing-asks-first/step-11.png"
+        },
+        {
+          "action": "click at 275,287",
+          "file": "01-removing-asks-first/step-12.png"
+        },
+        {
+          "action": "click at 282,332",
+          "file": "01-removing-asks-first/step-13.png"
+        }
+      ]
     },
     {
       "test": "cancelling keeps the baby",
@@ -15,7 +75,13 @@
       "file": "02-cancelling-keeps-the-baby/final.png",
       "doc": "02-cancelling-keeps-the-baby/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Cancel in the \"Remove Ida?\" dialog, the dialog closed. The Babies section still lists \"Noa\" and \"Ida\" (Name, Noa and Name, Ida, each with its Remove button).",
+      "steps": [
+        {
+          "action": "click at 191,134",
+          "file": "02-cancelling-keeps-the-baby/step-01.png"
+        }
+      ]
     },
     {
       "test": "removing a baby",
@@ -23,7 +89,24 @@
       "file": "03-removing-a-baby/final.png",
       "doc": "03-removing-a-baby/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Remove, Settings showed the section called \"Baby\" with only Noa's field and no remove button. Back on Home, the top bar reads \"Noa\" with no switcher: there is no chevron, and TalkBack reads \"Noa\" as plain text, not as a button.",
+      "data": [
+        "two babies, Noa and Ida, of which Ida was removed through the \"Remove Ida?\" dialog"
+      ],
+      "steps": [
+        {
+          "action": "click at 282,332",
+          "file": "03-removing-a-baby/step-01.png"
+        },
+        {
+          "action": "click at 263,134",
+          "file": "03-removing-a-baby/step-02.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "03-removing-a-baby/step-03.png"
+        }
+      ]
     },
     {
       "test": "removing the current baby",
@@ -31,7 +114,65 @@
       "file": "04-removing-the-current-baby/final.png",
       "doc": "04-removing-the-current-baby/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After removing Ida (the current baby) in Settings and going back, Home's top bar reads \"Noa\" with no switcher, and the screen reader lists \"Noa\": Home shows Noa.",
+      "data": [
+        "typed “Ida”",
+        "a second baby \"Ida\" added in Settings next to \"Noa\", made the current baby through Home's switcher, then removed in Settings"
+      ],
+      "steps": [
+        {
+          "action": "wait 1.5 s",
+          "file": "04-removing-the-current-baby/step-01.png"
+        },
+        {
+          "action": "click at 73,317",
+          "file": "04-removing-the-current-baby/step-02.png"
+        },
+        {
+          "action": "type “Ida” at 159,89",
+          "file": "04-removing-the-current-baby/step-03.png"
+        },
+        {
+          "action": "click at 275,288",
+          "file": "04-removing-the-current-baby/step-04.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "04-removing-the-current-baby/step-05.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-removing-the-current-baby/step-06.png"
+        },
+        {
+          "action": "click at 40,26",
+          "file": "04-removing-the-current-baby/step-07.png"
+        },
+        {
+          "action": "click at 159,647",
+          "file": "04-removing-the-current-baby/step-08.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "04-removing-the-current-baby/step-09.png"
+        },
+        {
+          "action": "click at 282,332",
+          "file": "04-removing-the-current-baby/step-10.png"
+        },
+        {
+          "action": "click at 263,134",
+          "file": "04-removing-the-current-baby/step-11.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "04-removing-the-current-baby/step-12.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-removing-the-current-baby/step-13.png"
+        }
+      ]
     }
   ]
 }

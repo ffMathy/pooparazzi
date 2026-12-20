@@ -1,6 +1,6 @@
 # Babies · giving and removing a birth date in settings
 
-✅ **Holds.** After OK the pill read "Born" with today's date (Dec 19, 2026) and the why line was gone. After tapping the pill and then Remove, the pill reads "Add birth date" again, as the screen now shows.
+✅ **Holds.** After tapping OK the pill read "Born Dec 20, 2026" (today) and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads "Add birth date" again on the screen now. The line about why a birth date helps has come back too, which fits: no baby has a birth date now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 83,274<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 83,274">
 
-3. after: click at 277,281<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 277,281">
+3. after: click at 41,320<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 41,320">
 
 4. after: click at 278,438<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 278,438">
@@ -38,6 +38,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 98,274<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 98,274">
 
-**The screen it ended on**, after: click at 155,438
+**The screen it ended on**, after: click at 150,438
 
 <img src="final.png" width="512" alt="giving and removing a birth date in settings: the final screen">
