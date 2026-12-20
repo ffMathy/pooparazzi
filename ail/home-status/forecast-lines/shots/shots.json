@@ -7,9 +7,9 @@
       "file": "01-no-forecast-without-a-week-to-go-on/final.png",
       "doc": "01-no-forecast-without-a-week-to-go-on/README.md",
       "ok": true,
-      "why": "After a new install and a feed logged now with Just the time, Home shows \"Last fed just now\". The Feed, Diaper and Start sleep buttons each show only their label, with no second line. The screen reader reads them as \"Feed · button\", \"Diaper · button\" and \"Start sleep · button\", with no forecast.",
+      "why": "After a new install and a feed logged now with Just the time, Home shows Last fed 1 m and Today 1 feed. The Feed, Diaper and Start sleep buttons show only their labels with no second line, and the screen reader reads them as \"Feed · button\", \"Diaper · button\", \"Start sleep · button\" with no forecast.",
       "data": [
-        "a new US install with onboarding skipped, and one feed logged now with Just the time"
+        "a new install (US), with one feed logged now with Just the time"
       ],
       "steps": [
         {
@@ -25,7 +25,7 @@
           "file": "01-no-forecast-without-a-week-to-go-on/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "wait 1.5 s",
           "file": "01-no-forecast-without-a-week-to-go-on/step-04.png"
         },
         {
@@ -40,10 +40,10 @@
       "file": "02-feed-says-when-the-next-feed-is-expected/final.png",
       "doc": "02-feed-says-when-the-next-feed-is-expected/README.md",
       "ok": true,
-      "why": "After New with the logged feeds, Feed's second line reads \"3h 00m\", and the screen reader reads \"next feed in about 3 hours, around 6:14 AM\". The last feed was at 3:14 AM, so that is 3 hours from now.",
+      "why": "After New: US with the logged feeds (4d 08:00, 11:00; 3d and 2d 08:00, 11:00, 14:00; now), Feed's second line reads \"3h 00m\". The screen reader list reads \"next feed in about 3 hours, around 8:54 AM\", and the last feed was 5:54 AM, so that is 3 hours from now.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds (just the time) Wed 16 Dec at 08:00 and 11:00; Thu 17 and Fri 18 Dec at 08:00, 11:00 and 14:00; and one now, Sun 20 Dec 03:14"
+        "feeds 4 days ago at 8:00 and 11:00, 3 and 2 days ago at 8:00, 11:00 and 14:00, and one logged now (Sun 20 Dec 05:54)"
       ],
       "steps": [
         {
@@ -51,7 +51,7 @@
           "file": "02-feed-says-when-the-next-feed-is-expected/step-01.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-02.png"
         }
       ]
@@ -62,15 +62,14 @@
       "file": "03-the-feed-forecast-reads-soon-in-its-last/final.png",
       "doc": "03-the-feed-forecast-reads-soon-in-its-last/README.md",
       "ok": true,
-      "why": "After New: US with the Given logs, Feed's second line under its label reads \"soon\" with the upcoming icon, and the screen reader list reads \"next feed soon · button\". The Logged line shows feeds Wed 16, Thu 17 and Fri 18 Dec at 08:00, 11:00 and 14:00 (four days ago only 08:00 and 11:00) and a feed Sun 20 Dec 00:17, 2h 58m before now (03:15).",
+      "why": "After New: US with the logged feeds (now 05:55; last feed 2:57 AM, 2h 58m ago), Feed's second line reads \"soon\" and the screen reader reads \"next feed soon · button\".",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds at 8:00 and 11:00 four days ago, and at 8:00, 11:00 and 14:00 three and two days ago",
-        "a feed 2 hours 58 minutes ago (12:17 AM)"
+        "feeds Wed 16 Dec 08:00 and 11:00; Thu 17 and Fri 18 Dec 08:00, 11:00 and 14:00; and a feed at 2:57 AM today, 2h 58m before now (05:55)"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,526",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-01.png"
         },
         {
@@ -78,11 +77,11 @@
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-02.png"
         },
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,526",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-03.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 363,711",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-04.png"
         }
       ]
@@ -93,12 +92,12 @@
       "file": "04-the-feed-forecast-reads-now-once-it-is-d/final.png",
       "doc": "04-the-feed-forecast-reads-now-once-it-is-d/README.md",
       "ok": true,
-      "why": "Feed's second line reads \"now\" under its label, and the screen reader list reads \"next feed expected now · button\". The last feed shows as 3h 10m ago (12:05 AM, now 3:15 AM).",
+      "why": "Feed's button shows a second line reading \"now\", and the screen reader reads it as \"next feed expected now · button\". The log shows Wed 16 Dec 08:00 and 11:00, then 08:00, 11:00 and 14:00 on Thu 17 and Fri 18, plus a feed at 02:45 today with now 05:55. Last fed reads 3h 10m.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds Wed 16 Dec at 8:00 and 11:00 (4 days ago)",
-        "feeds Thu 17 Dec and Fri 18 Dec at 8:00, 11:00 and 14:00 (3 and 2 days ago)",
-        "a feed Sun 20 Dec at 00:05 (3h 10m before now)"
+        "feeds four days ago at 8:00 AM and 11:00 AM",
+        "feeds three and two days ago at 8:00 AM, 11:00 AM and 2:00 PM",
+        "a feed 3 hours 10 minutes ago (2:45 AM, now 5:55 AM)"
       ],
       "steps": [
         {
@@ -114,7 +113,7 @@
           "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-03.png"
         },
         {
-          "action": "click at 363,711",
+          "action": "click at 364,711",
           "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-04.png"
         }
       ]
@@ -125,11 +124,10 @@
       "file": "05-diaper-says-when-the-next-poop-is-expect/final.png",
       "doc": "05-diaper-says-when-the-next-poop-is-expect/README.md",
       "ok": true,
-      "why": "Diaper's second line reads \"12h 00m\". TalkBack reads \"next poop in about 12 hours, around 3:16 PM · button\", and the poop logged now is at 3:16 AM, so that is 12 hours from now.",
+      "why": "Diaper's second line reads \"12h 00m\", and TalkBack reads \"next poop in about 12 hours, around 5:56 PM\", 12 hours after the poop logged now at 5:56 AM.",
       "data": [
         "typed “poop 4d 09:00; poop 4d 21:00; poop 3d 0…”",
-        "poop diapers at 9:00 AM and 9:00 PM on Wed 16 to Sat 19 Dec, on a new US install",
-        "a poop diaper logged now (Sun 20 Dec, 3:16 AM)"
+        "a new US install with poop diapers at 9:00 AM and 9:00 PM on each of the last four days (16–19 Dec), and a poop diaper logged now (Sun 20 Dec 5:56 AM)"
       ],
       "steps": [
         {
@@ -145,7 +143,7 @@
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-03.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-04.png"
         }
       ]
@@ -156,14 +154,15 @@
       "file": "06-woke-up-says-when-the-baby-is-expected-t/final.png",
       "doc": "06-woke-up-says-when-the-baby-is-expected-t/README.md",
       "ok": true,
-      "why": "After Start sleep and Done, the sleep button reads \"Woke up\" with the second line \"1h 30m\". TalkBack speaks it as \"Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 4:47 AM\", which is 90 minutes after the sleep began at 3:17 AM.",
+      "why": "After Start sleep and Done, the sleep button shows \"Woke up\" with the second line \"1h 30m\". The screen reader reads it as \"Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 7:27 AM\". The sleep started at 5:57 AM, so 7:27 AM is 90 minutes from then.",
       "data": [
         "typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…”",
-        "sleeps from 12:00 to 13:30 and from 15:00 to 16:30 on each of the days two, three and four days ago (Wed 16 to Fri 18 Dec), logged through the test bar before New: US"
+        "a new US install with sleeps 12:00–13:30 and 15:00–16:30 logged on each of 4, 3 and 2 days ago (Wed 16 to Fri 18 Dec)",
+        "a sleep started now (5:57 AM, Sun 20 Dec) with Start sleep, then Done"
       ],
       "steps": [
         {
-          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,525",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-01.png"
         },
         {
@@ -171,7 +170,7 @@
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-02.png"
         },
         {
-          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,525",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-03.png"
         },
         {

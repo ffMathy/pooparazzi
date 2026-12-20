@@ -1,6 +1,6 @@
 # AddPastEntry · Add entry opens a feed 15 minutes ago
 
-✅ **Holds.** Add entry opened "Add past entry" on "Today · Sun 20 Dec" (today's date). It has Sleep, Feed and Diaper with Feed picked. "Type · Optional" offers Breast, Bottle and Food, with Breast picked. "Side · Optional" offers Left, Right and "No side". The Time block reads "Today" and 3:09 AM, which is 15 minutes before the 'now' that Sleep's Woke up showed in step 6. Below it are −5m, −1m, +1m and +5m, then Cancel and Save.
+✅ **Holds.** Sheet titled "Add past entry" on "Today · Sun 20 Dec"; Sleep/Feed/Diaper with Feed selected (check). "Type · Optional" Breast (selected), Bottle, Food; "Side · Optional" Left, Right, "No side". Time block: "Today" chip and 5:49 AM, which is 15 min before now (Woke up showed 6:04 AM); −5m, −1m, +1m, +5m buttons; Cancel and Save at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 204,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
+5. after: click at 204,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">

@@ -1,6 +1,6 @@
 # ForecastLines · Feed says when the next feed is expected
 
-✅ **Holds.** After New with the logged feeds, Feed's second line reads "3h 00m", and the screen reader reads "next feed in about 3 hours, around 6:14 AM". The last feed was at 3:14 AM, so that is 3 hours from now.
+✅ **Holds.** After New: US with the logged feeds (4d 08:00, 11:00; 3d and 2d 08:00, 11:00, 14:00; now), Feed's second line reads "3h 00m". The screen reader list reads "next feed in about 3 hours, around 8:54 AM", and the last feed was 5:54 AM, so that is 3 hours from now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And it is spoken "next feed in about 3 hours, around" the time 3 hours from now
 **Test data**
 
 - typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”
-- feeds (just the time) Wed 16 Dec at 08:00 and 11:00; Thu 17 and Fri 18 Dec at 08:00, 11:00 and 14:00; and one now, Sun 20 Dec 03:14
+- feeds 4 days ago at 8:00 and 11:00, 3 and 2 days ago at 8:00, 11:00 and 14:00, and one logged now (Sun 20 Dec 05:54)
 
 **Steps** (2)
 
@@ -29,6 +29,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519">
 
-**The screen it ended on**, after: click at 363,712
+**The screen it ended on**, after: click at 364,712
 
 <img src="final.png" width="512" alt="Feed says when the next feed is expected: the final screen">

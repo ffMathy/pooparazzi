@@ -1,6 +1,6 @@
 # TopBar · the top bar of a new install
 
-✅ **Holds.** Home's top bar shows the name "Baby" with three icon buttons at the end of its line. The TalkBack list reads, top to bottom, "History · button", "Statistics · button", "Settings · button", "Baby", then "Syncing with watch… · image", which is the watch icon under the name. No watch was paired on this new install, which was set up with New: US and its first run skipped without a name.
+✅ **Holds.** After New: US and skipping the first run without a name, Home's top bar reads "Baby" with the three icon buttons, which the screen reader reads as "History · button", "Statistics · button" and "Settings · button". The watch icon under the name is read as "Syncing with watch… · image", though no watch was ever paired.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

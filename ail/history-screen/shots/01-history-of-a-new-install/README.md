@@ -1,6 +1,10 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** History opened from Home showing "History" with a Back arrow and a "Statistics" button. The day reads "Today · Sun 20 Dec", which is today's short date. The screen reader lists Previous day and Next day as "button, disabled", and both arrows are dimmed. The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day." with the "Add entry" button.
+✅ **Holds.** History opened from Home and shows everything the scenario asks for:
+- **Top bar:** Back and the "Statistics" button, on "Today · Sun 20 Dec" (today's short date).
+- **Day switcher:** TalkBack reads Previous day and Next day as "button, disabled", and both icons are greyed.
+- **Counts:** 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep".
+- **List:** "Nothing logged on this day.", with the "Add entry" button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -36,6 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-**The screen it ended on**, after: click at 205,26
+**The screen it ended on**, after: click at 204,27
 
 <img src="final.png" width="512" alt="History of a new install: the final screen">

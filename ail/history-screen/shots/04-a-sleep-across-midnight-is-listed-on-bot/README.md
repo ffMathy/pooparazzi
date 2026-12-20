@@ -1,6 +1,6 @@
 # HistoryScreen · a sleep across midnight is listed on both days
 
-✅ **Holds.** Yesterday (Sat 19 Dec), seen on the previous step, listed "Sleep · 4h 00m" over "Fri 10:00 PM – 2:00 AM" and counted "2h 00m" sleep. Two days ago is now headed "Fri 18 Dec" alone, with no "Today ·" or "Yesterday ·". It lists "Sleep · 4h 00m" over "10:00 PM – 2:00 AM" and counts "2h 00m" sleep (0 feeds, 0 pee, 0 poop).
+✅ **Holds.** Yesterday ("Yesterday · Sat 19 Dec") lists "Sleep · 4h 00m" over "Fri 10:00 PM – 2:00 AM" and counts "2h 00m" sleep. One step earlier, two days ago was headed "Fri 18 Dec" alone, listed "10:00 PM – 2:00 AM" and counted "2h 00m" sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And two days ago, headed by its short date alone, lists "10:00 PM – 2:00 AM" a
 **Test data**
 
 - typed “sleep 2d 22:00 to 1d 02:00”
-- a sleep from Fri 18 Dec 10:00 PM to Sat 19 Dec 2:00 AM, logged on a new US install (now Sun 20 Dec 03:22)
+- a new US install with one sleep logged from Fri 18 Dec 10:00 PM to Sat 19 Dec 2:00 AM
 
-**Steps** (7)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,12 +37,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 363,711<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 363,711">
 
-6. after: click at 204,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
+6. after: click at 204,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
 
 7. after: click at 36,78<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
-**The screen it ended on**, after: click at 36,78
+8. after: click at 36,78<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 36,78">
+
+**The screen it ended on**, after: click at 283,78
 
 <img src="final.png" width="512" alt="a sleep across midnight is listed on both days: the final screen">

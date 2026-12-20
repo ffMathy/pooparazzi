@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep can't overlap another
 
-✅ **Holds.** With Fell asleep at Yesterday 1:30 PM and Woke up at Yesterday 3:00 PM, the sheet reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." The Save button is greyed out (disabled) next to Cancel.
+✅ **Holds.** With Fell asleep at Yesterday 1:30 PM and Woke up at Yesterday 3:00 PM, the sheet reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." in red. Save is greyed out and the screen-reader list reads "Save · button, disabled", so it can't be tapped.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then it reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." and Save can't
 
 **Test data**
 
-- the existing sleep yesterday (Sat 19 Dec) from 1:00 PM to 2:00 PM, already listed on History
+- a sleep yesterday from 1:00 PM to 2:00 PM, already listed in History
 
 **Steps** (12)
 
@@ -30,14 +30,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 66,126<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 66,126">
 
-4. after: click at 148,224<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 148,224">
+4. after: click at 147,224<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 147,224">
 
 5. after: click at 200,162<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 200,162">
 
-6. after: click at 158,315<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 158,315">
+6. after: click at 158,316<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 158,316">
 
 7. after: click at 252,82<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 252,82">
@@ -45,14 +45,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 250,377<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 250,377">
 
-9. after: click at 148,383<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 148,383">
+9. after: click at 147,383<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 147,383">
 
 10. after: click at 241,233<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 241,233">
 
-11. after: click at 159,151<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 159,151">
+11. after: click at 158,151<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 158,151">
 
 12. after: click at 252,82<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 252,82">

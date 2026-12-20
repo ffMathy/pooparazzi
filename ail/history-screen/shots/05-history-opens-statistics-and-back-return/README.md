@@ -1,6 +1,6 @@
 # HistoryScreen · History opens Statistics, and Back returns
 
-✅ **Holds.** On a new install on History, tapping Statistics opened the Statistics screen (its empty state). Back returned to History, and Back again returned to Home, which shows "Last fed", "No feeds yet" and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** From History on a new install, tapping Statistics opened Statistics. Back from there showed History again. A second Back now shows Home ("Last fed", "No feeds yet", Feed, Diaper, Start sleep).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -33,24 +33,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
 
-5. after: click at 288,22<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,22">
+5. after: click at 288,23<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
 
-6. after: click at 204,27<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
+6. after: click at 204,26<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
 
 7. after: click at 263,26<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 263,26">
 
-8. after: wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
 9. after: click at 26,26<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 26,26">
 
-10. after: wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+10. after: click at 26,26<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 26,26">
 
-**The screen it ended on**, after: click at 26,26
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="History opens Statistics, and Back returns: the final screen">

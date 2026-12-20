@@ -7,10 +7,10 @@
       "file": "01-add-entry-opens-a-feed-15-minutes-ago/final.png",
       "doc": "01-add-entry-opens-a-feed-15-minutes-ago/README.md",
       "ok": true,
-      "why": "Add entry opened \"Add past entry\" on \"Today · Sun 20 Dec\" (today's date). It has Sleep, Feed and Diaper with Feed picked. \"Type · Optional\" offers Breast, Bottle and Food, with Breast picked. \"Side · Optional\" offers Left, Right and \"No side\". The Time block reads \"Today\" and 3:09 AM, which is 15 minutes before the 'now' that Sleep's Woke up showed in step 6. Below it are −5m, −1m, +1m and +5m, then Cancel and Save.",
+      "why": "Sheet titled \"Add past entry\" on \"Today · Sun 20 Dec\"; Sleep/Feed/Diaper with Feed selected (check). \"Type · Optional\" Breast (selected), Bottle, Food; \"Side · Optional\" Left, Right, \"No side\". Time block: \"Today\" chip and 5:49 AM, which is 15 min before now (Woke up showed 6:04 AM); −5m, −1m, +1m, +5m buttons; Cancel and Save at the bottom.",
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "01-add-entry-opens-a-feed-15-minutes-ago/step-01.png"
         },
         {
@@ -22,7 +22,7 @@
           "file": "01-add-entry-opens-a-feed-15-minutes-ago/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "01-add-entry-opens-a-feed-15-minutes-ago/step-04.png"
         },
         {
@@ -45,10 +45,10 @@
       "file": "02-a-past-sleep-starts-as-the-last-15-minut/final.png",
       "doc": "02-a-past-sleep-starts-as-the-last-15-minut/README.md",
       "ok": true,
-      "why": "After tapping Add entry, then Sleep, the \"Add past entry\" sheet shows Sleep picked. Fell asleep reads \"3:10 AM\" and Woke up reads \"3:25 AM\", which is the time the sheet opened. Both day chips read \"Today\", and it shows \"Duration 15m\". The phone's own clock isn't visible on screen, so \"now\" is taken from the default Woke up time, 15 minutes after Fell asleep.",
+      "why": "After Add entry then Sleep, the sheet shows Sleep selected. Fell asleep reads 5:50 AM and Woke up reads 6:05 AM (the time now), 15 minutes apart. Both day chips read \"Today\", and the sheet shows \"Duration 15m\".",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 363,711",
           "file": "02-a-past-sleep-starts-as-the-last-15-minut/step-01.png"
         },
         {
@@ -68,7 +68,7 @@
           "file": "02-a-past-sleep-starts-as-the-last-15-minut/step-05.png"
         },
         {
-          "action": "click at 66,126",
+          "action": "click at 65,124",
           "file": "02-a-past-sleep-starts-as-the-last-15-minut/step-06.png"
         }
       ]
@@ -79,17 +79,17 @@
       "file": "03-adding-a-past-sleep/final.png",
       "doc": "03-adding-a-past-sleep/README.md",
       "ok": true,
-      "why": "After Save the sheet closed on History's Today (Sun 20 Dec), which still read \"Nothing logged on this day.\" (the screen saved before tapping Previous day). Previous day (Yesterday · Sat 19 Dec) now lists \"Sleep · 1h 00m\", 1:00 PM – 2:00 PM.",
+      "why": "After Save the sheet closed and History stayed on today, still reading \"Nothing logged on this day.\" (the screen before step 22). Tapping Previous day shows \"Yesterday · Sat 19 Dec\" listing \"Sleep · 1h 00m\", 1:00 PM – 2:00 PM.",
       "data": [
-        "a sleep yesterday (Sat 19 Dec) from 1:00 PM to 2:00 PM, added through Add entry on History after a new US install"
+        "a sleep yesterday (Sat 19 Dec) from 1:00 PM to 2:00 PM, added through Add entry on a new US install"
       ],
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "03-adding-a-past-sleep/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "03-adding-a-past-sleep/step-02.png"
         },
         {
@@ -97,7 +97,7 @@
           "file": "03-adding-a-past-sleep/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "03-adding-a-past-sleep/step-04.png"
         },
         {
@@ -105,7 +105,7 @@
           "file": "03-adding-a-past-sleep/step-05.png"
         },
         {
-          "action": "click at 66,127",
+          "action": "click at 65,127",
           "file": "03-adding-a-past-sleep/step-06.png"
         },
         {
@@ -125,11 +125,11 @@
           "file": "03-adding-a-past-sleep/step-10.png"
         },
         {
-          "action": "click at 147,224",
+          "action": "click at 148,224",
           "file": "03-adding-a-past-sleep/step-11.png"
         },
         {
-          "action": "click at 201,162",
+          "action": "click at 200,162",
           "file": "03-adding-a-past-sleep/step-12.png"
         },
         {
@@ -145,7 +145,7 @@
           "file": "03-adding-a-past-sleep/step-15.png"
         },
         {
-          "action": "click at 147,383",
+          "action": "click at 148,383",
           "file": "03-adding-a-past-sleep/step-16.png"
         },
         {
@@ -165,7 +165,7 @@
           "file": "03-adding-a-past-sleep/step-20.png"
         },
         {
-          "action": "click at 233,615",
+          "action": "click at 233,614",
           "file": "03-adding-a-past-sleep/step-21.png"
         },
         {
@@ -180,9 +180,9 @@
       "file": "04-a-past-sleep-can-t-overlap-another/final.png",
       "doc": "04-a-past-sleep-can-t-overlap-another/README.md",
       "ok": true,
-      "why": "With Fell asleep at Yesterday 1:30 PM and Woke up at Yesterday 3:00 PM, the sheet reads \"Overlaps the 1:00 PM sleep. Sleeps can't overlap.\" The Save button is greyed out (disabled) next to Cancel.",
+      "why": "With Fell asleep at Yesterday 1:30 PM and Woke up at Yesterday 3:00 PM, the sheet reads \"Overlaps the 1:00 PM sleep. Sleeps can't overlap.\" in red. Save is greyed out and the screen-reader list reads \"Save · button, disabled\", so it can't be tapped.",
       "data": [
-        "the existing sleep yesterday (Sat 19 Dec) from 1:00 PM to 2:00 PM, already listed on History"
+        "a sleep yesterday from 1:00 PM to 2:00 PM, already listed in History"
       ],
       "steps": [
         {
@@ -194,7 +194,7 @@
           "file": "04-a-past-sleep-can-t-overlap-another/step-02.png"
         },
         {
-          "action": "click at 148,224",
+          "action": "click at 147,224",
           "file": "04-a-past-sleep-can-t-overlap-another/step-03.png"
         },
         {
@@ -202,7 +202,7 @@
           "file": "04-a-past-sleep-can-t-overlap-another/step-04.png"
         },
         {
-          "action": "click at 158,315",
+          "action": "click at 158,316",
           "file": "04-a-past-sleep-can-t-overlap-another/step-05.png"
         },
         {
@@ -214,7 +214,7 @@
           "file": "04-a-past-sleep-can-t-overlap-another/step-07.png"
         },
         {
-          "action": "click at 148,383",
+          "action": "click at 147,383",
           "file": "04-a-past-sleep-can-t-overlap-another/step-08.png"
         },
         {
@@ -222,7 +222,7 @@
           "file": "04-a-past-sleep-can-t-overlap-another/step-09.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 158,151",
           "file": "04-a-past-sleep-can-t-overlap-another/step-10.png"
         },
         {
@@ -241,9 +241,9 @@
       "file": "05-a-time-that-hasn-t-happened-yet-offers-y/final.png",
       "doc": "05-a-time-that-hasn-t-happened-yet-offers-y/README.md",
       "ok": true,
-      "why": "Setting the past feed's time to 3:35 AM (later than now) showed \"3:35 AM hasn't happened yet. Log it for yesterday?\" with \"Use yesterday\". Tapping Use yesterday moved the day chip to \"Yesterday\". After Save, History's previous day (\"Yesterday · Sat 19 Dec\") lists \"Breast 3:35 AM\".",
+      "why": "The feed was set past now with +5m (6:14 AM today), which brought up \"hasn't happened yet. Log it for yesterday?\" with \"Use yesterday\". Tapping Use yesterday set the day chip to Yesterday, and Save closed the sheet. History's Previous day (\"Yesterday · Sat 19 Dec\") now lists \"Breast 6:14 AM\", with 1 feed counted.",
       "data": [
-        "a Breast feed yesterday at 3:35 AM, added via Add entry and Use yesterday"
+        "a Breast feed logged at 6:14 AM, moved to yesterday (Sat 19 Dec) via Use yesterday"
       ],
       "steps": [
         {
@@ -267,36 +267,32 @@
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-05.png"
         },
         {
-          "action": "click at 266,367",
+          "action": "click at 267,364",
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-06.png"
         },
         {
-          "action": "click at 266,364",
+          "action": "click at 267,364",
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-07.png"
         },
         {
-          "action": "click at 266,364",
+          "action": "click at 267,364",
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-08.png"
         },
         {
-          "action": "click at 266,364",
+          "action": "click at 267,364",
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-09.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "click at 244,576",
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-10.png"
         },
         {
-          "action": "click at 244,558",
+          "action": "click at 233,614",
           "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-11.png"
         },
         {
-          "action": "click at 233,614",
-          "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-12.png"
-        },
-        {
           "action": "click at 36,78",
-          "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-13.png"
+          "file": "05-a-time-that-hasn-t-happened-yet-offers-y/step-12.png"
         }
       ]
     },
@@ -306,17 +302,17 @@
       "file": "06-every-kind-of-past-entry-is-listed-by-it/final.png",
       "doc": "06-every-kind-of-past-entry-is-listed-by-it/README.md",
       "ok": true,
-      "why": "History on \"Yesterday · Sat 19 Dec\" lists, newest first: \"Pee + poop\" 12:00 PM, \"Diaper\" 11:00 AM, \"Breast · Left\" 10:00 AM, \"Food\" 9:00 AM, \"Bottle · Milk\" 8:00 AM.",
+      "why": "History on \"Yesterday · Sat 19 Dec\" lists, top to bottom: \"Pee + poop\" 12:00 PM, \"Diaper\" 11:00 AM, \"Breast · Left\" 10:00 AM, \"Food\" 9:00 AM, \"Bottle · Milk\" 8:00 AM. That is newest first, each with its time.",
       "data": [
-        "on a new US install, five past entries added yesterday through Add entry: Bottle with Milk at 8:00 AM, Food at 9:00 AM, Breast on the Left at 10:00 AM, a diaper with nothing ticked at 11:00 AM, a diaper with Pee and Poop at 12:00 PM"
+        "five past entries added yesterday through Add entry: Bottle of Milk at 8:00 AM, Food at 9:00 AM, Breast on the Left at 10:00 AM, a diaper with nothing ticked at 11:00 AM, a diaper with Pee and Poop at 12:00 PM"
       ],
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 363,711",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-02.png"
         },
         {
@@ -344,11 +340,11 @@
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-08.png"
         },
         {
-          "action": "click at 237,337",
+          "action": "click at 237,336",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-09.png"
         },
         {
-          "action": "click at 147,305",
+          "action": "click at 148,305",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-10.png"
         },
         {
@@ -368,152 +364,144 @@
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-14.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 36,78",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-15.png"
         },
         {
-          "action": "click at 36,78",
+          "action": "click at 243,654",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-16.png"
         },
         {
-          "action": "click at 243,654",
+          "action": "click at 253,204",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-17.png"
         },
         {
-          "action": "click at 253,206",
+          "action": "click at 148,305",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-18.png"
         },
         {
-          "action": "click at 147,305",
+          "action": "click at 77,233",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-19.png"
         },
         {
-          "action": "click at 77,233",
+          "action": "click at 159,151",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-20.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 250,377",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-21.png"
         },
         {
-          "action": "click at 250,377",
+          "action": "click at 233,614",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-22.png"
         },
         {
-          "action": "click at 233,614",
+          "action": "wait 1.5 s",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-23.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 243,654",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-24.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 65,204",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-25.png"
         },
         {
-          "action": "click at 65,204",
+          "action": "click at 86,476",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-26.png"
         },
         {
-          "action": "click at 86,476",
+          "action": "click at 148,305",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-27.png"
         },
         {
-          "action": "click at 147,305",
+          "action": "click at 88,192",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-28.png"
         },
         {
-          "action": "click at 88,192",
+          "action": "click at 159,151",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-29.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 250,377",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-30.png"
         },
         {
-          "action": "click at 250,377",
+          "action": "click at 233,614",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-31.png"
         },
         {
-          "action": "click at 233,614",
+          "action": "click at 243,654",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-32.png"
         },
         {
-          "action": "click at 243,654",
+          "action": "click at 253,126",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-33.png"
         },
         {
-          "action": "click at 253,124",
+          "action": "click at 148,225",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-34.png"
         },
         {
-          "action": "click at 147,224",
+          "action": "click at 117,162",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-35.png"
         },
         {
-          "action": "click at 117,162",
+          "action": "click at 159,151",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-36.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 250,377",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-37.png"
         },
         {
-          "action": "click at 250,377",
+          "action": "click at 233,614",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-38.png"
         },
         {
-          "action": "click at 233,614",
+          "action": "wait 1.5 s",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-39.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 243,654",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-40.png"
         },
         {
-          "action": "click at 243,654",
+          "action": "click at 253,129",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-41.png"
         },
         {
-          "action": "click at 253,126",
+          "action": "click at 87,362",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-42.png"
         },
         {
-          "action": "click at 87,362",
+          "action": "click at 232,362",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-43.png"
         },
         {
-          "action": "click at 232,362",
+          "action": "click at 148,225",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-44.png"
         },
         {
-          "action": "click at 147,224",
+          "action": "click at 159,151",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-45.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 252,82",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-46.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 250,377",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-47.png"
         },
         {
-          "action": "click at 252,82",
+          "action": "click at 233,614",
           "file": "06-every-kind-of-past-entry-is-listed-by-it/step-48.png"
         },
         {
-          "action": "click at 250,377",
-          "file": "06-every-kind-of-past-entry-is-listed-by-it/step-49.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "06-every-kind-of-past-entry-is-listed-by-it/step-50.png"
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "06-every-kind-of-past-entry-is-listed-by-it/step-51.png"
+          "file": "06-every-kind-of-past-entry-is-listed-by-it/step-49.png"
         }
       ]
     }
