@@ -1,6 +1,6 @@
 # FirstRun · a new install starts with your baby
 
-✅ **Holds.** After a fresh US install with nothing logged, the app opens on the "Your baby" screen (Name field, Add birth date, Continue, Skip for now), not Home. No Welcome, sign-in, account, consent or backup screen came first. The screen-reader list mentions no account or backup; it only notes that names stay on this phone and the watch.
+✅ **Holds.** After "New: US" (a fresh install), the app opens on "Your baby". It shows a Name field, an "Add birth date" button, Continue and "Skip for now". This is not Home. TalkBack's top-to-bottom reading lists only these items, with nothing about an account or a backup.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,6 +25,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: click at 370,712
+**The screen it ended on**, after: click at 363,712
 
 <img src="final.png" width="512" alt="a new install starts with your baby: the final screen">
