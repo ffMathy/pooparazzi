@@ -1,6 +1,6 @@
 # StatisticsChart · an unusual day is grey and left out of the average
 
-✅ **Holds.** After opening Statistics and tapping Sleep, Sleep reads "1h 30m". The chart shows the legend "Unusual day" and the note "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average." The TalkBack readout of the sleep chart includes "1 day unlike the others is left out of the average." Pressing yesterday's tall grey bar, the rightmost one, replaces the dates with "Sat 19 Dec · 5h 30m · Unusual". The app's clock reads Sun 20 Dec, so Sat 19 Dec is yesterday.
+✅ **Holds.** Sleep reads "1h 30m". The chart's legend shows "Unusual day" and the note reads "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average." The TalkBack summary includes "1 day unlike the others is left out of the average." With yesterday's grey bar pressed, the readout reads "Sat 19 Dec · 5h 30m · Unusual".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ And pressing yesterday's bar reads yesterday's short date, "· 5h 30m · Unusual
 **Test data**
 
 - typed “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”
-- sleeps from 12:00 to 13:30 on Tue 15 to Sat 19 Dec (the last five days), plus a sleep from 15:00 to 19:00 on Sat 19 Dec (yesterday), on a new US install
+- sleeps from 12:00 to 13:30 on each of Tue 15 to Sat 19 Dec, and one more from 15:00 to 19:00 on Sat 19 Dec (yesterday), on a new US install
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,8 +37,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…” at 640,525<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…” at 640,525">
 
-5. after: click at 364,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 364,712">
+5. after: click at 363,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
 
 6. after: click at 246,27<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 246,27">
@@ -46,9 +46,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 160,471<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 160,471">
 
-8. after: scroll down at 160,550<br>
-   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,550">
+8. after: click at 285,575<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 285,575">
 
-**The screen it ended on**, after: click at 285,385
+9. after: scroll down at 160,500<br>
+   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,500">
+
+**The screen it ended on**, after: click at 285,372
 
 <img src="final.png" width="512" alt="an unusual day is grey and left out of the average: the final screen">

@@ -1,6 +1,6 @@
 # StatisticsChart · pressing a bar shows its day, value and kinds
 
-❌ **Does not hold.** Pressing yesterday's bar does show the readout "Sat 19 Dec · 2" in place of the dates, with the legend "Poop only 2" and "Pee + poop 0". The second press does not take them away. Steps 4 and 5 each pressed the same bar (x 285, y 480) while the readout was showing. After each, and on all four screens watched 0.6 to 2.1 s after the last one, the chart still reads "Sat 19 Dec · 2" with legend "Poop only 2" and "Pee + poop 0". The dates and the averages "Poop only 1.3" and "Pee + poop 0.0" do not come back. The scenario says the second press takes them away.
+❌ **Does not hold.** After pressing yesterday's bar (the tallest bar, at x≈285 in the Poop chart), the screens watched for 1.6 s still show the dates "20 Nov" and "19 Dec" under the chart, and the legend still reads "Poop only 1.3" and "Pee + poop 0.0". The scenario says the dates make way for yesterday's short date and "· 2" ("Sat 19 Dec · 2"), with the legend reading "Poop only 2" and "Pee + poop 0". The readout never appeared on any of the six presses, and the other bars never faded either.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the dates make way for yesterday's short date and "· 2", the legend reads 
 
 **Test data**
 
-- poop diapers at 09:00 on Wed 16, Thu 17, Fri 18 and Sat 19 Dec, and one more at 13:00 on Sat 19 Dec (now Sun 20 Dec)
+- poop diapers at 9:00 on Wed 16 to Sat 19 Dec, and one more at 13:00 on Sat 19 Dec (the phone's now is Sun 20 Dec 06:35)
 
-**Steps** (8)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,17 +33,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 285,480<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 285,480">
 
-5. 👁 watched, 0.6 s after click at 285,480<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click at 285,480">
+5. after: click at 285,480<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 285,480">
 
-6. 👁 watched, 1.1 s after click at 285,480<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 285,480">
+6. 👁 watched, 0.6 s after click at 285,480<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 285,480">
 
-7. 👁 watched, 1.6 s after click at 285,480<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click at 285,480">
+7. 👁 watched, 1.1 s after click at 285,480<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 285,480">
 
-8. 👁 watched, 2.1 s after click at 285,480<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click at 285,480">
+8. 👁 watched, click at 285,480<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 285,480">
+
+9. 👁 watched, 0.6 s after click at 285,480<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 285,480">
+
+10. 👁 watched, 1.1 s after click at 285,480<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 285,480">
+
+11. 👁 watched, 1.6 s after click at 285,480<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click at 285,480">
 
 **The screen it ended on**, after: click at 285,480
 

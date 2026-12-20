@@ -127,7 +127,7 @@
       ]
     },
     "EditDiaper": {
-      "key": "6ead38717d1ac532945ba51201fce8ac4df5b599fb09553850d5f48de420b01e",
+      "key": "427d57d60b8524871583d6907b0df973691e4589f87d62d3c35cfcbffb082d5c",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -135,7 +135,7 @@
       ]
     },
     "EditFeed": {
-      "key": "9b66ddf427849f017198e57cc8ef3e7da8aa8b84bcb8ca5c1a3bc8bca52e994a",
+      "key": "4c122df8ac209dbd281952d2af9c80990fd26fb33a9b1dc947e53845f1e4b80c",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -476,7 +476,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "eaa9c2565e87686d7e63e787611f21201faec506a17078d09840eff53327e50f",
+      "key": "80b6a58632e59d2151787416aeb101b7a822ab6f0c5f07c8b7f2e3054b39aec1",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"

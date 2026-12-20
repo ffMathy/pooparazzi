@@ -1,6 +1,6 @@
 # EditFeed · a bottle feed's sheet
 
-✅ **Holds.** Tapping yesterday's Bottle 11:00 AM row opened the "Edit feed" sheet. It shows "Type · Optional" with Breast | Bottle | Food and Bottle picked (filled, with a check), "Contents · Optional" with Milk and Formula, and "Amount · Optional" reading "No amount" with a slider. There is a single Time block whose day chip reads "Yesterday" and whose time reads 11:00 AM.
+✅ **Holds.** Tapping yesterday's bottle row opened "Edit feed" (Yesterday · Sat 19 Dec). It shows "Type · Optional" with Bottle picked (check mark, filled), "Contents · Optional" with Milk and Formula, and "Amount · Optional" reading "No amount". There is a single Time block with the day reading "Yesterday" and the time 11:00 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And one Time block reads "Yesterday" and 11:00 AM
 **Test data**
 
 - typed “bottle 1d 11:00”
-- a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 AM, set with the 'bottle 1d 11:00' log on a new US install
+- a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 AM on a new US install
 
 **Steps** (5)
 
@@ -26,18 +26,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “bottle 1d 11:00” at 640,519<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “bottle 1d 11:00” at 640,519">
+2. after: type “bottle 1d 11:00” at 640,526<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “bottle 1d 11:00” at 640,526">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 363,711<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,711">
 
-4. after: click at 204,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 204,27">
+4. after: wait 1 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1 s">
 
-5. after: click at 36,78<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 36,78">
+5. after: click at 35,78<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 35,78">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="a bottle feed's sheet: the final screen">
