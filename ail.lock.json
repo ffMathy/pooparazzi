@@ -183,7 +183,7 @@
       ]
     },
     "FirstRun": {
-      "key": "9b7532d3ec25cedc8b00367d36e9d76068a1f826e802cf12f7373c31d6cce1c3",
+      "key": "a79ec6737691cf8ffeb48bc43c862c34ed69c4841447415f008016a137a55be6",
       "tests": [
         "a new install starts with your baby",
         "skipping both ends on Home"
@@ -249,7 +249,7 @@
       ]
     },
     "Introduction": {
-      "key": "2b37f1b5e1304135ecdf5f08cd103c9b75ba769ced35583d10880ffcc1d63105",
+      "key": "f51d0a331d87ad3c86d9d1a18071cba162cd4aaaef00b4509eefd1a9836dbd6a",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -549,23 +549,23 @@
       ]
     },
     "WatchComplications": {
-      "key": "497a20487be4b169024f2e43593004012007bbabd4a0b3f4f6464d1c36f53fc5",
+      "key": "0e01706e2932131a8ce8c955275e59ac5c5300fa888b800ca594df4929acb838",
       "elsewhere": [
         {
           "test": "complications before anything is logged",
-          "needs": "A Wear OS watch (or Wear OS emulator) with the app freshly installed, on a watch face that holds all four Pooparazzi complications"
+          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi freshly installed, and a watch face that has all four of its complications"
         },
         {
           "test": "complications after a feed and a pee",
-          "needs": "A Wear OS watch (or emulator) paired with the phone, with a watch face showing the Pooparazzi complications"
+          "needs": "a Wear OS watch (or watch emulator) paired with the phone, with a face showing the Pooparazzi complications"
         },
         {
           "test": "complications while asleep",
-          "needs": "A Wear OS watch (or watch emulator) paired with the phone, with the Pooparazzi watch app and a watch face showing its complications"
+          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi watch app installed and its four complications placed on a watch face"
         },
         {
           "test": "tapping a complication opens the app",
-          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with a face showing the \"Asleep or awake\" complication"
+          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi installed and a watch face showing its complications"
         }
       ],
       "on": [
@@ -677,19 +677,19 @@
       ]
     },
     "WatchOngoing": {
-      "key": "aecf59232c1f744d1181649b743e92e15db5d711639c0816dc3a54ffe68c9344",
+      "key": "2ec9ecbf0e7982403371ed2c397472496d0f932cb04992c269d155b3823410e5",
       "elsewhere": [
         {
           "test": "a running sleep shows on the watch face",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with Pooparazzi's watch app installed and notification permission allowed"
+          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app with the notification permission allowed"
         },
         {
           "test": "no ongoing activity while awake with nothing predicted",
-          "needs": "A Wear OS watch (or emulator) paired with the phone, with Pooparazzi's watch app installed"
+          "needs": "a Wear OS watch (or emulator) paired with the phone, running the Pooparazzi watch app"
         },
         {
           "test": "tapping the ongoing activity opens main",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app, with the notification permission allowed"
+          "needs": "a Wear OS watch paired with the phone, running the Pooparazzi watch app, with notifications allowed"
         }
       ],
       "on": [
@@ -756,31 +756,31 @@
       ]
     },
     "WatchTile": {
-      "key": "88d957dfa010ace47e293faef451b490af29422cd5602e5e2a2b8ff036fb8cf8",
+      "key": "13a225ba95ff83a8f2443e33cf2df3c67e0ad810756232a70b9c46784c66fa40",
       "elsewhere": [
         {
           "test": "a fresh tile",
-          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
+          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi freshly installed and its Tile added"
         },
         {
           "test": "the tile shows the last feed and diaper",
-          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app and its Tile installed"
+          "needs": "A Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app with its Tile added"
         },
         {
           "test": "starting a sleep from the tile",
-          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added"
+          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
         },
         {
           "test": "the tile's background opens logged with undo at once",
-          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added, paired with the phone app"
+          "needs": "A Wear OS watch (or watch emulator) with Pooparazzi's Tile added, paired with the phone"
         },
         {
           "test": "the tile's background moves a running sleep's start",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
+          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added, paired with the phone app"
         },
         {
           "test": "the tile's rows open the app",
-          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added, paired to the phone"
+          "needs": "a Wear OS watch (or Wear emulator) with the Pooparazzi Tile added, paired with the phone"
         }
       ],
       "on": [
@@ -895,7 +895,7 @@
       ]
     },
     "YourBaby": {
-      "key": "2eac906a9020d9289b3e67b2407cb119b0240f074f5537aee6b5514c1bcdb1fa",
+      "key": "b0f3f0df6c4cadc952e80bae8d8c6d6dcc6524522fa6f2c935ab83709a99e322",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",

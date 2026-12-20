@@ -1,6 +1,6 @@
 # Introduction · skipping the introduction
 
-✅ **Holds.** After tapping Next twice from the first page to reach page 3 ("Feeds and diapers") and then tapping Skip, Home shows: the Baby header, Last fed "No feeds yet", Today's counts and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** After tapping Skip on the introduction's third page ("Feeds and diapers"), Home shows. It has the baby's name, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Home shows
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh US install whose Your baby step was skipped
 
 **Steps** (5)
 

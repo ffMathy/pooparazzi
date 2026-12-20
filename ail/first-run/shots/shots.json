@@ -7,11 +7,41 @@
       "file": "01-a-new-install-starts-with-your-baby/final.png",
       "doc": "01-a-new-install-starts-with-your-baby/README.md",
       "ok": true,
-      "why": "After \"New: US\" (a fresh install), the app opens on \"Your baby\". It shows a Name field, an \"Add birth date\" button, Continue and \"Skip for now\". This is not Home. TalkBack's top-to-bottom reading lists only these items, with nothing about an account or a backup.",
+      "why": "After \"New: US\" (a fresh install), every screen I watched, from 1.6 s to 9.1 s, shows \"Your baby\": the Name field, \"Add birth date\", Continue and \"Skip for now\". It is not Home. No Welcome, account, sign-in or backup prompt appeared before it; the first screen after the install is Your baby. The screen reader panel confirms \"(a fresh install: the app starts again)\".",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-a-new-install-starts-with-your-baby/step-01.png"
+        },
+        {
+          "action": "1.6 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "4.6 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "7.6 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-07.png",
+          "watched": true
         }
       ]
     },
@@ -21,19 +51,15 @@
       "file": "02-skipping-both-ends-on-home/final.png",
       "doc": "02-skipping-both-ends-on-home/README.md",
       "ok": true,
-      "why": "After Skip for now and Skip on the introduction, Home shows. Its top bar reads \"Baby\", so the baby is unnamed. Last fed reads \"No feeds yet\" and Today shows 0 feeds, 0 pee and 0 poop, so nothing is logged.",
+      "why": "After \"Skip for now\" and Skip on the introduction, Home shows. Its top bar reads \"Baby\" (no name set), Last fed reads \"No feeds yet\", and Today shows 0 feeds, 0 pee and 0 poop, so nothing is logged.",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 160,429",
           "file": "02-skipping-both-ends-on-home/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 288,22",
           "file": "02-skipping-both-ends-on-home/step-02.png"
-        },
-        {
-          "action": "click at 288,23",
-          "file": "02-skipping-both-ends-on-home/step-03.png"
         }
       ]
     }

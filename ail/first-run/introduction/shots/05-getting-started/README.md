@@ -1,6 +1,6 @@
 # Introduction · getting started
 
-✅ **Holds.** After tapping "Get started" on the last page ("Always at hand") of the first-run introduction, Home shows: the baby's name at the top, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** After tapping "Get started" on the introduction's last page ("Always at hand"), Home shows: Last fed "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Home shows
 
 **Test data**
 
-- a fresh US install, with the Your baby step skipped to reach the introduction
+- nothing typed or made beyond what the steps below show
 
 **Steps** (8)
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: wait 1 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1 s">
+4. after: click at 159,605<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,605">
 
 5. after: click at 159,605<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,605">

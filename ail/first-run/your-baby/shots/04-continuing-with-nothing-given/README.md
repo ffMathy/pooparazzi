@@ -1,6 +1,6 @@
 # YourBaby · continuing with nothing given
 
-✅ **Holds.** After Continue on Your baby with no name and no date, the introduction followed (step 3 skipped it). Home's top bar now reads "Baby", and the screen reader lists "Baby" under Settings.
+✅ **Holds.** I tapped Continue on Your baby with no name and no birth date. The introduction followed, and after I skipped it, Home's top bar reads "Baby" (the screen reader also reads "Baby").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
