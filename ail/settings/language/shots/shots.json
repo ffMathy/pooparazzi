@@ -7,17 +7,14 @@
       "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
       "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
       "ok": true,
-      "why": "After a new US install with its first run skipped, Settings shows Language with \"System default\", \"English\" and \"Dansk\" as radio rows. Only \"System default\" has its radio filled.",
-      "data": [
-        "a new install on a US (English) phone, its first run skipped"
-      ],
+      "why": "After a fresh 'New: US' install (English) with the first run skipped, opening Settings shows the Language section with three rows: \"System default\" (radio filled), \"English\" and \"Dansk\". The screen reader also reads \"System default · selected · radiobutton\".",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-02.png"
         },
         {
@@ -25,12 +22,16 @@
           "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "wait 1.5 s",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
         },
         {
-          "action": "scroll down at 159,500",
+          "action": "click at 289,27",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-06.png"
         }
       ]
     },
@@ -40,10 +41,10 @@
       "file": "02-choosing-dansk/final.png",
       "doc": "02-choosing-dansk/README.md",
       "ok": true,
-      "why": "After tapping Dansk, the Language section shows the Dansk radio filled while \"System default\" and \"English\" are empty, so Dansk is chosen. The screen stayed in English, which the spec expects on this JVM phone.",
+      "why": "After one tap on Dansk, the Dansk row's radio is filled while System default and English are empty, and the screen reader reads \"Dansk · selected · radiobutton\".",
       "steps": [
         {
-          "action": "click at 159,414",
+          "action": "click at 159,408",
           "file": "02-choosing-dansk/step-01.png"
         }
       ]

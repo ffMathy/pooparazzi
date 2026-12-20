@@ -7,44 +7,31 @@
       "file": "01-a-phone-that-can-t-reach-the-watch-servi/final.png",
       "doc": "01-a-phone-that-can-t-reach-the-watch-servi/README.md",
       "ok": true,
-      "why": "In Settings, the Watch group reads \"Couldn't save · Tap to retry\" in the error colour, with the warning icon and an outlined \"Sync now\" pill under it. \"No watch yet\" appears nowhere: not on screen, and not in the screen reader's list either. This is on a new install (New: US) with its first run skipped, on the test phone whose watch service fails.",
+      "why": "After Settings opened, Watch first showed \"Syncing with watch…\" and now reads \"Couldn't save · Tap to retry\" (in red with the watch icon), with a \"Sync now\" pill under it. There is no \"No watch yet\" anywhere in Settings; the screen reader list shows Watch, Couldn't save · Tap to retry, Sync now · button.",
       "steps": [
         {
-          "action": "click at 371,712",
+          "action": "click at 365,712",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 160,429",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-02.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 288,22",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-03.png"
         },
         {
-          "action": "0.9 s after click at 289,26",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-04.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-04.png"
         },
         {
-          "action": "1.7 s after click at 289,26",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-05.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-05.png"
         },
         {
-          "action": "2.5 s after click at 289,26",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.3 s after click at 289,26",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 160,400",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-08.png",
-          "watched": true
+          "action": "scroll down at 160,500",
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-06.png"
         }
       ]
     },
@@ -54,27 +41,31 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "Under \"On the watch face\" the app lists \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked before the tap, with the hint \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After tapping \"Next poop\" its box is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "On a new install (New: US, first run skipped), Settings shows \"On the watch face\" with \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked before the tap. Under them it reads \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After tapping \"Next poop\" its checkbox is empty and the other two are still ticked; the screen reader reads \"Next feed · checked\", \"Next poop · not checked\" and \"Next sleep and wake-up · checked\".",
       "steps": [
         {
-          "action": "click at 370,712",
+          "action": "click at 364,712",
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,429",
           "file": "02-what-the-watch-face-shows/step-02.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 288,22",
           "file": "02-what-the-watch-face-shows/step-03.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "click at 289,27",
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
-          "action": "click at 160,585",
+          "action": "scroll down at 160,500",
           "file": "02-what-the-watch-face-shows/step-05.png"
+        },
+        {
+          "action": "click at 160,471",
+          "file": "02-what-the-watch-face-shows/step-06.png"
         }
       ]
     }

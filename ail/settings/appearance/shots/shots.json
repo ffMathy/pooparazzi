@@ -7,23 +7,27 @@
       "file": "01-a-new-install-follows-auto/final.png",
       "doc": "01-a-new-install-follows-auto/README.md",
       "ok": true,
-      "why": "After a new install with the first run skipped, Settings shows Appearance as three segments, Auto, Night and Day. Auto is chosen: it is filled and has a check. Under them it reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
+      "why": "In Settings on the new install, Appearance offers Auto, Night and Day. Auto is chosen: it has a check and is filled, and TalkBack reads \"Auto · selected · radiobutton\". Under the group the hint reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "01-a-new-install-follows-auto/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 289,27",
           "file": "01-a-new-install-follows-auto/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,429",
           "file": "01-a-new-install-follows-auto/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 288,23",
           "file": "01-a-new-install-follows-auto/step-04.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-a-new-install-follows-auto/step-05.png"
         }
       ]
     },
@@ -33,7 +37,7 @@
       "file": "02-choosing-night/final.png",
       "doc": "02-choosing-night/README.md",
       "ok": true,
-      "why": "After tapping Night, Night showed the check and fill while Auto and Day were plain. After going Back to Home and reopening Settings, Appearance still shows \"✓ Night\" filled, with Auto and Day unfilled and without a check.",
+      "why": "After tapping Night, Night had the check and Auto and Day were plain. I went Back to Home and opened Settings again, and Appearance still shows \"✓ Night\" filled, with Auto and Day unfilled. The screen-reader list also reads \"Night · selected · radiobutton\" and plain Auto and Day radiobuttons.",
       "steps": [
         {
           "action": "click at 159,484",
@@ -59,10 +63,10 @@
       "file": "03-choosing-day/final.png",
       "doc": "03-choosing-day/README.md",
       "ok": true,
-      "why": "After tapping Day, the Appearance group shows Day filled and with a check before its label (\"✓ Day\"). Night and Auto have no fill and no check, so Day is chosen and Night is not.",
+      "why": "After tapping Day, the Day segment shows the ✓ check and the chosen fill, and Night (and Auto) are unchecked with no fill. The TalkBack list reads \"Night · radiobutton\" and \"Day · selected · radiobutton\".",
       "steps": [
         {
-          "action": "click at 255,484",
+          "action": "click at 256,484",
           "file": "03-choosing-day/step-01.png"
         }
       ]

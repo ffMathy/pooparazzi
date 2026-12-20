@@ -39,7 +39,7 @@
       ]
     },
     "Appearance": {
-      "key": "4d0a7d767f98b6e40a92c3e125dbaedfe4ee874c8e03b2da877e488497dbb73e",
+      "key": "78281621adef0d087f6688574354838cb101b5ef7475ad085de29fc9370f7c84",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -91,11 +91,11 @@
       ]
     },
     "DanishPhone": {
-      "key": "aa65d355ee2a2c1c3e9baf45ec582d52a9dba4c62cd97feecb4bf2346c70f092",
-      "e2e": [
+      "key": "c69c06f4a3f9294421d8ea71e03b8671a7247fcef2d70b6235400533a2605ad6",
+      "tests": [
         "your baby on a danish phone",
-        "settings on a danish phone",
         "the introduction on a danish phone",
+        "settings on a danish phone",
         "adding and removing a baby in danish"
       ]
     },
@@ -272,7 +272,7 @@
       ]
     },
     "Language": {
-      "key": "3c71c91db188a3dbf46d1c32b027b5e0a5dbf9b8c01575d32d232f51f0033380",
+      "key": "2a6c4050a0f9633490569d8f50e54bef81772584a8d93d448969e793b30d7cb9",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -358,7 +358,7 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "d4ab1a85ddcf4cdc912e1987d8fa2595f8ba9cb6a761504c7d22977fff59911e",
+      "key": "bc38af662bd7f3356904e794822db9d7e811931841e477aa37373b09f4a38c13",
       "tests": [
         "a new install is not asked"
       ]
@@ -697,7 +697,7 @@
       ]
     },
     "WatchSettings": {
-      "key": "cc4b10c0d745a032b780124921c9d0858c600de5a710efd01974c6262650f9e3",
+      "key": "4e056208ac88a04d8da52451ebb484d57287e62a50d5e14d4011dee7894eb319",
       "tests": [
         "a phone that can't reach the watch service",
         "what the watch face shows"
