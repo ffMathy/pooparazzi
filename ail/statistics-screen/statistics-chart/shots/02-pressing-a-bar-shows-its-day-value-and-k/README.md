@@ -1,6 +1,6 @@
 # StatisticsChart · pressing a bar shows its day, value and kinds
 
-❌ **Does not hold.** The first press on yesterday's bar works: the dates give way to "Sat 19 Dec · 2" and the legend reads "Poop only 2" and "Pee + poop 0". The second press on the same bar does not take them away. After several press-pairs (steps 4–7) the screen still shows "Sat 19 Dec · 2", "Poop only 2" and "Pee + poop 0" instead of the range's dates with "Poop only 1.3" and "Pee + poop 0.0". The spec says the pick stays until the same bar is pressed again. Possible cause: the pointer stays over the bar after the click, so the hover may pick it again straight away.
+❌ **Does not hold.** Pressing yesterday's bar does show the readout "Sat 19 Dec · 2" in place of the dates, with the legend "Poop only 2" and "Pee + poop 0". The second press does not take them away. Steps 4 and 5 each pressed the same bar (x 285, y 480) while the readout was showing. After each, and on all four screens watched 0.6 to 2.1 s after the last one, the chart still reads "Sat 19 Dec · 2" with legend "Poop only 2" and "Pee + poop 0". The dates and the averages "Poop only 1.3" and "Pee + poop 0.0" do not come back. The scenario says the second press takes them away.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the dates make way for yesterday's short date and "· 2", the legend reads 
 
 **Test data**
 
-- poops at 09:00 on 16, 17, 18 and 19 Dec and at 13:00 on 19 Dec (yesterday), logged as 'poop 4d 09:00; poop 3d 09:00; poop 2d 09:00; poop 1d 09:00; poop 1d 13:00'
+- poop diapers at 09:00 on Wed 16, Thu 17, Fri 18 and Sat 19 Dec, and one more at 13:00 on Sat 19 Dec (now Sun 20 Dec)
 
-**Steps** (2)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -26,6 +26,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 2. after: click at 285,480<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 285,480">
+
+3. after: click at 285,480<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 285,480">
+
+4. after: click at 285,480<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 285,480">
+
+5. 👁 watched, 0.6 s after click at 285,480<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click at 285,480">
+
+6. 👁 watched, 1.1 s after click at 285,480<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 285,480">
+
+7. 👁 watched, 1.6 s after click at 285,480<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click at 285,480">
+
+8. 👁 watched, 2.1 s after click at 285,480<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click at 285,480">
 
 **The screen it ended on**, after: click at 285,480
 

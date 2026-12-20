@@ -127,7 +127,7 @@
       ]
     },
     "EditDiaper": {
-      "key": "ca8591399f8390269382d70ec5409e66376843cb0cea558c70f3278c43a21609",
+      "key": "6ead38717d1ac532945ba51201fce8ac4df5b599fb09553850d5f48de420b01e",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -135,7 +135,7 @@
       ]
     },
     "EditFeed": {
-      "key": "cee60cc3aaacc10ee3eaa1100c401e4f9b6cdfbf1b3de7291233ffe2b69e2041",
+      "key": "9b66ddf427849f017198e57cc8ef3e7da8aa8b84bcb8ca5c1a3bc8bca52e994a",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -441,7 +441,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "3ebeaab0cbc15558e5e244832c0d956bdf5f0b60d19b6d5554b956cdc1583a3c",
+      "key": "267f0402f9324a28baa930c5f692f20f968c3bb9283a20a03df250f5f0c389ea",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",
@@ -476,7 +476,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "78aed1adbe9b5513cfcb194a65ada7862a6cfc5af5a82ab98e1fc8a593870519",
+      "key": "eaa9c2565e87686d7e63e787611f21201faec506a17078d09840eff53327e50f",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"

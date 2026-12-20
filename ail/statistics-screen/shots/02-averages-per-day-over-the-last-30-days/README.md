@@ -1,6 +1,6 @@
 # StatisticsScreen · averages per day over the last 30 days
 
-✅ **Holds.** Statistics shows the range spoken "Last 30 days, 20 November to 19 December, 3 of 30 days logged". The rows are spoken "Feeds. Last 30 days: 2.0 a day.", "Pee. Last 30 days: 1.0 a day.", "Poop. Last 30 days: 0.3 a day." and "Sleep. Last 30 days: 1 hour 30 minutes a day.", and the Sleep card reads "1h 30m". The footnote under the cards begins "Averages count whole days up to yesterday."
+✅ **Holds.** The range chip reads "Last 30 days", with 20 Nov – 19 Dec and "3 of 30 days logged" under it. TalkBack speaks it as "Last 30 days, 20 November to 19 December, 3 of 30 days logged". Feeds reads 2.0, Pee 1.0, Poop 0.3 and Sleep 1h 30m. They are spoken "Feeds. Last 30 days: 2.0 a day.", "Pee. Last 30 days: 1.0 a day.", "Poop. Last 30 days: 0.3 a day." and "Sleep. Last 30 days: 1 hour 30 minutes a day.". The footnote begins "Averages count whole days up to yesterday.": it shows at the bottom of the screen and is in the spoken list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ And the footnote begins "Averages count whole days up to yesterday."
 **Test data**
 
 - typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”
-- on each of Wed 16 to Sat 19 Dec (now Sun 20 Dec 01:38): a feed at 08:00, a bottle at 11:00, a diaper at 09:00 (pee+poop on 16 and 18 Dec, pee only on 17 and 19 Dec) and a sleep from 12:00 to 13:30
+- on each of the last four days (16–19 Dec): a feed at 8:00, a bottle at 11:00, a pee diaper at 9:00 (pee+poop on 16 and 18 Dec) and a sleep from 12:00 to 13:30
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,15 +30,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 363,711<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,711">
 
 4. after: click at 246,27<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 246,27">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
-
-**The screen it ended on**, after: scroll down at 160,500
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="averages per day over the last 30 days: the final screen">
