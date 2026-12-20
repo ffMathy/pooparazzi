@@ -6,106 +6,170 @@
       "dir": "01-deleting-from-history-and-undo",
       "file": "01-deleting-from-history-and-undo/final.png",
       "doc": "01-deleting-from-history-and-undo/README.md",
-      "ok": true,
-      "why": "Tapping Delete closed the edit sheet; the Sleep row was gone from Yesterday and the bottom note read \"Sleep deleted\" with an Undo action. Tapping Undo listed \"Sleep · 1h 00m\" (1:00 PM – 2:00 PM) under Yesterday again, and the summary shows 1h 00m sleep.",
+      "ok": false,
+      "why": "I logged a sleep yesterday from 1:00 PM to 2:00 PM, opened its edit sheet from History (Sat 19 Dec) and tapped Delete at the top right of the sheet. I did this three times and the result was the same each time. Instead of the sheet closing back to History with the row gone and a note reading \"Sleep deleted\" with Undo, the app showed its first-run screen: \"Your baby\" with Name, Add birth date, Continue and Skip for now. The screen stayed that way for 3 seconds, and no \"Sleep deleted\" note or Undo appeared, so I could not check the Undo line.",
       "data": [
-        "a sleep yesterday (Fri 18 Dec) from 1:00 PM to 2:00 PM, added through History's Add entry"
+        "typed “sleep 1d 13:00 to 1d 14:00”",
+        "a sleep on Sat 19 Dec from 13:00 to 14:00, logged with New: US"
       ],
       "steps": [
         {
-          "action": "click at 243,654",
+          "action": "type “sleep 1d 13:00 to 1d 14:00” at 640,519",
           "file": "01-deleting-from-history-and-undo/step-01.png"
         },
         {
-          "action": "click at 65,126",
+          "action": "click at 956,527",
           "file": "01-deleting-from-history-and-undo/step-02.png"
         },
         {
-          "action": "click at 145,224",
+          "action": "type “sleep 1d 13:00 to 1d 14:00” at 640,526",
           "file": "01-deleting-from-history-and-undo/step-03.png"
         },
         {
-          "action": "click at 201,162",
+          "action": "click at 363,711",
           "file": "01-deleting-from-history-and-undo/step-04.png"
         },
         {
-          "action": "click at 159,146",
+          "action": "click at 204,26",
           "file": "01-deleting-from-history-and-undo/step-05.png"
         },
         {
-          "action": "click at 250,377",
+          "action": "click at 36,78",
           "file": "01-deleting-from-history-and-undo/step-06.png"
         },
         {
-          "action": "click at 145,383",
+          "action": "click at 159,298",
           "file": "01-deleting-from-history-and-undo/step-07.png"
         },
         {
-          "action": "click at 231,192",
+          "action": "click at 263,59",
           "file": "01-deleting-from-history-and-undo/step-08.png"
         },
         {
-          "action": "click at 159,151",
-          "file": "01-deleting-from-history-and-undo/step-09.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "01-deleting-from-history-and-undo/step-10.png"
-        },
-        {
-          "action": "click at 233,615",
-          "file": "01-deleting-from-history-and-undo/step-11.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-deleting-from-history-and-undo/step-12.png"
-        },
-        {
-          "action": "click at 159,297",
-          "file": "01-deleting-from-history-and-undo/step-13.png"
-        },
-        {
-          "action": "click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-14.png"
-        },
-        {
           "action": "0.6 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-15.png",
+          "file": "01-deleting-from-history-and-undo/step-09.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-16.png",
+          "file": "01-deleting-from-history-and-undo/step-10.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-17.png",
+          "action": "click at 159,429",
+          "file": "01-deleting-from-history-and-undo/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 266,588",
-          "file": "01-deleting-from-history-and-undo/step-18.png",
-          "watched": true
+          "action": "click at 288,22",
+          "file": "01-deleting-from-history-and-undo/step-12.png"
         },
         {
-          "action": "0.6 s after click at 266,588",
-          "file": "01-deleting-from-history-and-undo/step-19.png",
-          "watched": true
+          "action": "click at 204,26",
+          "file": "01-deleting-from-history-and-undo/step-13.png"
         },
         {
-          "action": "1.1 s after click at 266,588",
+          "action": "wait 1.5 s",
+          "file": "01-deleting-from-history-and-undo/step-14.png"
+        },
+        {
+          "action": "click at 363,711",
+          "file": "01-deleting-from-history-and-undo/step-15.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "01-deleting-from-history-and-undo/step-16.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-deleting-from-history-and-undo/step-17.png"
+        },
+        {
+          "action": "click at 159,298",
+          "file": "01-deleting-from-history-and-undo/step-18.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "01-deleting-from-history-and-undo/step-19.png"
+        },
+        {
+          "action": "0.6 s after click at 263,59",
           "file": "01-deleting-from-history-and-undo/step-20.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 266,588",
+          "action": "1.1 s after click at 263,59",
           "file": "01-deleting-from-history-and-undo/step-21.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 266,588",
+          "action": "1.6 s after click at 263,59",
           "file": "01-deleting-from-history-and-undo/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 263,59",
+          "file": "01-deleting-from-history-and-undo/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 263,59",
+          "file": "01-deleting-from-history-and-undo/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,429",
+          "file": "01-deleting-from-history-and-undo/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 363,711",
+          "file": "01-deleting-from-history-and-undo/step-26.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "01-deleting-from-history-and-undo/step-27.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-deleting-from-history-and-undo/step-28.png"
+        },
+        {
+          "action": "click at 159,298",
+          "file": "01-deleting-from-history-and-undo/step-29.png"
+        },
+        {
+          "action": "click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-30.png"
+        },
+        {
+          "action": "0.6 s after click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 265,59",
+          "file": "01-deleting-from-history-and-undo/step-36.png",
           "watched": true
         }
       ]
@@ -115,114 +179,167 @@
       "dir": "02-deleting-from-home-and-undo",
       "file": "02-deleting-from-home-and-undo/final.png",
       "doc": "02-deleting-from-home-and-undo/README.md",
-      "ok": true,
-      "why": "After Delete, the receipt read \"Feed deleted\" with Undo and Done, with no nudges and no Edit, and the Lamp read \"No feeds yet\". After tapping Undo, the notice \"Undone\" showed for about two seconds (watched screens 1–4, TalkBack lists \"Undone\"). The Lamp again reads \"Last fed 16 m, 5:04 PM\", counting from the restored feed.",
+      "ok": false,
+      "why": "I set up the Given three times: reinstalled with a feed logged 15m ago, then on Home tapped the Lamp (\"Last fed 15m\") to open its edit sheet. Each time, tapping Delete sent the app back to the onboarding screen (\"Your baby\", Skip for now). No receipt sheet appeared, so I never saw \"Feed deleted\" with Undo and Done, and there was no Undo to tap. After skipping onboarding, Home now shows the Lamp reading \"No feeds yet\" and a \"Couldn't save · Tap to retry\" button. The scenario expects the receipt \"Feed deleted\" with Undo and Done, then the notice \"Undone\" after Undo, with the Lamp counting from the feed again.",
       "data": [
-        "a feed logged at 5:04 PM (15 minutes before) with Just the time, on a fresh US install"
+        "typed “feed 15m”",
+        "a fresh install (New: US) with one feed logged 15 minutes ago (\"feed 15m\")"
       ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "type “feed 15m” at 640,519",
           "file": "02-deleting-from-home-and-undo/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 956,527",
           "file": "02-deleting-from-home-and-undo/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "type “feed 15m” at 640,527",
           "file": "02-deleting-from-home-and-undo/step-03.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 363,711",
           "file": "02-deleting-from-home-and-undo/step-04.png"
         },
         {
-          "action": "click at 52,467",
+          "action": "click at 160,180",
           "file": "02-deleting-from-home-and-undo/step-05.png"
         },
         {
-          "action": "click at 52,387",
+          "action": "click at 263,59",
           "file": "02-deleting-from-home-and-undo/step-06.png"
         },
         {
-          "action": "click at 264,338",
+          "action": "click at 160,429",
           "file": "02-deleting-from-home-and-undo/step-07.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 288,22",
           "file": "02-deleting-from-home-and-undo/step-08.png"
         },
         {
-          "action": "click at 52,371",
+          "action": "click at 363,711",
           "file": "02-deleting-from-home-and-undo/step-09.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 160,180",
           "file": "02-deleting-from-home-and-undo/step-10.png"
         },
         {
-          "action": "click at 160,130",
+          "action": "click at 263,59",
           "file": "02-deleting-from-home-and-undo/step-11.png"
         },
         {
-          "action": "click at 263,59",
+          "action": "click at 160,429",
           "file": "02-deleting-from-home-and-undo/step-12.png"
         },
         {
+          "action": "click at 288,22",
+          "file": "02-deleting-from-home-and-undo/step-13.png"
+        },
+        {
+          "action": "click at 363,711",
+          "file": "02-deleting-from-home-and-undo/step-14.png"
+        },
+        {
+          "action": "click at 160,180",
+          "file": "02-deleting-from-home-and-undo/step-15.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-16.png"
+        },
+        {
           "action": "0.6 s after click at 263,59",
-          "file": "02-deleting-from-home-and-undo/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 263,59",
-          "file": "02-deleting-from-home-and-undo/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 263,59",
-          "file": "02-deleting-from-home-and-undo/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 263,59",
-          "file": "02-deleting-from-home-and-undo/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "click at 263,589",
           "file": "02-deleting-from-home-and-undo/step-17.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 263,589",
+          "action": "1.1 s after click at 263,59",
           "file": "02-deleting-from-home-and-undo/step-18.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 263,589",
+          "action": "1.6 s after click at 263,59",
           "file": "02-deleting-from-home-and-undo/step-19.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 263,589",
+          "action": "click at 160,429",
           "file": "02-deleting-from-home-and-undo/step-20.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 263,589",
-          "file": "02-deleting-from-home-and-undo/step-21.png",
-          "watched": true
+          "action": "click at 288,22",
+          "file": "02-deleting-from-home-and-undo/step-21.png"
         },
         {
-          "action": "2.6 s after click at 263,589",
-          "file": "02-deleting-from-home-and-undo/step-22.png",
-          "watched": true
+          "action": "click at 363,711",
+          "file": "02-deleting-from-home-and-undo/step-22.png"
         },
         {
-          "action": "3.1 s after click at 263,589",
+          "action": "2.1 s after click at 363,711",
           "file": "02-deleting-from-home-and-undo/step-23.png",
           "watched": true
+        },
+        {
+          "action": "4.1 s after click at 363,711",
+          "file": "02-deleting-from-home-and-undo/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 363,711",
+          "file": "02-deleting-from-home-and-undo/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 363,711",
+          "file": "02-deleting-from-home-and-undo/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,180",
+          "file": "02-deleting-from-home-and-undo/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-28.png"
+        },
+        {
+          "action": "0.6 s after click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 263,59",
+          "file": "02-deleting-from-home-and-undo/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-deleting-from-home-and-undo/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,22",
+          "file": "02-deleting-from-home-and-undo/step-35.png"
         }
       ]
     },
@@ -232,22 +349,70 @@
       "file": "03-done-keeps-the-delete/final.png",
       "doc": "03-done-keeps-the-delete/README.md",
       "ok": true,
-      "why": "After tapping Done on the \"Feed deleted\" receipt, the receipt sheet is gone and Home shows the Lamp reading \"Last fed\" with \"No feeds yet\". Today shows 0 feeds, so the delete was kept.",
+      "why": "After tapping Done on the 'Feed deleted' receipt, the receipt sheet is gone and Home's Lamp still reads 'No feeds yet'. Today shows 0 feeds, so the delete was kept.",
       "data": [
-        "the one feed logged today, deleted from the Lamp's edit sheet"
+        "a feed logged through Feed › Just the time (1:36 AM), then deleted from the Lamp's edit sheet"
       ],
       "steps": [
         {
-          "action": "click at 161,175",
+          "action": "click at 363,712",
           "file": "03-done-keeps-the-delete/step-01.png"
         },
         {
-          "action": "click at 264,62",
+          "action": "click at 160,131",
           "file": "03-done-keeps-the-delete/step-02.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 263,59",
           "file": "03-done-keeps-the-delete/step-03.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-done-keeps-the-delete/step-04.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-done-keeps-the-delete/step-05.png"
+        },
+        {
+          "action": "click at 363,712",
+          "file": "03-done-keeps-the-delete/step-06.png"
+        },
+        {
+          "action": "click at 160,131",
+          "file": "03-done-keeps-the-delete/step-07.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "03-done-keeps-the-delete/step-08.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-done-keeps-the-delete/step-09.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "03-done-keeps-the-delete/step-10.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "03-done-keeps-the-delete/step-11.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "03-done-keeps-the-delete/step-12.png"
+        },
+        {
+          "action": "click at 160,131",
+          "file": "03-done-keeps-the-delete/step-13.png"
+        },
+        {
+          "action": "click at 263,59",
+          "file": "03-done-keeps-the-delete/step-14.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-done-keeps-the-delete/step-15.png"
         }
       ]
     }

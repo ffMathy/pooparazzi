@@ -7,82 +7,35 @@
       "file": "01-a-bottle-feed-s-sheet/final.png",
       "doc": "01-a-bottle-feed-s-sheet/README.md",
       "ok": true,
-      "why": "Tapping the 11:00 AM Bottle row on yesterday opened \"Edit feed\" (Yesterday · Fri 18 Dec). It shows \"Type · Optional\" with Breast | Bottle | Food, and Bottle is picked with a check. It also shows \"Contents · Optional\" with Milk and Formula, and \"Amount · Optional\" with \"No amount\" and a slider. There is a single Time block, with the day reading \"Yesterday\" and the time 11:00 AM.",
+      "why": "Tapping yesterday's \"Bottle, 11:00 AM\" row opened the \"Edit feed\" sheet. It shows \"Type · Optional\" with Breast | Bottle | Food, and Bottle is picked (filled, with a check). Below are \"Contents · Optional\" with Milk and Formula, and \"Amount · Optional\" (\"No amount\" with a slider). There is one Time block: its day chip reads \"Yesterday\" and its time reads 11:00 AM.",
       "data": [
-        "a Bottle feed logged today, then moved to yesterday at 11:00 AM through its edit sheet"
+        "typed “bottle 1d 11:00”",
+        "a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 on a fresh US install"
       ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "type “bottle 1d 11:00” at 640,519",
           "file": "01-a-bottle-feed-s-sheet/step-01.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 363,712",
           "file": "01-a-bottle-feed-s-sheet/step-02.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 204,27",
           "file": "01-a-bottle-feed-s-sheet/step-03.png"
         },
         {
-          "action": "click at 160,503",
+          "action": "click at 36,78",
           "file": "01-a-bottle-feed-s-sheet/step-04.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 159,298",
           "file": "01-a-bottle-feed-s-sheet/step-05.png"
         },
         {
-          "action": "click at 263,539",
+          "action": "wait 1.5 s",
           "file": "01-a-bottle-feed-s-sheet/step-06.png"
-        },
-        {
-          "action": "click at 204,26",
-          "file": "01-a-bottle-feed-s-sheet/step-07.png"
-        },
-        {
-          "action": "click at 159,297",
-          "file": "01-a-bottle-feed-s-sheet/step-08.png"
-        },
-        {
-          "action": "click at 259,202",
-          "file": "01-a-bottle-feed-s-sheet/step-09.png"
-        },
-        {
-          "action": "click at 237,288",
-          "file": "01-a-bottle-feed-s-sheet/step-10.png"
-        },
-        {
-          "action": "click at 128,256",
-          "file": "01-a-bottle-feed-s-sheet/step-11.png"
-        },
-        {
-          "action": "click at 117,162",
-          "file": "01-a-bottle-feed-s-sheet/step-12.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "01-a-bottle-feed-s-sheet/step-13.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "01-a-bottle-feed-s-sheet/step-14.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "01-a-bottle-feed-s-sheet/step-15.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "01-a-bottle-feed-s-sheet/step-16.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "01-a-bottle-feed-s-sheet/step-17.png"
-        },
-        {
-          "action": "click at 159,297",
-          "file": "01-a-bottle-feed-s-sheet/step-18.png"
         }
       ]
     },
@@ -92,18 +45,21 @@
       "file": "02-changing-a-feed-s-type-to-breast/final.png",
       "doc": "02-changing-a-feed-s-type-to-breast/README.md",
       "ok": true,
-      "why": "After tapping Breast, ticking Left and tapping Save, the History screen for Yesterday (Fri 18 Dec) lists one row reading \"Breast · Left\" with \"11:00 AM\" beneath it. The summary shows 1 feed.",
+      "why": "After tapping Breast, ticking Left and tapping Save, the history for Yesterday (Sat 19 Dec) lists one row, \"Breast · Left\" at 11:00 AM. The summary reads 1 feed.",
+      "data": [
+        "a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 AM"
+      ],
       "steps": [
         {
-          "action": "click at 66,156",
+          "action": "click at 65,156",
           "file": "02-changing-a-feed-s-type-to-breast/step-01.png"
         },
         {
-          "action": "click at 86,428",
+          "action": "click at 86,427",
           "file": "02-changing-a-feed-s-type-to-breast/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 233,615",
           "file": "02-changing-a-feed-s-type-to-breast/step-03.png"
         }
       ]
@@ -114,29 +70,29 @@
       "file": "03-tapping-the-picked-type-clears-it/final.png",
       "doc": "03-tapping-the-picked-type-clears-it/README.md",
       "ok": true,
-      "why": "After tapping the picked Bottle to clear it and tapping Save, the edit sheet closed. Yesterday's list shows one row, \"Feed\" at 11:00 AM, and TalkBack reads \"Feed, 11:00 AM · button\".",
+      "why": "After tapping the picked Bottle and then Save, yesterday's list shows a row \"Feed\" at \"11:00 AM\". The screen reader reads it as \"Feed, 11:00 AM · button\".",
       "data": [
-        "the feed yesterday at 11:00 AM, made a Bottle feed through its edit sheet (Bottle picked, then Save) before the scenario"
+        "a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 on a fresh US install"
       ],
       "steps": [
         {
-          "action": "click at 159,297",
+          "action": "click at 363,711",
           "file": "03-tapping-the-picked-type-clears-it/step-01.png"
         },
         {
-          "action": "click at 159,156",
+          "action": "click at 204,27",
           "file": "03-tapping-the-picked-type-clears-it/step-02.png"
         },
         {
-          "action": "click at 233,615",
+          "action": "click at 36,78",
           "file": "03-tapping-the-picked-type-clears-it/step-03.png"
         },
         {
-          "action": "click at 159,297",
+          "action": "click at 159,298",
           "file": "03-tapping-the-picked-type-clears-it/step-04.png"
         },
         {
-          "action": "click at 159,156",
+          "action": "click at 160,156",
           "file": "03-tapping-the-picked-type-clears-it/step-05.png"
         },
         {
@@ -151,33 +107,33 @@
       "file": "04-moving-a-feed-s-time/final.png",
       "doc": "04-moving-a-feed-s-time/README.md",
       "ok": true,
-      "why": "After tapping +5m the Time showed \"11:05 AM, was 11:00 AM\". After Save, yesterday (Fri 18 Dec) lists one row, \"Bottle\" at 11:05 AM.",
+      "why": "After tapping +5m under Time, the edit sheet's Time read 11:05 AM with \"was 11:00 AM\". After Save, yesterday (Sat 19 Dec) lists \"Bottle\" at 11:05 AM.",
       "data": [
-        "a feed yesterday at 11:00 AM, set to Bottle through its edit sheet"
+        "a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 AM on a fresh US install"
       ],
       "steps": [
         {
-          "action": "click at 160,297",
+          "action": "click at 363,712",
           "file": "04-moving-a-feed-s-time/step-01.png"
         },
         {
-          "action": "click at 159,158",
+          "action": "click at 204,26",
           "file": "04-moving-a-feed-s-time/step-02.png"
         },
         {
-          "action": "click at 233,614",
+          "action": "click at 36,78",
           "file": "04-moving-a-feed-s-time/step-03.png"
         },
         {
-          "action": "click at 160,297",
+          "action": "click at 159,298",
           "file": "04-moving-a-feed-s-time/step-04.png"
         },
         {
-          "action": "click at 266,314",
+          "action": "click at 266,315",
           "file": "04-moving-a-feed-s-time/step-05.png"
         },
         {
-          "action": "click at 233,614",
+          "action": "click at 233,615",
           "file": "04-moving-a-feed-s-time/step-06.png"
         }
       ]

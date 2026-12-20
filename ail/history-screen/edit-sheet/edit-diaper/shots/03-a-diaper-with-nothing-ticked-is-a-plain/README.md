@@ -1,6 +1,6 @@
 # EditDiaper · a diaper with nothing ticked is a plain change
 
-✅ **Holds.** After unticking Pee and tapping Save, the Edit diaper sheet closed and yesterday's list (Fri 18 Dec) shows a "Diaper" row at 9:00 AM. The totals read 0 pee and 0 poop.
+✅ **Holds.** After unticking Pee and tapping Save, History for Yesterday · Sat 19 Dec lists a row reading "Diaper" at 9:00 AM (TalkBack reads "Diaper, 9:00 AM · button"), and the counts show 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then yesterday lists "Diaper" at 9:00 AM
 
 **Test data**
 
-- a diaper yesterday (Fri 18 Dec) at 9:00 AM, first saved as a pee diaper (Poop unticked), then saved with nothing ticked
+- a pee diaper logged yesterday (Sat 19 Dec) at 9:00 AM on a fresh US install, then edited to a plain change
 
 **Steps** (6)
 
@@ -24,21 +24,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,345<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,345">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 231,316<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 231,316">
+3. after: click at 204,27<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 204,27">
 
-4. after: click at 233,614<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 233,614">
+4. after: click at 36,78<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
 
-5. after: click at 159,345<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,345">
+5. after: click at 159,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
 
-6. after: click at 87,316<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,316">
+6. after: click at 87,312<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 87,312">
 
-**The screen it ended on**, after: click at 233,614
+**The screen it ended on**, after: click at 233,615
 
 <img src="final.png" width="512" alt="a diaper with nothing ticked is a plain change: the final screen">

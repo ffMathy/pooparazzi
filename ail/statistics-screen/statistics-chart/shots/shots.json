@@ -6,279 +6,36 @@
       "dir": "01-the-open-row-s-chart",
       "file": "01-the-open-row-s-chart/final.png",
       "doc": "01-the-open-row-s-chart/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "Poop's chart shows the scale \"2\", the dates \"20 Nov\" and \"19 Dec\", and the range name \"Last 30 days\". Its legend reads \"Poop only 1.3\" and \"Pee + poop 0.0\". The screen reader reads \"Poop per day, 20 November to 19 December. Highest 2 on Saturday 19 December. Lowest 1 on Friday 18 December. Days before 17 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day.\" Today is Sun 20 Dec, so yesterday is 19 Dec, two days ago is 18 Dec, and 17 Dec is the first counted day because the first day of logging (16 Dec) is left out.",
+      "data": [
+        "typed “poop 4d 09:00; poop 3d 09:00; poop 2d 0…”",
+        "poop diapers at 09:00 on Wed 16, Thu 17, Fri 18 and Sat 19 Dec, and one at 13:00 on Sat 19 Dec, on a new US install (now Sun 20 Dec)"
+      ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 640,526",
           "file": "01-the-open-row-s-chart/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 956,527",
           "file": "01-the-open-row-s-chart/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 640,526",
           "file": "01-the-open-row-s-chart/step-03.png"
         },
         {
-          "action": "click at 233,553",
+          "action": "click at 363,712",
           "file": "01-the-open-row-s-chart/step-04.png"
         },
         {
-          "action": "click at 231,566",
+          "action": "click at 246,27",
           "file": "01-the-open-row-s-chart/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "01-the-open-row-s-chart/step-06.png"
-        },
-        {
-          "action": "click at 160,356",
-          "file": "01-the-open-row-s-chart/step-07.png"
-        },
-        {
-          "action": "click at 259,122",
-          "file": "01-the-open-row-s-chart/step-08.png"
-        },
-        {
-          "action": "0.6 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "click at 248,121",
-          "file": "01-the-open-row-s-chart/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 248,121",
-          "file": "01-the-open-row-s-chart/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 248,121",
-          "file": "01-the-open-row-s-chart/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 248,121",
-          "file": "01-the-open-row-s-chart/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click at 237,207",
-          "file": "01-the-open-row-s-chart/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,175",
-          "file": "01-the-open-row-s-chart/step-17.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "01-the-open-row-s-chart/step-18.png"
-        },
-        {
-          "action": "click at 159,152",
-          "file": "01-the-open-row-s-chart/step-19.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "01-the-open-row-s-chart/step-20.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "01-the-open-row-s-chart/step-21.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "01-the-open-row-s-chart/step-22.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "01-the-open-row-s-chart/step-23.png"
-        },
-        {
-          "action": "click at 231,566",
-          "file": "01-the-open-row-s-chart/step-24.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "01-the-open-row-s-chart/step-25.png"
-        },
-        {
-          "action": "click at 160,356",
-          "file": "01-the-open-row-s-chart/step-26.png"
-        },
-        {
-          "action": "click at 252,124",
-          "file": "01-the-open-row-s-chart/step-27.png"
-        },
-        {
-          "action": "click at 237,207",
-          "file": "01-the-open-row-s-chart/step-28.png"
-        },
-        {
-          "action": "click at 160,175",
-          "file": "01-the-open-row-s-chart/step-29.png"
-        },
-        {
-          "action": "click at 201,162",
-          "file": "01-the-open-row-s-chart/step-30.png"
-        },
-        {
-          "action": "click at 159,152",
-          "file": "01-the-open-row-s-chart/step-31.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "01-the-open-row-s-chart/step-32.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "01-the-open-row-s-chart/step-33.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "01-the-open-row-s-chart/step-34.png"
-        },
-        {
-          "action": "click at 231,566",
-          "file": "01-the-open-row-s-chart/step-35.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "01-the-open-row-s-chart/step-36.png"
-        },
-        {
-          "action": "click at 263,539",
-          "file": "01-the-open-row-s-chart/step-37.png"
-        },
-        {
-          "action": "click at 160,356",
-          "file": "01-the-open-row-s-chart/step-38.png"
-        },
-        {
-          "action": "click at 248,121",
-          "file": "01-the-open-row-s-chart/step-39.png"
-        },
-        {
-          "action": "click at 259,122",
-          "file": "01-the-open-row-s-chart/step-40.png"
-        },
-        {
-          "action": "0.6 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "click at 247,246",
-          "file": "01-the-open-row-s-chart/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "click at 199,281",
-          "file": "01-the-open-row-s-chart/step-45.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "01-the-open-row-s-chart/step-46.png"
-        },
-        {
-          "action": "click at 160,175",
-          "file": "01-the-open-row-s-chart/step-47.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "01-the-open-row-s-chart/step-48.png"
-        },
-        {
-          "action": "click at 159,152",
-          "file": "01-the-open-row-s-chart/step-49.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "01-the-open-row-s-chart/step-50.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "01-the-open-row-s-chart/step-51.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "01-the-open-row-s-chart/step-52.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "01-the-open-row-s-chart/step-53.png"
-        },
-        {
-          "action": "click at 231,566",
-          "file": "01-the-open-row-s-chart/step-54.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "01-the-open-row-s-chart/step-55.png"
-        },
-        {
-          "action": "click at 160,356",
-          "file": "01-the-open-row-s-chart/step-56.png"
-        },
-        {
-          "action": "click at 259,122",
-          "file": "01-the-open-row-s-chart/step-57.png"
-        },
-        {
-          "action": "0.6 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,122",
-          "file": "01-the-open-row-s-chart/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "click at 247,246",
-          "file": "01-the-open-row-s-chart/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,281",
-          "file": "01-the-open-row-s-chart/step-61.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "01-the-open-row-s-chart/step-62.png"
-        },
-        {
-          "action": "click at 160,175",
-          "file": "01-the-open-row-s-chart/step-63.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "01-the-open-row-s-chart/step-64.png"
         }
       ]
     },
@@ -288,237 +45,18 @@
       "file": "02-pressing-a-bar-shows-its-day-value-and-k/final.png",
       "doc": "02-pressing-a-bar-shows-its-day-value-and-k/README.md",
       "ok": false,
-      "why": "not decided after 60 actions",
+      "why": "The first press on yesterday's bar works: the dates give way to \"Sat 19 Dec · 2\" and the legend reads \"Poop only 2\" and \"Pee + poop 0\". The second press on the same bar does not take them away. After several press-pairs (steps 4–7) the screen still shows \"Sat 19 Dec · 2\", \"Poop only 2\" and \"Pee + poop 0\" instead of the range's dates with \"Poop only 1.3\" and \"Pee + poop 0.0\". The spec says the pick stays until the same bar is pressed again. Possible cause: the pointer stays over the bar after the click, so the hover may pick it again straight away.",
+      "data": [
+        "poops at 09:00 on 16, 17, 18 and 19 Dec and at 13:00 on 19 Dec (yesterday), logged as 'poop 4d 09:00; poop 3d 09:00; poop 2d 09:00; poop 1d 09:00; poop 1d 13:00'"
+      ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "click at 285,480",
           "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 285,480",
           "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-03.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-04.png"
-        },
-        {
-          "action": "click at 231,566",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-05.png"
-        },
-        {
-          "action": "click at 776,712",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-06.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-07.png"
-        },
-        {
-          "action": "click at 204,26",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-08.png"
-        },
-        {
-          "action": "click at 120,297",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-09.png"
-        },
-        {
-          "action": "click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-10.png"
-        },
-        {
-          "action": "click at 87,330",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-11.png"
-        },
-        {
-          "action": "click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-12.png"
-        },
-        {
-          "action": "0.6 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-17.png"
-        },
-        {
-          "action": "0.6 s after click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "click at 776,712",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-22.png"
-        },
-        {
-          "action": "0.6 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "click at 281,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 281,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 281,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 281,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 145,176",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "click at 77,233",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "click at 158,152",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-35.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-36.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-37.png"
-        },
-        {
-          "action": "click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-38.png"
-        },
-        {
-          "action": "0.6 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,122",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "click at 78,86",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 78,86",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 78,86",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "click at 120,281",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "click at 278,438",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-45.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-46.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-47.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-48.png"
-        },
-        {
-          "action": "click at 253,124",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-49.png"
-        },
-        {
-          "action": "click at 278,337",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-50.png"
-        },
-        {
-          "action": "click at 231,362",
-          "file": "02-pressing-a-bar-shows-its-day-value-and-k/step-51.png"
         }
       ]
     },
@@ -527,142 +65,64 @@
       "dir": "03-feeds-chart-stacks-the-feed-types",
       "file": "03-feeds-chart-stacks-the-feed-types/final.png",
       "doc": "03-feeds-chart-stacks-the-feed-types/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "All four Thens hold, the last one on an earlier screen. On the screen now, after reopening Statistics and tapping Feeds, Feeds reads \"3.3\". The legend reads \"Breast 1.0\", \"Bottle 1.0\", \"Food 0.3\" and \"Just the time 1.0\". The spoken line for the chart includes \"Breast 1.0 a day. Bottle 1.0 a day. Food 0.3 a day. Just the time 1.0 a day.\" Earlier (step 8), pressing yesterday's bar (19 Dec) showed \"Sat 19 Dec · 4\" and the legend \"Breast 1\", \"Bottle 1\", \"Food 1\", \"Just the time 1\". Outside this scenario: pressing the same bar again (steps 9–14) did not take the readout away, which the bar-pressing scenario checks.",
       "data": [
-        "typed “00”"
+        "typed “breast 4d 07:00; bottle 4d 11:00; feed …”",
+        "a fresh US install with feeds logged on each of the last four days (16–19 Dec): Breast at 07:00, Bottle at 11:00 and Just the time at 15:00, plus Food at 18:00 yesterday (19 Dec)"
       ],
       "steps": [
         {
-          "action": "click at 160,124",
+          "action": "type “breast 4d 07:00; bottle 4d 11:00; feed …” at 640,518",
           "file": "03-feeds-chart-stacks-the-feed-types/step-01.png"
         },
         {
-          "action": "click at 259,252",
+          "action": "click at 364,712",
           "file": "03-feeds-chart-stacks-the-feed-types/step-02.png"
         },
         {
-          "action": "click at 259,252",
+          "action": "click at 956,527",
           "file": "03-feeds-chart-stacks-the-feed-types/step-03.png"
         },
         {
-          "action": "0.6 s after click at 259,252",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-04.png",
-          "watched": true
+          "action": "type “breast 4d 07:00; bottle 4d 11:00; feed …” at 640,526",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-04.png"
         },
         {
-          "action": "1.1 s after click at 259,252",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-05.png",
-          "watched": true
+          "action": "click at 364,712",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-05.png"
         },
         {
-          "action": "click at 940,650",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-06.png",
-          "watched": true
+          "action": "click at 247,26",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-06.png"
         },
         {
-          "action": "click at 940,400",
+          "action": "click at 150,156",
           "file": "03-feeds-chart-stacks-the-feed-types/step-07.png"
         },
         {
-          "action": "click at 940,400",
+          "action": "click at 285,295",
           "file": "03-feeds-chart-stacks-the-feed-types/step-08.png"
         },
         {
-          "action": "click at 940,400",
+          "action": "scroll down at 150,500",
           "file": "03-feeds-chart-stacks-the-feed-types/step-09.png"
         },
         {
-          "action": "click at 940,400",
+          "action": "scroll up at 150,450",
           "file": "03-feeds-chart-stacks-the-feed-types/step-10.png"
         },
         {
-          "action": "click at 182,66",
+          "action": "click at 26,26",
           "file": "03-feeds-chart-stacks-the-feed-types/step-11.png"
         },
         {
-          "action": "click at 159,151",
+          "action": "click at 247,26",
           "file": "03-feeds-chart-stacks-the-feed-types/step-12.png"
         },
         {
-          "action": "click at 250,376",
+          "action": "click at 150,156",
           "file": "03-feeds-chart-stacks-the-feed-types/step-13.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-14.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-15.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-16.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-17.png"
-        },
-        {
-          "action": "click at 117,162",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-18.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-19.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-20.png"
-        },
-        {
-          "action": "drag from 112,300 to 159,152",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-21.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-22.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-23.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-24.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-25.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-26.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-27.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-28.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-29.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-30.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-31.png"
-        },
-        {
-          "action": "click at 940,400",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-32.png"
         }
       ]
     },
@@ -671,257 +131,40 @@
       "dir": "04-sleep-s-chart-stacks-night-and-day",
       "file": "04-sleep-s-chart-stacks-night-and-day/final.png",
       "doc": "04-sleep-s-chart-stacks-night-and-day/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "Statistics is open with the Sleep row selected; it reads \"3h 30m\", and the chart's legend reads \"By night 2h 00m\" and \"By day 1h 30m\". TalkBack says the same: \"By night 2 hours a day. By day 1 hour 30 minutes a day.\"",
+      "data": [
+        "typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…”",
+        "a new US install with sleeps from 12:00 to 13:30 and from 21:00 to 23:00 on each of the last four days (16–19 Dec)"
+      ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,526",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 364,712",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 956,527",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,526",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-04.png"
         },
         {
-          "action": "click at 243,654",
+          "action": "click at 364,712",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-05.png"
         },
         {
-          "action": "click at 65,124",
+          "action": "click at 246,27",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-06.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 150,471",
           "file": "04-sleep-s-chart-stacks-night-and-day/step-07.png"
-        },
-        {
-          "action": "click at 237,256",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-08.png"
-        },
-        {
-          "action": "click at 159,224",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-09.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-10.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-11.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-12.png"
-        },
-        {
-          "action": "click at 259,330",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-13.png"
-        },
-        {
-          "action": "0.6 s after click at 259,330",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 259,330",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click at 246,331",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 246,331",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 246,331",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "click at 237,415",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,383",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-20.png"
-        },
-        {
-          "action": "click at 200,162",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-21.png"
-        },
-        {
-          "action": "click at 159,315",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-22.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-23.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-24.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-25.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-26.png"
-        },
-        {
-          "action": "click at 65,127",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-27.png"
-        },
-        {
-          "action": "click at 159,224",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-28.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-29.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-30.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-31.png"
-        },
-        {
-          "action": "click at 159,383",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-32.png"
-        },
-        {
-          "action": "click at 117,162",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-33.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-34.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-35.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-36.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-37.png"
-        },
-        {
-          "action": "click at 65,124",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-38.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-39.png"
-        },
-        {
-          "action": "click at 247,295",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-40.png"
-        },
-        {
-          "action": "click at 198,281",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-41.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-42.png"
-        },
-        {
-          "action": "click at 159,224",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-43.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-44.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-45.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-46.png"
-        },
-        {
-          "action": "click at 246,331",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-47.png"
-        },
-        {
-          "action": "0.6 s after click at 246,331",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 246,331",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "click at 247,454",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "click at 198,281",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-51.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-52.png"
-        },
-        {
-          "action": "click at 159,383",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-53.png"
-        },
-        {
-          "action": "click at 200,162",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-54.png"
-        },
-        {
-          "action": "click at 159,315",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-55.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-56.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-57.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-58.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-59.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-60.png"
         }
       ]
     },
@@ -930,240 +173,48 @@
       "dir": "05-an-unusual-day-is-grey-and-left-out-of-t",
       "file": "05-an-unusual-day-is-grey-and-left-out-of-t/final.png",
       "doc": "05-an-unusual-day-is-grey-and-left-out-of-t/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "Sleep reads \"1h 30m\". The chart shows the \"Unusual day\" legend and the note \"Grey bars are days unlike the others, such as a half-logged day. They are left out of the average.\" The spoken text includes \"1 day unlike the others is left out of the average.\" After pressing yesterday's grey bar, the readout under the chart reads \"Sat 19 Dec · 5h 30m · Unusual\".",
+      "data": [
+        "typed “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”",
+        "a new US install with sleeps 12:00–13:30 on each of the last five days (Tue 15 to Sat 19 Dec) and another 15:00–19:00 yesterday (Sat 19 Dec)"
+      ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…” at 640,526",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 956,527",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…” at 640,526",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 363,711",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 246,27",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-05.png"
         },
         {
-          "action": "click at 65,124",
+          "action": "wait 1 s",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-06.png"
         },
         {
-          "action": "click at 259,171",
+          "action": "click at 160,471",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-07.png"
         },
         {
-          "action": "click at 247,295",
+          "action": "scroll down at 160,400",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-08.png"
         },
         {
-          "action": "click at 41,281",
+          "action": "click at 285,380",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-09.png"
-        },
-        {
-          "action": "click at 80,281",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-10.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-11.png"
-        },
-        {
-          "action": "click at 159,225",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-12.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-13.png"
-        },
-        {
-          "action": "click at 158,151",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-14.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-15.png"
-        },
-        {
-          "action": "click at 259,330",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-16.png"
-        },
-        {
-          "action": "click at 247,454",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-17.png"
-        },
-        {
-          "action": "click at 80,281",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-18.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-19.png"
-        },
-        {
-          "action": "click at 159,384",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-20.png"
-        },
-        {
-          "action": "click at 200,162",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-21.png"
-        },
-        {
-          "action": "click at 158,315",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-22.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-23.png"
-        },
-        {
-          "action": "click at 233,615",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-24.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-25.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-26.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-27.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-28.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-29.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-30.png"
-        },
-        {
-          "action": "click at 283,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-31.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-32.png"
-        },
-        {
-          "action": "click at 65,124",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-33.png"
-        },
-        {
-          "action": "click at 159,225",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-34.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-35.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-36.png"
-        },
-        {
-          "action": "click at 159,384",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-37.png"
-        },
-        {
-          "action": "click at 200,162",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-38.png"
-        },
-        {
-          "action": "click at 158,315",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-39.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-40.png"
-        },
-        {
-          "action": "click at 233,615",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-41.png"
-        },
-        {
-          "action": "click at 283,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-42.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-43.png"
-        },
-        {
-          "action": "click at 65,126",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-44.png"
-        },
-        {
-          "action": "click at 159,225",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-45.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-46.png"
-        },
-        {
-          "action": "click at 157,149",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-47.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-48.png"
-        },
-        {
-          "action": "click at 159,384",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-49.png"
-        },
-        {
-          "action": "click at 200,162",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-50.png"
-        },
-        {
-          "action": "click at 158,315",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-51.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-52.png"
-        },
-        {
-          "action": "click at 233,615",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-53.png"
-        },
-        {
-          "action": "click at 283,78",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-54.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-55.png"
-        },
-        {
-          "action": "click at 65,125",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-56.png"
-        },
-        {
-          "action": "click at 159,225",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-57.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-58.png"
         }
       ]
     }

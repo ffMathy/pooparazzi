@@ -7,23 +7,27 @@
       "file": "01-statistics-before-anything-is-logged/final.png",
       "doc": "01-statistics-before-anything-is-logged/README.md",
       "ok": true,
-      "why": "After tapping Statistics on Home of a fresh US install, the screen is titled \"Statistics\". The top bar has a Back arrow and a \"History\" button, and the screen reads \"Statistics start as soon as something is logged.\" The screen reader list confirms Back · button, History · button, Statistics, and the empty text.",
+      "why": "After a fresh install (New: US, onboarding skipped) and tapping Statistics on Home, the screen shows the title \"Statistics\" with a Back arrow and a \"History\" button, and reads \"Statistics start as soon as something is logged.\" TalkBack reads Back · button, History · button, Statistics, and the empty text.",
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "click at 956,527",
           "file": "01-statistics-before-anything-is-logged/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 363,711",
           "file": "01-statistics-before-anything-is-logged/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,429",
           "file": "01-statistics-before-anything-is-logged/step-03.png"
         },
         {
-          "action": "click at 246,27",
+          "action": "click at 288,22",
           "file": "01-statistics-before-anything-is-logged/step-04.png"
+        },
+        {
+          "action": "click at 246,27",
+          "file": "01-statistics-before-anything-is-logged/step-05.png"
         }
       ]
     },
@@ -32,228 +36,32 @@
       "dir": "02-averages-per-day-over-the-last-30-days",
       "file": "02-averages-per-day-over-the-last-30-days/final.png",
       "doc": "02-averages-per-day-over-the-last-30-days/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "Statistics shows the range spoken \"Last 30 days, 20 November to 19 December, 3 of 30 days logged\". The rows are spoken \"Feeds. Last 30 days: 2.0 a day.\", \"Pee. Last 30 days: 1.0 a day.\", \"Poop. Last 30 days: 0.3 a day.\" and \"Sleep. Last 30 days: 1 hour 30 minutes a day.\", and the Sleep card reads \"1h 30m\". The footnote under the cards begins \"Averages count whole days up to yesterday.\"",
+      "data": [
+        "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
+        "on each of Wed 16 to Sat 19 Dec (now Sun 20 Dec 01:38): a feed at 08:00, a bottle at 11:00, a diaper at 09:00 (pee+poop on 16 and 18 Dec, pee only on 17 and 19 Dec) and a sleep from 12:00 to 13:30"
+      ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526",
           "file": "02-averages-per-day-over-the-last-30-days/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 363,712",
           "file": "02-averages-per-day-over-the-last-30-days/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 246,27",
           "file": "02-averages-per-day-over-the-last-30-days/step-03.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "wait 1.5 s",
           "file": "02-averages-per-day-over-the-last-30-days/step-04.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "scroll down at 160,500",
           "file": "02-averages-per-day-over-the-last-30-days/step-05.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "02-averages-per-day-over-the-last-30-days/step-06.png"
-        },
-        {
-          "action": "click at 204,26",
-          "file": "02-averages-per-day-over-the-last-30-days/step-07.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-averages-per-day-over-the-last-30-days/step-08.png"
-        },
-        {
-          "action": "click at 159,298",
-          "file": "02-averages-per-day-over-the-last-30-days/step-09.png"
-        },
-        {
-          "action": "click at 259,202",
-          "file": "02-averages-per-day-over-the-last-30-days/step-10.png"
-        },
-        {
-          "action": "click at 247,326",
-          "file": "02-averages-per-day-over-the-last-30-days/step-11.png"
-        },
-        {
-          "action": "click at 120,281",
-          "file": "02-averages-per-day-over-the-last-30-days/step-12.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "02-averages-per-day-over-the-last-30-days/step-13.png"
-        },
-        {
-          "action": "click at 129,256",
-          "file": "02-averages-per-day-over-the-last-30-days/step-14.png"
-        },
-        {
-          "action": "click at 88,274",
-          "file": "02-averages-per-day-over-the-last-30-days/step-15.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "02-averages-per-day-over-the-last-30-days/step-16.png"
-        },
-        {
-          "action": "click at 252,49",
-          "file": "02-averages-per-day-over-the-last-30-days/step-17.png"
-        },
-        {
-          "action": "click at 250,376",
-          "file": "02-averages-per-day-over-the-last-30-days/step-18.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "02-averages-per-day-over-the-last-30-days/step-19.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-averages-per-day-over-the-last-30-days/step-20.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "02-averages-per-day-over-the-last-30-days/step-21.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "02-averages-per-day-over-the-last-30-days/step-22.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "02-averages-per-day-over-the-last-30-days/step-23.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "02-averages-per-day-over-the-last-30-days/step-24.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-averages-per-day-over-the-last-30-days/step-25.png"
-        },
-        {
-          "action": "click at 159,204",
-          "file": "02-averages-per-day-over-the-last-30-days/step-26.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "02-averages-per-day-over-the-last-30-days/step-27.png"
-        },
-        {
-          "action": "click at 117,162",
-          "file": "02-averages-per-day-over-the-last-30-days/step-28.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "02-averages-per-day-over-the-last-30-days/step-29.png"
-        },
-        {
-          "action": "click at 252,49",
-          "file": "02-averages-per-day-over-the-last-30-days/step-30.png"
-        },
-        {
-          "action": "click at 250,376",
-          "file": "02-averages-per-day-over-the-last-30-days/step-31.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "02-averages-per-day-over-the-last-30-days/step-32.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "02-averages-per-day-over-the-last-30-days/step-33.png"
-        },
-        {
-          "action": "click at 253,124",
-          "file": "02-averages-per-day-over-the-last-30-days/step-34.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-averages-per-day-over-the-last-30-days/step-35.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "02-averages-per-day-over-the-last-30-days/step-36.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "02-averages-per-day-over-the-last-30-days/step-37.png"
-        },
-        {
-          "action": "click at 252,49",
-          "file": "02-averages-per-day-over-the-last-30-days/step-38.png"
-        },
-        {
-          "action": "click at 250,376",
-          "file": "02-averages-per-day-over-the-last-30-days/step-39.png"
-        },
-        {
-          "action": "click at 87,362",
-          "file": "02-averages-per-day-over-the-last-30-days/step-40.png"
-        },
-        {
-          "action": "click at 232,362",
-          "file": "02-averages-per-day-over-the-last-30-days/step-41.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "02-averages-per-day-over-the-last-30-days/step-42.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-averages-per-day-over-the-last-30-days/step-43.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "02-averages-per-day-over-the-last-30-days/step-44.png"
-        },
-        {
-          "action": "click at 66,126",
-          "file": "02-averages-per-day-over-the-last-30-days/step-45.png"
-        },
-        {
-          "action": "click at 146,224",
-          "file": "02-averages-per-day-over-the-last-30-days/step-46.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "02-averages-per-day-over-the-last-30-days/step-47.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "02-averages-per-day-over-the-last-30-days/step-48.png"
-        },
-        {
-          "action": "click at 250,376",
-          "file": "02-averages-per-day-over-the-last-30-days/step-49.png"
-        },
-        {
-          "action": "click at 146,383",
-          "file": "02-averages-per-day-over-the-last-30-days/step-50.png"
-        },
-        {
-          "action": "click at 200,162",
-          "file": "02-averages-per-day-over-the-last-30-days/step-51.png"
-        },
-        {
-          "action": "click at 159,316",
-          "file": "02-averages-per-day-over-the-last-30-days/step-52.png"
-        },
-        {
-          "action": "click at 250,376",
-          "file": "02-averages-per-day-over-the-last-30-days/step-53.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "02-averages-per-day-over-the-last-30-days/step-54.png"
-        },
-        {
-          "action": "click at 283,78",
-          "file": "02-averages-per-day-over-the-last-30-days/step-55.png"
         }
       ]
     },
@@ -263,39 +71,35 @@
       "file": "03-today-so-far-until-a-whole-day-is-logged/final.png",
       "doc": "03-today-so-far-until-a-whole-day-is-logged/README.md",
       "ok": true,
-      "why": "Statistics shows Feeds \"1.0\" (TalkBack: \"Feeds. Last 30 days: 1.0 a day.\"). The footnote reads \"No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday.\"",
+      "why": "Statistics shows Feeds \"1.0\" (spoken \"Feeds. Last 30 days: 1.0 a day.\"), and the footnote reads \"No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday.\" exactly as the spec says.",
       "data": [
-        "a new install (US) with onboarding skipped",
-        "one feed logged now from Home with Just the time, and nothing before it"
+        "typed “feed now”",
+        "a fresh US install whose only entry is one feed (just the time) logged now, Sun 20 Dec 01:39"
       ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "type “feed now” at 640,526",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 956,527",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "type “feed now” at 640,526",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 363,712",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 246,27",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-05.png"
         },
         {
-          "action": "click at 247,27",
-          "file": "03-today-so-far-until-a-whole-day-is-logged/step-06.png"
-        },
-        {
           "action": "wait 1 s",
-          "file": "03-today-so-far-until-a-whole-day-is-logged/step-07.png"
+          "file": "03-today-so-far-until-a-whole-day-is-logged/step-06.png"
         }
       ]
     },
@@ -304,248 +108,53 @@
       "dir": "04-changing-the-range",
       "file": "04-changing-the-range/final.png",
       "doc": "04-changing-the-range/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "Tapping the range opened a menu with Last 7 days, Last 30 days, Last 90 days, All days and \"Choose dates…\". After choosing Last 7 days the chip read \"Last 7 days\", spoken with 13 to 19 December and \"3 of 7 days logged\". After choosing All days the chip reads \"All days\" and is spoken \"All days, 17 December to 19 December\": the first counted day (16 Dec, the first logged day, is left out) to yesterday (today is Sun 20 Dec), with no days-logged count.",
+      "data": [
+        "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
+        "typed “feed 4d 08:00; pee+poop 4d 09:00; bottl…”",
+        "four days of logs, 16 to 19 Dec: each day a feed at 08:00, pee (pee+poop on 16 and 18 Dec) at 09:00, a bottle at 11:00 and a sleep from 12:00 to 13:30"
+      ],
       "steps": [
         {
-          "action": "click at 382,712",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,519",
           "file": "04-changing-the-range/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 363,712",
           "file": "04-changing-the-range/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 956,527",
           "file": "04-changing-the-range/step-03.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "type “feed 4d 08:00; pee+poop 4d 09:00; bottl…” at 640,527",
           "file": "04-changing-the-range/step-04.png"
         },
         {
-          "action": "click at 264,322",
+          "action": "click at 363,712",
           "file": "04-changing-the-range/step-05.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 246,27",
           "file": "04-changing-the-range/step-06.png"
         },
         {
-          "action": "click at 243,654",
+          "action": "click at 86,78",
           "file": "04-changing-the-range/step-07.png"
         },
         {
-          "action": "click at 259,256",
+          "action": "click at 105,124",
           "file": "04-changing-the-range/step-08.png"
         },
         {
-          "action": "click at 246,376",
+          "action": "click at 82,78",
           "file": "04-changing-the-range/step-09.png"
         },
         {
-          "action": "click at 120,281",
+          "action": "click at 93,242",
           "file": "04-changing-the-range/step-10.png"
-        },
-        {
-          "action": "click at 277,438",
-          "file": "04-changing-the-range/step-11.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "04-changing-the-range/step-12.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "04-changing-the-range/step-13.png"
-        },
-        {
-          "action": "click at 87,274",
-          "file": "04-changing-the-range/step-14.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-changing-the-range/step-15.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-changing-the-range/step-16.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "04-changing-the-range/step-17.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-changing-the-range/step-18.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "04-changing-the-range/step-19.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "04-changing-the-range/step-20.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "04-changing-the-range/step-21.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "04-changing-the-range/step-22.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-changing-the-range/step-23.png"
-        },
-        {
-          "action": "click at 159,208",
-          "file": "04-changing-the-range/step-24.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "04-changing-the-range/step-25.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "04-changing-the-range/step-26.png"
-        },
-        {
-          "action": "click at 117,162",
-          "file": "04-changing-the-range/step-27.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-changing-the-range/step-28.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-changing-the-range/step-29.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "04-changing-the-range/step-30.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-changing-the-range/step-31.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-changing-the-range/step-32.png"
-        },
-        {
-          "action": "click at 253,127",
-          "file": "04-changing-the-range/step-33.png"
-        },
-        {
-          "action": "click at 87,362",
-          "file": "04-changing-the-range/step-34.png"
-        },
-        {
-          "action": "click at 232,362",
-          "file": "04-changing-the-range/step-35.png"
-        },
-        {
-          "action": "click at 146,224",
-          "file": "04-changing-the-range/step-36.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "04-changing-the-range/step-37.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "04-changing-the-range/step-38.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-changing-the-range/step-39.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-changing-the-range/step-40.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "04-changing-the-range/step-41.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-changing-the-range/step-42.png"
-        },
-        {
-          "action": "click at 66,127",
-          "file": "04-changing-the-range/step-43.png"
-        },
-        {
-          "action": "click at 146,224",
-          "file": "04-changing-the-range/step-44.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-changing-the-range/step-45.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-changing-the-range/step-46.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-changing-the-range/step-47.png"
-        },
-        {
-          "action": "click at 146,383",
-          "file": "04-changing-the-range/step-48.png"
-        },
-        {
-          "action": "click at 201,162",
-          "file": "04-changing-the-range/step-49.png"
-        },
-        {
-          "action": "click at 159,315",
-          "file": "04-changing-the-range/step-50.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-changing-the-range/step-51.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "04-changing-the-range/step-52.png"
-        },
-        {
-          "action": "click at 283,78",
-          "file": "04-changing-the-range/step-53.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "04-changing-the-range/step-54.png"
-        },
-        {
-          "action": "click at 65,209",
-          "file": "04-changing-the-range/step-55.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "04-changing-the-range/step-56.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "04-changing-the-range/step-57.png"
-        },
-        {
-          "action": "click at 87,274",
-          "file": "04-changing-the-range/step-58.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "04-changing-the-range/step-59.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "04-changing-the-range/step-60.png"
         }
       ]
     },
@@ -554,248 +163,23 @@
       "dir": "05-a-row-opens-its-chart",
       "file": "05-a-row-opens-its-chart/final.png",
       "doc": "05-a-row-opens-its-chart/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "When Statistics opened, Poop's row was the open one, showing its bar chart with the Poop only and Pee + poop legend. After tapping Feeds, the Feeds row shows its chart: bars from 20 Nov to 19 Dec, the Breast/Bottle/Food/Just the time legend and the Last 30 days line. Poop now shows only its chevron and \"0.3\", so its chart is closed. The screen reader also reads Feeds as \"selected\" and lists only the Feeds chart.",
+      "data": [
+        "a fresh US install with the sample four days: a feed at 8:00, a pee at 9:00 (pee+poop four and two days ago), a bottle at 11:00 and a sleep from 12:00 to 13:30 each day"
+      ],
       "steps": [
         {
-          "action": "click at 382,711",
+          "action": "click at 363,712",
           "file": "05-a-row-opens-its-chart/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 246,27",
           "file": "05-a-row-opens-its-chart/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,180",
           "file": "05-a-row-opens-its-chart/step-03.png"
-        },
-        {
-          "action": "click at 204,26",
-          "file": "05-a-row-opens-its-chart/step-04.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-a-row-opens-its-chart/step-05.png"
-        },
-        {
-          "action": "click at 259,254",
-          "file": "05-a-row-opens-its-chart/step-06.png"
-        },
-        {
-          "action": "click at 247,376",
-          "file": "05-a-row-opens-its-chart/step-07.png"
-        },
-        {
-          "action": "click at 120,281",
-          "file": "05-a-row-opens-its-chart/step-08.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "05-a-row-opens-its-chart/step-09.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "05-a-row-opens-its-chart/step-10.png"
-        },
-        {
-          "action": "click at 88,274",
-          "file": "05-a-row-opens-its-chart/step-11.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-a-row-opens-its-chart/step-12.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "05-a-row-opens-its-chart/step-13.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-a-row-opens-its-chart/step-14.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "05-a-row-opens-its-chart/step-15.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-a-row-opens-its-chart/step-16.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-a-row-opens-its-chart/step-17.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-a-row-opens-its-chart/step-18.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-a-row-opens-its-chart/step-19.png"
-        },
-        {
-          "action": "click at 36,78",
-          "file": "05-a-row-opens-its-chart/step-20.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-a-row-opens-its-chart/step-21.png"
-        },
-        {
-          "action": "click at 159,208",
-          "file": "05-a-row-opens-its-chart/step-22.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "05-a-row-opens-its-chart/step-23.png"
-        },
-        {
-          "action": "click at 117,162",
-          "file": "05-a-row-opens-its-chart/step-24.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-a-row-opens-its-chart/step-25.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "05-a-row-opens-its-chart/step-26.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-a-row-opens-its-chart/step-27.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "05-a-row-opens-its-chart/step-28.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-a-row-opens-its-chart/step-29.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-a-row-opens-its-chart/step-30.png"
-        },
-        {
-          "action": "click at 253,124",
-          "file": "05-a-row-opens-its-chart/step-31.png"
-        },
-        {
-          "action": "click at 146,224",
-          "file": "05-a-row-opens-its-chart/step-32.png"
-        },
-        {
-          "action": "click at 77,233",
-          "file": "05-a-row-opens-its-chart/step-33.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-a-row-opens-its-chart/step-34.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "05-a-row-opens-its-chart/step-35.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-a-row-opens-its-chart/step-36.png"
-        },
-        {
-          "action": "click at 87,362",
-          "file": "05-a-row-opens-its-chart/step-37.png"
-        },
-        {
-          "action": "click at 232,362",
-          "file": "05-a-row-opens-its-chart/step-38.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "05-a-row-opens-its-chart/step-39.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-a-row-opens-its-chart/step-40.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-a-row-opens-its-chart/step-41.png"
-        },
-        {
-          "action": "click at 66,127",
-          "file": "05-a-row-opens-its-chart/step-42.png"
-        },
-        {
-          "action": "click at 146,224",
-          "file": "05-a-row-opens-its-chart/step-43.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-a-row-opens-its-chart/step-44.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-a-row-opens-its-chart/step-45.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-a-row-opens-its-chart/step-46.png"
-        },
-        {
-          "action": "click at 146,383",
-          "file": "05-a-row-opens-its-chart/step-47.png"
-        },
-        {
-          "action": "click at 201,162",
-          "file": "05-a-row-opens-its-chart/step-48.png"
-        },
-        {
-          "action": "click at 159,316",
-          "file": "05-a-row-opens-its-chart/step-49.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-a-row-opens-its-chart/step-50.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "05-a-row-opens-its-chart/step-51.png"
-        },
-        {
-          "action": "click at 283,78",
-          "file": "05-a-row-opens-its-chart/step-52.png"
-        },
-        {
-          "action": "click at 243,654",
-          "file": "05-a-row-opens-its-chart/step-53.png"
-        },
-        {
-          "action": "click at 146,305",
-          "file": "05-a-row-opens-its-chart/step-54.png"
-        },
-        {
-          "action": "click at 88,274",
-          "file": "05-a-row-opens-its-chart/step-55.png"
-        },
-        {
-          "action": "click at 159,151",
-          "file": "05-a-row-opens-its-chart/step-56.png"
-        },
-        {
-          "action": "click at 252,50",
-          "file": "05-a-row-opens-its-chart/step-57.png"
-        },
-        {
-          "action": "click at 250,377",
-          "file": "05-a-row-opens-its-chart/step-58.png"
-        },
-        {
-          "action": "click at 233,614",
-          "file": "05-a-row-opens-its-chart/step-59.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-a-row-opens-its-chart/step-60.png"
         }
       ]
     }

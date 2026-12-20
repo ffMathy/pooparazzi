@@ -1,6 +1,6 @@
 # EditFeed · tapping the picked type clears it
 
-✅ **Holds.** After tapping the picked Bottle to clear it and tapping Save, the edit sheet closed. Yesterday's list shows one row, "Feed" at 11:00 AM, and TalkBack reads "Feed, 11:00 AM · button".
+✅ **Holds.** After tapping the picked Bottle and then Save, yesterday's list shows a row "Feed" at "11:00 AM". The screen reader reads it as "Feed, 11:00 AM · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then yesterday lists "Feed" at 11:00 AM
 
 **Test data**
 
-- the feed yesterday at 11:00 AM, made a Bottle feed through its edit sheet (Bottle picked, then Save) before the scenario
+- a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 on a fresh US install
 
 **Steps** (6)
 
@@ -24,20 +24,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,297<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,297">
+2. after: click at 363,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
 
-3. after: click at 159,156<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,156">
+3. after: click at 204,27<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 204,27">
 
-4. after: click at 233,615<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 233,615">
+4. after: click at 36,78<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
 
-5. after: click at 159,297<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,297">
+5. after: click at 159,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
 
-6. after: click at 159,156<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,156">
+6. after: click at 160,156<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 160,156">
 
 **The screen it ended on**, after: wait 1.5 s
 
