@@ -96,10 +96,19 @@
       ]
     },
     "CoverWidget": {
-      "key": "932183ffb5b5745f7e49a4abc01fe20680e217699c9f0b60c76827333018b463",
-      "e2e": [
-        "the cover widget shows the three buttons",
-        "Start sleep on the cover widget logs at once"
+      "key": "cebf0212939b231e572383f6bda068f89898bf7eb39d38f021379ab30083e7d3",
+      "elsewhere": [
+        {
+          "test": "the cover widget shows the three buttons",
+          "needs": "A Samsung Galaxy Z Flip with the Pooparazzi \"Cover screen\" widget placed on its cover screen (352 × 339dp)"
+        },
+        {
+          "test": "Start sleep on the cover widget logs at once",
+          "needs": "A Samsung Galaxy Z Flip (Android) with Pooparazzi installed and its \"Cover screen\" widget placed on the cover screen, baby awake"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "DanishPhone": {
@@ -311,12 +320,27 @@
       ]
     },
     "Notifications": {
-      "key": "bd940653253f1ca0e74a9cd417fb50f38bff1b3cdb7f8dbc98804a2439a7731f",
-      "e2e": [
-        "notifications allowed later in the system's settings",
-        "the first sleep asks for notifications",
-        "a tap on the notification opens Home",
-        "notifications not allowed show nothing"
+      "key": "fce061fe1037f13505c3ca9e8fa0cecffcf292f65c9451fd7137baf9c6496ce4",
+      "elsewhere": [
+        {
+          "test": "the first sleep asks for notifications",
+          "needs": "An Android 13+ phone (or emulator) with a fresh install of the app, where the system shows the notification permission dialog and the notification shade"
+        },
+        {
+          "test": "notifications not allowed show nothing",
+          "needs": "An Android phone (Android 13 or later) with a fresh install of the app, where it can ask for notification permission and has a notification shade"
+        },
+        {
+          "test": "notifications allowed later in the system's settings",
+          "needs": "an Android phone or emulator, with its notification shade and the system's app notification settings"
+        },
+        {
+          "test": "a tap on the notification opens Home",
+          "needs": "an Android phone or emulator with a system notification shade"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "NotificationSettings": {
@@ -951,20 +975,47 @@
       ]
     },
     "WokenByLog": {
-      "key": "e8118bfce4b1b2277020c3c61ff6c674046bd61048957eb96985b4b83588730d",
-      "e2e": [
-        "a log that ended the sleep over half an hour ago says nothing",
-        "a diaper ends the sleep",
-        "a feed ends the sleep"
+      "key": "fc9a6f7ed7342c740513ba451cdcb95f91b32099e6ab37e3ec34540d353d163d",
+      "elsewhere": [
+        {
+          "test": "a diaper ends the sleep",
+          "needs": "An Android phone with Pooparazzi installed, notifications allowed for it, and its notification shade to pull down"
+        },
+        {
+          "test": "a feed ends the sleep",
+          "needs": "An Android phone (or emulator) with Pooparazzi installed, its notifications allowed, and the notification shade to read"
+        },
+        {
+          "test": "a log that ended the sleep over half an hour ago says nothing",
+          "needs": "an Android phone running Pooparazzi, with notifications allowed and the notification shade to check"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WokeUpNotification": {
-      "key": "1f9e9bdd8b6261d21ff13a4f43feb0d450c5d58fc6f7b379aaeeeac06ae21c48",
-      "e2e": [
-        "an Earlier offset moves the wake-up",
-        "the selected offset tapped again goes back to the tapped time",
-        "the woke-up notification",
-        "offsets before the start are left out"
+      "key": "f7c312e6d2f593c1abce80f9cdb5e87196f8c2a774ae53c3fcd59a74d2bedba1",
+      "elsewhere": [
+        {
+          "test": "the woke-up notification",
+          "needs": "An Android phone or emulator with a notification shade and notifications allowed for Pooparazzi"
+        },
+        {
+          "test": "an Earlier offset moves the wake-up",
+          "needs": "An Android phone with notifications allowed for Pooparazzi, where the shade shows the running-sleep and woke-up notifications"
+        },
+        {
+          "test": "the selected offset tapped again goes back to the tapped time",
+          "needs": "An Android phone with Pooparazzi installed and notifications allowed, to tap Woke up and its offsets in the notification shade"
+        },
+        {
+          "test": "offsets before the start are left out",
+          "needs": "An Android phone (or emulator) with the system notification shade and notification permission granted to Pooparazzi"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "YourBaby": {
