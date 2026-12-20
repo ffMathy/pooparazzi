@@ -7,7 +7,7 @@
       "file": "01-statistics-before-anything-is-logged/final.png",
       "doc": "01-statistics-before-anything-is-logged/README.md",
       "ok": true,
-      "why": "After tapping Statistics on Home on a fresh install, the screen shows the title \"Statistics\" with a Back button and a \"History\" button, and reads \"Statistics start as soon as something is logged.\" The screen reader reads Back · button, History · button, Statistics, then the empty-state text.",
+      "why": "After a fresh install (New: US, with the log box cleared and onboarding skipped), tapping Statistics on Home opened the \"Statistics\" screen. It has a Back arrow and a \"History\" button in the top bar, and it reads \"Statistics start as soon as something is logged.\" TalkBack reads them as Back · button, History · button, Statistics and the empty text.",
       "steps": [
         {
           "action": "click at 956,527",
@@ -28,6 +28,10 @@
         {
           "action": "click at 247,27",
           "file": "01-statistics-before-anything-is-logged/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-statistics-before-anything-is-logged/step-06.png"
         }
       ]
     },
@@ -37,14 +41,14 @@
       "file": "02-averages-per-day-over-the-last-30-days/final.png",
       "doc": "02-averages-per-day-over-the-last-30-days/README.md",
       "ok": true,
-      "why": "Statistics opened from Home. The range chip reads \"Last 30 days\" with 20 Nov – 19 Dec and \"3 of 30 days logged\" under it; the screen reader reads it \"Last 30 days, 20 November to 19 December, 3 of 30 days logged\". Feeds reads 2.0, Pee 1.0, Poop 0.3 and Sleep 1h 30m. They are read \"Feeds. Last 30 days: 2.0 a day.\", \"Pee. Last 30 days: 1.0 a day.\", \"Poop. Last 30 days: 0.3 a day.\" and \"Sleep. Last 30 days: 1 hour 30 minutes a day.\". The footnote begins \"Averages count whole days up to yesterday.\": it shows at the bottom of the screen and is read in full.",
+      "why": "The range chip reads \"Last 30 days\" with \"20 Nov – 19 Dec\" and \"3 of 30 days logged\" under it. It is spoken \"Last 30 days, 20 November to 19 December, 3 of 30 days logged\". Feeds reads 2.0, Pee 1.0, Poop 0.3 and Sleep 1h 30m. They are spoken \"Feeds. Last 30 days: 2.0 a day.\", \"Pee. Last 30 days: 1.0 a day.\", \"Poop. Last 30 days: 0.3 a day.\" and \"Sleep. Last 30 days: 1 hour 30 minutes a day.\" The footnote begins \"Averages count whole days up to yesterday.\"",
       "data": [
         "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
-        "4 days of logs, Wed 16 to Sat 19 Dec: each day a feed at 08:00, a bottle at 11:00, a pee at 09:00 (pee+poop on 16 and 18 Dec) and a sleep from 12:00 to 13:30; today was Sun 20 Dec"
+        "on each of the last four days (4d to 1d ago): a feed at 08:00, a bottle at 11:00, a pee at 09:00 (pee+poop 4 and 2 days ago) and a sleep from 12:00 to 13:30"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,519",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526",
           "file": "02-averages-per-day-over-the-last-30-days/step-01.png"
         },
         {
@@ -56,7 +60,7 @@
           "file": "02-averages-per-day-over-the-last-30-days/step-03.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "02-averages-per-day-over-the-last-30-days/step-04.png"
         }
       ]
@@ -67,10 +71,10 @@
       "file": "03-today-so-far-until-a-whole-day-is-logged/final.png",
       "doc": "03-today-so-far-until-a-whole-day-is-logged/README.md",
       "ok": true,
-      "why": "Statistics opened from Home after a new install with only a feed logged now (just the time). Feeds reads \"1.0\" and the footnote reads \"No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday.\"",
+      "why": "Statistics opened from Home after a fresh install with only a just-the-time feed logged now. Feeds reads \"1.0\". The footnote under the cards reads \"No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday.\"",
       "data": [
         "typed “feed now”",
-        "a new US install with one feed (just the time) logged now, Sun 20 Dec 06:32, and nothing before it"
+        "a new US install with one feed (just the time) logged now, Sun 20 Dec 06:53, and nothing before it"
       ],
       "steps": [
         {
@@ -86,7 +90,7 @@
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-03.png"
         },
         {
-          "action": "click at 246,27",
+          "action": "click at 247,27",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-04.png"
         }
       ]
@@ -97,18 +101,18 @@
       "file": "04-changing-the-range/final.png",
       "doc": "04-changing-the-range/README.md",
       "ok": true,
-      "why": "The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and \"Choose dates…\". Picking Last 7 days showed \"Last 7 days\", spoken with 13 to 19 December and \"3 of 7 days logged\". All days is now spoken \"All days, 17 December to 19 December\": the first counted day (the first logged day, 16 Dec, is left out) to yesterday (today is Sun 20 Dec), with no days-logged count.",
+      "why": "The menu offered Last 7 days, Last 30 days, Last 90 days, All days and \"Choose dates…\" (step 8). After choosing Last 7 days the chip read \"Last 7 days\", spoken \"13 December to 19 December, 3 of 7 days logged\" (step 9). Now, with All days chosen, the screen reader reads \"All days, 17 December to 19 December · button\". 17 December is the first counted day: logging began on 16 December, and that first day is left out. 19 December is yesterday, since now is Sun 20 Dec. There is no days-logged count.",
       "data": [
-        "typed “feed 4d 08:00; pee+poop 4d 09:00; bottl…”",
-        "four days logged (4d to 1d ago): a feed at 08:00, a pee diaper at 09:00 (pee+poop 4 and 2 days ago), a bottle at 11:00, and a sleep from 12:00 to 13:30"
+        "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
+        "New: US install with four days logged (16–19 Dec): feed 08:00, bottle 11:00, pee 09:00 (pee+poop 4d and 2d ago), sleep 12:00–13:30 each day"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; pee+poop 4d 09:00; bottl…” at 640,519",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,519",
           "file": "04-changing-the-range/step-01.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "04-changing-the-range/step-02.png"
         },
         {
@@ -116,15 +120,15 @@
           "file": "04-changing-the-range/step-03.png"
         },
         {
-          "action": "type “feed 4d 08:00; pee+poop 4d 09:00; bottl…” at 640,527",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,527",
           "file": "04-changing-the-range/step-04.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "04-changing-the-range/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 246,27",
           "file": "04-changing-the-range/step-06.png"
         },
         {
@@ -140,7 +144,7 @@
           "file": "04-changing-the-range/step-09.png"
         },
         {
-          "action": "click at 93,241",
+          "action": "click at 93,242",
           "file": "04-changing-the-range/step-10.png"
         }
       ]
@@ -151,9 +155,9 @@
       "file": "05-a-row-opens-its-chart/final.png",
       "doc": "05-a-row-opens-its-chart/README.md",
       "ok": true,
-      "why": "When Statistics opened, Poop's row was open with its chart, as the step saved before the tap shows. After tapping Feeds, the Feeds card shows its chart: the 20 Nov to 19 Dec bars, the '2' dashed line and the Breast/Bottle/Food/Just the time legend. The screen reader reads it as 'Feeds. Last 30 days: 2.0 a day. · selected'. Poop now shows only '0.3' with a closed chevron and no chart, and Pee and Sleep are closed too.",
+      "why": "When Statistics opened, Poop's row was open with its chart (the screen before the tap on Feeds). After one tap on Feeds, Feeds' row is open with its bar chart from 20 Nov to 19 Dec, its legend and the dashed 'Last 30 days' line. Poop now shows only '0.3' and a chevron, so its chart is closed.",
       "data": [
-        "New: US install with four days logged: feed 08:00, pee 09:00 (pee+poop 4d and 2d ago), bottle 11:00 and sleep 12:00–13:30 on each day"
+        "a fresh US install with, on each of the last four days, a feed at 8:00, a bottle at 11:00, a pee at 9:00 (pee+poop four and two days ago) and a sleep from 12:00 to 13:30"
       ],
       "steps": [
         {
@@ -161,11 +165,11 @@
           "file": "05-a-row-opens-its-chart/step-01.png"
         },
         {
-          "action": "click at 247,26",
+          "action": "click at 246,27",
           "file": "05-a-row-opens-its-chart/step-02.png"
         },
         {
-          "action": "click at 160,156",
+          "action": "click at 70,156",
           "file": "05-a-row-opens-its-chart/step-03.png"
         }
       ]

@@ -7,78 +7,11 @@
       "file": "01-the-same-diaper-again-within-five-second/final.png",
       "doc": "01-the-same-diaper-again-within-five-second/README.md",
       "ok": false,
-      "why": "I saved a second Pee from the Diaper sheet about 2 s (stepped clock) after the first one, at 5:36 AM. No \"Pee\" / \"Already logged at 5:36 AM\" notice took Today's place. Today now reads \"2 pee\", and the screen reader says \"Today: 0 feeds, 2 pee\". The scenario says the repeat is refused with that notice and Today still counts 1 pee.",
-      "data": [
-        "a pee saved from the Diaper sheet at 5:36 AM, then a second pee saved about 2 s later"
-      ],
+      "why": "The app never showed its screens. The display stayed entirely black after about 8 s of waiting and a click to wake it; the only window (untitled, 1024×768 at 0,0) never drew anything. So the Diaper sheet, the notice and Today could not be reached, and the scenario could not be performed.",
       "steps": [
         {
-          "action": "click at 956,527",
+          "action": "wait 3 s",
           "file": "01-the-same-diaper-again-within-five-second/step-01.png"
-        },
-        {
-          "action": "click at 363,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-02.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-the-same-diaper-again-within-five-second/step-03.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-the-same-diaper-again-within-five-second/step-04.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "01-the-same-diaper-again-within-five-second/step-05.png"
-        },
-        {
-          "action": "click at 87,566",
-          "file": "01-the-same-diaper-again-within-five-second/step-06.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "01-the-same-diaper-again-within-five-second/step-07.png"
-        },
-        {
-          "action": "click at 363,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-08.png"
-        },
-        {
-          "action": "click at 788,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-09.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-10.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-11.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-12.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-13.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-14.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-15.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-16.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-the-same-diaper-again-within-five-second/step-17.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # StatisticsChart · Sleep's chart stacks night and day
 
-✅ **Holds.** With Sleep selected, the Sleep row reads "3h 30m" and its chart legend reads "By night 2h 00m" and "By day 1h 30m". The screen reader's version matches: "Sleep. Last 30 days: 3 hours 30 minutes a day. · selected" and "By night 2 hours a day. By day 1 hour 30 minutes a day."
+✅ **Holds.** Sleep reads "3h 30m" and its chart's legend reads "By night 2h 00m" and "By day 1h 30m". The log line confirms the two daily sleeps on the last four days (16 to 19 Dec).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And the legend reads "By night 2h 00m" and "By day 1h 30m"
 **Test data**
 
 - typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…”
-- sleeps from 12:00 to 13:30 and from 21:00 to 23:00 on each of Wed 16, Thu 17, Fri 18 and Sat 19 Dec (now Sun 20 Dec), on a fresh US install
+- on each of Wed 16 to Sat 19 Dec, a sleep from 12:00 to 13:30 and one from 21:00 to 23:00 (now Sun 20 Dec 07:00)
 
 **Steps** (7)
 
@@ -26,24 +26,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,526">
+2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,525<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,525">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
 4. after: click at 956,527<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 956,527">
 
-5. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,526<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,526">
+5. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,525<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 640,525">
 
-6. after: click at 363,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 363,712">
+6. after: click at 364,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 364,712">
 
 7. after: click at 246,27<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 246,27">
 
-**The screen it ended on**, after: click at 69,470
+**The screen it ended on**, after: click at 160,470
 
 <img src="final.png" width="512" alt="Sleep's chart stacks night and day: the final screen">
