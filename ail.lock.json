@@ -449,7 +449,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "4118421177870ccc016ed6de5e1fca5eb34253a10d74a5310efcbe7223d77957",
+      "key": "b5dcce2e09c5e44c267ba14c30b0265f538c238fccd539735c5df0df32d0c537",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"
