@@ -7,7 +7,7 @@
       "file": "01-a-new-install-starts-with-your-baby/final.png",
       "doc": "01-a-new-install-starts-with-your-baby/README.md",
       "ok": true,
-      "why": "After \"New: US\" (a fresh install with nothing logged), the app opened straight to \"Your baby\". It shows a Name field, \"Add birth date\", Continue and \"Skip for now\", and not Home. Nothing about an account or a backup was asked: no Welcome or consent screen came first. This screen arrived without any answer from me, and none of its text mentions an account or a backup.",
+      "why": "After 'New: US' (a new install with nothing logged), the app opens on \"Your baby\" (name field, Add birth date, Continue, Skip for now), not Home. The screen reader reads only the baby's screen, with no account, sign-in or backup question before it.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -21,10 +21,10 @@
       "file": "02-deleting-the-last-entry-doesn-t-start-ov/final.png",
       "doc": "02-deleting-the-last-entry-doesn-t-start-ov/README.md",
       "ok": true,
-      "why": "After the delete, History stays on Yesterday · Sun 20 Dec. It reads \"Nothing logged on this day.\" and the snackbar shows \"Sleep deleted\" with Undo. Neither \"Your baby\" nor the introduction appeared.",
+      "why": "After deleting the sleep from its edit sheet, History stays on 'Yesterday · Sun 20 Dec' showing 'Nothing logged on this day.', with a 'Sleep deleted' snackbar and its 'Undo' button; across all watched screens neither 'Your baby' nor the introduction appeared.",
       "data": [
         "typed “sleep 1d 13:00 to 1d 14:00”",
-        "a new US install with one sleep logged yesterday (Sun 20 Dec, 13:00 to 14:00) and an unnamed baby never asked about"
+        "a fresh US install with only a sleep logged yesterday (Sun 20 Dec) 1:00 PM – 2:00 PM, baby left unnamed, never asked about the baby"
       ],
       "steps": [
         {
@@ -36,7 +36,7 @@
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 204,27",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-03.png"
         },
         {
@@ -44,12 +44,42 @@
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-05.png"
         },
         {
-          "action": "click at 263,59",
+          "action": "click at 264,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-06.png"
+        },
+        {
+          "action": "0.6 s after click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-12.png",
+          "watched": true
         }
       ]
     },
@@ -59,7 +89,7 @@
       "file": "03-skipping-both-ends-on-home/final.png",
       "doc": "03-skipping-both-ends-on-home/README.md",
       "ok": true,
-      "why": "After Skip for now on Your baby and Skip on the introduction, Home shows. Its top bar reads \"Baby\", so the baby is unnamed. Last fed reads \"No feeds yet\" and Today shows 0 feeds, 0 pee, 0 poop, so nothing is logged.",
+      "why": "After tapping \"Skip for now\" on Your baby and then Skip on the introduction, Home shows. Its top bar reads \"Baby\" (the baby is unnamed), and Last fed reads \"No feeds yet\" with Today at 0 feeds, 0 pee, 0 poop, so nothing is logged.",
       "steps": [
         {
           "action": "click at 956,527",
@@ -70,7 +100,7 @@
           "file": "03-skipping-both-ends-on-home/step-02.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "03-skipping-both-ends-on-home/step-03.png"
         },
         {

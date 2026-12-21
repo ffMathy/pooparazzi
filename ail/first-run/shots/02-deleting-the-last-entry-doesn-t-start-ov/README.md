@@ -1,6 +1,6 @@
 # FirstRun · deleting the last entry doesn't start over
 
-✅ **Holds.** After the delete, History stays on Yesterday · Sun 20 Dec. It reads "Nothing logged on this day." and the snackbar shows "Sleep deleted" with Undo. Neither "Your baby" nor the introduction appeared.
+✅ **Holds.** After deleting the sleep from its edit sheet, History stays on 'Yesterday · Sun 20 Dec' showing 'Nothing logged on this day.', with a 'Sleep deleted' snackbar and its 'Undo' button; across all watched screens neither 'Your baby' nor the introduction appeared.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then History stays, with "Sleep deleted" and Undo, and neither "Your baby" nor t
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a new US install with one sleep logged yesterday (Sun 20 Dec, 13:00 to 14:00) and an unnamed baby never asked about
+- a fresh US install with only a sleep logged yesterday (Sun 20 Dec) 1:00 PM – 2:00 PM, baby left unnamed, never asked about the baby
 
-**Steps** (6)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,15 +31,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 363,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
+4. after: click at 204,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 204,27">
 
 5. after: click at 36,78<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 36,78">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
 
-**The screen it ended on**, after: click at 263,59
+7. 👁 watched, 0.6 s after click at 264,59<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 264,59">
+
+8. 👁 watched, 1.1 s after click at 264,59<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 264,59">
+
+9. 👁 watched, 1.6 s after click at 264,59<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click at 264,59">
+
+10. 👁 watched, 2.1 s after click at 264,59<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 264,59">
+
+11. 👁 watched, 2.6 s after click at 264,59<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.6 s after click at 264,59">
+
+12. 👁 watched, 3.1 s after click at 264,59<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.1 s after click at 264,59">
+
+**The screen it ended on**, after: click at 264,59
 
 <img src="final.png" width="512" alt="deleting the last entry doesn't start over: the final screen">

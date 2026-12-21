@@ -1,6 +1,6 @@
 # FirstRun · a new install starts with your baby
 
-✅ **Holds.** After "New: US" (a fresh install with nothing logged), the app opened straight to "Your baby". It shows a Name field, "Add birth date", Continue and "Skip for now", and not Home. Nothing about an account or a backup was asked: no Welcome or consent screen came first. This screen arrived without any answer from me, and none of its text mentions an account or a backup.
+✅ **Holds.** After 'New: US' (a new install with nothing logged), the app opens on "Your baby" (name field, Add birth date, Continue, Skip for now), not Home. The screen reader reads only the baby's screen, with no account, sign-in or backup question before it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
