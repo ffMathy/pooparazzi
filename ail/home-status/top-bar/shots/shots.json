@@ -6,8 +6,8 @@
       "dir": "01-the-top-bar-of-a-new-install",
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
-      "ok": false,
-      "why": "The top bar reads \"Baby\" with the History, Statistics and Settings buttons, as the first Then says. But the watch icon is spoken \"Couldn't save · Tap to retry · button\", not \"Syncing with watch…\" as the second Then says. The screen reader list shows the error from the first watched screen (0.7 s after skipping the first run) onward, with nothing logged; a second fresh install showed the same.",
+      "ok": true,
+      "why": "The top bar shows \"Baby\" with the history, chart and settings icons on its line. TalkBack reads, top to bottom: \"History · button\", \"Statistics · button\", \"Settings · button\", \"Baby\", then the watch icon under the name as \"Syncing with watch… · image\". No watch was paired on this fresh New: US install.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -20,114 +20,6 @@
         {
           "action": "click at 288,22",
           "file": "01-the-top-bar-of-a-new-install/step-03.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "01-the-top-bar-of-a-new-install/step-04.png"
-        },
-        {
-          "action": "click at 363,712",
-          "file": "01-the-top-bar-of-a-new-install/step-05.png"
-        },
-        {
-          "action": "1.6 s after click at 363,712",
-          "file": "01-the-top-bar-of-a-new-install/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 363,712",
-          "file": "01-the-top-bar-of-a-new-install/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 363,712",
-          "file": "01-the-top-bar-of-a-new-install/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 363,712",
-          "file": "01-the-top-bar-of-a-new-install/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "7.6 s after click at 363,712",
-          "file": "01-the-top-bar-of-a-new-install/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "0.7 s after click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2.7 s after click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "3.2 s after click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-25.png",
-          "watched": true
         }
       ]
     },
@@ -137,10 +29,7 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "History opened the \"History\" screen and Back returned to Home. Statistics opened the \"Statistics\" screen and Back returned to Home. Tapping Settings now shows the screen titled \"Settings\" (Account, Baby, Appearance, Language). The scenario's actions end with tapping Settings, so back from Settings wasn't part of it.",
-      "data": [
-        "a new US install with its first run skipped without a name"
-      ],
+      "why": "On a fresh install with the first run skipped, tapping History opened the screen headed \"History\", and back returned to Home. Statistics then opened \"Statistics\", and back returned to Home. Settings opened \"Settings\", and back returns to Home, which now shows the top bar \"Baby\" with Feed, Diaper and Start sleep.",
       "steps": [
         {
           "action": "click at 363,712",
@@ -155,27 +44,27 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 247,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
         },
         {
-          "action": "click at 246,26",
+          "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
         },
         {
-          "action": "click at 288,26",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
         },
         {

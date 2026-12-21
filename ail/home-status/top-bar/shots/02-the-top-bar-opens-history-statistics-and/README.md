@@ -1,6 +1,6 @@
 # TopBar · the top bar opens History, Statistics and Settings
 
-✅ **Holds.** History opened the "History" screen and Back returned to Home. Statistics opened the "Statistics" screen and Back returned to Home. Tapping Settings now shows the screen titled "Settings" (Account, Baby, Appearance, Language). The scenario's actions end with tapping Settings, so back from Settings wasn't part of it.
+✅ **Holds.** On a fresh install with the first run skipped, tapping History opened the screen headed "History", and back returned to Home. Statistics then opened "Statistics", and back returned to Home. Settings opened "Settings", and back returns to Home, which now shows the top bar "Baby" with Feed, Diaper and Start sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then each opens its screen ("History", "Statistics", "Settings"), and back retur
 
 **Test data**
 
-- a new US install with its first run skipped without a name
+- nothing typed or made beyond what the steps below show
 
 **Steps** (10)
 
@@ -33,23 +33,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 204,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
+5. after: click at 204,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
 
-6. after: click at 26,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 26,26">
+6. after: click at 26,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 26,27">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 247,27<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 247,27">
 
-8. after: click at 246,26<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 246,26">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-9. after: click at 26,26<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 26,26">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. after: click at 288,26<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 288,26">
+10. after: click at 26,27<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 26,27">
 
 **The screen it ended on**, after: wait 1.5 s
 

@@ -609,7 +609,7 @@
       ]
     },
     "TopBar": {
-      "key": "1ab70c1e3be2eee30002d1c7f68d4f4b65e990116a2f76cd44f3dd030a0abfce",
+      "key": "e86ed7bd81bdd91b1e9ee6b15124061830e013bd76c25c343fefe07964b5c789",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"
