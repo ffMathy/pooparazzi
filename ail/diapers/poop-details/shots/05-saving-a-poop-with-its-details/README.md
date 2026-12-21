@@ -1,6 +1,6 @@
 # PoopDetails · saving a poop with its details
 
-✅ **Holds.** After Save, Home's diaper row read "Both" (2m · 2:29 PM) with no colour or texture; History now lists "Pee + poop" over "2:29 PM · Pale · Seedy".
+✅ **Holds.** After Save, Home's diaper row read "Both" with no colour or texture. History now lists one entry today titled "Pee + poop", with "7:00 PM · Pale · Seedy" under it. 7:00 PM is the time of the change, matching the now-marker near 19 on the day timeline.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And History lists it as "Pee + poop" over the change's time, "Pale" and "Seedy"
 
 **Test data**
 
-- a diaper change at 2:29 PM today with Pee and Poop ticked, colour Pale, texture Seedy
+- a diaper change logged now (7:00 PM) with Pee and Poop, colour Pale, texture Seedy
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,18 +28,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 87,348<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 87,348">
 
-3. after: click at 202,483<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 202,483">
+3. after: click at 201,482<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 201,482">
 
 4. after: click at 144,511<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 144,511">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: click at 233,647<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 233,647">
 
-6. after: click at 204,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 204,26
 
 <img src="final.png" width="512" alt="saving a poop with its details: the final screen">

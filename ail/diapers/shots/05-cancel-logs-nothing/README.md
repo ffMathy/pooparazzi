@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** After Pee was ticked and Cancel tapped, the sheet closed and Home showed no diaper row: only "Last fed" with "No feeds yet". Tapping Diaper again opened the sheet "Diaper 2:28 PM" at once, with Pee and Poop both showing empty boxes, and the screen reader reads "Pee · not checked".
+✅ **Holds.** After ticking Pee and tapping Cancel, the sheet closed. Home behind still shows only "Last fed" and "No feeds yet", with no diaper row. Tapping Diaper reopened the "Diaper · 7:00 PM" sheet at once, with Pee and Poop both unticked (the screen reader reads "Pee · not checked · checkbox").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 364,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
@@ -36,11 +36,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-6. after: click at 87,565<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,565">
+6. after: click at 87,566<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+7. after: click at 264,441<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 264,441">
 
 **The screen it ended on**, after: click at 233,553
 

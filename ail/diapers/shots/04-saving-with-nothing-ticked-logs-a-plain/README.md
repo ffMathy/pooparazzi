@@ -1,6 +1,6 @@
 # Diapers · saving with nothing ticked logs a plain change
 
-✅ **Holds.** After tapping Save on the Diaper sheet with nothing ticked, Home's diaper row reads "Diaper" over "just now · 2:27 PM" (spoken "Last diaper, just now, at 2:27 PM"), and Today shows 0 pee and 0 poop.
+✅ **Holds.** After Save with nothing ticked, the sheet closed. Home's diaper row reads "Diaper" over "just now · 6:59 PM" (TalkBack: "Last diaper, just now, at 6:59 PM"). Today counts 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Today counts 0 pee and 0 poop
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh US install with onboarding skipped, then one plain diaper change logged now with nothing ticked
 
 **Steps** (5)
 
@@ -37,6 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="saving with nothing ticked logs a plain change: the final screen">

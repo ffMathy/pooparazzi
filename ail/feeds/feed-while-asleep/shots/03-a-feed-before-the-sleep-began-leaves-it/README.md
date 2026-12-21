@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed before the sleep began leaves it running
 
-✅ **Holds.** After tapping Just the time with the sheet at 1:53 PM (25 minutes back, before the sleep's 1:58 PM start), the sheet closed. Home shows "Last fed 26m · 1:53 PM" and Today counts 1 feed, so the feed was saved. The Lamp still reads "Asleep" with 21m since 1:58 PM, the sleep's own start. The sleep button still reads "Woke up". The sleep kept running.
+✅ **Holds.** After tapping Just the time with the feed nudged to 6:22 PM (before the 6:25 PM sleep start), the feed was saved: Last fed reads "26m · 6:22 PM" and Today shows 1 feed. The sleep kept running: the Lamp reads "Asleep" with "6:25 PM", its start, and the sleep button reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,28 +15,52 @@ Then the sleep keeps running: the Lamp reads "Asleep" since its start, and the s
 
 **Test data**
 
-- a sleep started 20 minutes ago (13:58, via the harness log "sleep 20m to now" on New: US)
-- a feed logged as just the time at 13:53, before the sleep began
+- a sleep logged with "sleep 20m to now", started 6:25 PM and still running
+- a feed (just the time) logged at 6:22 PM through the Feed sheet nudged back 25 minutes
 
-**Steps** (5)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 195,347<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 195,347">
 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 53,347<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 53,347">
+4. after: click at 52,449<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 52,449">
 
-5. after: click at 124,347<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 124,347">
+5. after: click at 52,442<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 52,442">
 
-**The screen it ended on**, after: click at 159,641
+6. after: click at 124,442<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 124,442">
+
+7. after: click at 265,417<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 265,417">
+
+8. after: click at 85,553<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 85,553">
+
+9. after: click at 52,415<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 52,415">
+
+10. after: click at 265,393<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 265,393">
+
+11. after: click at 85,553<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 85,553">
+
+12. after: click at 52,347<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 52,347">
+
+13. after: click at 124,347<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 124,347">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a feed before the sleep began leaves it running: the final screen">
