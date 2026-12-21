@@ -1,6 +1,6 @@
 # Babies · giving and removing a birth date in settings
 
-✅ **Holds.** After picking today (Dec 21) and tapping OK, the pill read "Born Dec 21, 2026" and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads "+ Add birth date" again, and the why line is back.
+✅ **Holds.** After picking today (21) and OK, the pill read "Born Dec 21, 2026" and the why line was gone. After tapping that pill and Remove, the pill now reads "Add birth date" again, and the why line is shown again under "Add a baby".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # AddBaby · an unnamed second baby
 
-✅ **Holds.** After adding an unnamed baby to the one unnamed baby, the TalkBack list in Settings read "Remove Baby 1" and "Remove Baby 2" (seen before going back). On Home it now reads "Baby 1. Switch baby · button", and the top bar shows "Baby 1" with a chevron.
+✅ **Holds.** After adding a second baby with no name, the Settings TalkBack list showed "Remove Baby 1" and "Remove Baby 2" buttons (step 3). Home's TalkBack list now reads "Baby 1. Switch baby · button" as its first item.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,43 +16,21 @@ And Home's top bar is spoken "Baby 1. Switch baby"
 
 **Test data**
 
-- the one existing baby's name (Noa) cleared, so it is unnamed
-- a second baby added with no name and no birth date
+- a second baby, added with no name, beside the one unnamed baby
 
-**Steps** (10)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “” at 159,226<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “” at 159,226">
+2. after: click at 73,318<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 73,318">
 
-3. after: click at 159,226<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,226">
+3. after: click at 275,289<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 275,289">
 
-4. after: press Control+A<br>
-   <img src="step-04.png" width="512" alt="step 4: after: press Control+A">
-
-5. after: press BackSpace<br>
-   <img src="step-05.png" width="512" alt="step 5: after: press BackSpace">
-
-6. after: press BackSpace<br>
-   <img src="step-06.png" width="512" alt="step 6: after: press BackSpace">
-
-7. after: press BackSpace<br>
-   <img src="step-07.png" width="512" alt="step 7: after: press BackSpace">
-
-8. after: click at 73,319<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 73,319">
-
-9. after: click at 275,289<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 275,289">
-
-10. after: click at 26,26<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 26,26">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 175,711
 
 <img src="final.png" width="512" alt="an unnamed second baby: the final screen">

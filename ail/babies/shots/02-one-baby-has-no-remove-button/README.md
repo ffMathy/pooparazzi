@@ -1,6 +1,6 @@
 # Babies · one baby has no remove button
 
-✅ **Holds.** Settings shows the section heading "Baby" with one Name field ("Noa") and no remove button beside it. Under it are the pills "Add birth date" and "Add a baby", then the lines "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and "Names and birth dates stay on this phone and your watch." The TalkBack list confirms it: Name, Add birth date, Add a baby, and no remove button.
+✅ **Holds.** Settings shows the section "Baby" with one Name field ("Noa") and no remove button. Below it are the "Add birth date" and "Add a baby" pills, then "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and "Names and birth dates stay on this phone and your watch."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -7,14 +7,19 @@
       "file": "01-what-add-a-baby-asks/final.png",
       "doc": "01-what-add-a-baby-asks/README.md",
       "ok": true,
-      "why": "Settings had one baby, Noa: the screen-reader list shows a single \"Baby\" section with \"Name, Noa · text field\". After tapping \"Add a baby\" a dialog shows the title \"Add a baby\", a Name field and an \"Add birth date\" button. It also shows the why line \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and the hint \"Names and birth dates stay on this phone and your watch.\" Cancel and Add buttons sit at the end.",
-      "data": [
-        "one baby named \"Noa\" in Settings"
-      ],
+      "why": "With one baby, Noa, tapping \"Add a baby\" opens a dialog titled \"Add a baby\". It holds a Name field, an \"+ Add birth date\" button, the line \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\", the hint \"Names and birth dates stay on this phone and your watch.\", and Cancel and Add buttons. TalkBack reads the same items.",
       "steps": [
         {
           "action": "click at 73,317",
           "file": "01-what-add-a-baby-asks/step-01.png"
+        },
+        {
+          "action": "click at 220,289",
+          "file": "01-what-add-a-baby-asks/step-02.png"
+        },
+        {
+          "action": "click at 73,317",
+          "file": "01-what-add-a-baby-asks/step-03.png"
         }
       ]
     },
@@ -24,35 +29,57 @@
       "file": "02-adding-a-second-baby/final.png",
       "doc": "02-adding-a-second-baby/README.md",
       "ok": true,
-      "why": "After adding Ida, Settings' section read \"Babies\" with Name fields for Noa and Ida and buttons spoken \"Remove Noa\" and \"Remove Ida\". Back on Home, the screen reader lists the top bar as \"Noa. Switch baby · button\", so Noa is still the current baby.",
+      "why": "After adding Ida, Settings called the section \"Babies\", with fields for Noa and Ida and buttons spoken \"Remove Noa\" and \"Remove Ida\". Back on Home, the top bar shows \"Noa\" and TalkBack reads it as \"Noa. Switch baby · button\", so Noa stays the current baby.",
       "data": [
+        "typed “Noa”",
         "typed “Ida”",
-        "a second baby named \"Ida\" added in Settings next to \"Noa\""
+        "a fresh US install whose only baby was named \"Noa\" during onboarding",
+        "a second baby named \"Ida\", added from Settings with no birth date"
       ],
       "steps": [
         {
-          "action": "click at 220,289",
+          "action": "click at 364,712",
           "file": "02-adding-a-second-baby/step-01.png"
         },
         {
-          "action": "click at 73,317",
+          "action": "type “Noa” at 159,150",
           "file": "02-adding-a-second-baby/step-02.png"
         },
         {
-          "action": "type “Ida” at 159,89",
+          "action": "click at 159,375",
           "file": "02-adding-a-second-baby/step-03.png"
         },
         {
-          "action": "click at 275,288",
+          "action": "click at 159,605",
           "file": "02-adding-a-second-baby/step-04.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 288,23",
           "file": "02-adding-a-second-baby/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 289,26",
           "file": "02-adding-a-second-baby/step-06.png"
+        },
+        {
+          "action": "click at 72,317",
+          "file": "02-adding-a-second-baby/step-07.png"
+        },
+        {
+          "action": "type “Ida” at 159,89",
+          "file": "02-adding-a-second-baby/step-08.png"
+        },
+        {
+          "action": "click at 275,288",
+          "file": "02-adding-a-second-baby/step-09.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "02-adding-a-second-baby/step-10.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-adding-a-second-baby/step-11.png"
         }
       ]
     },
@@ -62,9 +89,9 @@
       "file": "03-adding-a-baby-with-a-birth-date/final.png",
       "doc": "03-adding-a-baby-with-a-birth-date/README.md",
       "ok": true,
-      "why": "After Add birth date → today (21) → OK → Add, the new third baby's pill in Settings reads \"Born Dec 21, 2026\" (today is Dec 21, 2026); the screen reader reads it as \"Born Dec 21, 2026 · button\".",
+      "why": "After adding through the dialog with today's date picked, the new (third) baby's pill in Settings reads \"Born Dec 21, 2026\", today's date.",
       "data": [
-        "a third, unnamed baby added after Noa and Ida, with birth date Dec 21, 2026 (today)"
+        "a third, unnamed baby with birth date Dec 21, 2026, added next to Noa and Ida"
       ],
       "steps": [
         {
@@ -72,24 +99,28 @@
           "file": "03-adding-a-baby-with-a-birth-date/step-01.png"
         },
         {
-          "action": "click at 72,423",
+          "action": "wait 1 s",
           "file": "03-adding-a-baby-with-a-birth-date/step-02.png"
         },
         {
-          "action": "click at 86,139",
+          "action": "click at 73,423",
           "file": "03-adding-a-baby-with-a-birth-date/step-03.png"
         },
         {
-          "action": "click at 81,320",
+          "action": "click at 86,138",
           "file": "03-adding-a-baby-with-a-birth-date/step-04.png"
         },
         {
-          "action": "click at 278,438",
+          "action": "click at 80,320",
           "file": "03-adding-a-baby-with-a-birth-date/step-05.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "click at 278,438",
           "file": "03-adding-a-baby-with-a-birth-date/step-06.png"
+        },
+        {
+          "action": "click at 275,289",
+          "file": "03-adding-a-baby-with-a-birth-date/step-07.png"
         }
       ]
     },
@@ -99,11 +130,9 @@
       "file": "04-cancelling-adds-nothing/final.png",
       "doc": "04-cancelling-adds-nothing/README.md",
       "ok": true,
-      "why": "After Cancel the dialog closed. The Settings section is still headed \"Baby\" with one Name field (\"Noa\"), \"Add birth date\" and \"Add a baby\", and no remove button. The TalkBack list reads \"Baby\", \"Name, Noa · text field\", \"Add birth date · button\" and \"Add a baby · button\", with no \"Remove\" button.",
+      "why": "After tapping Cancel the dialog is gone. The section is still headed \"Baby\" with one Name field (empty), \"Add birth date\" and \"Add a baby\", and there is no remove button. The screen-reader list matches: Baby, Name · text field, Add birth date · button, Add a baby · button, and no Remove.",
       "data": [
-        "typed “Noa”",
-        "typed “Ida”",
-        "a fresh install (New: US) onboarded with one baby named \"Noa\""
+        "typed “Ida”"
       ],
       "steps": [
         {
@@ -111,52 +140,28 @@
           "file": "04-cancelling-adds-nothing/step-01.png"
         },
         {
-          "action": "type “Noa” at 159,150",
+          "action": "click at 159,429",
           "file": "04-cancelling-adds-nothing/step-02.png"
         },
         {
-          "action": "click at 159,375",
+          "action": "click at 288,22",
           "file": "04-cancelling-adds-nothing/step-03.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "click at 288,26",
           "file": "04-cancelling-adds-nothing/step-04.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "click at 73,318",
           "file": "04-cancelling-adds-nothing/step-05.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "type “Ida” at 159,89",
           "file": "04-cancelling-adds-nothing/step-06.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "click at 220,287",
           "file": "04-cancelling-adds-nothing/step-07.png"
-        },
-        {
-          "action": "click at 159,605",
-          "file": "04-cancelling-adds-nothing/step-08.png"
-        },
-        {
-          "action": "click at 159,605",
-          "file": "04-cancelling-adds-nothing/step-09.png"
-        },
-        {
-          "action": "click at 289,27",
-          "file": "04-cancelling-adds-nothing/step-10.png"
-        },
-        {
-          "action": "click at 72,317",
-          "file": "04-cancelling-adds-nothing/step-11.png"
-        },
-        {
-          "action": "type “Ida” at 159,89",
-          "file": "04-cancelling-adds-nothing/step-12.png"
-        },
-        {
-          "action": "click at 220,288",
-          "file": "04-cancelling-adds-nothing/step-13.png"
         }
       ]
     },
@@ -166,51 +171,22 @@
       "file": "05-an-unnamed-second-baby/final.png",
       "doc": "05-an-unnamed-second-baby/README.md",
       "ok": true,
-      "why": "After adding an unnamed baby to the one unnamed baby, the TalkBack list in Settings read \"Remove Baby 1\" and \"Remove Baby 2\" (seen before going back). On Home it now reads \"Baby 1. Switch baby · button\", and the top bar shows \"Baby 1\" with a chevron.",
+      "why": "After adding a second baby with no name, the Settings TalkBack list showed \"Remove Baby 1\" and \"Remove Baby 2\" buttons (step 3). Home's TalkBack list now reads \"Baby 1. Switch baby · button\" as its first item.",
       "data": [
-        "the one existing baby's name (Noa) cleared, so it is unnamed",
-        "a second baby added with no name and no birth date"
+        "a second baby, added with no name, beside the one unnamed baby"
       ],
       "steps": [
         {
-          "action": "type “” at 159,226",
+          "action": "click at 73,318",
           "file": "05-an-unnamed-second-baby/step-01.png"
         },
         {
-          "action": "click at 159,226",
+          "action": "click at 275,289",
           "file": "05-an-unnamed-second-baby/step-02.png"
         },
         {
-          "action": "press Control+A",
+          "action": "click at 175,711",
           "file": "05-an-unnamed-second-baby/step-03.png"
-        },
-        {
-          "action": "press BackSpace",
-          "file": "05-an-unnamed-second-baby/step-04.png"
-        },
-        {
-          "action": "press BackSpace",
-          "file": "05-an-unnamed-second-baby/step-05.png"
-        },
-        {
-          "action": "press BackSpace",
-          "file": "05-an-unnamed-second-baby/step-06.png"
-        },
-        {
-          "action": "click at 73,319",
-          "file": "05-an-unnamed-second-baby/step-07.png"
-        },
-        {
-          "action": "click at 275,289",
-          "file": "05-an-unnamed-second-baby/step-08.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "05-an-unnamed-second-baby/step-09.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-an-unnamed-second-baby/step-10.png"
         }
       ]
     },
@@ -220,13 +196,13 @@
       "file": "06-at-most-eight-babies/final.png",
       "doc": "06-at-most-eight-babies/README.md",
       "ok": true,
-      "why": "After adding the eighth baby, Settings shows the last Name field (Remove Baby 8) followed directly by its \"Add birth date\" pill and then the birth-date hint. There is no \"Add a baby\" button on screen. The TalkBack list reads \"Remove Baby 4\" through \"Remove Baby 8\", each with its own \"Name · text field\", and goes straight from Baby 8's \"Add birth date\" to the hint, again with no \"Add a baby\". With the seven babies confirmed before the When, that makes eight Name fields.",
+      "why": "After adding the eighth baby, the screen reader list runs through \"Remove Baby 1\" to \"Remove Baby 8\", each with a Name text field. That makes eight Name fields. After Baby 8 comes only \"Add birth date\", the birth-date hint and then \"Appearance\": there is no \"Add a baby\" button. The visible settings list also ends its babies with Name fields followed by the hint, with no Add a baby button.",
       "data": [
-        "seven unnamed babies (Baby 1–7) added through Settings › Add a baby, then an eighth (Baby 8) as the When"
+        "seven unnamed babies added through Settings' Add a baby dialog (Baby 1 to Baby 7), then an eighth (Baby 8)"
       ],
       "steps": [
         {
-          "action": "click at 289,27",
+          "action": "click at 289,26",
           "file": "06-at-most-eight-babies/step-01.png"
         },
         {
@@ -254,11 +230,11 @@
           "file": "06-at-most-eight-babies/step-07.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,450",
           "file": "06-at-most-eight-babies/step-08.png"
         },
         {
-          "action": "click at 73,285",
+          "action": "click at 73,300",
           "file": "06-at-most-eight-babies/step-09.png"
         },
         {
@@ -266,7 +242,7 @@
           "file": "06-at-most-eight-babies/step-10.png"
         },
         {
-          "action": "click at 73,393",
+          "action": "click at 73,408",
           "file": "06-at-most-eight-babies/step-11.png"
         },
         {
@@ -274,7 +250,7 @@
           "file": "06-at-most-eight-babies/step-12.png"
         },
         {
-          "action": "click at 73,501",
+          "action": "click at 73,516",
           "file": "06-at-most-eight-babies/step-13.png"
         },
         {
@@ -282,8 +258,20 @@
           "file": "06-at-most-eight-babies/step-14.png"
         },
         {
-          "action": "scroll down at 650,300",
+          "action": "scroll up at 160,350",
           "file": "06-at-most-eight-babies/step-15.png"
+        },
+        {
+          "action": "scroll up at 160,350",
+          "file": "06-at-most-eight-babies/step-16.png"
+        },
+        {
+          "action": "scroll down at 640,130",
+          "file": "06-at-most-eight-babies/step-17.png"
+        },
+        {
+          "action": "scroll down at 640,130",
+          "file": "06-at-most-eight-babies/step-18.png"
         }
       ]
     }

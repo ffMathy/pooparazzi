@@ -7,10 +7,10 @@
       "file": "01-a-phone-that-can-t-reach-the-watch-servi/final.png",
       "doc": "01-a-phone-that-can-t-reach-the-watch-servi/README.md",
       "ok": true,
-      "why": "In Settings, the Watch group reads \"Couldn't save · Tap to retry\" with a \"Sync now\" button under it. There is no \"No watch yet\", either on screen or in the screen reader's list, which goes from \"Watch\" through \"Couldn't save · Tap to retry\" and \"Sync now\" to \"On the watch face\".",
+      "why": "In Settings, after the new US install with its first run skipped, the Watch group reads \"Couldn't save · Tap to retry\" in red with the watch icon. The \"Sync now\" button is under it, and \"No watch yet\" is nowhere in the Watch section. I didn't catch the brief \"Syncing with watch…\" line before the attempt finished; the scenario only gives it in brackets.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 365,712",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-01.png"
         },
         {
@@ -18,7 +18,7 @@
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-02.png"
         },
         {
-          "action": "click at 289,22",
+          "action": "click at 288,22",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-03.png"
         },
         {
@@ -37,10 +37,10 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "Under \"On the watch face\" the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" were all ticked on the new install. Under them is \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After tapping \"Next poop\", its box is empty while \"Next feed\" and \"Next sleep and wake-up\" stay ticked. The screen reader also reads \"Next poop · not checked\" and the other two as \"checked\".",
+      "why": "Settings shows \"On the watch face\" listing \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", with the hint \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. All three were ticked on the screen before the tap (step 6). After one tap on \"Next poop\" its box is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 364,712",
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
@@ -52,7 +52,7 @@
           "file": "02-what-the-watch-face-shows/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 289,26",
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
@@ -60,7 +60,7 @@
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "click at 160,488",
+          "action": "click at 159,493",
           "file": "02-what-the-watch-face-shows/step-06.png"
         }
       ]
