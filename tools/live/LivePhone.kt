@@ -6,6 +6,7 @@ import android.graphics.Color
 import android.graphics.Point
 import android.os.Looper
 import android.os.SystemClock
+import android.widget.Magnifier
 import android.view.InputDevice
 import android.view.KeyCharacterMap
 import android.view.KeyEvent
@@ -57,6 +58,8 @@ import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import org.robolectric.annotation.Implementation
+import org.robolectric.annotation.Implements
 import org.robolectric.shadows.ShadowChoreographer
 import org.robolectric.shadows.ShadowLog
 import org.robolectric.shadows.ShadowSystemClock
@@ -84,7 +87,7 @@ import org.robolectric.shadows.ShadowSystemClock
  */
 @RunWith(ParameterizedRobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
-@Config(sdk = [36], qualifiers = "w390dp-h844dp-night-hdpi")
+@Config(sdk = [36], qualifiers = "w390dp-h844dp-night-hdpi", shadows = [NoMagnifier::class])
 class LivePhone(@Suppress("unused") private val install: Int) {
     private val dir = File(System.getProperty("live.dir").orEmpty())
     private var downTime = 0L
@@ -123,7 +126,12 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                 // animation that asks for frame after frame (a popup's) would otherwise move the clock on with each
                 // one and keep an idle main thread (which the screenshot waits for) from ever coming.
                 ShadowChoreographer.setPaused(true)
-                loop()
+                try {
+                    loop()
+                } catch (e: Throwable) {
+                    problem("the install", e)
+                    throw e
+                }
             }
         } finally {
             // As the app's tests do between installs.
@@ -164,7 +172,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                     writeStatus()
                     continue
                 }
-                runCatching { act(command) }.onFailure { System.err.println("live: $command: $it") }
+                runCatching { act(command) }.onFailure { problem(command, it) }
                 acted = true
                 // A finger still down (`down`, `move`) is the action going on, as long as a quick tap's touch; the
                 // step comes when it lifts.
@@ -178,8 +186,9 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             // The screen, a few times a second, and at once after a command.
             if (acted || now - lastShot >= 250) {
                 lastShot = now
-                previous = shoot(previous)?.also { frames++ } ?: previous
-                runCatching { writeSpoken() }.onFailure { System.err.println("live: screen reader: $it") }
+                // A shot or a screen reader's list that fails is skipped, never the end of the install.
+                runCatching { previous = shoot(previous)?.also { frames++ } ?: previous }.onFailure { problem("screenshot", it) }
+                runCatching { writeSpoken() }.onFailure { problem("screen reader", it) }
             }
             Thread.sleep(15)
         }
@@ -300,6 +309,11 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         }
     }
 
+    /** What failed, in live.dir's problems.txt (the window doesn't show it; Gradle keeps the run's own output to its end). */
+    private fun problem(what: String, e: Throwable) {
+        File(dir, "problems.txt").appendText("$what: ${e.stackTraceToString().lines().filter { !it.trim().startsWith("at org.junit") && !it.trim().startsWith("at java.base") }.take(60).joinToString("\n")}\n\n")
+    }
+
     /** The phone's time each action lets go by with the step clock, or null on real time. */
     private fun stepMillis(): Long? = System.getProperty("live.clock")?.toLongOrNull()
 
@@ -382,10 +396,14 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                 canvas.drawColor(Color.argb((layout.dimAmount.coerceIn(0f, 1f) * 255).toInt(), 0, 0, 0))
             }
             val v = view.invoke(window) as View
+            // A window that can't be drawn (a text selection's magnifier or toolbar, which Robolectric can't draw) is
+            // left out of the shot; the app goes on.
             val drawn = Bitmap.createBitmap(v.width.coerceAtLeast(1), v.height.coerceAtLeast(1), Bitmap.Config.ARGB_8888)
-            draw.invoke(null, drawn, window)
-            val at = location.get(window) as Point
-            canvas.drawBitmap(drawn, at.x.toFloat(), at.y.toFloat(), null)
+            runCatching {
+                draw.invoke(null, drawn, window)
+                val at = location.get(window) as Point
+                canvas.drawBitmap(drawn, at.x.toFloat(), at.y.toFloat(), null)
+            }.onFailure { problem("screenshot of ${v.javaClass.simpleName}", it) }
             drawn.recycle()
         }
         return screen
@@ -553,4 +571,20 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             }.apply { isDaemon = true; name = "live phone commands" }.start()
         }
     }
+}
+
+/**
+ * The magnifier a text selection shows over a field (a double-click, a long press) is left out: Robolectric has no
+ * surface for it, so its dismissal throws, which ended the install and left every later one blank.
+ */
+@Implements(Magnifier::class)
+class NoMagnifier {
+    @Implementation protected fun show(sourceCenterX: Float, sourceCenterY: Float) = Unit
+
+    @Implementation
+    protected fun show(sourceCenterX: Float, sourceCenterY: Float, magnifierCenterX: Float, magnifierCenterY: Float) = Unit
+
+    @Implementation protected fun dismiss() = Unit
+
+    @Implementation protected fun update() = Unit
 }

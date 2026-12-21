@@ -31,7 +31,7 @@ node TypicalDay : flow   level: 2-experience
       because the pattern should rest on values that look alike: a forgotten wake-up or a one-off long nap must not widen it (V1_ADDITIONS §8.6)
   look
     A card, radius 20dp, fill color.surface.container: "Typical day" in type.titleMedium color.text and the range's name in
-      type.labelSmall color.text.dim; the plot 100dp tall on History's ribbon geometry, three lanes of half-hour cells in
+      type.labelSmall color.text.dim; the plot 100dp tall with its 00–24 axis (the night blocks above the axis are shorter) on History's ribbon geometry, three lanes of half-hour cells in
       sleep.strong, feed.strong and diaper.strong; then "By day" and "By night" over two columns, and four rows (a 10dp dot,
       the name in type.dataSmall), each column's median in type.dataMedium color.text over the range in type.labelSmall
       color.text.dim
