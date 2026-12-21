@@ -75,6 +75,7 @@ public class Viewer {
         volatile java.util.List<String> spoken = java.util.List.of();
         double scale = 1;
         int width = 1, height = 1;
+        boolean painted; // the phone has been drawn on the window once
 
         Phone(File png, PrintWriter out) {
             this.png = png;
@@ -212,7 +213,14 @@ public class Viewer {
             g2.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BICUBIC);
             g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
             BufferedImage shown = image;
-            if (shown != null) g2.drawImage(shown, 0, 0, width, height, null);
+            if (shown != null) {
+                g2.drawImage(shown, 0, 0, width, height, null);
+                // The phone is on the window: run-live.sh says ready only now (a cold JVM can map it black for seconds).
+                if (!painted) {
+                    painted = true;
+                    try { new File(png.getParentFile(), "painted").createNewFile(); } catch (IOException e) { /* run-live.sh waits on */ }
+                }
+            }
             // Android's navigation bar: Back.
             g2.setColor(new Color(0x10, 0x10, 0x10));
             g2.fillRect(0, height, width, BAR);

@@ -12,7 +12,7 @@ PORT="${LIVE_PORT:-47811}"
 : "${DISPLAY:?ail gives the app a DISPLAY to show its window on}"
 
 mkdir -p "$LIVE"
-rm -f "$LIVE"/ready "$LIVE"/stop "$LIVE"/screen.png "$LIVE"/screen.next.png
+rm -f "$LIVE"/ready "$LIVE"/stop "$LIVE"/painted "$LIVE"/screen.png "$LIVE"/screen.next.png
 if [[ -z "${ANDROID_HOME:-}" && ! -f local.properties ]]; then
   for d in "$HOME/Android/Sdk" /opt/android-sdk /usr/local/lib/android/sdk; do [[ -d "$d" ]] && export ANDROID_HOME="$d" && break; done
 fi
@@ -41,7 +41,10 @@ done
 java scripts/ail/live/Viewer.java "$LIVE" "$PORT" > "$LIVE/viewer.log" 2>&1 &
 viewer=$!
 for _ in $(seq 1 60); do
-  if command -v xdotool >/dev/null && xdotool search --name "Pooparazzi phone" >/dev/null 2>&1; then touch "$LIVE/ready"; break; fi
+  # Ready once the window is there and has drawn the phone: a window that is only mapped is still black.
+  if [[ -f "$LIVE/painted" ]] && command -v xdotool >/dev/null && xdotool search --name "Pooparazzi phone" >/dev/null 2>&1; then
+    touch "$LIVE/ready"; break
+  fi
   kill -0 "$viewer" 2>/dev/null || { cat "$LIVE/viewer.log" >&2; exit 1; }
   sleep 1
 done

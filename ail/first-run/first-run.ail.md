@@ -26,6 +26,10 @@ node FirstRun : flow   level: 2-experience
       When the app opens
       Then "Your baby" shows, not Home
       And nothing about an account or a backup is asked first
+    Scenario: deleting the last entry doesn't start over
+      Given a phone with only a sleep logged yesterday and an unnamed baby, never asked about the baby
+      When the parent deletes that sleep from History
+      Then History stays, with "Sleep deleted" and Undo, and neither "Your baby" nor the introduction shows
     Scenario: skipping both ends on Home
       Given a new install on Your baby
       When the parent taps "Skip for now" and then Skip on the introduction
@@ -36,6 +40,9 @@ node FirstRun : flow   level: 2-experience
       because the Welcome explains the choice before anything is stored, and the consent must come before anything is uploaded (BABIES_AND_BACKUP §3.1, §3.6); the baby's screen and the tour come after (DESIGN_SPEC §3.3.5)
     decide Your baby shows only on a fresh start: nothing logged, and one baby with neither a name nor a birth date; once answered (Continue, Skip for now or Back) it is never asked again on this phone
       because updates and babies restored from the family's backup must never see it (commit cab6762)
+    decide a log on this phone answers Your baby and the introduction, whenever it comes: at launch, or later from the widget or the watch
+      because a phone that has a log must never see them again, and deleting its last entry would otherwise bring Your baby back in place of the delete's receipt and Undo (found by the agent's DeleteEntry check, 2026-12-20)
+      rejected deciding only from "nothing logged" at every moment because an empty log after a delete is not a fresh start
     decide the introduction shows once, after Your baby, only while nothing is logged; Settings › About › Introduction shows it again at any time
       because a phone that already has a log, after an update or a restore, needs no tour (commit 26f01d0)
     decide what was answered is kept on this phone only, out of Android's backup and device transfer

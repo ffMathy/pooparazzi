@@ -10,7 +10,7 @@ node RepeatDiaper : flow   level: 2-experience
   what
     Scenario: the same diaper again within five seconds
       Given a pee saved from the Diaper sheet a moment ago
-      When the parent saves a pee again, within five seconds of the first
+      When the parent taps Diaper again within five seconds of the first tap on Diaper, and saves a pee
       Then the notice reads "Pee" over "Already logged at" the first change's time
       And two seconds later the notice is gone, and Today is back in its place, still counting 1 pee
   how
