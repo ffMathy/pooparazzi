@@ -1,6 +1,6 @@
 # HomeLamp · tapping the Lamp opens the last feed
 
-✅ **Holds.** Tapping the Lamp opened the "Edit feed" sheet. Time reads 2:33 PM, matching the feed logged at 14:33, 15 minutes before now (14:48). The sheet shows Delete at the top right and Cancel and Save at the bottom.
+✅ **Holds.** Tapping the Lamp opened "Edit feed" (Today · Mon 21 Dec) with Time at 7:02 PM, the logged feed's time (19:02, 15 minutes before now at 19:17), and with Delete at the top right, Cancel and Save at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then "Edit feed" opens with Time at the feed's time, Delete, Cancel and Save
 **Test data**
 
 - typed “feed 15m”
-- a fresh US install with one feed (Just the time) logged 15 minutes ago, Mon 21 Dec 14:33
+- a feed logged with Just the time at 19:02 on Mon 21 Dec, 15 minutes before now (19:17), on a new US install
 
 **Steps** (5)
 
@@ -31,12 +31,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 956,527<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
 
-4. after: type “feed 15m” at 640,527<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 640,527">
+4. after: type “feed 15m” at 640,526<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 640,526">
 
-5. after: click at 363,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
+5. after: click at 364,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 364,712">
 
-**The screen it ended on**, after: click at 162,184
+**The screen it ended on**, after: click at 160,180
 
 <img src="final.png" width="512" alt="tapping the Lamp opens the last feed: the final screen">

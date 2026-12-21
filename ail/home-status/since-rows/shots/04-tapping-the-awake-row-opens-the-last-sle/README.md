@@ -1,6 +1,6 @@
 # SinceRows · tapping the Awake row opens the last sleep
 
-✅ **Holds.** Tapping the Awake row opened "Edit sleep" (Today · Mon 21 Dec). Fell asleep reads 2:32 PM, the sleep's start, logged 20 minutes before now (14:52). Woke up reads 2:52 PM, when Woke up and Done ended it. Duration reads 20m.
+✅ **Holds.** Tapping the Awake row opened "Edit sleep" (Today · Mon 21 Dec), with Fell asleep at 7:02 PM (the sleep's start, 20 minutes before 19:22) and Woke up at 7:22 PM (its end, set with Woke up and Done); Duration reads 20m.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then "Edit sleep" opens with Fell asleep at the sleep's start and Woke up at its
 
 **Test data**
 
-- a sleep started at 14:32 (20m before now, Mon 21 Dec 14:52), ended with Woke up and Done at 14:52
+- New: US, then the log 'sleep 20m to now' (a running sleep from 7:02 PM), ended with Woke up and Done at 7:22 PM
 
 **Steps** (4)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
 3. after: click at 159,641<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,641">

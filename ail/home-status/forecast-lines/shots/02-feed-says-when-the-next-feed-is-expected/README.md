@@ -1,6 +1,6 @@
 # ForecastLines · Feed says when the next feed is expected
 
-✅ **Holds.** After New: US with the logged feeds, Feed's second line reads "3h 00m". The screen reader reads "next feed in about 3 hours, around 5:57 PM · button". The last feed was logged just now at 2:57 PM, so 5:57 PM is 3 hours from now.
+✅ **Holds.** After logging a feed now with Just the time (Last fed: just now, 7:26 PM), Feed's second line reads "3h 00m" and the screen reader reads "next feed in about 3 hours, around 10:26 PM · button". 10:26 PM is 3 hours after 7:26 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,20 +17,28 @@ And it is spoken "next feed in about 3 hours, around" the time 3 hours from now
 **Test data**
 
 - typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”
-- feeds Thu 17 Dec (4 days ago) at 08:00 and 11:00
-- feeds Fri 18 Dec and Sat 19 Dec (3 and 2 days ago) at 08:00, 11:00 and 14:00
-- a feed (just the time) logged now, Mon 21 Dec 14:57
+- feeds at 8:00 and 11:00 four days ago, and at 8:00, 11:00 and 14:00 three and two days ago (via New: US with logs)
+- a feed logged now (7:26 PM) with Just the time
 
-**Steps** (2)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526">
+2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519">
 
-**The screen it ended on**, after: click at 364,712
+3. after: click at 363,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+
+4. after: click at 85,553<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
+
+5. after: scroll down at 160,600<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 160,600">
+
+**The screen it ended on**, after: click at 160,641
 
 <img src="final.png" width="512" alt="Feed says when the next feed is expected: the final screen">

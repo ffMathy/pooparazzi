@@ -1,6 +1,6 @@
 # ForecastLines · no forecast without a week to go on
 
-✅ **Holds.** After a new install and a feed logged now with Just the time, Home shows 'Last fed just now'. The Feed, Diaper and Start sleep buttons show only their labels, with no second line, and TalkBack reads them as just 'Feed', 'Diaper' and 'Start sleep'.
+✅ **Holds.** After a new install and a feed logged now with Just the time, Home shows "Last fed just now" and Today shows 1 feed. Feed, Diaper and Start sleep each show only their label with no forecast line under it, and TalkBack reads them as just "Feed · button", "Diaper · button" and "Start sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,7 +14,7 @@ Then Feed, Diaper and Start sleep have no second line
 
 **Test data**
 
-- a new install (onboarding skipped) with one feed logged now with Just the time
+- one feed logged now with Just the time, on a new install
 
 **Steps** (5)
 

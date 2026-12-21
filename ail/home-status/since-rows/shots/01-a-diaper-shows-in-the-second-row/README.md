@@ -1,6 +1,6 @@
 # SinceRows · a diaper shows in the second row
 
-✅ **Holds.** Home's diaper row (the second since-row; there is no Awake/Last fed row because no sleep has ended) shows "Pee" with the pee icon over "just now · 2:50 PM". 2:50 PM is the time the pee was logged (Mon 21 Dec 14:50). TalkBack reads it as "Last diaper, pee, just now, at 2:50 PM · button".
+✅ **Holds.** After New: US with 'pee now' (logged Mon 21 Dec 19:19), Home's diaper row reads "Pee" over "just now · 7:19 PM". The TalkBack list reads "Last diaper, pee, just now, at 7:19 PM · button". There is no row 1 because no sleep has ended, per the spec.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And it is spoken "Last diaper, pee, just now, at" the diaper's time
 **Test data**
 
 - typed “pee now”
-- a fresh US install with one pee diaper logged now (Mon 21 Dec 14:50)
+- a fresh US install with one pee diaper logged now (19:19)
 
 **Steps** (4)
 

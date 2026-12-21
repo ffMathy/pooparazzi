@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp before the first feed
 
-✅ **Holds.** After a new install (New: US), the Lamp reads "Last fed" over "–" and "No feeds yet". TalkBack reads "Last fed, No feeds yet" and gives it no button role. Tapping the Lamp's hero left Home unchanged, with no sheet open.
+✅ **Holds.** After a fresh install the Lamp reads "Last fed" over "–" and "No feeds yet", and TalkBack reads it as "Last fed, No feeds yet" with no button role. Tapping the Lamp at its centre opened nothing: Home still shows the same Lamp and no sheet appeared.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -33,6 +33,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-**The screen it ended on**, after: click at 160,180
+**The screen it ended on**, after: click at 160,179
 
 <img src="final.png" width="512" alt="the Lamp before the first feed: the final screen">

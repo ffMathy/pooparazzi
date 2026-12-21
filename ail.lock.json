@@ -212,7 +212,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "a98290440c5f420fbeba1cf49945ce72ac3d027d9184cd04e7fbf1ae80f5b67a",
+      "key": "f29f86af05c75e37e84b72283dae03ecd285f55142bd36e2d33066f2c8b7f941",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -255,7 +255,7 @@
       ]
     },
     "ForgotToLog": {
-      "key": "2534e6143f2625edc9590d65564cd7c02756e44b47261b54db3410046251c064",
+      "key": "1633c38cb903e1a9284ab1d912b7709d0237ab95b61efb3e9f31a689cf865459",
       "tests": [
         "a forgotten feed is offered its expected time",
         "picking the expected time moves the feed there",
@@ -276,7 +276,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "3356ac9a1b8cfbc76d52ed319132967bb30abceacd5b93e255fb4c14b3576d9d",
+      "key": "b4b1ee401f84cedc3c92e9208289b1b5db90086ad5183723bb2b50cccb2f9f11",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -286,7 +286,7 @@
       ]
     },
     "HomeStatus": {
-      "key": "93eb220cdb285c57412376a386f547581a8e253c5f5feeeb6d9a489a4aff08a3",
+      "key": "109e5dd7bfc4bc56a36b00dc55fd135c3a971db87ddcc321b5a4e669527d4f0c",
       "tests": [
         "a new install has nothing to show yet"
       ]
@@ -521,7 +521,7 @@
       ]
     },
     "SinceRows": {
-      "key": "1f49d3c9c32766def6eed5ef0aacf4a5473c184faae6d18b0d34ffd15fa3fda8",
+      "key": "3f7a806f547e85449a06c9d8ef2b356bf12e0af0e20aeaf57faa2a3c235109a1",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",
@@ -601,7 +601,7 @@
       ]
     },
     "TodayGrid": {
-      "key": "e814b144a89d4f016f819c7b775a38287bc48bbaccaf8e7b67d08c0670c814e9",
+      "key": "fc2bef9ba2438dfcb7cdf57689dd076908f91a12847c6875bcedad309f44b68d",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",

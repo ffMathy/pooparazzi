@@ -1,6 +1,6 @@
 # TodayGrid · Today counts what was logged today
 
-✅ **Holds.** Today shows "1" over "feed", "1" over "pee", "1" over "poop" and "20m" over "sleep", with the running sleep at 20m since 2:35 PM. The screen reader reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button".
+✅ **Holds.** Today reads "1" over "feed", "1" over "pee", "1" over "poop" and "20m" over "sleep", matching the running sleep's 20 m on the Lamp. TalkBack reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And it is spoken "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep"
 **Test data**
 
 - typed “feed now; pee+poop now; sleep 20m to now”
-- a new US install with a feed (just the time) at 14:55, a pee+poop diaper at 14:55, and a sleep from 14:35 still running
+- a new US install with a feed (just the time) at 19:24, a pee+poop diaper at 19:24 and a sleep running since 19:04, all on Mon 21 Dec
 
 **Steps** (2)
 
