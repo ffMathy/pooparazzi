@@ -96,15 +96,15 @@
       ]
     },
     "CoverWidget": {
-      "key": "afb7a0f3cd55fc754a315dd7f48c2f52f30d397fd6700dc4c52984b2c21529bc",
+      "key": "f157548cc3bae2f4362fe69f85e0ec53dcf730d862df107d6b9a9903cae00a07",
       "elsewhere": [
         {
           "test": "the cover widget shows the three buttons",
-          "needs": "A Samsung Galaxy Z Flip with the Pooparazzi \"Cover screen\" widget placed on its cover screen (352 × 339dp)"
+          "needs": "a Samsung Galaxy Z Flip (or Flip emulator) with the Pooparazzi \"Cover screen\" widget placed on its cover screen"
         },
         {
           "test": "Start sleep on the cover widget logs at once",
-          "needs": "A Samsung Galaxy Z Flip with the Pooparazzi \"Cover screen\" widget placed on its cover screen"
+          "needs": "A Samsung Galaxy Z Flip with the Pooparazzi \"Cover screen\" widget placed on its cover screen (352 × 339dp)"
         }
       ],
       "on": [
@@ -406,27 +406,27 @@
       ]
     },
     "QuickWidget": {
-      "key": "21a7d8b0a6377083dddd2e2ea67bf6d2aec2e15947b03ea0aa96b01b78f8bc57",
+      "key": "81fa2716252db0ce08d2cd42a5b58d0ea0c93326655c99bd0d3ee137075b980f",
       "elsewhere": [
         {
           "test": "the quick widget shows three labelled buttons",
-          "needs": "An Android phone (or emulator with a launcher) where a 3×1 \"Feed, diaper and sleep\" widget can be placed and resized to 260 × 100"
+          "needs": "An Android phone (or emulator) with a launcher home screen, where a 3×1 \"Feed, diaper and sleep\" widget can be placed and resized to 260 × 100"
         },
         {
           "test": "the sleep button logs in place",
-          "needs": "An Android phone with a launcher, with Pooparazzi's \"Feed, diaper and sleep\" (3×1) widget placed at 260 × 100 on its home screen"
+          "needs": "An Android phone or emulator with a home-screen launcher, where the 3×1 \"Feed, diaper and sleep\" widget can be placed at 260 × 100"
         },
         {
           "test": "the quick widget's background moves a running sleep's start",
-          "needs": "An Android phone or emulator with a home-screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget at 260 × 100"
+          "needs": "An Android phone (or emulator with a launcher) where a 3×1 Pooparazzi widget can be placed at 260 × 100 on the home screen"
         },
         {
           "test": "a narrow quick widget shows icons only",
-          "needs": "An Android phone (or emulator) with a home screen launcher, with Pooparazzi's \"Feed, diaper and sleep\" 3×1 widget placed and resized to 180 × 100 dp, and TalkBack on to hear its buttons"
+          "needs": "An Android phone or emulator with a launcher, where the 3×1 \"Feed, diaper and sleep\" widget can be placed and resized to 180 × 100 dp, with TalkBack on"
         },
         {
           "test": "Feed on the quick widget opens the Feed sheet",
-          "needs": "An Android phone or emulator with a home-screen launcher, to place the 3×1 Pooparazzi widget at 260 × 100"
+          "needs": "An Android phone with a home-screen launcher, with the 3×1 \"Feed, diaper and sleep\" widget placed at 260 × 100"
         }
       ],
       "on": [
@@ -537,12 +537,27 @@
       ]
     },
     "SleepNotification": {
-      "key": "86c9990d0e271d854c3ccf0b6b1d1719a2c4c0e501716ef56a76e7710884d670",
-      "e2e": [
-        "Woke up within a minute cancels the sleep",
-        "the notification of a running sleep",
-        "the last feed shows in the expanded notification",
-        "Woke up on the notification ends the sleep"
+      "key": "040e641d879affd35b732bec2a9ccb6cc282a77d249d0a52021cd10432c7ec9d",
+      "elsewhere": [
+        {
+          "test": "the notification of a running sleep",
+          "needs": "An Android phone or emulator with the system notification shade and notifications allowed for the app"
+        },
+        {
+          "test": "the last feed shows in the expanded notification",
+          "needs": "an Android phone (or emulator) with the system notification shade and notifications allowed for Pooparazzi"
+        },
+        {
+          "test": "Woke up on the notification ends the sleep",
+          "needs": "an Android phone or emulator with its system notification shade, notifications allowed"
+        },
+        {
+          "test": "Woke up within a minute cancels the sleep",
+          "needs": "an Android phone or emulator with the system notification shade, notifications allowed"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "StartSleep": {
@@ -981,16 +996,47 @@
       ]
     },
     "WidgetReceipt": {
-      "key": "34ef3e313d07e5deebfb3430ddbdcfb2c7978a1fcb47b8249aeb7260d77308df",
-      "e2e": [
-        "Woke up on the widget",
-        "a second tap within two seconds changes nothing",
-        "a sleep ended within a minute is cancelled on the widget",
-        "Undo on the widget takes the sleep back",
-        "Start sleep on the widget logs at once",
-        "the receipt goes after ten seconds",
-        "a feed logged from the widget's sheet leaves the receipt",
-        "the background opens the receipt in the app"
+      "key": "39cce50e5e368529b58fda32295b26c1ec290a176bbcad056350fc8a5e9c9f97",
+      "elsewhere": [
+        {
+          "test": "Start sleep on the widget logs at once",
+          "needs": "an Android phone (or emulator) with a launcher, with Pooparazzi's 4×2 widget placed on its home screen"
+        },
+        {
+          "test": "Undo on the widget takes the sleep back",
+          "needs": "An Android phone (or emulator) with a launcher home screen and the Pooparazzi 4×2 widget placed on it"
+        },
+        {
+          "test": "a second tap within two seconds changes nothing",
+          "needs": "An Android phone with Pooparazzi's 4×2 widget placed on its home screen"
+        },
+        {
+          "test": "the receipt goes after ten seconds",
+          "needs": "An Android phone (or emulator with a launcher) with the Pooparazzi 4×2 widget placed on its home screen"
+        },
+        {
+          "test": "Woke up on the widget",
+          "needs": "An Android phone with a home-screen launcher, with Pooparazzi's 4×2 widget added"
+        },
+        {
+          "test": "the background opens the receipt in the app",
+          "needs": "An Android phone with Pooparazzi's 4×2 log widget placed on the home screen"
+        },
+        {
+          "test": "the background moves a running sleep's start",
+          "needs": "An Android phone with a launcher, with the app's 4×2 widget placed on its home screen"
+        },
+        {
+          "test": "a sleep ended within a minute is cancelled on the widget",
+          "needs": "an Android phone (or emulator) with a launcher, where the Pooparazzi 4×2 widget can be placed on the home screen"
+        },
+        {
+          "test": "a feed logged from the widget's sheet leaves the receipt",
+          "needs": "An Android phone with the app's 4×2 widget placed on its home screen"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "Widgets": {
@@ -1038,23 +1084,23 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "4b79766e27c4fb6e012cf1a635bc55f8ab57efca300dc72b5bd3a87d53fd48f6",
+      "key": "0329fc0f3c8899df17720cb04daed4cd8b206cb980ba35cc5674a812b39d6fc6",
       "elsewhere": [
         {
           "test": "the woke-up notification",
-          "needs": "An Android phone (or emulator) with notifications allowed for Pooparazzi, so its notifications show in the system shade"
+          "needs": "an Android phone (or emulator) with notifications allowed and a pull-down notification shade"
         },
         {
           "test": "an Earlier offset moves the wake-up",
-          "needs": "An Android phone with Pooparazzi's notifications allowed, and its notification shade open"
+          "needs": "an Android phone with notifications allowed for Pooparazzi, to see and tap the woke-up notification in the system shade"
         },
         {
           "test": "the selected offset tapped again goes back to the tapped time",
-          "needs": "An Android phone with Pooparazzi's notifications allowed, so the running-sleep and woke-up notifications show in the system shade"
+          "needs": "an Android phone (or Android emulator) with notifications allowed for the app and a notification shade to pull down"
         },
         {
           "test": "offsets before the start are left out",
-          "needs": "an Android phone (or emulator) with its notification shade, notifications allowed for Pooparazzi"
+          "needs": "An Android phone (or emulator) with Pooparazzi installed and notifications allowed, so the running-sleep notification shows in the shade"
         }
       ],
       "on": [
