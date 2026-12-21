@@ -1,6 +1,6 @@
 # StartSleep · done keeps the sleep running
 
-✅ **Holds.** After tapping Done the receipt is gone and Home shows with no sheet over it. The sleep button still reads "Woke up", and the Lamp reads "Asleep" "just now" since 5:46 AM, so the sleep keeps running.
+✅ **Holds.** After tapping Done the receipt is gone: Home shows with no bottom sheet. The sleep button still reads "Woke up", and the Lamp reads "Asleep" "just now" since 1:58 PM, so the sleep is still running.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And the sleep button still reads "Woke up"
 
 **Test data**
 
-- a sleep started at 5:46 AM with Start sleep, after undoing the earlier nudged sleep
+- a sleep started at 1:58 PM by tapping Start sleep on Home
 
 **Steps** (3)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 264,539<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 264,539">
+2. after: click at 263,539<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 263,539">
 
 3. after: click at 159,641<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,641">

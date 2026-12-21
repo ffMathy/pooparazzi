@@ -1,6 +1,6 @@
 # BreastFeed · the Breast step
 
-✅ **Holds.** After tapping Breast, the sheet's title reads "Breast" over "5:34 AM · was 5:54 AM" (20 minutes before now), and the −15m, −10m, −5m and +5m nudges are still there. Under them it reads "Tick the sides in the order you fed. Optional." over the Left and Right tiles, both unticked (TalkBack: "not checked"). The order reads "No side", next to the "Log feed" button.
+✅ **Holds.** After tapping Breast the sheet's title reads "Breast" over "1:46 PM · was 2:06 PM". That is 20 minutes before the time it was opened (now 2:06 PM). The nudges −15m, −10m, −5m and +5m are still there. Under them is "Tick the sides in the order you fed. Optional.", then the Left and Right tiles, both with empty checkboxes. Under the tiles the order reads "No side" next to the Log feed button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And the order reads "No side", with Log feed
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a Feed sheet opened at 2:06 PM and nudged back 20 minutes (−15m, then −5m) to 1:46 PM
 
-**Steps** (6)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,17 +29,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 85,553<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 85,553">
 
-3. after: click at 52,562<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 52,562">
+3. after: click at 52,372<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 52,372">
 
-4. after: click at 85,553<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
-
-5. after: click at 52,371<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 52,371">
-
-6. after: click at 196,371<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 196,371">
+4. after: click at 196,372<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 196,372">
 
 **The screen it ended on**, after: click at 160,430
 
