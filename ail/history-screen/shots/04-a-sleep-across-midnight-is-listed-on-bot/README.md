@@ -1,6 +1,6 @@
 # HistoryScreen · a sleep across midnight is listed on both days
 
-✅ **Holds.** Yesterday ("Yesterday · Sat 19 Dec") lists "Sleep · 4h 00m" over "Fri 10:00 PM – 2:00 AM" and counts "2h 00m" sleep. One step earlier, two days ago was headed "Fri 18 Dec" alone, listed "10:00 PM – 2:00 AM" and counted "2h 00m" sleep.
+✅ **Holds.** Yesterday ("Yesterday · Sun 20 Dec") listed "Sleep · 4h 00m" over "Sat 10:00 PM – 2:00 AM" and counted 2h 00m sleep. Two days ago is headed "Sat 19 Dec" alone, lists "Sleep · 4h 00m" over "10:00 PM – 2:00 AM", and counts "2h 00m" sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And two days ago, headed by its short date alone, lists "10:00 PM – 2:00 AM" a
 **Test data**
 
 - typed “sleep 2d 22:00 to 1d 02:00”
-- a new US install with one sleep logged from Fri 18 Dec 10:00 PM to Sat 19 Dec 2:00 AM
+- a sleep from Sat 19 Dec 10:00 PM to Sun 20 Dec 2:00 AM, on a new US install with now Mon 21 Dec 06:57
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,9 +43,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 36,78<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
-8. after: click at 36,78<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 36,78">
-
-**The screen it ended on**, after: click at 283,78
+**The screen it ended on**, after: click at 36,78
 
 <img src="final.png" width="512" alt="a sleep across midnight is listed on both days: the final screen">

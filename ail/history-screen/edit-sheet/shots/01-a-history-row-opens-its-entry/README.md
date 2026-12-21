@@ -1,6 +1,6 @@
 # EditSheet · a History row opens its entry
 
-✅ **Holds.** Tapping yesterday's sleep row opened "Edit sleep" with Delete, under it "Yesterday · Sat 19 Dec" (now is Sun 20 Dec). Fell asleep reads the "Yesterday" chip and 1:00 PM; Woke up reads "Yesterday" and 2:00 PM. Each has −5m −1m +1m +5m. Below them it reads "Duration 1h 00m", then Cancel and Save.
+✅ **Holds.** Tapping the sleep row on yesterday opened "Edit sleep" with Close and Delete, over "Yesterday · Sun 20 Dec" (the app's clock reads Mon 21 Dec). Fell asleep shows the "Yesterday" chip and 1:00 PM; Woke up shows the "Yesterday" chip and 2:00 PM. Each has −5m −1m +1m +5m. Below them it reads "Duration 1h 00m", then Cancel and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And it reads "Duration 1h 00m", then Cancel and Save
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a sleep logged on a new US install from Sat 19 Dec 1:00 PM to 2:00 PM (yesterday)
+- a fresh US install with one sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM
 
 **Steps** (5)
 

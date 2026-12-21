@@ -1,6 +1,6 @@
 # TodayGrid · Today counts what was logged today
 
-✅ **Holds.** The Today grid reads "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", and the sleep started at 5:32 AM and is still running at 20m. The TalkBack readout lists "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button".
+✅ **Holds.** Today reads "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", and the Lamp shows a 20m sleep running since 6:26 AM. The screen reader list reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,9 @@ And it is spoken "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep"
 **Test data**
 
 - typed “feed now; pee+poop now; sleep 20m to now”
-- on a fresh US install: a feed logged now with just the time, a diaper with pee and poop logged now, and a sleep started 20 minutes ago that is still running
+- a fresh US install, with a feed with no type at 06:46 (Just the time)
+- a diaper with Pee and Poop at 06:46
+- a sleep started at 06:26 and still running
 
 **Steps** (2)
 

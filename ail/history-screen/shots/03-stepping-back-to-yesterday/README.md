@@ -1,6 +1,6 @@
 # HistoryScreen · stepping back to yesterday
 
-✅ **Holds.** After Previous day, the day read "Yesterday · Sat 19 Dec" with 1h 00m sleep. The list showed "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After Next day, the screen reads "Today · Sun 20 Dec" with "Nothing logged on this day.", and TalkBack reads "Previous day · button" (enabled).
+✅ **Holds.** After Previous day (earlier screen), the day read "Yesterday · Sun 20 Dec". The counts showed "1h 00m" sleep. The list read "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken as stated. Previous day was disabled. After Next day, the day reads "Today · Mon 21 Dec" and the list reads "Nothing logged on this day.". TalkBack reads "Previous day · button", no longer disabled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then the day reads "Today ·" and today's short date again, its list "Nothing lo
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a new US install with one sleep logged yesterday (Sat 19 Dec) from 1:00 PM to 2:00 PM and nothing else
+- a new US install with one sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, nothing before it
 
 **Steps** (5)
 
@@ -32,8 +32,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “sleep 1d 13:00 to 1d 14:00” at 640,519<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 640,519">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
 4. after: click at 204,26<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 204,26">

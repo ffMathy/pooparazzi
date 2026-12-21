@@ -1,6 +1,6 @@
 # AddPastEntry · a time that hasn't happened yet offers yesterday
 
-✅ **Holds.** The feed was set past now with +5m (6:14 AM today), which brought up "hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping Use yesterday set the day chip to Yesterday, and Save closed the sheet. History's Previous day ("Yesterday · Sat 19 Dec") now lists "Breast 6:14 AM", with 1 feed counted.
+✅ **Holds.** After +5m taps pushed the feed's time to 7:10 AM, later than now, the sheet read "7:10 AM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping Use yesterday changed the day chip to "Yesterday". Save closed the sheet, and Previous day (Yesterday · Sun 20 Dec) now lists "Breast 7:10 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the 
 
 **Test data**
 
-- a Breast feed logged at 6:14 AM, moved to yesterday (Sat 19 Dec) via Use yesterday
+- a Breast feed at 7:10 AM, moved to yesterday (Sun 20 Dec) with Use yesterday
 
 **Steps** (12)
 
@@ -40,17 +40,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 267,364<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 267,364">
+7. after: click at 266,368<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 266,368">
 
-8. after: click at 267,364<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 267,364">
+8. after: click at 266,364<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 266,364">
 
-9. after: click at 267,364<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 267,364">
+9. after: click at 266,364<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 266,364">
 
-10. after: click at 267,364<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 267,364">
+10. after: click at 266,364<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 266,364">
 
 11. after: click at 244,576<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 244,576">

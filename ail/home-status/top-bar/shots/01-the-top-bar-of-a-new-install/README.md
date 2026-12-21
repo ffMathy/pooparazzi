@@ -1,6 +1,6 @@
 # TopBar · the top bar of a new install
 
-✅ **Holds.** After New: US and skipping the first run without a name, Home's top bar reads "Baby" with the three icon buttons, which the screen reader reads as "History · button", "Statistics · button" and "Settings · button". The watch icon under the name is read as "Syncing with watch… · image", though no watch was ever paired.
+✅ **Holds.** After a fresh New: US install with the first run skipped and no name given, Home's top bar shows "Baby" with three icon buttons on its line. The screen reader reads them, in order, as "History · button", "Statistics · button", "Settings · button", then "Baby". The watch icon under the name is read as "Syncing with watch… · image", though no watch was ever paired.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 956,527<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
