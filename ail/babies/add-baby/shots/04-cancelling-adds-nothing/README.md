@@ -1,6 +1,6 @@
 # AddBaby · cancelling adds nothing
 
-✅ **Holds.** After tapping Cancel the dialog is gone. The section is still headed "Baby" with one Name field (empty), "Add birth date" and "Add a baby", and there is no remove button. The screen-reader list matches: Baby, Name · text field, Add birth date · button, Add a baby · button, and no Remove.
+✅ **Holds.** After tapping Cancel the dialog is gone. The section heading still reads "Baby" with a single Name field. There is no remove button on screen or in the TalkBack list, which reads Baby · Name text field · Add birth date · Add a baby. Ida was not added.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,17 +24,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 288,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,26">
+5. after: click at 289,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
 
 6. after: click at 73,318<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 73,318">
@@ -42,6 +42,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: type “Ida” at 159,89<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “Ida” at 159,89">
 
-**The screen it ended on**, after: click at 220,287
+**The screen it ended on**, after: click at 220,288
 
 <img src="final.png" width="512" alt="cancelling adds nothing: the final screen">

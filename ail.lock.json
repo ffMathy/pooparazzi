@@ -17,7 +17,7 @@
       ]
     },
     "AddBaby": {
-      "key": "8f48907feded1d603e402a47d9d907e3f91a76bdafcc88a91a427ea3c6879d58",
+      "key": "60b8d1f32b9c646e3334d88e9c146e8b582dfd310cb445916dc430516e943f92",
       "tests": [
         "what add a baby asks",
         "adding a second baby",
@@ -501,19 +501,19 @@
       ]
     },
     "SignInLink": {
-      "key": "98c214c874b71d2cef4b3e62d4592d5b9956d06f693e59369b4d6f344c964d0d",
+      "key": "2bcaf5d37ba2413450fb4952e183e88345be041977127c74cdbdac4eebe9b1d7",
       "elsewhere": [
         {
           "test": "the link in the email signs in",
-          "needs": "A build of the app with backup set up, running against the local Firebase emulators (Authentication emulator for the email links)"
+          "needs": "the app built with Firebase backup, running against the local Firebase emulators (Authentication emulator for email links)"
         },
         {
           "test": "a link opened on a phone that didn't ask for it",
-          "needs": "A build with backup set up, running against the local Firebase emulators, on a phone or emulator that can open an App Link from the Authentication emulator's sent links"
+          "needs": "An Android phone running the app against the local Firebase emulators (Authentication email links), with a second request for parent@example.com and a way to open the sent link as an App Link"
         },
         {
           "test": "a link that was used",
-          "needs": "A build with backup set up, running on the local Firebase emulators (Authentication emulator), with a way to open the emailed sign-in link as an App Link on the phone"
+          "needs": "a build of the app with backup set up, running against the local Firebase emulators (Authentication emulator for email links)"
         }
       ],
       "on": [
