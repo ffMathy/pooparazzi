@@ -1,6 +1,6 @@
 # SwitchBaby · each baby has its own sleep
 
-✅ **Holds.** With Noa chosen, Home's sleep button read "Start sleep". After switching back to Ida, the top bar is spoken "Ida. Switch baby" and the button reads "Woke up" (spoken "Woke up, end sleep · Asleep since 8:24 AM"), so Ida's sleep is still running.
+❌ **Does not hold.** The app never opened. After clicking "New: US" twice and waiting about 45 s in total, the phone close-up stays blank. The screen reader pane only says "(a fresh install: the app starts again)". No Home screen, top bar or sleep button ever appeared, so the two babies could not be set up and the sleep buttons could not be checked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,36 +17,15 @@ Then the sleep button reads "Woke up": Ida's sleep is still running
 
 **Test data**
 
-- a sleep started for Ida at 8:24 AM, left running while Noa was the current baby
+- nothing typed or made beyond what the steps below show
 
-**Steps** (8)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 40,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 40,26">
-
-3. after: click at 158,647<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 158,647">
-
-4. after: click at 159,641<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,641">
-
-5. after: click at 233,647<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 233,647">
-
-6. after: click at 34,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 34,26">
-
-7. after: click at 158,600<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 158,600">
-
-8. after: click at 40,26<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 40,26">
-
-**The screen it ended on**, after: click at 158,647
+**The screen it ended on**, after: wait 10 s
 
 <img src="final.png" width="512" alt="each baby has its own sleep: the final screen">

@@ -1,6 +1,6 @@
 # Welcome · the welcome on a first run with backup
 
-✅ **Holds.** it held when it was last performed
+❌ **Does not hold.** The app never showed a screen after a new install. I tried New: US twice and New: UK once, waiting 10–21 s after each. Each time the close-up stayed black and TalkBack read only "(a fresh install: the app starts again)". Neither "No account needed" nor any Welcome card appeared, so the app did not open to its first-run Welcome.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,18 @@ And a second card "Back up to the cloud" offers "Continue with Google", then "or
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (2)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the welcome on a first run with backup: the final screen">
+2. after: click at 439,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 439,711">
+
+**The screen it ended on**, after: wait 10 s
+
+<img src="final.png" width="512" alt="the welcome on a first run with backup: the final screen">

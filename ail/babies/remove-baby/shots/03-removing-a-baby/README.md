@@ -1,6 +1,6 @@
 # RemoveBaby · removing a baby
 
-✅ **Holds.** After tapping Remove, Settings showed the section called "Baby" with Noa's field and no remove button. Back on Home, the top bar reads "Noa" with no switcher: the screen reader lists "Noa" as plain text, not a button, and no baby switcher control is shown.
+❌ **Does not hold.** I couldn't set up the Given because the app ignored all input on its first screen. After a fresh install (New: US) it showed the "Your baby" onboarding. Typing "Noa" into the Name field several times left only the "Name" placeholder. I tapped "Skip for now" four times (the close-up confirms each touch hit it), switched the clock to real time and used "Wait one step"; the onboarding still shows unchanged, 4 s after the last tap. So I could never reach Settings to add Noa and Ida, open the "Remove Ida?" dialog and tap Remove.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,24 +16,33 @@ And Home's top bar reads "Noa", without a switcher
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- typed “Noa”
 
-**Steps** (4)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 282,332<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 282,332">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 264,134<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 264,134">
+3. after: click at 787,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 787,712">
 
-4. after: click at 26,26<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 26,26">
+4. 👁 watched, 1.1 s after click at 159,429<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after click at 159,429">
 
-**The screen it ended on**, after: wait 1 s
+5. 👁 watched, 2.1 s after click at 159,429<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2.1 s after click at 159,429">
+
+6. 👁 watched, 3.1 s after click at 159,429<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3.1 s after click at 159,429">
+
+7. 👁 watched, 4.1 s after click at 159,429<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4.1 s after click at 159,429">
+
+**The screen it ended on**, after: click at 159,429
 
 <img src="final.png" width="512" alt="removing a baby: the final screen">

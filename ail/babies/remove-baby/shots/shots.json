@@ -6,13 +6,10 @@
       "dir": "01-removing-asks-first",
       "file": "01-removing-asks-first/final.png",
       "doc": "01-removing-asks-first/README.md",
-      "ok": true,
-      "why": "After tapping the remove button next to Ida's field (the screen reader names it \"Remove Ida · button\"), a dialog shows the title \"Remove Ida?\". Its body reads \"Their log is deleted from this phone and your watch. This can't be undone.\", and it has a Cancel button and a Remove button.",
+      "ok": false,
+      "why": "The app never shows a screen. After New: US (pressed twice) and New: UK, with more than 30 s of waiting each time, the phone close-up stays black and the screen reader only reads \"(a fresh install: the app starts again)\". It had gone blank after a double-click in the onboarding name field, and no reinstall brought it back. So Settings with Noa and Ida can't be reached, and the \"Remove Ida?\" dialog can't be checked.",
       "data": [
-        "typed “Noa”",
-        "typed “Ida”",
-        "a fresh install (New: US) with first baby named Noa during onboarding",
-        "a second baby \"Ida\" added in Settings via Add a baby"
+        "typed “Noa”"
       ],
       "steps": [
         {
@@ -20,48 +17,28 @@
           "file": "01-removing-asks-first/step-01.png"
         },
         {
-          "action": "type “Noa”",
+          "action": "press Control+A",
           "file": "01-removing-asks-first/step-02.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "type “Noa”",
           "file": "01-removing-asks-first/step-03.png"
         },
         {
-          "action": "type “Noa” at 159,150",
+          "action": "double-click at 75,150",
           "file": "01-removing-asks-first/step-04.png"
         },
         {
-          "action": "click at 159,375",
+          "action": "click at 363,711",
           "file": "01-removing-asks-first/step-05.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "click at 439,711",
           "file": "01-removing-asks-first/step-06.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "wait 10 s",
           "file": "01-removing-asks-first/step-07.png"
-        },
-        {
-          "action": "click at 289,26",
-          "file": "01-removing-asks-first/step-08.png"
-        },
-        {
-          "action": "click at 73,317",
-          "file": "01-removing-asks-first/step-09.png"
-        },
-        {
-          "action": "type “Ida” at 159,89",
-          "file": "01-removing-asks-first/step-10.png"
-        },
-        {
-          "action": "click at 275,288",
-          "file": "01-removing-asks-first/step-11.png"
-        },
-        {
-          "action": "click at 282,332",
-          "file": "01-removing-asks-first/step-12.png"
         }
       ]
     },
@@ -70,12 +47,16 @@
       "dir": "02-cancelling-keeps-the-baby",
       "file": "02-cancelling-keeps-the-baby/final.png",
       "doc": "02-cancelling-keeps-the-baby/README.md",
-      "ok": true,
-      "why": "After Cancel the dialog closed. The Babies section still lists both name fields, \"Noa\" and \"Ida\", each with its remove button. The screen reader reads \"Name, Noa · text field\" and \"Name, Ida · text field\".",
+      "ok": false,
+      "why": "The phone app never shows a screen: after \"New: US\" (tapped twice, about 45 s of waiting in all, where a fresh install should take about 10 s) the phone's close-up stays black. TalkBack reads only \"(a fresh install: the app starts again)\". So Settings with Noa and Ida and the \"Remove Ida?\" dialog can't be reached, and Cancel can't be tapped.",
       "steps": [
         {
-          "action": "click at 191,134",
+          "action": "click at 363,712",
           "file": "02-cancelling-keeps-the-baby/step-01.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "02-cancelling-keeps-the-baby/step-02.png"
         }
       ]
     },
@@ -84,24 +65,43 @@
       "dir": "03-removing-a-baby",
       "file": "03-removing-a-baby/final.png",
       "doc": "03-removing-a-baby/README.md",
-      "ok": true,
-      "why": "After tapping Remove, Settings showed the section called \"Baby\" with Noa's field and no remove button. Back on Home, the top bar reads \"Noa\" with no switcher: the screen reader lists \"Noa\" as plain text, not a button, and no baby switcher control is shown.",
+      "ok": false,
+      "why": "I couldn't set up the Given because the app ignored all input on its first screen. After a fresh install (New: US) it showed the \"Your baby\" onboarding. Typing \"Noa\" into the Name field several times left only the \"Name\" placeholder. I tapped \"Skip for now\" four times (the close-up confirms each touch hit it), switched the clock to real time and used \"Wait one step\"; the onboarding still shows unchanged, 4 s after the last tap. So I could never reach Settings to add Noa and Ida, open the \"Remove Ida?\" dialog and tap Remove.",
+      "data": [
+        "typed “Noa”"
+      ],
       "steps": [
         {
-          "action": "click at 282,332",
+          "action": "click at 363,712",
           "file": "03-removing-a-baby/step-01.png"
         },
         {
-          "action": "click at 264,134",
+          "action": "click at 787,712",
           "file": "03-removing-a-baby/step-02.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 159,429",
           "file": "03-removing-a-baby/step-03.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "03-removing-a-baby/step-04.png"
+          "action": "1.1 s after click at 159,429",
+          "file": "03-removing-a-baby/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,429",
+          "file": "03-removing-a-baby/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,429",
+          "file": "03-removing-a-baby/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 159,429",
+          "file": "03-removing-a-baby/step-07.png",
+          "watched": true
         }
       ]
     },
@@ -110,76 +110,23 @@
       "dir": "04-removing-the-current-baby",
       "file": "04-removing-the-current-baby/final.png",
       "doc": "04-removing-the-current-baby/README.md",
-      "ok": true,
-      "why": "After Ida, the current baby, was removed in Settings, Home's top bar reads \"Noa\", with no switcher. The screen reader lists \"Noa\" as text, not a button, so Home shows Noa.",
+      "ok": false,
+      "why": "The app never shows again after a fresh start. After \"New: US + a week\" and then \"New: US\" (waited about 21 s, past the stated ~10 s), the phone area stays black. The screen-reader panel only says \"(a fresh install: the app starts again)\" and the close-up is empty. So I couldn't make two babies, Noa and Ida, with Ida current, nor remove Ida in Settings. I saw no Home top bar reading \"Noa\".",
       "data": [
-        "typed “Ida”",
-        "a second baby \"Ida\", added in Settings and made the current baby through Home's switcher, then removed in Settings"
+        "typed “Noa”"
       ],
       "steps": [
         {
-          "action": "click at 289,27",
+          "action": "click at 644,712",
           "file": "04-removing-the-current-baby/step-01.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 364,712",
           "file": "04-removing-the-current-baby/step-02.png"
         },
         {
-          "action": "click at 73,317",
+          "action": "wait 8 s",
           "file": "04-removing-the-current-baby/step-03.png"
-        },
-        {
-          "action": "type “Ida” at 159,89",
-          "file": "04-removing-the-current-baby/step-04.png"
-        },
-        {
-          "action": "click at 275,288",
-          "file": "04-removing-the-current-baby/step-05.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "04-removing-the-current-baby/step-06.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-removing-the-current-baby/step-07.png"
-        },
-        {
-          "action": "click at 40,26",
-          "file": "04-removing-the-current-baby/step-08.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-removing-the-current-baby/step-09.png"
-        },
-        {
-          "action": "click at 272,647",
-          "file": "04-removing-the-current-baby/step-10.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "04-removing-the-current-baby/step-11.png"
-        },
-        {
-          "action": "click at 289,27",
-          "file": "04-removing-the-current-baby/step-12.png"
-        },
-        {
-          "action": "click at 282,332",
-          "file": "04-removing-the-current-baby/step-13.png"
-        },
-        {
-          "action": "click at 263,134",
-          "file": "04-removing-the-current-baby/step-14.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "04-removing-the-current-baby/step-15.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-removing-the-current-baby/step-16.png"
         }
       ]
     }

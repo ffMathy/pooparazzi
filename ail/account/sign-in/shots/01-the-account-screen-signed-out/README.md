@@ -1,6 +1,6 @@
 # SignIn · the account screen signed out
 
-✅ **Holds.** it held when it was last performed
+❌ **Does not hold.** After pressing "New: US" twice and waiting about 27 seconds in all, the phone still shows nothing. The phone area and the close-up are both black. The screen reader pane only reads "(a fresh install: the app starts again)". The Welcome never appeared, so "Continue without an account" could not be chosen and Settings › Account could not be reached.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,15 @@ And there is no password field, no "Forgot password?" and no "Create account"
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (1)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the account screen signed out: the final screen">
+**The screen it ended on**, after: wait 8 s
+
+<img src="final.png" width="512" alt="the account screen signed out: the final screen">

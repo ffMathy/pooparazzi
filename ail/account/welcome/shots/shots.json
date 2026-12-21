@@ -6,24 +6,50 @@
       "dir": "01-the-welcome-on-a-first-run-with-backup",
       "file": "01-the-welcome-on-a-first-run-with-backup/final.png",
       "doc": "01-the-welcome-on-a-first-run-with-backup/README.md",
-      "ok": true,
-      "why": "it held when it was last performed"
+      "ok": false,
+      "why": "The app never showed a screen after a new install. I tried New: US twice and New: UK once, waiting 10–21 s after each. Each time the close-up stayed black and TalkBack read only \"(a fresh install: the app starts again)\". Neither \"No account needed\" nor any Welcome card appeared, so the app did not open to its first-run Welcome.",
+      "steps": [
+        {
+          "action": "click at 439,711",
+          "file": "01-the-welcome-on-a-first-run-with-backup/step-01.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "01-the-welcome-on-a-first-run-with-backup/step-02.png"
+        }
+      ]
     },
     {
       "test": "continuing without an account",
       "dir": "02-continuing-without-an-account",
       "file": "02-continuing-without-an-account/final.png",
       "doc": "02-continuing-without-an-account/README.md",
-      "ok": true,
-      "why": "it held when it was last performed"
+      "ok": false,
+      "why": "After \"New: US\" (tried twice, waiting about 25 s in all), the phone's close-up stays black and the screen reader only reads \"(a fresh install: the app starts again)\". The app never opened, so the Welcome and its \"Continue without an account\" button never showed and the scenario could not be performed.",
+      "steps": [
+        {
+          "action": "click at 363,712",
+          "file": "02-continuing-without-an-account/step-01.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "02-continuing-without-an-account/step-02.png"
+        }
+      ]
     },
     {
       "test": "signing in on the welcome",
       "dir": "03-signing-in-on-the-welcome",
       "file": "03-signing-in-on-the-welcome/final.png",
       "doc": "03-signing-in-on-the-welcome/README.md",
-      "ok": true,
-      "why": "it held when it was last performed"
+      "ok": false,
+      "why": "I pressed \"New: US\" twice and waited each time (about 21 s after the first, 33 s after the second, where the harness says about 10 s). The phone's close-up stayed blank, and the screen reader still reads only \"(a fresh install: the app starts again)\". The app never showed the Welcome (\"No account needed\"), so the sign-in steps could not be done.",
+      "steps": [
+        {
+          "action": "wait 15 s",
+          "file": "03-signing-in-on-the-welcome/step-01.png"
+        }
+      ]
     }
   ]
 }
