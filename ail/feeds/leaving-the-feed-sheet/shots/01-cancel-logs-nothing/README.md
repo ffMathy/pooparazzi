@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · cancel logs nothing
 
-✅ **Holds.** After Cancel the sheet closed and the Lamp still read "No feeds yet" (step 8's screen), so nothing was logged. Tapping Feed right after brought the Feed sheet back within 0.4 s: the screen reader lists "window: Feed · 5:19 AM". By 0.6 s it was on screen with Cancel, the time nudges, and Breast, Bottle, Food and Just the time. There was no cooldown, so Feed opened the sheet again at once.
+✅ **Holds.** Tapping Cancel closed the Feed sheet, and Home's Lamp still read "No feeds yet". Tapping Feed again opened the sheet at once: it shows "Feed 6:11 AM" with Breast, Bottle, Food and Just the time, and the Lamp behind it still reads "Last fed – No feeds yet".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And Feed opens the sheet again at once
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (11)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,18 +42,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: wait 1 s<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
-
-8. 👁 watched, 0.4 s after click at 85,553<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.4 s after click at 85,553">
-
-9. 👁 watched, 0.6 s after click at 85,553<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 85,553">
-
-10. 👁 watched, 0.9 s after click at 85,553<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.9 s after click at 85,553">
-
-11. 👁 watched, 1.1 s after click at 85,553<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 85,553">
 
 **The screen it ended on**, after: click at 85,553
 

@@ -1,6 +1,6 @@
 # FeedWhileAsleep · saving the feed ends the sleep
 
-✅ **Holds.** After tapping Food on the sheet nudged back 10 minutes, Home shows "Last fed · 5:06 AM · Food" and the "Awake" row since "5:06 AM", the feed's time. The sleep button reads "Start sleep", and Today reads "10m" sleep, from the 4:56 start to the 5:06 feed.
+✅ **Holds.** After tapping Food on the Feed sheet nudged back 10 minutes, Home reads "Awake" with "11m · 5:59 AM", which is the feed's time ("Last fed 5:59 AM · Food"). The sleep button reads "Start sleep", and Today shows "10m" sleep, for the sleep from 5:49 to the feed at 5:59.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,8 @@ And Today counts the sleep from its start to the feed in clock minutes ("10m", o
 
 **Test data**
 
-- a fresh US install with one sleep logged from 20 minutes ago (04:56), still running
+- a fresh US install with a sleep logged from 20 minutes ago and still running (Mon 21 Dec 05:49)
+- a Food feed at 5:59 AM, logged from the Feed sheet nudged back 10 minutes
 
 **Steps** (4)
 
@@ -31,9 +32,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 124,347<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 124,347">
+4. after: click at 124,349<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 124,349">
 
-**The screen it ended on**, after: click at 159,575
+**The screen it ended on**, after: click at 160,575
 
 <img src="final.png" width="512" alt="saving the feed ends the sleep: the final screen">

@@ -1,6 +1,6 @@
 # Diapers · saving a pee
 
-✅ **Holds.** After Save the Diaper sheet has closed and Home shows no receipt or confirmation. The diaper row reads "Pee" over "just now · 5:25 AM". Today shows 0 feeds, 1 pee, 0 poop. The small "Couldn't save · Tap to retry" marker was there before saving; the harness notes say it comes from this phone having no Play services, not from the app's save.
+✅ **Holds.** After ticking Pee and tapping Save, the Diaper sheet closed with no receipt. Home's diaper row reads "Pee" over "1m · 6:15 AM": the clock minute has turned since the change, on the app's real-time clock. The Today row shows 1 pee and 0 poop. The only "Couldn't save" on screen is the phone's, which has no Play services; it is not a receipt from the app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Today counts 1 pee and 0 poop
 
 **Test data**
 
-- a pee diaper change logged just now (5:25 AM) on a fresh US install
+- one diaper change logged as Pee at 6:15 AM on a fresh US install
 
 **Steps** (6)
 
@@ -41,6 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="saving a pee: the final screen">

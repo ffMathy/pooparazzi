@@ -1,6 +1,6 @@
 # PoopDetails · unticking poop clears its details
 
-✅ **Holds.** After unticking Poop, the Colour and Texture sections were gone. With Poop ticked again (checkbox checked), Colour and Texture show again and no chip is picked: Pale and Seedy are plain outlined pills with no fill or check, and the screen reader lists them only as "Pale · button" and "Seedy · button".
+✅ **Holds.** With Pale and Seedy picked, unticking Poop removed the Colour and Texture sections. Ticking Poop again brings back Colour (Yellow…Pale) and Texture (Watery…Hard) with no chip picked. Pale and Seedy show no fill or check, and TalkBack reads them as plain buttons, not picked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 202,483<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 202,483">
 
-3. after: click at 144,511<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 144,511">
+3. after: click at 145,511<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 145,511">
 
 4. after: click at 232,306<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 232,306">

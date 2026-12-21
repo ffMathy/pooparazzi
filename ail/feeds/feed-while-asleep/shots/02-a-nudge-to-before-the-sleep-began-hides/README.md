@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a nudge to before the sleep began hides the note
 
-✅ **Holds.** After tapping −15m and then −10m, the Feed sheet read 4:50 AM, 25 minutes before 5:15 and before the sleep began at 4:55. "Woke up will be logged too" was gone. After tapping +5m the sheet now reads "4:55 AM · was 5:15 AM", which is after the sleep's start because the feed keeps the seconds of the tap, and "Woke up will be logged too" shows again under the nudges.
+✅ **Holds.** The sleep started at 5:48 and the sheet opened at 6:08. After −15m and −10m the sheet read "5:43 AM · was 6:08 AM", 25 minutes back and before the sleep's start, and "Woke up will be logged too" was gone. After +5m the sheet reads "5:48 AM · was 6:08 AM" and "Woke up will be logged too" is back under the nudges; TalkBack lists it too.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And a tap on +5m brings it back
 
 **Test data**
 
-- a running sleep logged as started 20 minutes before now (sleep 20m to now, from 4:55 AM, now 5:15 AM)
+- nothing typed or made beyond what the steps below show
 
 **Steps** (3)
 

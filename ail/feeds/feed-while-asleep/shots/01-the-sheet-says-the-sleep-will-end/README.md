@@ -1,6 +1,6 @@
 # FeedWhileAsleep · the sheet says the sleep will end
 
-✅ **Holds.** With a sleep running since 4:55 AM (Lamp: Asleep 20m), tapping Feed opened the Feed sheet at 5:15 AM. Directly under the nudge row (−15m −10m −5m +5m) it reads "Woke up will be logged too".
+✅ **Holds.** After tapping Feed during a sleep started at 5:48 AM (now 6:08 AM, 20 minutes ago), the Feed sheet shows the row "Woke up will be logged too" with the wake icon directly under the nudges (−15m, −10m, −5m, +5m).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the Feed sheet reads "Woke up will be logged too" under the nudges
 **Test data**
 
 - typed “sleep 20m to now”
-- a new US install with a sleep started 20 minutes ago (sleep 20m to now), still running
+- a sleep started 20 minutes before now (5:48 AM) and still running, logged with "sleep 20m to now" on a new US install
 
 **Steps** (3)
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “sleep 20m to now” at 640,519<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 640,519">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
 **The screen it ended on**, after: click at 85,553
 

@@ -1,6 +1,6 @@
 # BottleFeed · tapping the picked contents again clears it
 
-✅ **Holds.** After tapping the picked Formula again, neither Milk nor Formula is picked: both show as plain outlined buttons with no fill and no check.
+✅ **Holds.** With Formula picked in the Bottle step, tapping Formula again unpicked it. Milk and Formula are now both plain outlined buttons, with no fill and no check, and the screen reader reads both without a selected state, so neither is picked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

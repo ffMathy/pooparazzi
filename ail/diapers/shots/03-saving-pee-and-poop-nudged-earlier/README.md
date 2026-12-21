@@ -1,6 +1,6 @@
 # Diapers · saving pee and poop, nudged earlier
 
-✅ **Holds.** While the sheet was open after two −5m taps, its time read 5:16 AM followed by "was" 5:26 AM, ten minutes before now. After Save, Home's diaper row reads "Both" over "10m · 5:16 AM" (spoken "Last diaper, pee and poop, 10 minutes ago, at 5:16 AM"). Today reads 1 pee and 1 poop.
+✅ **Holds.** While the sheet was open its time read "6:06 AM, was 6:16 AM" (10 minutes ago, then "was" and the time it opened). After Save the sheet closed. Home's diaper row reads "Both" over "11m · 6:06 AM": the change was stamped 10 minutes back, and the real-time clock has since passed into the next minute. Today counts 1 pee and 1 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And Today counts 1 pee and 1 poop
 
 **Test data**
 
-- a diaper change with pee and poop, backdated 10 minutes to 5:16 AM, on a fresh app with onboarding skipped
+- a diaper change with pee and poop, nudged back 10 minutes to 6:06 AM
 
-**Steps** (19)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,17 +32,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-6. after: click at 87,565<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,565">
+6. after: click at 87,566<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: click at 231,565<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 231,565">
+7. after: click at 232,566<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 232,566">
 
 8. after: click at 195,272<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 195,272">
@@ -50,36 +50,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 195,272<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 195,272">
 
-10. after: click at 233,648<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 233,648">
-
-11. after: click at 363,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 363,712">
-
-12. after: click at 787,712<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 787,712">
-
-13. after: click at 160,429<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 160,429">
-
-14. after: click at 918,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 918,712">
-
-15. after: click at 918,712<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 918,712">
-
-16. after: click at 87,565<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 87,565">
-
-17. after: click at 231,565<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 231,565">
-
-18. after: click at 918,712<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 918,712">
-
-19. after: click at 918,712<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click at 918,712">
-
-**The screen it ended on**, after: click at 918,712
+**The screen it ended on**, after: click at 233,647
 
 <img src="final.png" width="512" alt="saving pee and poop, nudged earlier: the final screen">
