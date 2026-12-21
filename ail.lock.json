@@ -310,14 +310,35 @@
       ]
     },
     "LogWidget": {
-      "key": "bcc77033bc3ef101e8aa684bdee78c4251cddcb465220db9cb3cd0efe961a004",
-      "e2e": [
-        "Feed says when the next feed is expected",
-        "a small log widget keeps only the icons",
-        "a log widget that is not tall enough has no status row",
-        "the sleep button says how long the baby has slept",
-        "a new widget has nothing to show yet",
-        "after waking the sleep button says how long the baby is awake"
+      "key": "73010fec65d18f2adf232ce7492c425b6ab1a69a5010efcbc04d1b6cd08bdd56",
+      "elsewhere": [
+        {
+          "test": "a new widget has nothing to show yet",
+          "needs": "An Android phone or emulator with a home-screen launcher, the app freshly installed, and its 4×2 \"Log and status\" widget placed at 358 × 208"
+        },
+        {
+          "test": "the sleep button says how long the baby has slept",
+          "needs": "An Android phone (or emulator) with a launcher, the app's 4×2 \"Log and status\" widget placed on its home screen"
+        },
+        {
+          "test": "after waking the sleep button says how long the baby is awake",
+          "needs": "An Android phone (or emulator) with a home screen launcher, the Pooparazzi 4×2 \"Log and status\" widget placed on it"
+        },
+        {
+          "test": "Feed says when the next feed is expected",
+          "needs": "An Android phone or emulator with a launcher, to place the 4×2 \"Log and status\" widget on the home screen"
+        },
+        {
+          "test": "a small log widget keeps only the icons",
+          "needs": "An Android phone (or emulator) with a launcher, to place the 4×2 \"Log and status\" widget on the home screen and resize it to 120 × 100"
+        },
+        {
+          "test": "a log widget that is not tall enough has no status row",
+          "needs": "An Android phone (or emulator) with a home-screen launcher, to add the 4×2 \"Log and status\" widget and resize it to 240 × 130"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "Notifications": {
@@ -459,19 +480,19 @@
       ]
     },
     "SignInLink": {
-      "key": "df90c878b22581449d4e8ac4a31908754362de4a419c57a38a48d2d61ec20ad0",
+      "key": "8d749395b48110b39b2432d85536ffb2995d8abfd5b8c27f378eb800836acd06",
       "elsewhere": [
         {
           "test": "the link in the email signs in",
-          "needs": "a build of the app with backup set up, running against the local Firebase emulators (Authentication, for the sign-in email link)"
+          "needs": "a build of the app with backup (Firebase) set up, running against the local Firebase emulators with the Authentication emulator's sent links"
         },
         {
           "test": "a link opened on a phone that didn't ask for it",
-          "needs": "An Android phone running a Firebase-enabled build against the local Firebase emulators (Authentication emulator), where an emailed sign-in link can be opened as an App Link"
+          "needs": "A build with backup set up, running against the local Firebase emulators (Authentication emulator with its list of sent links), where a link can be opened on the phone as an App Link"
         },
         {
           "test": "a link that was used",
-          "needs": "an Android phone with Play services, running against the local Firebase emulators, where the email link from the Authentication emulator can be opened as an App Link"
+          "needs": "A build of the app with backup set up, running against the local Firebase emulators (Authentication's sent-links list), on a phone that can open the email link as an App Link"
         }
       ],
       "on": [
@@ -952,23 +973,23 @@
       ]
     },
     "Widgets": {
-      "key": "6a9474ed2cfb2275210005f33fee6d3274000d57f67e727384039ab8a95329e6",
+      "key": "e412c9b7e42a365dc64eb66b1563b9f2ea1fc54c9c3a8f3d7026206e6749c823",
       "elsewhere": [
         {
           "test": "Feed on a widget opens the Feed sheet",
-          "needs": "An Android phone (or emulator) with a launcher, with the Pooparazzi \"Log and status\" 4×2 widget placed on its home screen"
+          "needs": "An Android phone (or emulator) with Pooparazzi installed and its 4×2 \"Log and status\" widget placed on the launcher's home screen"
         },
         {
           "test": "Diaper on a widget opens the Diaper sheet",
-          "needs": "An Android phone (or emulator) with a launcher, the Pooparazzi 4×2 \"Log and status\" widget placed on its home screen"
+          "needs": "An Android phone with Pooparazzi installed and its 4×2 \"Log and status\" widget placed on the launcher's home screen"
         },
         {
           "test": "what the sheets log shows on the widget",
-          "needs": "An Android phone (or emulator) with a launcher, with the app's 4×2 \"Log and status\" widget added to the home screen"
+          "needs": "An Android phone (or emulator with a launcher) where a 4×2 \"Log and status\" widget can be placed on the home screen"
         },
         {
           "test": "the widget's background opens Home",
-          "needs": "An Android phone with a launcher home screen where the Pooparazzi 4×2 \"Log and status\" widget can be added"
+          "needs": "An Android phone with a launcher home screen, with Pooparazzi's 4×2 \"Log and status\" widget placed on it"
         }
       ],
       "on": [
