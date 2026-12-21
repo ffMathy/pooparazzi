@@ -7,14 +7,13 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": true,
-      "why": "Tapping Feed and Food again within 5 s showed a notice card in place of Today, reading \"Food\" over \"Already logged at 2:15 PM\", the first feed's time. About 2 s later on the stepped clock, the third step's screens show the notice gone. Today is back and reads \"1 feed, 0 pee, 0 poop, <1m sleep\", so it still counts 1 feed.",
+      "why": "After the second Feed > Food tap within five seconds of the first, a notice card showed in place of Today: \"Food\" over \"Already logged at 6:41 PM\", the first feed's time (watched screens 1–2 here, and earlier). Once time stepped on, the notice was gone and Today came back showing \"1 feed\", 0 pee, 0 poop. The TalkBack list also reads \"Today: 1 feed\". The \"Couldn't save\" chip is the phone having no Play services, which the harness explains.",
       "data": [
-        "a fresh US install with a Food feed logged from the Feed sheet at 2:15 PM",
-        "a second Feed → Food tap a few seconds later, which was refused as a repeat"
+        "a fresh US install with onboarding skipped and the clock stepped; Food logged from the Feed sheet at 6:41 PM, then Feed > Food again within 5 s"
       ],
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-01.png"
         },
         {
@@ -30,87 +29,118 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-04.png"
         },
         {
-          "action": "click at 264,322",
+          "action": "click at 158,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-05.png"
         },
         {
-          "action": "click at 788,711",
+          "action": "click at 363,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-06.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 788,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-07.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 918,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-08.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 288,22",
           "file": "01-the-same-feed-again-within-five-seconds/step-09.png"
         },
         {
-          "action": "click at 160,575",
+          "action": "click at 26,26",
           "file": "01-the-same-feed-again-within-five-seconds/step-10.png"
         },
         {
-          "action": "0.6 s after click at 160,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-11.png",
-          "watched": true
+          "action": "click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-11.png"
         },
         {
-          "action": "1.2 s after click at 160,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-12.png",
-          "watched": true
+          "action": "click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-12.png"
         },
         {
-          "action": "1.7 s after click at 160,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-13.png",
-          "watched": true
+          "action": "click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-13.png"
         },
         {
-          "action": "2.2 s after click at 160,575",
-          "file": "01-the-same-feed-again-within-five-seconds/step-14.png",
-          "watched": true
+          "action": "click at 158,575",
+          "file": "01-the-same-feed-again-within-five-seconds/step-14.png"
         },
         {
-          "action": "2.6 s after click at 160,575",
+          "action": "0.6 s after click at 158,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-15.png",
           "watched": true
         },
         {
-          "action": "click at 918,711",
+          "action": "1.1 s after click at 158,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-16.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 918,711",
+          "action": "1.7 s after click at 158,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-17.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 918,711",
+          "action": "2.2 s after click at 158,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-18.png",
           "watched": true
         },
         {
-          "action": "click at 918,711",
+          "action": "2.7 s after click at 158,575",
           "file": "01-the-same-feed-again-within-five-seconds/step-19.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 918,711",
+          "action": "click at 918,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-20.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 918,711",
+          "action": "0.7 s after click at 918,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-21.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 918,711",
+          "action": "1.2 s after click at 918,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2.7 s after click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 918,712",
+          "file": "01-the-same-feed-again-within-five-seconds/step-29.png",
           "watched": true
         }
       ]
@@ -121,9 +151,11 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After Feed › Food and then Feed again about 1.7 s later (stepped clock, 0.85 s a step) › Just the time, Today shows no notice. It reads \"2 feeds, 0 pee, 0 poop, <1m sleep\", and Last fed shows \"just now\" at 2:17 PM. The only other message is the phone's own \"Couldn't save\" sync icon, which the harness notes is about having no Play services. It is not the repeat-feed notice.",
+      "why": "After the second Feed sheet (opened within the 5 s window on the stepped clock, at 6:43 PM like the first) was answered with Just the time, no 'Already logged at' notice shows. The Today row is in its usual place and reads 2 feeds, 0 pee, 0 poop, <1m sleep.",
       "data": [
-        "a Food feed then a Just-the-time feed, both logged at 2:17 PM, about 1.7 s apart, on a fresh US install"
+        "a fresh US install with onboarding skipped",
+        "a Food feed logged from the Feed sheet at 6:43 PM",
+        "a Just-the-time feed logged from a second Feed sheet a few seconds later, also 6:43 PM"
       ],
       "steps": [
         {
@@ -139,20 +171,24 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 787,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png"
         },
         {
-          "action": "click at 159,576",
+          "action": "click at 918,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-05.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 918,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-06.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 918,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-07.png"
+        },
+        {
+          "action": "click at 918,712",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-08.png"
         }
       ]
     }

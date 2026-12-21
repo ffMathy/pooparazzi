@@ -1,6 +1,6 @@
 # WakeUp · going back from the receipt keeps the log
 
-✅ **Holds.** After going back from the Woke up receipt, the receipt is gone. Home shows the Lamp at "Last fed" with the row "Awake &lt;1m · 2:01 PM", the sleep button reads "Start sleep", and Today still counts "20m sleep", so the ended sleep stayed in the log.
+✅ **Holds.** After Back on the Woke up receipt, the receipt has closed. Home reads "Awake" ("&lt;1m · 6:29 PM") under the Lamp, which is back to "Last fed". The sleep button reads "Start sleep", and Today still counts "21m" sleep, so the log was kept.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the receipt closes and Home reads "Awake"
 
 **Test data**
 
-- a sleep logged as started 20 minutes ago (sleep 20m to now), then ended with Woke up
+- a sleep logged from 20 minutes ago and still running ("sleep 20m to now", started 18:08), then ended with Woke up
 
 **Steps** (2)
 
@@ -24,9 +24,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,641<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,641">
+2. after: wait 1.5 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
 
-**The screen it ended on**, after: click at 175,711
+**The screen it ended on**, after: click at 174,711
 
 <img src="final.png" width="512" alt="going back from the receipt keeps the log: the final screen">

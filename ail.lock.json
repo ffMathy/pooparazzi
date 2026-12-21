@@ -75,7 +75,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "b42c52a46aa99d4f732c188f8e68e10e8fc037c3aa05ed397ccc2fe075e5db10",
+      "key": "f29084556bc7d4b42c757670e1dc9fee82ad80aef24f4e5d22393231f860d2cc",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -185,7 +185,7 @@
       ]
     },
     "Feeds": {
-      "key": "f6d736628bfca377146513fca269a0760ba2c409a9f753aa39b1ae1273e6c51e",
+      "key": "08b0885196c622a85f9913610572c463f22b7ea120a6492300ab5353b0b3acab",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",
@@ -393,7 +393,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "16805b7a29b94d369b651d10c0155d01dcd5a24b3d426242ee32b413ad713dca"
+      "key": "805717ef54891a92aa893649312265d5742294d4cf4bb946aa9f70d25eed543d"
     },
     "PoopDetails": {
       "key": "c6d820751a170c959204585161e2d906d89f5c1872d9abb5a28d9207be6a6693",
@@ -449,7 +449,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "4fc539bbff4581b4a3c9b321dab8cae58cbfc92610c4827695f5b7cd13621e86",
+      "key": "b1adc9ac56e37a6cd019d7bfb0a0b2c84b9c8394ece642ecaabc0ea58c6035cb",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"
@@ -561,7 +561,7 @@
       ]
     },
     "StartSleep": {
-      "key": "733101843d9a4340633d27b41ef40925df5b63b70ff1b3ce17b30c39f4f59fd8",
+      "key": "2fcc90d8818fe026684a4a9b6ed6c9b986237f41535ca21219b2316e5cec81a6",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
@@ -623,7 +623,7 @@
       ]
     },
     "WakeUp": {
-      "key": "7276011bbe2a97c871ead272c86fdc21bc3969c29c3369c8bbd113f11d8280da",
+      "key": "24440e7ffd1d93dc8cfb7aa7f5f869641a737ef2e7a8382d240e3eb84e6fd120",
       "tests": [
         "waking up",
         "undoing a wake-up",

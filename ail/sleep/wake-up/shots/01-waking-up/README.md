@@ -1,6 +1,6 @@
 # WakeUp · waking up
 
-✅ **Holds.** The receipt reads "Woke up" over "2:00 PM · Slept 20m" (now is 2:00 PM; the sleep ran from 1:40 PM to 2:00 PM), with Undo. It offers −15m, −10m, −5m and +5m; +5m is greyed out and can't be tapped (the close-up shows it dimmed). The screen reader lists the sleep button as "Start sleep · Awake since 2:00 PM". Home's row reads "Awake" over "&lt;1m · 2:00 PM", which is since the time now.
+✅ **Holds.** The receipt reads "Woke up" over "6:28 PM · Slept 21m" (the sleep was logged at 6:07 PM, so that is the time now and the slept clock minutes), with Undo. The nudges −15m, −10m and −5m are shown and +5m is greyed out. The reader list reads the sleep button as "Start sleep · Awake since 6:28 PM". Home shows "Awake" with "&lt;1m · 6:28 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And Home reads "Awake" since the time now
 **Test data**
 
 - typed “sleep 20m to now”
-- a fresh US install with one sleep logged from 1:40 PM, still running at the 2:00 PM clock ("sleep 20m to now"), then ended with Woke up
+- a sleep logged as starting 20 minutes ago (Mon 21 Dec 18:07), still running, on a newly installed US phone
 
 **Steps** (4)
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 20m to now” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 640,526">
+2. after: type “sleep 20m to now” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 640,519">
 
 3. after: click at 363,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">

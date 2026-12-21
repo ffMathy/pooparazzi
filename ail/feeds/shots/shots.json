@@ -7,10 +7,10 @@
       "file": "01-opening-the-feed-sheet/final.png",
       "doc": "01-opening-the-feed-sheet/README.md",
       "ok": true,
-      "why": "After tapping Feed on Home, the sheet titled \"Feed\" opens over the time now, \"2:04 PM\", with Cancel at its end. The screen reader reads the pane as \"Feed · 2:04 PM\". It offers the nudges −15m, −10m, −5m and +5m, and +5m is greyed and read as \"5 minutes later · button, disabled\". The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food and Just the time.",
+      "why": "After one tap on Feed from Home, which showed \"Last fed\" and \"No feeds yet\", a bottom sheet opened. It shows the title \"Feed\" over the time line \"6:32 PM\" (the stamp from the tap; the pane is read as \"Feed · 6:32 PM\"), with \"Cancel\" at the end. Under them are the nudges −15m, −10m, −5m and +5m; +5m is greyed out and the screen reader reads it as \"5 minutes later · button, disabled\". The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\" (on two lines), Food, and Just the time, which is outlined.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "01-opening-the-feed-sheet/step-01.png"
         },
         {
@@ -18,7 +18,7 @@
           "file": "01-opening-the-feed-sheet/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 288,22",
           "file": "01-opening-the-feed-sheet/step-03.png"
         },
         {
@@ -33,31 +33,15 @@
       "file": "02-nudging-the-feed-earlier/final.png",
       "doc": "02-nudging-the-feed-earlier/README.md",
       "ok": true,
-      "why": "After tapping −15m then −5m, the sheet's time line reads \"1:44 PM · was 2:04 PM\": 20 minutes before the time stamped when Feed was tapped (2:04 PM), followed by \"was\" and that time. The +5m chip looks the same as the other nudges, and TalkBack reads it as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
+      "why": "After tapping −15m and then −5m, the time line under \"Feed\" reads \"6:12 PM · was 6:32 PM\": 20 minutes before the stamp, followed by \"was\" and the time the sheet opened (6:32 PM). The screen reader also reads \"6:12 PM, was 6:32 PM\". The +5m chip is drawn the same as the other nudges and is read as \"5 minutes later · button\" with no disabled state, so it can be tapped again.",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 52,371",
           "file": "02-nudging-the-feed-earlier/step-01.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "02-nudging-the-feed-earlier/step-02.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "02-nudging-the-feed-earlier/step-03.png"
-        },
-        {
-          "action": "click at 85,553",
-          "file": "02-nudging-the-feed-earlier/step-04.png"
-        },
-        {
-          "action": "click at 52,371",
-          "file": "02-nudging-the-feed-earlier/step-05.png"
-        },
-        {
           "action": "click at 196,371",
-          "file": "02-nudging-the-feed-earlier/step-06.png"
+          "file": "02-nudging-the-feed-earlier/step-02.png"
         }
       ]
     },
@@ -67,26 +51,34 @@
       "file": "03-logging-food/final.png",
       "doc": "03-logging-food/README.md",
       "ok": true,
-      "why": "After tapping Food the Feed sheet closed and no receipt appeared. The Lamp reads \"Last fed\" over \"15 m\" with \"1:50 PM · Food\" (spoken \"Last feed, food, 15 minutes ago, at 1:50 PM\"), which is the stamp 2:05 PM nudged back by −15m. Today shows 1 feed.",
+      "why": "After tapping Food the Feed sheet closed and no receipt appeared. The Lamp reads \"Last fed\" over \"15m\" with \"6:18 PM · Food\"; TalkBack reads \"Last feed, food, 15 minutes ago, at 6:18 PM\". Today shows \"1 feed\".",
       "data": [
-        "a food feed logged from the Feed sheet, nudged back 15 minutes with −15m (1:50 PM)"
+        "a fresh US install with onboarding skipped, then one Food feed logged from the Feed sheet nudged back 15 minutes (6:18 PM, was 6:33 PM)"
       ],
       "steps": [
         {
-          "action": "click at 264,322",
+          "action": "click at 363,712",
           "file": "03-logging-food/step-01.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 160,429",
           "file": "03-logging-food/step-02.png"
         },
         {
-          "action": "click at 52,371",
+          "action": "click at 288,22",
           "file": "03-logging-food/step-03.png"
         },
         {
-          "action": "click at 159,575",
+          "action": "click at 85,553",
           "file": "03-logging-food/step-04.png"
+        },
+        {
+          "action": "click at 53,371",
+          "file": "03-logging-food/step-05.png"
+        },
+        {
+          "action": "click at 159,575",
+          "file": "03-logging-food/step-06.png"
         }
       ]
     },
@@ -96,9 +88,9 @@
       "file": "04-logging-just-the-time/final.png",
       "doc": "04-logging-just-the-time/README.md",
       "ok": true,
-      "why": "After tapping Just the time the Feed sheet is gone and Home shows the Lamp \"Last fed\" over \"1 m\" (clock minutes since the feed, the clock having crossed into the next minute) with the feed's time \"2:05 PM\" and no type; the screen reader confirms \"Last feed, 1 minute ago, at 2:05 PM\" with no type, and Today now counts 2 feeds.",
+      "why": "After tapping Just the time, the Feed sheet closed. The Lamp reads \"Last fed\" over \"1 m\", the clock minutes since the feed (the clock runs in real time, so a minute passed over the steps), with the feed's time \"6:33 PM\" and no type. TalkBack reads \"Last feed, 1 minute ago, at 6:33 PM\", with no type in it.",
       "data": [
-        "a feed logged with Just the time at 2:05 PM, after the earlier scenario's Food feed"
+        "a feed with no type, logged with Just the time at 6:33 PM (an earlier scenario had already logged a Food feed, so Today shows 2 feeds)"
       ],
       "steps": [
         {
@@ -106,12 +98,8 @@
           "file": "04-logging-just-the-time/step-01.png"
         },
         {
-          "action": "scroll down at 160,600",
+          "action": "wait 1.5 s",
           "file": "04-logging-just-the-time/step-02.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "04-logging-just-the-time/step-03.png"
         }
       ]
     }
