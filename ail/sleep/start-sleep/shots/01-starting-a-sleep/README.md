@@ -1,6 +1,6 @@
 # StartSleep · starting a sleep
 
-✅ **Holds.** After one tap on Start sleep, the bottom sheet reads "Sleep started" over "4:51 AM" with Undo. It offers −15m, −10m, −5m and +5m (dimmed; the screen reader reads it "5 minutes later · button, disabled"), then Edit and Done. The sleep button behind the sheet reads "Woke up, end sleep · Asleep since 4:51 AM". The Lamp shows "Asleep", "just now" and 4:51 AM.
+✅ **Holds.** After tapping Start sleep, a receipt sheet shows "Sleep started" over "5:45 AM" (the time now), with Undo at the end. It offers −15m, −10m, −5m and +5m in one row, then Edit and Done. +5m is dimmed and the screen reader reports it as disabled. The screen reader also reads the sleep button as "Woke up, end sleep · Asleep since 5:45 AM". The Lamp shows "Asleep", "just now" and 5:45 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

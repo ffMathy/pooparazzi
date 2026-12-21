@@ -1,6 +1,6 @@
 # WakeUp · undoing a wake-up
 
-✅ **Holds.** After tapping Undo, the notice 'Undone' showed for about two seconds (watched screens 1–4). The Lamp reads 'Asleep' with 21m since 4:34 AM, the sleep's original start (logged at 04:34, about 20 minutes before the wake-up). The sleep button reads 'Woke up' again.
+✅ **Holds.** Right after Undo (watched screen 1) the notice reads "Undone". The Lamp reads "Asleep" 20m with "5:28 AM" as its start, 20 minutes before the 5:48 time now. The sleep button reads "Woke up", so the sleep runs again from its start.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And the sleep runs again: the Lamp reads "Asleep" since its start 20 minutes ago
 
 **Test data**
 
-- a running sleep started 20 minutes ago (Sun 20 Dec 04:34), ended with Woke up, then undone
+- a US install with a sleep logged from 5:28 AM, 20 minutes before now (5:48 AM), ended with Woke up
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,20 +31,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 159,641<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,641">
 
-4. 👁 watched, 1.2 s after click at 264,540<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.2 s after click at 264,540">
+4. 👁 watched, 0.5 s after click at 264,540<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.5 s after click at 264,540">
 
-5. 👁 watched, 1.6 s after click at 264,540<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.6 s after click at 264,540">
+5. 👁 watched, 1 s after click at 264,540<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click at 264,540">
 
-6. 👁 watched, 1.8 s after click at 264,540<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.8 s after click at 264,540">
+6. 👁 watched, 1.3 s after click at 264,540<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.3 s after click at 264,540">
 
-7. 👁 watched, 2.2 s after click at 264,540<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.2 s after click at 264,540">
+7. 👁 watched, 1.7 s after click at 264,540<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.7 s after click at 264,540">
 
-8. 👁 watched, 2.6 s after click at 264,540<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.6 s after click at 264,540">
+8. 👁 watched, 2.2 s after click at 264,540<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.2 s after click at 264,540">
+
+9. 👁 watched, 2.6 s after click at 264,540<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.6 s after click at 264,540">
 
 **The screen it ended on**, after: click at 264,540
 

@@ -1,6 +1,6 @@
 # Feeds · logging food
 
-✅ **Holds.** After tapping Food the sheet closed and no receipt appeared. The Lamp reads "Last fed" over "15 m" with "4:44 AM · Food" (spoken "Last feed, food, 15 minutes ago, at 4:44 AM"), and Today shows 1 feed.
+✅ **Holds.** After tapping Food the Feed sheet closed and no receipt appeared. The Lamp reads "Last fed" over "15 m" with "5:37 AM · Food" (the feed's time, 15 minutes before the 5:52 AM stamp). Today shows "1 feed". The small "Couldn't save" indicator is the phone's missing Play services, as the harness notes, not a receipt.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And Today counts 1 feed
 
 **Test data**
 
-- a food feed logged from the Feed sheet, nudged back 15 minutes to 4:44 AM
+- a food feed logged at 5:37 AM (stamped 5:52 AM, nudged back with −15m) on a fresh US install
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,9 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 52,371<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
 
-7. after: click at 98,575<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 98,575">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 160,576
 
 <img src="final.png" width="512" alt="logging food: the final screen">

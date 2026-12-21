@@ -1,6 +1,6 @@
 # WakeUp · waking up
 
-✅ **Holds.** After tapping Woke up on a sleep logged as starting 20 minutes ago (4:34 AM), every Then holds. The receipt reads "Woke up" over "4:54 AM · Slept 20m" with Undo. It offers −15m, −10m, −5m and +5m, and only +5m is disabled. The sleep button reads "Start sleep · Awake since 4:54 AM". Home reads "Awake" over "&lt;1m · 4:54 AM", the time now.
+✅ **Holds.** The receipt reads "Woke up" over "5:48 AM · Slept 21m", with an Undo button. The log started the sleep at 5:27 AM ("sleep 20m to now" at 5:47), and 5:27 to 5:48 is 21 clock minutes. The nudges −15m, −10m and −5m can be tapped; +5m is greyed out and TalkBack reads it as disabled. The sleep button reads "Start sleep · Awake since 5:48 AM", and Home shows "Awake" with "&lt;1m · 5:48 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ And Home reads "Awake" since the time now
 **Test data**
 
 - typed “sleep 20m to now”
-- a sleep logged from 4:34 AM still running, via the harness log "sleep 20m to now" on a fresh US install
+- a sleep logged as started 20 minutes before the app opened (5:27 AM, logged at 5:47 AM), still running when Woke up was tapped
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,9 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 363,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
 
-4. after: click at 159,641<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,641">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 159,641
 
 <img src="final.png" width="512" alt="waking up: the final screen">

@@ -7,9 +7,9 @@
       "file": "01-a-second-tap-within-two-seconds-changes/final.png",
       "doc": "01-a-second-tap-within-two-seconds-changes/README.md",
       "ok": true,
-      "why": "I tapped Woke up about 1.8 s after Start sleep, at 0.3 s a step, after closing the receipt with Done. On the next screen the sleep was still running, the button still read \"Woke up\", and Today was replaced by a notice reading \"Asleep\" over \"Already asleep since 4:47 AM\", the sleep's start. After 7 steps of 0.3 s (over 2 s) the notice is gone and Today is back. The button still reads \"Woke up\" and Home shows \"Asleep\" since 4:47 AM.",
+      "why": "Tapping Woke up within two seconds of the sleep's start changed nothing. The screens watched after the tap showed the notice \"Asleep\" over \"Already asleep since 5:39 AM\" in place of Today. About 2 s later (7 steps of 0.3 s) the notice is gone and Today is back. The sleep still runs (\"Asleep since 5:39 AM\", \"just now\"), and the sleep button still reads \"Woke up\", spoken \"Woke up, end sleep · Asleep since 5:39 AM\".",
       "data": [
-        "a sleep started at 4:47 AM and left running (earlier tries cancelled their sleeps)"
+        "a sleep started at 5:39 AM (stepped clock, 0.3 s a step), its Sleep started receipt closed with Done"
       ],
       "steps": [
         {
@@ -33,44 +33,175 @@
           "file": "01-a-second-tap-within-two-seconds-changes/step-05.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 787,711",
           "file": "01-a-second-tap-within-two-seconds-changes/step-06.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 159,641",
           "file": "01-a-second-tap-within-two-seconds-changes/step-07.png"
         },
         {
-          "action": "click at 918,711",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-08.png"
+          "action": "0.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 159,641",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-09.png"
+          "action": "1.1 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-09.png",
+          "watched": true
         },
         {
-          "action": "click at 918,711",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-10.png"
+          "action": "1.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-10.png",
+          "watched": true
         },
         {
-          "action": "click at 787,711",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-11.png"
+          "action": "2.1 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-11.png",
+          "watched": true
         },
         {
-          "action": "click at 918,711",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-12.png"
+          "action": "click at 233,647",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-12.png",
+          "watched": true
         },
         {
           "action": "click at 918,711",
           "file": "01-a-second-tap-within-two-seconds-changes/step-13.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 787,711",
           "file": "01-a-second-tap-within-two-seconds-changes/step-14.png"
         },
         {
-          "action": "click at 918,711",
+          "action": "click at 787,711",
           "file": "01-a-second-tap-within-two-seconds-changes/step-15.png"
+        },
+        {
+          "action": "click at 918,711",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-16.png"
+        },
+        {
+          "action": "click at 918,711",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-17.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-18.png"
+        },
+        {
+          "action": "0.7 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "click at 918,711",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-25.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-26.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-27.png"
+        },
+        {
+          "action": "0.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "click at 787,711",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-34.png"
+        },
+        {
+          "action": "click at 918,711",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-35.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-36.png"
+        },
+        {
+          "action": "0.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 159,641",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "click at 918,711",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-42.png",
+          "watched": true
         }
       ]
     }
