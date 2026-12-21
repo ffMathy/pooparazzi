@@ -7,10 +7,10 @@
       "file": "01-a-phone-that-can-t-reach-the-watch-servi/final.png",
       "doc": "01-a-phone-that-can-t-reach-the-watch-servi/README.md",
       "ok": true,
-      "why": "After Settings opened, Watch first showed \"Syncing with watch…\" and now reads \"Couldn't save · Tap to retry\" (in red with the watch icon), with a \"Sync now\" pill under it. There is no \"No watch yet\" anywhere in Settings; the screen reader list shows Watch, Couldn't save · Tap to retry, Sync now · button.",
+      "why": "In Settings, the Watch group reads \"Couldn't save · Tap to retry\" with a \"Sync now\" button under it. There is no \"No watch yet\", either on screen or in the screen reader's list, which goes from \"Watch\" through \"Couldn't save · Tap to retry\" and \"Sync now\" to \"On the watch face\".",
       "steps": [
         {
-          "action": "click at 365,712",
+          "action": "click at 364,712",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-01.png"
         },
         {
@@ -18,20 +18,16 @@
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 289,22",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 289,26",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-04.png"
         },
         {
-          "action": "wait 3 s",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-05.png"
-        },
-        {
           "action": "scroll down at 160,500",
-          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-06.png"
+          "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-05.png"
         }
       ]
     },
@@ -41,10 +37,10 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "On a new install (New: US, first run skipped), Settings shows \"On the watch face\" with \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked before the tap. Under them it reads \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After tapping \"Next poop\" its checkbox is empty and the other two are still ticked; the screen reader reads \"Next feed · checked\", \"Next poop · not checked\" and \"Next sleep and wake-up · checked\".",
+      "why": "Under \"On the watch face\" the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" were all ticked on the new install. Under them is \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After tapping \"Next poop\", its box is empty while \"Next feed\" and \"Next sleep and wake-up\" stay ticked. The screen reader also reads \"Next poop · not checked\" and the other two as \"checked\".",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 363,711",
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
@@ -64,7 +60,7 @@
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "click at 160,471",
+          "action": "click at 160,488",
           "file": "02-what-the-watch-face-shows/step-06.png"
         }
       ]

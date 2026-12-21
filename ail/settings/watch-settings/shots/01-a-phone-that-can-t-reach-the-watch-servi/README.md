@@ -1,6 +1,6 @@
 # WatchSettings · a phone that can't reach the watch service
 
-✅ **Holds.** After Settings opened, Watch first showed "Syncing with watch…" and now reads "Couldn't save · Tap to retry" (in red with the watch icon), with a "Sync now" pill under it. There is no "No watch yet" anywhere in Settings; the screen reader list shows Watch, Couldn't save · Tap to retry, Sync now · button.
+✅ **Holds.** In Settings, the Watch group reads "Couldn't save · Tap to retry" with a "Sync now" button under it. There is no "No watch yet", either on screen or in the screen reader's list, which goes from "Watch" through "Couldn't save · Tap to retry" and "Sync now" to "On the watch face".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,27 +17,24 @@ Then once it has tried, Watch reads "Couldn't save · Tap to retry" (while tryin
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 365,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 365,712">
+2. after: click at 364,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 289,22<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 289,22">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
-
-6. after: wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
+5. after: click at 289,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
 
 **The screen it ended on**, after: scroll down at 160,500
 

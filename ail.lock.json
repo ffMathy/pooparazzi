@@ -4,7 +4,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "4a437d48d97f18f36f5e71871f9ff0ba96c758dd2b0608e8ac8e474264ecc267",
+      "key": "1defa0f48bdac4e00f878c1c9cc0ff799413a4beb7b80af92429df19f3607a3a",
       "tests": [
         "what about offers",
         "the font licences"
@@ -47,7 +47,7 @@
       ]
     },
     "Babies": {
-      "key": "75fd495998d202a7bc3946b78dd5f4cd99cef6904802e35b40bcf025fa5af289",
+      "key": "519856f26b3e9cd80ce03ab6b2e2ede9b34040a36b9995ec9ac27e11769f48a1",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",
@@ -112,7 +112,7 @@
       ]
     },
     "DanishPhone": {
-      "key": "c69c06f4a3f9294421d8ea71e03b8671a7247fcef2d70b6235400533a2605ad6",
+      "key": "45f2fdb6e9ec9b9165416dbd5c11ee357158ba229d2826021e86f9b046ceb36a",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -345,7 +345,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "b0de58b213999a847731335b05fc4aff60a05519acb27989269cc6ad1a2801db",
+      "key": "44f2b41c50e4ba06dd50514caceedaa8e7764706e91f68025301cacfacbf8f7e",
       "tests": [
         "notifications not allowed yet"
       ]
@@ -780,7 +780,7 @@
       ]
     },
     "WatchSettings": {
-      "key": "4e056208ac88a04d8da52451ebb484d57287e62a50d5e14d4011dee7894eb319",
+      "key": "69ae591fafe97871b30a2fb0d1dce250f0dc8bd67ef2499c3eb5fe6b098dfbee",
       "tests": [
         "a phone that can't reach the watch service",
         "what the watch face shows"

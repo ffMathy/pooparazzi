@@ -1,6 +1,6 @@
 # DanishPhone · settings on a danish phone
 
-✅ **Holds.** In Indstillinger (opened after skipping the Danish first run), the sections read "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" and "Om". The screen-reader list shows "Konto" through "Notifikationer", and "Om" is on screen now. The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." The footer reads "Lavet med ❤️ af en far i Aarhus" over "Pooparazzi er open source".
+✅ **Holds.** Indstillinger, opened after skipping the first run on the Danish install, shows these sections while scrolling: "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" and "Om". The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." The footer reads "Lavet med ❤️ af en far i Aarhus" over "Pooparazzi er open source".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -32,15 +32,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 159,431<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,431">
 
-4. after: click at 266,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 266,22">
+4. after: click at 266,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 266,23">
 
-5. after: click at 289,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-6. after: scroll down at 160,500<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 160,500">
+6. after: scroll down at 159,500<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 159,500">
 
-**The screen it ended on**, after: scroll down at 160,500
+**The screen it ended on**, after: scroll down at 159,500
 
 <img src="final.png" width="512" alt="settings on a danish phone: the final screen">

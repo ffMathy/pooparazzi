@@ -1,6 +1,6 @@
 # DanishPhone · your baby on a danish phone
 
-✅ **Holds.** After New: Denmark the app opened on "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn.". It offered "Navn", "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After tapping "Tilføj fødselsdato", picking today (20 Dec) and tapping OK, the pill reads "Født 20. dec. 2026". That is "Født" and today's date in the stated format, and TalkBack confirms it as "Født 20. dec. 2026 · button".
+✅ **Holds.** After a new install in Denmark, the first screen read "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn." It offered the field "Navn", the pill "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After tapping "Tilføj fødselsdato", picking today (21 Dec 2026) and tapping OK, the pill reads "Født 21. dec. 2026", in the same style as the spec's "Født 27. nov. 2026".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -30,11 +30,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 528,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 528,712">
 
-3. after: click at 91,222<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 91,222">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: click at 277,281<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 277,281">
+4. after: click at 41,320<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 41,320">
 
 **The screen it ended on**, after: click at 278,438
 

@@ -1,6 +1,6 @@
 # WatchSettings · what the watch face shows
 
-✅ **Holds.** On a new install (New: US, first run skipped), Settings shows "On the watch face" with "Next feed", "Next poop" and "Next sleep and wake-up", all ticked before the tap. Under them it reads "The watch face shows the earliest of these, while the baby sleeps and while awake." After tapping "Next poop" its checkbox is empty and the other two are still ticked; the screen reader reads "Next feed · checked", "Next poop · not checked" and "Next sleep and wake-up · checked".
+✅ **Holds.** Under "On the watch face" the rows "Next feed", "Next poop" and "Next sleep and wake-up" were all ticked on the new install. Under them is "The watch face shows the earliest of these, while the baby sleeps and while awake." After tapping "Next poop", its box is empty while "Next feed" and "Next sleep and wake-up" stay ticked. The screen reader also reads "Next poop · not checked" and the other two as "checked".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 363,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -41,6 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: scroll down at 160,500<br>
    <img src="step-06.png" width="512" alt="step 6: after: scroll down at 160,500">
 
-**The screen it ended on**, after: click at 160,471
+**The screen it ended on**, after: click at 160,488
 
 <img src="final.png" width="512" alt="what the watch face shows: the final screen">

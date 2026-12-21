@@ -1,6 +1,6 @@
 # AddBaby · what add a baby asks
 
-✅ **Holds.** After tapping "Add a baby" in Settings, where the screen reader lists a single 'Baby' section with 'Name, Noa', a dialog opened. It reads "Add a baby" and has a Name field, "+ Add birth date", the why line "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.", the hint "Names and birth dates stay on this phone and your watch.", and Cancel and Add buttons.
+✅ **Holds.** Settings had one baby, Noa: the screen-reader list shows a single "Baby" section with "Name, Noa · text field". After tapping "Add a baby" a dialog shows the title "Add a baby", a Name field and an "Add birth date" button. It also shows the why line "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and the hint "Names and birth dates stay on this phone and your watch." Cancel and Add buttons sit at the end.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then a dialog reads "Add a baby" with a Name field, "Add birth date", why a birt
 
 **Test data**
 
-- one baby named "Noa"
+- one baby named "Noa" in Settings
 
 **Steps** (1)
 

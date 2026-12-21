@@ -1,6 +1,6 @@
 # AddBaby · at most eight babies
 
-✅ **Holds.** After adding the eighth baby, the Babies section ends with 'Remove Baby 8' and its Name field and 'Add birth date', then goes straight to the hint ('The birth date is optional…'). 'Add a baby' is no longer shown on screen or in the TalkBack list. The list has Name fields for babies 1 to 8 (remove buttons up to 'Remove Baby 8'), so there are eight Name fields.
+✅ **Holds.** After adding the eighth baby, Settings shows the last Name field (Remove Baby 8) followed directly by its "Add birth date" pill and then the birth-date hint. There is no "Add a baby" button on screen. The TalkBack list reads "Remove Baby 4" through "Remove Baby 8", each with its own "Name · text field", and goes straight from Baby 8's "Add birth date" to the hint, again with no "Add a baby". With the seven babies confirmed before the When, that makes eight Name fields.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then "Add a baby" is gone, and there are eight Name fields
 
 **Test data**
 
-- seven unnamed babies in Settings (Baby 1 to Baby 7) for the Given, then an eighth unnamed baby added
+- seven unnamed babies (Baby 1–7) added through Settings › Add a baby, then an eighth (Baby 8) as the When
 
 **Steps** (15)
 
@@ -48,24 +48,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: scroll down at 160,500<br>
    <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,500">
 
-10. after: click at 73,273<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 73,273">
+10. after: click at 73,285<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 73,285">
 
 11. after: click at 275,289<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 275,289">
 
-12. after: click at 73,381<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 73,381">
+12. after: click at 73,393<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 73,393">
 
 13. after: click at 275,289<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 275,289">
 
-14. after: click at 73,488<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 73,488">
+14. after: click at 73,501<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 73,501">
 
 15. after: click at 275,289<br>
    <img src="step-15.png" width="512" alt="step 15: after: click at 275,289">
 
-**The screen it ended on**, after: scroll down at 640,300
+**The screen it ended on**, after: scroll down at 650,300
 
 <img src="final.png" width="512" alt="at most eight babies: the final screen">

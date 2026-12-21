@@ -1,6 +1,6 @@
 # Babies · naming the baby in settings
 
-✅ **Holds.** Back on Home, the top bar reads "Noa" at top left. The screen reader also lists "Noa" right after the Settings button.
+✅ **Holds.** After typing "Noa" into Settings › Baby › Name and going back, Home's top bar reads "Noa" (the screen reader list also has "Noa" right after the top-bar buttons). Before the rename it read "Baby".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,6 +16,7 @@ Then Home's top bar reads "Noa"
 **Test data**
 
 - typed “Noa”
+- a new install (New: US) with the first run skipped and one unnamed baby, renamed to Noa
 
 **Steps** (6)
 
@@ -33,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+5. after: click at 289,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
 
 6. after: type “Noa” at 159,226<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “Noa” at 159,226">
