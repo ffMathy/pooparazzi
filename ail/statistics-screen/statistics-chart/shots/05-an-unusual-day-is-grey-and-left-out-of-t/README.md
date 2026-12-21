@@ -1,6 +1,6 @@
 # StatisticsChart · an unusual day is grey and left out of the average
 
-✅ **Holds.** Sleep reads "1h 30m". The chart shows the legend "Unusual day" and the note "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average." TalkBack reads "...1 day unlike the others is left out of the average." Pressing yesterday's grey bar (Sun 20 Dec) shows the readout "Sun 20 Dec · 5h 30m · Unusual".
+✅ **Holds.** Sleep reads "1h 30m". The chart shows the "Unusual day" legend and the note "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average." TalkBack reads "1 day unlike the others is left out of the average." Pressing yesterday's tall grey bar shows "Sun 20 Dec · 5h 30m · Unusual"; today is Mon 21 Dec, so that bar is yesterday's.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And pressing yesterday's bar reads yesterday's short date, "· 5h 30m · Unusual
 **Test data**
 
 - typed “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”
-- sleeps 12:00 to 13:30 on each of the last five days (Wed 16 to Sun 20 Dec), plus one 15:00 to 19:00 yesterday (Sun 20 Dec), on a new US install
+- sleeps from 12:00 to 13:30 on each of the last five days (16 to 20 Dec), plus one from 15:00 to 19:00 yesterday (Sun 20 Dec), on a new US install
 
 **Steps** (9)
 
@@ -46,12 +46,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: wait 1.5 s<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
 
-8. after: click at 160,471<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,471">
+8. after: click at 160,470<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 160,470">
 
-9. after: scroll down at 160,500<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,500">
+9. after: scroll down at 160,600<br>
+   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,600">
 
-**The screen it ended on**, after: click at 285,378
+**The screen it ended on**, after: click at 285,390
 
 <img src="final.png" width="512" alt="an unusual day is grey and left out of the average: the final screen">
