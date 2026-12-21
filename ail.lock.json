@@ -223,14 +223,35 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "387f032276b6029a207544834aa93d38778fd75e3397fac71264697850bfbc9c",
-      "e2e": [
-        "the next feed in a notification",
-        "Settings opens a kind's system page",
-        "the next feed due now",
-        "no week to go on, no prediction",
-        "a kind turned off in the system's settings",
-        "the next feed soon"
+      "key": "c99e802fdd2143252e029729f5e69c6ac43e69301e1f51b897d47ec271fdbc93",
+      "elsewhere": [
+        {
+          "test": "the next feed in a notification",
+          "needs": "A real Android phone (or a full Android emulator) with a notification shade and notifications allowed"
+        },
+        {
+          "test": "the next feed soon",
+          "needs": "An Android phone (or emulator) with a real notification shade, notifications allowed for the app"
+        },
+        {
+          "test": "the next feed due now",
+          "needs": "an Android phone or emulator with a notification shade, the app installed with notifications allowed"
+        },
+        {
+          "test": "no week to go on, no prediction",
+          "needs": "An Android phone or emulator with notifications allowed and a system notification shade"
+        },
+        {
+          "test": "a kind turned off in the system's settings",
+          "needs": "A real Android phone or emulator, with its notification shade and Android's per-app notification settings"
+        },
+        {
+          "test": "Settings opens a kind's system page",
+          "needs": "An Android phone with Pooparazzi installed and its notifications allowed"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "ForgotToLog": {
