@@ -121,7 +121,7 @@
       ]
     },
     "DeleteEntry": {
-      "key": "adf05c65dad6750d32cd458f35e028dfbf193aa7a418161b91b762a24b984772",
+      "key": "70801d39e32b5296b8ff5c78dbf1e2eccaab353cd6399a3a4fd8a1917a0fd23d",
       "tests": [
         "deleting from History, and Undo",
         "deleting from Home, and Undo",
@@ -148,7 +148,7 @@
       ]
     },
     "EditDiaper": {
-      "key": "427d57d60b8524871583d6907b0df973691e4589f87d62d3c35cfcbffb082d5c",
+      "key": "7293eae5bef82e5b9dc1bc4c10fd92645ac652f8ee33b17d7c997d8eadeb21ad",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -156,7 +156,7 @@
       ]
     },
     "EditFeed": {
-      "key": "4c122df8ac209dbd281952d2af9c80990fd26fb33a9b1dc947e53845f1e4b80c",
+      "key": "0a2fb64eb2307b6b58221e593cf435de42093e41f1d1f69bce0f8dadf8cdbea2",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -523,7 +523,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "6db579c69b0820f8ed3aa2691881c854c31be270338f7675e2bb89f3b229ccc6",
+      "key": "db13da5be0848a8a6654b110a9c76d03e7f0fe96ac37b2f7808baeaf1ed54f05",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",
@@ -558,7 +558,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "80b6a58632e59d2151787416aeb101b7a822ab6f0c5f07c8b7f2e3054b39aec1",
+      "key": "632897f276b06590b69a64e487f857006672bcd062c3f4a5a18f1a9caab48bb6",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"

@@ -1,6 +1,6 @@
 # EditFeed · tapping the picked type clears it
 
-✅ **Holds.** After tapping the picked Bottle in the edit sheet and tapping Save, History for Yesterday (Sat 19 Dec) lists the row "Feed" at 11:00 AM. The screen reader reads it as "Feed, 11:00 AM".
+✅ **Holds.** After tapping the picked Bottle to clear it and tapping Save, yesterday (Sun 20 Dec) lists "Feed" at 11:00 AM. The reader reads "Feed, 11:00 AM · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,17 +15,17 @@ Then yesterday lists "Feed" at 11:00 AM
 
 **Test data**
 
-- a Bottle feed logged yesterday (Sat 19 Dec) at 11:00 AM through the test panel's 'bottle 1d 11:00' log on a fresh US install
+- a bottle feed logged yesterday (Sun 20 Dec) at 11:00 on a fresh US install, then its type cleared
 
-**Steps** (6)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 363,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
 
 3. after: click at 204,26<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 204,26">
@@ -36,8 +36,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 159,298<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
 
-6. after: click at 159,156<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,156">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+
+7. after: click at 159,155<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,155">
 
 **The screen it ended on**, after: wait 1.5 s
 

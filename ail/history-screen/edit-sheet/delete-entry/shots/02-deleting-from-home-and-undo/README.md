@@ -1,6 +1,6 @@
 # DeleteEntry · deleting from Home, and Undo
 
-✅ **Holds.** Tapping Delete in the Lamp's edit sheet showed the receipt "Feed deleted" with Undo and Done, with no nudges and no Edit, and the Lamp read "No feeds yet" (seen on the screens watched after the Delete). Tapping Undo then showed the notice "Undone" for about two seconds (watched screens 1–5), before it gave way to the Today row. The Lamp again reads "Last fed 15m, 6:36 AM"; the screen reader reads "Last feed, 15 minutes ago, at 6:36 AM".
+✅ **Holds.** After Delete the receipt read "Feed deleted" with Undo and Done, with no nudges or Edit, and the Lamp read "No feeds yet". After tapping Undo, the notice "Undone" showed for about 2 s (watched screens 1–5) and the Lamp reads "Last fed 15m" at 7:08 AM again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And tapping Undo shows the notice "Undone" and the Lamp counts from the feed aga
 **Test data**
 
 - typed “feed 15m”
-- a feed logged with Just the time at 6:36 AM (15 minutes before the phone's 6:50 clock), on a fresh US install
+- a feed logged 15 minutes ago (7:08 AM, now 7:23 AM) with just the time, on a fresh US install
 
-**Steps** (29)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,78 +38,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 363,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
 
-6. after: click at 160,175<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 160,175">
+6. after: click at 160,130<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 160,130">
 
 7. after: click at 263,59<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 263,59">
 
-8. after: click at 160,429<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,429">
+8. 👁 watched, 0.5 s after click at 263,589<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click at 263,589">
 
-9. after: click at 288,22<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 288,22">
+9. 👁 watched, 0.9 s after click at 263,589<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.9 s after click at 263,589">
 
-10. after: click at 363,712<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 363,712">
+10. 👁 watched, 1.4 s after click at 263,589<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.4 s after click at 263,589">
 
-11. after: click at 160,175<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 160,175">
+11. 👁 watched, 1.7 s after click at 263,589<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.7 s after click at 263,589">
 
-12. after: click at 263,59<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 263,59">
+12. 👁 watched, 2.2 s after click at 263,589<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.2 s after click at 263,589">
 
-13. after: click at 160,429<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 160,429">
+13. 👁 watched, 2.6 s after click at 263,589<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.6 s after click at 263,589">
 
-14. after: click at 288,22<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 288,22">
+14. 👁 watched, 2.9 s after click at 263,589<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.9 s after click at 263,589">
 
-15. after: click at 85,553<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 85,553">
-
-16. after: click at 52,371<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 52,371">
-
-17. after: click at 159,641<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 159,641">
-
-18. after: click at 160,175<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 160,175">
-
-19. 👁 watched, 0.6 s after click at 263,59<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.6 s after click at 263,59">
-
-20. 👁 watched, 1.1 s after click at 263,59<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.1 s after click at 263,59">
-
-21. 👁 watched, 1.6 s after click at 263,59<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.6 s after click at 263,59">
-
-22. 👁 watched, click at 263,589<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, click at 263,589">
-
-23. 👁 watched, 0.5 s after click at 263,589<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.5 s after click at 263,589">
-
-24. 👁 watched, 0.9 s after click at 263,589<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 0.9 s after click at 263,589">
-
-25. 👁 watched, 1.3 s after click at 263,589<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.3 s after click at 263,589">
-
-26. 👁 watched, 1.7 s after click at 263,589<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 1.7 s after click at 263,589">
-
-27. 👁 watched, 2.1 s after click at 263,589<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 2.1 s after click at 263,589">
-
-28. 👁 watched, 2.5 s after click at 263,589<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 2.5 s after click at 263,589">
-
-29. 👁 watched, 2.9 s after click at 263,589<br>
-   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 2.9 s after click at 263,589">
-
-**The screen it ended on**, after: click at 263,59
+**The screen it ended on**, after: click at 263,589
 
 <img src="final.png" width="512" alt="deleting from Home, and Undo: the final screen">

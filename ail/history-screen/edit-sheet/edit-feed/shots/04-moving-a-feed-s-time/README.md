@@ -1,6 +1,6 @@
 # EditFeed · moving a feed's time
 
-✅ **Holds.** After +5m the Time block read 11:05 AM with "was 11:00 AM" (screen before Save). After Save, yesterday lists "Bottle" at 11:05 AM, and the summary still shows 1 feed.
+✅ **Holds.** After tapping +5m, the Time block read "11:05 AM" with "was 11:00 AM"; the screen reader list on the right still shows "Time, 11:05 AM, was 11:00 AM · button". After Save, History on Yesterday · Sun 20 Dec lists the row "Bottle" at "11:05 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Time reads 11:05 AM and "was 11:00 AM", and Save lists "Bottle" at 11:05 AM
 
 **Test data**
 
-- a fresh US install with one Bottle feed logged yesterday (Sat 19 Dec) at 11:00 AM
+- a Bottle feed logged yesterday (Sun 20 Dec) at 11:00 AM, moved to 11:05 AM
 
 **Steps** (6)
 
@@ -33,11 +33,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 36,78<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
 
-5. after: click at 159,297<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,297">
+5. after: click at 159,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
 
-6. after: click at 267,315<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 267,315">
+6. after: click at 266,315<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 266,315">
 
 **The screen it ended on**, after: click at 233,615
 
