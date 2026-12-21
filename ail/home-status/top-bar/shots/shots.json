@@ -7,23 +7,11 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "After a fresh New: US install with the first run skipped and no name given, Home's top bar shows \"Baby\" with three icon buttons on its line. The screen reader reads them, in order, as \"History · button\", \"Statistics · button\", \"Settings · button\", then \"Baby\". The watch icon under the name is read as \"Syncing with watch… · image\", though no watch was ever paired.",
+      "why": "After the new install, Home's top bar reads \"Baby\" with the History, Statistics and Settings icon buttons on its line, in that order. The TalkBack list reads \"History · button\", \"Statistics · button\", \"Settings · button\", \"Baby\", then \"Syncing with watch… · image\" for the watch icon under the name, though no watch was paired.",
       "steps": [
         {
-          "action": "click at 956,527",
-          "file": "01-the-top-bar-of-a-new-install/step-01.png"
-        },
-        {
           "action": "click at 364,712",
-          "file": "01-the-top-bar-of-a-new-install/step-02.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-the-top-bar-of-a-new-install/step-03.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-the-top-bar-of-a-new-install/step-04.png"
+          "file": "01-the-top-bar-of-a-new-install/step-01.png"
         }
       ]
     },
@@ -33,38 +21,38 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "Tapping History opened the History screen, and back returned to Home. Tapping Statistics opened the Statistics screen, and back returned to Home. Tapping Settings opened the Settings screen, and back now shows Home again: the \"Baby\" top bar, the Last fed Lamp and the Today row.",
+      "why": "On a new install (first run skipped), tapping History opened the \"History\" screen, and Back returned to Home. Statistics opened \"Statistics\", and Back returned to Home. Settings opened \"Settings\", and Back returned to Home, which now shows the top bar \"Baby\" with History, Statistics and Settings.",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 956,527",
           "file": "02-the-top-bar-opens-history-statistics-and/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 364,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 160,429",
           "file": "02-the-top-bar-opens-history-statistics-and/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 288,22",
           "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 204,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 174,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
         },
         {
-          "action": "click at 247,26",
+          "action": "click at 246,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
         },
         {
-          "action": "click at 22,26",
+          "action": "click at 174,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
         },
         {
@@ -72,7 +60,7 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
         },
         {
-          "action": "click at 24,26",
+          "action": "click at 174,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-10.png"
         }
       ]

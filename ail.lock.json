@@ -165,7 +165,7 @@
       ]
     },
     "EditSheet": {
-      "key": "eb71f5db5f344b09680b78b91157055fe7320b7cf57142420486d74800430d3d",
+      "key": "4c4612ef2433c2f1c82b8a80b3c865df2023ee720a22bdb148f416da0e65ba53",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -212,7 +212,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "e0027d625e00a4c72f85f05da53b574c379528bf76411052bb79bd83fd63e783",
+      "key": "a98290440c5f420fbeba1cf49945ce72ac3d027d9184cd04e7fbf1ae80f5b67a",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -266,7 +266,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "5c809b47bce6ce4bf1fdc0e857ee9ca6ffa4e3576c8b7402fc0c811816877ec0",
+      "key": "dd7c5e5795b925c9cde1ae6ab7497cf165270444ca530a892c1ce2128c964162",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
@@ -586,7 +586,7 @@
       ]
     },
     "TodayGrid": {
-      "key": "c3dd719eb82bc3ff6679bedd91082dc3f5830918374c706c5d4f2c12ea7048e2",
+      "key": "e814b144a89d4f016f819c7b775a38287bc48bbaccaf8e7b67d08c0670c814e9",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
@@ -594,7 +594,7 @@
       ]
     },
     "TopBar": {
-      "key": "4f46a7d4045c07add5e3a22ebf77115fc819602299f38ec0b73b66c26cd999d3",
+      "key": "1ab70c1e3be2eee30002d1c7f68d4f4b65e990116a2f76cd44f3dd030a0abfce",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"

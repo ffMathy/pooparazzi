@@ -1,6 +1,6 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** History opened from Home with a Back button and a "Statistics" button, and the day reads "Today · Mon 21 Dec". The screen reader lists "Previous day · button, disabled" and "Next day · button, disabled". The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day." and the "Add entry" button is there.
+✅ **Holds.** History opened with a Back button and a 'Statistics' button. The day reads 'Today · Mon 21 Dec'. TalkBack reads 'Previous day · button, disabled' and 'Next day · button, disabled'. The counts show 0 feeds, 0 pee, 0 poop and '&lt;1m' sleep, spoken 'Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep'. The list reads 'Nothing logged on this day.', with the 'Add entry' button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

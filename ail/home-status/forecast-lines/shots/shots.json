@@ -7,7 +7,10 @@
       "file": "01-no-forecast-without-a-week-to-go-on/final.png",
       "doc": "01-no-forecast-without-a-week-to-go-on/README.md",
       "ok": true,
-      "why": "After a new install and a feed logged now with Just the time, Home shows Last fed \"just now\" (6:48 AM). The Feed, Diaper and Start sleep buttons show only their labels with no second line, and the screen reader reads them as \"Feed · button\", \"Diaper · button\", \"Start sleep · button\" with no forecast.",
+      "why": "After a new install and a feed logged now with Just the time, Home shows 'Last fed just now'. The Feed, Diaper and Start sleep buttons show only their labels, with no second line, and TalkBack reads them as just 'Feed', 'Diaper' and 'Start sleep'.",
+      "data": [
+        "a new install (onboarding skipped) with one feed logged now with Just the time"
+      ],
       "steps": [
         {
           "action": "click at 363,712",
@@ -37,32 +40,21 @@
       "file": "02-feed-says-when-the-next-feed-is-expected/final.png",
       "doc": "02-feed-says-when-the-next-feed-is-expected/README.md",
       "ok": true,
-      "why": "Feed's second line reads \"3h 00m\", and TalkBack reads \"next feed in about 3 hours, around 9:48 AM\", which is 3 hours after the feed just logged at 6:48 AM (now, Mon 21 Dec 06:48).",
+      "why": "After New: US with the logged feeds, Feed's second line reads \"3h 00m\". The screen reader reads \"next feed in about 3 hours, around 5:57 PM · button\". The last feed was logged just now at 2:57 PM, so 5:57 PM is 3 hours from now.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds Thu 17 Dec 8:00 and 11:00, Fri 18 and Sat 19 Dec 8:00, 11:00 and 14:00, set up on a new US install",
-        "a feed logged now (6:48 AM) with Just the time"
+        "feeds Thu 17 Dec (4 days ago) at 08:00 and 11:00",
+        "feeds Fri 18 Dec and Sat 19 Dec (3 and 2 days ago) at 08:00, 11:00 and 14:00",
+        "a feed (just the time) logged now, Mon 21 Dec 14:57"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,519",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-01.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-02.png"
-        },
-        {
-          "action": "click at 85,553",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-03.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-04.png"
-        },
-        {
-          "action": "click at 159,641",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-05.png"
         }
       ]
     },
@@ -72,16 +64,16 @@
       "file": "03-the-feed-forecast-reads-soon-in-its-last/final.png",
       "doc": "03-the-feed-forecast-reads-soon-in-its-last/README.md",
       "ok": true,
-      "why": "With feeds at 8:00 and 11:00 four days ago, and at 8:00, 11:00 and 2:00 PM three and two days ago, plus one 2h58m ago (Last fed 2h 58m, 3:51 AM), the Feed button's second line reads \"soon\". The screen reader list reads \"next feed soon · button\".",
+      "why": "Feed's second line shows \"soon\" (with the upcoming icon), and the TalkBack list reads \"next feed soon · button\". Last fed reads 2h 58m at 12:00 PM, and the log lists feeds on Thu 17 at 08:00 and 11:00, and on Fri 18 and Sat 19 at 08:00, 11:00 and 14:00.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
         "feeds at 8:00 and 11:00 four days ago (Thu 17 Dec)",
         "feeds at 8:00, 11:00 and 14:00 three and two days ago (Fri 18 and Sat 19 Dec)",
-        "a feed 2h58m ago (Mon 21 Dec 03:51, now 06:49)"
+        "a feed at 12:00 today, 2h58m before now (Mon 21 Dec 14:58)"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,525",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-01.png"
         },
         {
@@ -89,11 +81,11 @@
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-02.png"
         },
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,526",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,525",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-03.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 363,711",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-04.png"
         }
       ]
@@ -104,10 +96,10 @@
       "file": "04-the-feed-forecast-reads-now-once-it-is-d/final.png",
       "doc": "04-the-feed-forecast-reads-now-once-it-is-d/README.md",
       "ok": true,
-      "why": "Feed's second line reads \"now\" and TalkBack reads \"next feed expected now · button\". The log has the week's feeds and one at 03:40, 3h10m before 06:50.",
+      "why": "Feed's second line reads \"now\" (with the upcoming icon), and the TalkBack list reads \"next feed expected now · button\". The logged feeds match the Given: 4 days ago at 08:00 and 11:00, 3 and 2 days ago at 08:00, 11:00 and 14:00, and one at 11:48 with the time now 14:58, which is 3h10m ago.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds at 8:00 and 11:00 four days ago, at 8:00, 11:00 and 14:00 three and two days ago, and one 3 hours 10 minutes ago (US install)"
+        "feeds Thu 17 Dec 08:00 and 11:00; Fri 18 and Sat 19 Dec at 08:00, 11:00 and 14:00; a feed Mon 21 Dec 11:48 (3h10m before now, 14:58)"
       ],
       "steps": [
         {
@@ -134,10 +126,10 @@
       "file": "05-diaper-says-when-the-next-poop-is-expect/final.png",
       "doc": "05-diaper-says-when-the-next-poop-is-expect/README.md",
       "ok": true,
-      "why": "Diaper's second line shows \"12h 00m\". TalkBack reads \"next poop in about 12 hours, around 6:51 PM\", which is 12 hours after the poop logged now at 6:51 AM.",
+      "why": "After a new US install with poops at 09:00 and 21:00 on each of the last four days and one logged now (2:59 PM), Diaper's second line reads \"12h 00m\" and TalkBack reads \"next poop in about 12 hours, around 2:59 AM\", which is 12 hours from now.",
       "data": [
         "typed “poop 4d 09:00; poop 4d 21:00; poop 3d 0…”",
-        "poop diapers at 09:00 and 21:00 on each of the 4 days before (Thu 17 to Sun 20 Dec), and a poop now (Mon 21 Dec 6:51 AM), on a new US install"
+        "poop diapers at 9:00 AM and 9:00 PM on Thu 17 to Sun 20 Dec, and a poop diaper logged now (Mon 21 Dec 2:59 PM)"
       ],
       "steps": [
         {
@@ -145,20 +137,16 @@
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-01.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 956,527",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-02.png"
         },
         {
-          "action": "click at 956,527",
+          "action": "type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 640,526",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-03.png"
         },
         {
-          "action": "type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 640,526",
+          "action": "click at 363,711",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-04.png"
-        },
-        {
-          "action": "click at 364,712",
-          "file": "05-diaper-says-when-the-next-poop-is-expect/step-05.png"
         }
       ]
     },
@@ -168,15 +156,15 @@
       "file": "06-woke-up-says-when-the-baby-is-expected-t/final.png",
       "doc": "06-woke-up-says-when-the-baby-is-expected-t/README.md",
       "ok": true,
-      "why": "After Start sleep then Done, the sleep button shows \"Woke up\" with the second line \"1h 30m\". TalkBack reads \"Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 8:22 AM · Asleep since 6:52 AM\". 8:22 AM is 90 minutes after now (6:52 AM).",
+      "why": "After tapping Start sleep, then Done, at 3:00 PM, the sleep button reads \"Woke up\" with the second line \"1h 30m\". TalkBack reads it as \"Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 4:30 PM\", and 4:30 PM is 90 minutes after now (3:00 PM).",
       "data": [
         "typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…”",
-        "sleeps 12:00–13:30 and 15:00–16:30 on Thu 17, Fri 18 and Sat 19 Dec (four, three and two days ago), logged on a new US install",
-        "a sleep started now at 6:52 AM on Mon 21 Dec"
+        "sleeps 12:00 PM–1:30 PM and 3:00 PM–4:30 PM on Thu 17, Fri 18 and Sat 19 Dec (four, three and two days before Mon 21 Dec 3:00 PM), logged on a new US install",
+        "a sleep started at 3:00 PM today"
       ],
       "steps": [
         {
-          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,518",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-01.png"
         },
         {
@@ -184,11 +172,11 @@
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-02.png"
         },
         {
-          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,526",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 640,527",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-03.png"
         },
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-04.png"
         },
         {
@@ -196,7 +184,7 @@
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-05.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 233,648",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-06.png"
         }
       ]

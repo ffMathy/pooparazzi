@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep can't overlap another
 
-✅ **Holds.** Fell asleep reads Yesterday 1:30 PM and Woke up reads Yesterday 3:00 PM. Under the duration the sheet reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." The Save button is greyed out, and the screen reader lists it as "Save · button, disabled".
+✅ **Holds.** With Sleep picked and both days set to Yesterday, Fell asleep reads 1:30 PM and Woke up reads 3:00 PM. The sheet reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." and the Save button is shown greyed out, so it can't be tapped.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then it reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." and Save can't
 
 **Test data**
 
-- the existing sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, already on History when this scenario began
+- a sleep yesterday from 1:00 PM to 2:00 PM, already in History from the earlier scenario
 
-**Steps** (12)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -27,36 +27,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 243,654<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 243,654">
 
-3. after: click at 65,127<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 65,127">
+3. after: click at 66,127<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 66,127">
 
-4. after: click at 148,224<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 148,224">
+4. after: click at 160,224<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,224">
 
-5. after: click at 200,162<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 200,162">
+5. after: click at 201,162<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 201,162">
 
-6. after: click at 158,315<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 158,315">
+6. after: click at 159,314<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,314">
 
-7. after: click at 252,82<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 252,82">
+7. after: click at 250,377<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 250,377">
 
-8. after: click at 250,376<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 250,376">
+8. after: click at 52,442<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 52,442">
 
-9. after: click at 148,383<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 148,383">
+9. after: click at 52,442<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 52,442">
 
-10. after: click at 241,233<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 241,233">
-
-11. after: click at 159,151<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 159,151">
-
-12. after: click at 252,82<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 252,82">
-
-**The screen it ended on**, after: click at 250,376
+**The screen it ended on**, after: click at 124,442
 
 <img src="final.png" width="512" alt="a past sleep can't overlap another: the final screen">

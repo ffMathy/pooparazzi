@@ -1,6 +1,6 @@
 # AddPastEntry · adding a past sleep
 
-✅ **Holds.** After Save, the sheet closed on today and History still read "Nothing logged on this day." (seen before tapping Previous day). Previous day (Yesterday · Sun 20 Dec) now lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM.
+✅ **Holds.** After Save the sheet closed on History's today, which still read "Nothing logged on this day." (seen before tapping Previous day). Previous day (Yesterday · Sun 20 Dec) now lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the sheet closes on today, "Nothing logged on this day." still reads, and P
 
 **Test data**
 
-- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, added through Add entry on History after a new US install
+- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, added through Add entry on a fresh New: US install
 
-**Steps** (22)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 65,128<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 65,128">
+7. after: click at 66,127<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 66,127">
 
 8. after: click at 259,171<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 259,171">
@@ -54,38 +54,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 237,415<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 237,415">
 
-12. after: click at 148,225<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 148,225">
+12. after: click at 159,224<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 159,224">
 
-13. after: click at 201,162<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 201,162">
+13. after: click at 200,162<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 200,162">
 
 14. after: click at 159,151<br>
    <img src="step-14.png" width="512" alt="step 14: after: click at 159,151">
 
-15. after: click at 252,82<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 252,82">
+15. after: click at 250,377<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 250,377">
 
-16. after: click at 250,377<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 250,377">
+16. after: click at 159,383<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 159,383">
 
-17. after: click at 148,384<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 148,384">
+17. after: click at 231,192<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 231,192">
 
-18. after: click at 230,192<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 230,192">
+18. after: click at 159,151<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 159,151">
 
-19. after: click at 168,151<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click at 168,151">
+19. after: click at 250,377<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click at 250,377">
 
-20. after: click at 252,82<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click at 252,82">
-
-21. after: click at 250,377<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 250,377">
-
-22. after: click at 233,615<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click at 233,615">
+20. after: click at 233,614<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click at 233,614">
 
 **The screen it ended on**, after: click at 36,78
 

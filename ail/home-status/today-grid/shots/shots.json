@@ -7,23 +7,19 @@
       "file": "01-today-before-anything-is-logged/final.png",
       "doc": "01-today-before-anything-is-logged/README.md",
       "ok": true,
-      "why": "After New: US and skipping onboarding, Home's Today block reads \"0\" feeds, \"0\" pee, \"0\" poop and \"<1m\" sleep. The screen reader reads \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep · button\".",
+      "why": "After a fresh install (New: US), Home's Today block shows \"0\" feeds, \"0\" pee, \"0\" poop and \"<1m\" sleep. The screen reader panel reads it as \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep · button\".",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-today-before-anything-is-logged/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 160,429",
           "file": "01-today-before-anything-is-logged/step-02.png"
         },
         {
           "action": "click at 288,22",
           "file": "01-today-before-anything-is-logged/step-03.png"
-        },
-        {
-          "action": "click at 175,712",
-          "file": "01-today-before-anything-is-logged/step-04.png"
         }
       ]
     },
@@ -33,12 +29,10 @@
       "file": "02-today-counts-what-was-logged-today/final.png",
       "doc": "02-today-counts-what-was-logged-today/README.md",
       "ok": true,
-      "why": "Today reads \"1\" \"feed\", \"1\" \"pee\", \"1\" \"poop\" and \"20m\" \"sleep\", and the Lamp shows a 20m sleep running since 6:26 AM. The screen reader list reads \"Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button\".",
+      "why": "Today shows \"1\" over \"feed\", \"1\" over \"pee\", \"1\" over \"poop\" and \"20m\" over \"sleep\", with the running sleep at 20m since 2:35 PM. The screen reader reads \"Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep · button\".",
       "data": [
         "typed “feed now; pee+poop now; sleep 20m to now”",
-        "a fresh US install, with a feed with no type at 06:46 (Just the time)",
-        "a diaper with Pee and Poop at 06:46",
-        "a sleep started at 06:26 and still running"
+        "a new US install with a feed (just the time) at 14:55, a pee+poop diaper at 14:55, and a sleep from 14:35 still running"
       ],
       "steps": [
         {
@@ -57,7 +51,7 @@
       "file": "03-tapping-today-opens-history/final.png",
       "doc": "03-tapping-today-opens-history/README.md",
       "ok": true,
-      "why": "After tapping the Today block on Home (new install, nothing logged), the History screen opened with the day header \"Today · Mon 21 Dec\", today's date. The screen reader also reads \"History\" and \"Today · Mon 21 Dec\".",
+      "why": "After tapping Today on Home of a fresh install, History opened with the date header \"Today · Mon 21 Dec\", which is today's date (Monday 21 December). The screen reader also reads \"Today · Mon 21 Dec\".",
       "steps": [
         {
           "action": "click at 363,712",
@@ -80,7 +74,7 @@
           "file": "03-tapping-today-opens-history/step-05.png"
         },
         {
-          "action": "click at 155,430",
+          "action": "click at 150,425",
           "file": "03-tapping-today-opens-history/step-06.png"
         }
       ]
