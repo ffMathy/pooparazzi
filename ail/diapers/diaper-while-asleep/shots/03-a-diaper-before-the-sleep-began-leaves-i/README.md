@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · a diaper before the sleep began leaves it running
 
-✅ **Holds.** After −15m and −10m the Diaper sheet read "5:59 AM, was 6:24 AM", before the sleep's 6:04 start, and "Woke up will be logged too" was gone. After Save, Home's Lamp reads "Asleep" 20m since 6:04 AM, the sleep button reads "Woke up", and the diaper row reads 5:59 AM: the sleep kept running.
+✅ **Holds.** After −15m then −10m the sheet's time was 2:08 PM, before the 2:13 PM start, and "Woke up will be logged too" was gone. After Save, Home's Lamp reads "Asleep" with "21m" since 2:13 PM, the sleep's start, and the sleep button reads "Woke up". The diaper row shows "Pee · 26m · 2:08 PM". The "Couldn't save" chip is the phone's missing Play services, as the control panel says.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And after Save the sleep keeps running: the Lamp reads "Asleep" since its start,
 
 **Test data**
 
-- a fresh US install with a sleep started 20 minutes before now (6:04 AM), still running
-- a diaper logged at 5:59 AM, before the sleep began
+- a running sleep started 20 minutes before now (2:13 PM), on a fresh US install
+- a Pee diaper logged at 2:08 PM, before the sleep began
 
-**Steps** (5)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,12 +32,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 233,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 233,553">
 
-4. after: click at 53,466<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 53,466">
+4. after: click at 52,466<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 52,466">
 
 5. after: click at 124,466<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 124,466">
 
-**The screen it ended on**, after: click at 233,647
+6. after: click at 132,541<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 132,541">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a diaper before the sleep began leaves it running: the final screen">

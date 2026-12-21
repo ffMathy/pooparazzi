@@ -7,10 +7,10 @@
       "file": "01-the-diaper-sheet-says-the-sleep-will-end/final.png",
       "doc": "01-the-diaper-sheet-says-the-sleep-will-end/README.md",
       "ok": true,
-      "why": "With a sleep running since 6:03 AM (20 minutes, Home's Lamp reads \"Asleep 20m\"), tapping Diaper opened the Diaper sheet at 6:23 AM. Its row of nudges (−15m, −10m, −5m, +5m) is followed directly by the line \"Woke up will be logged too\".",
+      "why": "With a sleep started at 2:12 PM (logged as 'sleep 20m to now'), tapping Diaper opened the Diaper sheet at 2:32 PM. It reads \"Woke up will be logged too\" directly under the −15m/−10m/−5m/+5m nudges, and the screen reader lists it after the nudge buttons.",
       "data": [
         "typed “sleep 20m to now”",
-        "a running sleep logged from 6:03 AM, 20 minutes before now (Mon 21 Dec 06:23), on a fresh US install"
+        "a fresh US install with one sleep logged from 20 minutes ago (Mon 21 Dec 14:12), still running"
       ],
       "steps": [
         {
@@ -22,7 +22,7 @@
           "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-02.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-03.png"
         }
       ]
@@ -33,18 +33,18 @@
       "file": "02-saving-the-diaper-ends-the-sleep/final.png",
       "doc": "02-saving-the-diaper-ends-the-sleep/README.md",
       "ok": true,
-      "why": "After Save, Home's Lamp reads \"Awake\" with \"<1m · 6:23 AM\", which is the change's time, and the sleep button reads \"Start sleep\". The diaper row reads \"Pee\" (\"just now · 6:23 AM\"). Today counts \"20m\" sleep, from 6:03 to 6:23.",
+      "why": "After Save, Home reads \"Awake 1m · 2:32 PM\" (the change's time), the sleep button reads \"Start sleep\", the diaper row reads \"Pee 1m · 2:32 PM\", and Today shows 1 pee and \"20m\" sleep (2:12 PM to 2:32 PM).",
       "data": [
-        "a running sleep started at 6:03 (20 minutes before now, 6:23), logged with the harness's \"sleep 20m to now\"",
-        "a diaper change, Pee, saved at 6:23 from the Diaper sheet while that sleep ran"
+        "a sleep started at 2:12 PM (20 minutes before the change), logged through the harness as \"sleep 20m to now\"",
+        "a Pee diaper saved at 2:32 PM from the Diaper sheet"
       ],
       "steps": [
         {
-          "action": "click at 87,566",
+          "action": "click at 87,565",
           "file": "02-saving-the-diaper-ends-the-sleep/step-01.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "wait 1.5 s",
           "file": "02-saving-the-diaper-ends-the-sleep/step-02.png"
         }
       ]
@@ -55,10 +55,10 @@
       "file": "03-a-diaper-before-the-sleep-began-leaves-i/final.png",
       "doc": "03-a-diaper-before-the-sleep-began-leaves-i/README.md",
       "ok": true,
-      "why": "After −15m and −10m the Diaper sheet read \"5:59 AM, was 6:24 AM\", before the sleep's 6:04 start, and \"Woke up will be logged too\" was gone. After Save, Home's Lamp reads \"Asleep\" 20m since 6:04 AM, the sleep button reads \"Woke up\", and the diaper row reads 5:59 AM: the sleep kept running.",
+      "why": "After −15m then −10m the sheet's time was 2:08 PM, before the 2:13 PM start, and \"Woke up will be logged too\" was gone. After Save, Home's Lamp reads \"Asleep\" with \"21m\" since 2:13 PM, the sleep's start, and the sleep button reads \"Woke up\". The diaper row shows \"Pee · 26m · 2:08 PM\". The \"Couldn't save\" chip is the phone's missing Play services, as the control panel says.",
       "data": [
-        "a fresh US install with a sleep started 20 minutes before now (6:04 AM), still running",
-        "a diaper logged at 5:59 AM, before the sleep began"
+        "a running sleep started 20 minutes before now (2:13 PM), on a fresh US install",
+        "a Pee diaper logged at 2:08 PM, before the sleep began"
       ],
       "steps": [
         {
@@ -70,7 +70,7 @@
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-02.png"
         },
         {
-          "action": "click at 53,466",
+          "action": "click at 52,466",
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-03.png"
         },
         {
@@ -78,8 +78,12 @@
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-04.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 132,541",
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-06.png"
         }
       ]
     }

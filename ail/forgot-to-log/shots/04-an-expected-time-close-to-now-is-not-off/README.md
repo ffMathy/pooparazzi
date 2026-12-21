@@ -1,6 +1,6 @@
 # ForgotToLog · an expected time close to now is not offered
 
-✅ **Holds.** With the week of feeds 30 minutes apart logged and Food logged 30 minutes ago (Last fed 6:02 AM, 31 m), tapping Feed opens the sheet at 6:33 AM. It shows the nudges (−15m, −10m, −5m, +5m) followed straight away by Breast, Bottle, Food and Just the time. The sheet offers no Expected chip, and the screen reader tree lists none.
+✅ **Holds.** With the week of 30-minute feeds logged and Food logged 30 minutes ago (Lamp: "Last fed 30m", 2:13 PM), tapping Feed opens the sheet at 2:43 PM. Under the nudges (−15m, −10m, −5m, +5m disabled) it goes straight to Breast, Bottle, Food and Just the time, with no "Expected" chip. TalkBack also reads the +5m button followed directly by Breast.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,8 @@ Then the sheet offers no Expected
 
 **Test data**
 
-- typed “feed 3d 06:00; feed 3d 06:30; feed 2d 0…”
-- feeds 3 days ago at 06:00 and 06:30; 2 days ago and 1 day ago at 05:30, 06:00 and 06:30
-- Food logged 30 minutes ago (6:02 AM)
+- typed “food 3d 13:30; food 3d 14:00; food 2d 1…”
+- food at 13:30 and 14:00 three days ago; 13:30, 14:00 and 14:30 two days ago and one day ago; and Food logged 30 minutes ago, on a US install
 
 **Steps** (5)
 
@@ -26,17 +25,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 3d 06:00; feed 3d 06:30; feed 2d 0…” at 640,525<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 3d 06:00; feed 3d 06:30; feed 2d 0…” at 640,525">
+2. after: type “food 3d 13:30; food 3d 14:00; food 2d 1…” at 640,526<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 13:30; food 3d 14:00; food 2d 1…” at 640,526">
 
 3. after: click at 956,527<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
 
-4. after: type “feed 3d 06:00; feed 3d 06:30; feed 2d 0…” at 640,525<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “feed 3d 06:00; feed 3d 06:30; feed 2d 0…” at 640,525">
+4. after: type “food 3d 13:30; food 3d 14:00; food 2d 1…” at 640,526<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “food 3d 13:30; food 3d 14:00; food 2d 1…” at 640,526">
 
-5. after: click at 364,711<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 364,711">
+5. after: click at 363,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
 
 **The screen it ended on**, after: click at 85,552
 
