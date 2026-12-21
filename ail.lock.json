@@ -96,7 +96,7 @@
       ]
     },
     "CoverWidget": {
-      "key": "cebf0212939b231e572383f6bda068f89898bf7eb39d38f021379ab30083e7d3",
+      "key": "afb7a0f3cd55fc754a315dd7f48c2f52f30d397fd6700dc4c52984b2c21529bc",
       "elsewhere": [
         {
           "test": "the cover widget shows the three buttons",
@@ -104,7 +104,7 @@
         },
         {
           "test": "Start sleep on the cover widget logs at once",
-          "needs": "A Samsung Galaxy Z Flip (Android) with Pooparazzi installed and its \"Cover screen\" widget placed on the cover screen, baby awake"
+          "needs": "A Samsung Galaxy Z Flip with the Pooparazzi \"Cover screen\" widget placed on its cover screen"
         }
       ],
       "on": [
@@ -342,23 +342,23 @@
       ]
     },
     "Notifications": {
-      "key": "fce061fe1037f13505c3ca9e8fa0cecffcf292f65c9451fd7137baf9c6496ce4",
+      "key": "9e73ef2324302cfe4723f2e5bb503a7df7b8a2168ea46c783f05667cda3db202",
       "elsewhere": [
         {
           "test": "the first sleep asks for notifications",
-          "needs": "An Android 13+ phone (or emulator) with a fresh install of the app, where the system shows the notification permission dialog and the notification shade"
+          "needs": "An Android 13+ phone or emulator with the system notification permission dialog and notification shade"
         },
         {
           "test": "notifications not allowed show nothing",
-          "needs": "An Android phone (Android 13 or later) with a fresh install of the app, where it can ask for notification permission and has a notification shade"
+          "needs": "An Android phone or emulator (Android 13+) with a fresh install of the app, so the system's notification permission dialog and the notification shade are present"
         },
         {
           "test": "notifications allowed later in the system's settings",
-          "needs": "an Android phone or emulator, with its notification shade and the system's app notification settings"
+          "needs": "An Android phone or emulator with its notification permission dialog, system app settings and notification shade"
         },
         {
           "test": "a tap on the notification opens Home",
-          "needs": "an Android phone or emulator with a system notification shade"
+          "needs": "An Android phone (or emulator) with a system notification shade, where the app can post its Asleep notification"
         }
       ],
       "on": [
@@ -385,27 +385,27 @@
       ]
     },
     "QuickWidget": {
-      "key": "0b8d23524ba0ef7b77be3b0eb1370897378c9b7457cec23c1115fec0eb89de4c",
+      "key": "21a7d8b0a6377083dddd2e2ea67bf6d2aec2e15947b03ea0aa96b01b78f8bc57",
       "elsewhere": [
         {
           "test": "the quick widget shows three labelled buttons",
-          "needs": "An Android phone (or emulator) with a home-screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget and resize it to 260 × 100"
+          "needs": "An Android phone (or emulator with a launcher) where a 3×1 \"Feed, diaper and sleep\" widget can be placed and resized to 260 × 100"
         },
         {
           "test": "the sleep button logs in place",
-          "needs": "an Android phone (or emulator with a launcher) where the Pooparazzi 3×1 'Feed, diaper and sleep' widget can be placed on the home screen at 260 × 100"
+          "needs": "An Android phone with a launcher, with Pooparazzi's \"Feed, diaper and sleep\" (3×1) widget placed at 260 × 100 on its home screen"
         },
         {
           "test": "the quick widget's background moves a running sleep's start",
-          "needs": "an Android phone or emulator with a home screen, to place the 3×1 \"Feed, diaper and sleep\" widget at 260 × 100"
+          "needs": "An Android phone or emulator with a home-screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget at 260 × 100"
         },
         {
           "test": "a narrow quick widget shows icons only",
-          "needs": "An Android phone (or emulator) with a home screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget at 180 × 100"
+          "needs": "An Android phone (or emulator) with a home screen launcher, with Pooparazzi's \"Feed, diaper and sleep\" 3×1 widget placed and resized to 180 × 100 dp, and TalkBack on to hear its buttons"
         },
         {
           "test": "Feed on the quick widget opens the Feed sheet",
-          "needs": "An Android phone (or emulator) with a home-screen launcher, to place the 3×1 'Feed, diaper and sleep' widget at 260 × 100"
+          "needs": "An Android phone or emulator with a home-screen launcher, to place the 3×1 Pooparazzi widget at 260 × 100"
         }
       ],
       "on": [
@@ -1017,23 +1017,23 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "f7c312e6d2f593c1abce80f9cdb5e87196f8c2a774ae53c3fcd59a74d2bedba1",
+      "key": "4b79766e27c4fb6e012cf1a635bc55f8ab57efca300dc72b5bd3a87d53fd48f6",
       "elsewhere": [
         {
           "test": "the woke-up notification",
-          "needs": "An Android phone or emulator with a notification shade and notifications allowed for Pooparazzi"
+          "needs": "An Android phone (or emulator) with notifications allowed for Pooparazzi, so its notifications show in the system shade"
         },
         {
           "test": "an Earlier offset moves the wake-up",
-          "needs": "An Android phone with notifications allowed for Pooparazzi, where the shade shows the running-sleep and woke-up notifications"
+          "needs": "An Android phone with Pooparazzi's notifications allowed, and its notification shade open"
         },
         {
           "test": "the selected offset tapped again goes back to the tapped time",
-          "needs": "An Android phone with Pooparazzi installed and notifications allowed, to tap Woke up and its offsets in the notification shade"
+          "needs": "An Android phone with Pooparazzi's notifications allowed, so the running-sleep and woke-up notifications show in the system shade"
         },
         {
           "test": "offsets before the start are left out",
-          "needs": "An Android phone (or emulator) with the system notification shade and notification permission granted to Pooparazzi"
+          "needs": "an Android phone (or emulator) with its notification shade, notifications allowed for Pooparazzi"
         }
       ],
       "on": [
