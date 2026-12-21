@@ -1,6 +1,6 @@
 # EditDiaper · a pee diaper's sheet
 
-✅ **Holds.** After tapping the Pee 9:00 AM row on Sun 20 Dec (yesterday), the "Edit diaper" sheet opened. It has one Time block, with the day chooser reading "Yesterday" and the time "9:00 AM", and it shows a Pee tile (ticked) and a Poop tile (unticked).
+✅ **Holds.** After tapping yesterday's Pee 9:00 AM row, the "Edit diaper" sheet is open (subtitle "Yesterday · Sun 20 Dec"). It has one Time block: the day picker reads "Yesterday" and the time reads 9:00 AM, with -5m/-1m/+1m/+5m below it. Under that are the Pee tile (ticked) and the Poop tile (unticked).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -31,8 +31,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 956,527<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
 
-4. after: type “pee 1d 09:00” at 640,526<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “pee 1d 09:00” at 640,526">
+4. after: type “pee 1d 09:00” at 640,527<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “pee 1d 09:00” at 640,527">
 
 5. after: click at 363,711<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 363,711">
@@ -43,6 +43,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 36,78<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
-**The screen it ended on**, after: click at 159,297
+**The screen it ended on**, after: click at 159,298
 
 <img src="final.png" width="512" alt="a pee diaper's sheet: the final screen">

@@ -1,6 +1,6 @@
 # StatisticsScreen · Statistics before anything is logged
 
-✅ **Holds.** After a fresh install (New: US) and Skip to Home, tapping Statistics on Home opened "Statistics" with a Back button and a "History" button in the top bar. Its body reads "Statistics start as soon as something is logged." TalkBack reads Back · button, History · button, Statistics, and that line.
+✅ **Holds.** After a new install (New: US, onboarding skipped), tapping Statistics on Home opened the "Statistics" screen. It has a Back arrow and a "History" button in the top bar, and reads "Statistics start as soon as something is logged." TalkBack also reads Back · button, History · button, Statistics, and the empty text.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 956,527<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">

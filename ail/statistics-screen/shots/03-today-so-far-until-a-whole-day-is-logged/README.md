@@ -1,6 +1,6 @@
 # StatisticsScreen · today so far until a whole day is logged
 
-✅ **Holds.** After a fresh install with one feed logged now (Just the time), Statistics opened from Home. Feeds reads "1.0". The footnote reads "No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday."
+✅ **Holds.** After a new install with only a feed logged now (Mon 21 Dec 15:34), Statistics shows Feeds "1.0". The footnote reads exactly "No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then Feeds reads "1.0" and the footnote reads "No whole day has been logged yet,
 **Test data**
 
 - typed “feed now”
-- a new US install with a single feed (just the time) logged now, Mon 21 Dec 07:25, and nothing before it
+- a new US install with a single feed logged now (Mon 21 Dec 15:34) and nothing before it
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,9 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 363,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
 
-6. after: click at 246,27<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 246,27">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 247,27
 
 <img src="final.png" width="512" alt="today so far until a whole day is logged: the final screen">

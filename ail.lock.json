@@ -148,7 +148,7 @@
       ]
     },
     "EditDiaper": {
-      "key": "7293eae5bef82e5b9dc1bc4c10fd92645ac652f8ee33b17d7c997d8eadeb21ad",
+      "key": "aa994746342c75859f03e441f828b8a636f19548aaf09c731e2705d02fd17b0d",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -156,7 +156,7 @@
       ]
     },
     "EditFeed": {
-      "key": "0a2fb64eb2307b6b58221e593cf435de42093e41f1d1f69bce0f8dadf8cdbea2",
+      "key": "0dd94952a607ee1a2230f8dbc8ef1f3156350ab0ec32dfc3d8a9c566644838d6",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -556,17 +556,17 @@
       ]
     },
     "StatisticsChart": {
-      "key": "82780b013d29d29f1b6971f6025684a699986bdda0e71c057bcb4f47231e21bd",
-      "e2e": [
+      "key": "a42d01b42282fd19058627d676539409c3eb31938153627b6fd8d58fc01e42f3",
+      "tests": [
         "the open row's chart",
-        "an unusual day is grey and left out of the average",
-        "Sleep's chart stacks night and day",
+        "pressing a bar shows its day, value and kinds",
         "Feeds' chart stacks the feed types",
-        "pressing a bar shows its day, value and kinds"
+        "Sleep's chart stacks night and day",
+        "an unusual day is grey and left out of the average"
       ]
     },
     "StatisticsScreen": {
-      "key": "db13da5be0848a8a6654b110a9c76d03e7f0fe96ac37b2f7808baeaf1ed54f05",
+      "key": "df5403083d424c0dca1f9eebef5abc2455c761bda8b743b342bd39ff327c77bc",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",

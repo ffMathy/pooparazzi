@@ -1,6 +1,6 @@
 # StatisticsChart · the open row's chart
 
-✅ **Holds.** Poop's chart shows the scale "2", the dates "21 Nov" and "20 Dec", and "Last 30 days". Its legend reads "Poop only 1.3" and "Pee + poop 0.0". TalkBack reads "Poop per day, 21 November to 20 December. Highest 2 on Sunday 20 December. Lowest 1 on Saturday 19 December. Days before 18 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day." Today is Mon 21 Dec, so yesterday is 20 Dec and two days ago is 19 Dec. The first counted day is 18 Dec, because the first day of logging (17 Dec) is left out.
+✅ **Holds.** Poop's chart shows scale "2", the dates "21 Nov" and "20 Dec" and the range name "Last 30 days". Its legend reads "Poop only 1.3" and "Pee + poop 0.0". TalkBack reads "Poop per day, 21 November to 20 December. Highest 2 on Sunday 20 December. Lowest 1 on Saturday 19 December. Days before 18 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day." Yesterday is Sun 20 and two days ago is Sat 19, with now Mon 21 Dec.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ And it is spoken "Poop per day," the range's dates, "Highest 2 on" yesterday, "L
 **Test data**
 
 - typed “poop 4d 09:00; poop 3d 09:00; poop 2d 0…”
-- poop diapers at 9:00 AM on Thu 17, Fri 18, Sat 19 and Sun 20 Dec, plus one at 1:00 PM on Sun 20 Dec, on a fresh US install (now Mon 21 Dec 07:28)
+- poop diapers at 9:00 on Thu 17, Fri 18, Sat 19 and Sun 20 Dec, and one more at 13:00 on Sun 20 Dec, on a new US install
 
-**Steps** (5)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,6 +39,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 364,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 364,712">
 
-**The screen it ended on**, after: click at 246,26
+6. after: click at 247,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 247,27">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="the open row's chart: the final screen">
