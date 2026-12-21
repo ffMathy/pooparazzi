@@ -1,6 +1,6 @@
 # PoopDetails · unticking poop clears its details
 
-✅ **Holds.** With Pale and Seedy picked, unticking Poop removed the Colour and Texture sections. Ticking Poop again brings back Colour (Yellow…Pale) and Texture (Watery…Hard) with no chip picked. Pale and Seedy show no fill or check, and TalkBack reads them as plain buttons, not picked.
+✅ **Holds.** After Poop was unticked, the Colour and Texture sections disappeared and only the Pee/Poop tiles and Save remained. With Poop ticked again, Colour and Texture show with no chip picked: Pale and Seedy are unfilled with no check, and no doctor hint shows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And when Poop is ticked again, neither Pale nor Seedy is picked
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a diaper being logged on the Diaper sheet: Poop ticked, Pale and Seedy picked, then Poop unticked and ticked again (not saved)
 
 **Steps** (4)
 
@@ -25,15 +25,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 202,483<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 202,483">
+2. after: click at 201,482<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 201,482">
 
-3. after: click at 145,511<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 145,511">
+3. after: click at 144,511<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 144,511">
 
-4. after: click at 232,306<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 232,306">
+4. after: click at 231,306<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 231,306">
 
-**The screen it ended on**, after: click at 232,565
+**The screen it ended on**, after: click at 231,565
 
 <img src="final.png" width="512" alt="unticking poop clears its details: the final screen">

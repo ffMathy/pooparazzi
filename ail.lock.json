@@ -75,7 +75,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "5d4dce59ca056a0600d966067baa7bdb2361c4c366174d9e8428bb172797ec4d",
+      "key": "b42c52a46aa99d4f732c188f8e68e10e8fc037c3aa05ed397ccc2fe075e5db10",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -129,7 +129,7 @@
       ]
     },
     "Diapers": {
-      "key": "faa21bde5697644ef9133efbf6305ea769a1ae92812685b00c2c772534d4c50f",
+      "key": "38b36c106b3669c40f760070ea362da94a0f23c3f92e1f8e90ba7935e49cdb04",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -194,7 +194,7 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "e01023cf3af6fa284117d89d6a392a517de3439042172837d3c6f1e743d03065",
+      "key": "90c6f05336ad46c6a829910d8a7af31f54c7326d649f537b2fed407e39ca34d5",
       "tests": [
         "the sheet says the sleep will end",
         "a nudge to before the sleep began hides the note",
@@ -322,7 +322,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "810b8df93258eafc9641a0cca897c3c92a0ec0bc2da5325d93344fb1798e8fa6",
+      "key": "41bdd2e872f770cdde145b07f9ed6fa51a0bfd472f3f38724c43c0ae3eb41bfd",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -396,7 +396,7 @@
       "key": "16805b7a29b94d369b651d10c0155d01dcd5a24b3d426242ee32b413ad713dca"
     },
     "PoopDetails": {
-      "key": "fd58923c285c6757a3ed03c3386990a861d9aa982822574e601be83819e22f82",
+      "key": "c6d820751a170c959204585161e2d906d89f5c1872d9abb5a28d9207be6a6693",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
@@ -449,7 +449,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "b5dcce2e09c5e44c267ba14c30b0265f538c238fccd539735c5df0df32d0c537",
+      "key": "4fc539bbff4581b4a3c9b321dab8cae58cbfc92610c4827695f5b7cd13621e86",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"

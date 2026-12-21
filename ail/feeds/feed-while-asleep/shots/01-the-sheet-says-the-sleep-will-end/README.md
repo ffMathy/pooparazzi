@@ -1,6 +1,6 @@
 # FeedWhileAsleep · the sheet says the sleep will end
 
-✅ **Holds.** After tapping Feed during a sleep started at 5:48 AM (now 6:08 AM, 20 minutes ago), the Feed sheet shows the row "Woke up will be logged too" with the wake icon directly under the nudges (−15m, −10m, −5m, +5m).
+✅ **Holds.** With Home reading "Asleep" for 20m since 1:57 PM, tapping Feed opened the Feed sheet at 2:17 PM. The row right under the nudges (−15m, −10m, −5m, +5m) reads "Woke up will be logged too" with the wake icon, and TalkBack reads it after "5 minutes later".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the Feed sheet reads "Woke up will be logged too" under the nudges
 **Test data**
 
 - typed “sleep 20m to now”
-- a sleep started 20 minutes before now (5:48 AM) and still running, logged with "sleep 20m to now" on a new US install
+- a sleep started 20 minutes ago and still running (sleep 20m to now, on a fresh US install)
 
 **Steps** (3)
 

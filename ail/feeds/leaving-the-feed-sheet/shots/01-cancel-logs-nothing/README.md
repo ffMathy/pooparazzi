@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · cancel logs nothing
 
-✅ **Holds.** Tapping Cancel closed the Feed sheet, and Home's Lamp still read "No feeds yet". Tapping Feed again opened the sheet at once: it shows "Feed 6:11 AM" with Breast, Bottle, Food and Just the time, and the Lamp behind it still reads "Last fed – No feeds yet".
+✅ **Holds.** After Cancel the sheet had closed: watched screen 1 shows Home with no sheet and the Lamp reading "Last fed — No feeds yet". Tapping Feed then opened the Feed sheet ("Feed 2:21 PM", with Cancel, Breast, Bottle, Food and Just the time) by 0.7 s, with no cooldown blocking it. The screen now still shows that sheet over a Lamp reading "No feeds yet".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And Feed opens the sheet again at once
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 956,527<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 956,527">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
@@ -42,6 +42,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: wait 1 s<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+
+8. 👁 watched, 0.5 s after click at 85,553<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click at 85,553">
+
+9. 👁 watched, 0.7 s after click at 85,553<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.7 s after click at 85,553">
+
+10. 👁 watched, 1 s after click at 85,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click at 85,553">
+
+11. 👁 watched, 1.3 s after click at 85,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.3 s after click at 85,553">
+
+12. 👁 watched, 1.6 s after click at 85,553<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click at 85,553">
 
 **The screen it ended on**, after: click at 85,553
 

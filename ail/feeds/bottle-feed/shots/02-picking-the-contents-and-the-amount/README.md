@@ -1,6 +1,6 @@
 # BottleFeed · picking the contents and the amount
 
-✅ **Holds.** After picking Formula and setting the slider 12 steps in, the Bottle step showed Formula with a check ("Formula · selected") and the amount read "120 ml". Dragging the thumb to the slider's end made the amount read "300 ml", with Formula still picked. The 12 steps were not one clean gesture: it took several drags, ArrowRight presses and a tap on the track to land on 120 ml.
+✅ **Holds.** In the Bottle step, Formula shows as picked, filled with a check, and Milk is not. Twelve steps on the slider made the amount read "120 ml", seen on the screen before the last drag. With the thumb dragged to the slider's end, the amount reads "300 ml", and Formula is still picked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 439,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 439,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
@@ -40,18 +40,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 159,502<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,502">
 
-7. after: click at 215,473<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 215,473">
+7. after: click at 216,473<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 216,473">
 
-8. after: drag from 21,592 to 129,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,592 to 129,592">
+8. after: drag from 21,591 to 129,591<br>
+   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,591 to 129,591">
 
-9. after: drag from 115,592 to 134,592<br>
-   <img src="step-09.png" width="512" alt="step 9: after: drag from 115,592 to 134,592">
+9. after: drag from 115,591 to 134,591<br>
+   <img src="step-09.png" width="512" alt="step 9: after: drag from 115,591 to 134,591">
 
-10. after: click at 131,592<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 131,592">
+10. after: click at 133,591<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 133,591">
 
-**The screen it ended on**, after: drag from 133,592 to 310,592
+**The screen it ended on**, after: drag from 133,591 to 310,591
 
 <img src="final.png" width="512" alt="picking the contents and the amount: the final screen">

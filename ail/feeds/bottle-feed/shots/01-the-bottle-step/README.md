@@ -1,6 +1,6 @@
 # BottleFeed · the Bottle step
 
-✅ **Holds.** After tapping Bottle, the sheet's title reads "Bottle" over "05:58", and the nudges −15m, −10m, −5m and +5m (disabled) are still there. Below them "Contents · Optional" sits over Milk and Formula; both are outlined, neither picked, and TalkBack reads them as plain radiobuttons with no 'checked'. Then "Amount · Optional" sits over the amount, which reads "No amount", over a full-width slider, with the "Log feed" button at the end.
+✅ **Holds.** After tapping Bottle the sheet's title reads "Bottle" over 14:09 and the nudges (−15m, −10m, −5m, +5m disabled) remain. "Contents · Optional" sits over Milk and Formula, both outlined and not picked. "Amount · Optional" sits over the amount reading "No amount", then the slider, then the Log feed button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And "Amount · Optional" over the amount slider, which reads "No amount", then L
 
 **Test data**
 
-- possibly a stray feed at 05:58, logged by one of the repeated Feed taps: the Lamp behind the sheet reads 'just now · 05:58 · Food'
+- nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,21 +29,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 439,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 439,712">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: click at 85,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: click at 85,553<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
-
-7. after: click at 85,553<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 85,553">
-
-**The screen it ended on**, after: click at 159,502
+**The screen it ended on**, after: click at 159,503
 
 <img src="final.png" width="512" alt="the Bottle step: the final screen">

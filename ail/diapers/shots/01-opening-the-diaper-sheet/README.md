@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** After tapping Diaper on an empty, awake Home ("No feeds yet"), a sheet opened. It is titled "Diaper" over "6:15 AM" (the time it was opened), with a Cancel button. It shows the nudges −15m, −10m, −5m and +5m, and +5m is greyed and read as "button, disabled". The Pee and Poop tiles are both "not checked", and Save is shown.
+✅ **Holds.** After tapping Diaper on an empty Home, a sheet titled "Diaper" opened showing 2:24 PM (the time of the tap; the pane reads "Diaper · 2:24 PM") with a Cancel button. It offers −15m, −10m, −5m and +5m, and +5m is greyed out and read as "5 minutes later · button, disabled". The Pee and Poop tiles have empty checkboxes ("Pee · not checked · checkbox"), and a Save button is shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 364,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">

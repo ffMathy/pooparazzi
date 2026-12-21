@@ -1,6 +1,6 @@
 # Diapers · saving pee and poop, nudged earlier
 
-✅ **Holds.** While the sheet was open its time read "6:06 AM, was 6:16 AM" (10 minutes ago, then "was" and the time it opened). After Save the sheet closed. Home's diaper row reads "Both" over "11m · 6:06 AM": the change was stamped 10 minutes back, and the real-time clock has since passed into the next minute. Today counts 1 pee and 1 poop.
+✅ **Holds.** With Pee and Poop ticked and −5m tapped twice, the sheet read "2:16 PM, was 2:26 PM" (10 minutes ago, then "was" and the time now). After Save, Home's diaper row reads "Both" over "10m · 2:16 PM", and Today shows 1 pee and 1 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Today counts 1 pee and 1 poop
 
 **Test data**
 
-- a diaper change with pee and poop, nudged back 10 minutes to 6:06 AM
+- a diaper change with pee and poop, backdated 10 minutes to 2:16 PM, on a fresh US install
 
 **Steps** (9)
 
@@ -32,8 +32,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 288,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+4. after: click at 288,22<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: click at 232,566<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 232,566">
+7. after: click at 231,566<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 231,566">
 
 8. after: click at 195,272<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 195,272">

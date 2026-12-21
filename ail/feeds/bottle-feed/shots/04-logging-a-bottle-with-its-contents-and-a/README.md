@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with its contents and amount
 
-✅ **Holds.** After Log feed the sheet closed and no receipt followed. The Lamp read "Last fed" over the minutes since the feed, with "06:01 · Bottle", and was spoken with "bottle, formula". History now lists "Bottle · Formula" over "06:01 · 120 ml", and TalkBack reads "Bottle, Formula, 06:01, 120 ml".
+✅ **Holds.** After tapping Log feed the sheet closed with no receipt. The "Couldn't save" note comes from the harness, which has no Play services. The Lamp read "Last fed" over the minutes since the feed (1 m, as the clock had moved on) with "14:11 · Bottle", spoken "Last feed, bottle, formula, 1 minute ago, at 14:11". History now lists "Bottle · Formula" over "14:11 · 120 ml".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,32 +17,32 @@ And History lists it as "Bottle · Formula" over the feed's time and "120 ml"
 
 **Test data**
 
-- a bottle feed logged at 06:01 with Formula and 120 ml on a fresh UK install
+- a fresh UK install with one bottle feed logged at 14:11: Formula, 120 ml
 
-**Steps** (16)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 439,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 439,711">
+2. after: click at 439,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 439,712">
 
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 85,552<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 85,552">
+5. after: click at 85,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
 6. after: click at 159,502<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,502">
 
-7. after: click at 215,473<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 215,473">
+7. after: click at 216,473<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 216,473">
 
 8. after: drag from 21,591 to 129,591<br>
    <img src="step-08.png" width="512" alt="step 8: after: drag from 21,591 to 129,591">
@@ -68,9 +68,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. 👁 watched, 2.7 s after click at 233,647<br>
    <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.7 s after click at 233,647">
 
-16. 👁 watched, wait 1.5 s<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, wait 1.5 s">
+16. 👁 watched, click at 204,26<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, click at 204,26">
 
-**The screen it ended on**, after: click at 233,647
+17. after: click at 233,647<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 233,647">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="logging a bottle with its contents and amount: the final screen">
