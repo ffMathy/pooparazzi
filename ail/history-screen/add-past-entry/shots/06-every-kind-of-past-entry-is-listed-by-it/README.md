@@ -1,6 +1,6 @@
 # AddPastEntry · every kind of past entry is listed by its kind
 
-❌ **Does not hold.** not decided after 60 actions
+✅ **Holds.** History on "Yesterday · Sun 20 Dec" lists, newest first: "Pee + poop" 12:00 PM, "Diaper" 11:00 AM, "Breast · Left" 10:00 AM, "Food" 9:00 AM and "Bottle · Milk" 8:00 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,20 +14,20 @@ Then yesterday lists "Pee + poop", "Diaper", "Breast · Left", "Food" and "Bottl
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- on a fresh US install, five past entries added yesterday through Add entry: a Bottle of Milk at 8:00 AM, a Food feed at 9:00 AM, a Breast feed on the Left at 10:00 AM, a diaper with nothing ticked at 11:00 AM, and a diaper with Pee and Poop at 12:00 PM
 
-**Steps** (59)
+**Steps** (55)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,711<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
@@ -38,165 +38,153 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 159,204<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,204">
+7. after: click at 159,207<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,207">
 
 8. after: click at 75,450<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 75,450">
 
-9. after: click at 259,251<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 259,251">
+9. after: click at 259,252<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 259,252">
 
-10. after: click at 237,336<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 237,336">
+10. after: click at 237,337<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 237,337">
 
-11. after: click at 145,305<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 145,305">
+11. after: click at 146,305<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 146,305">
 
 12. after: click at 88,274<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 88,274">
 
-13. after: click at 150,152<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 150,152">
+13. after: click at 159,151<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 159,151">
 
 14. after: click at 252,50<br>
    <img src="step-14.png" width="512" alt="step 14: after: click at 252,50">
 
-15. after: click at 250,376<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 250,376">
+15. after: click at 250,377<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 250,377">
 
-16. after: click at 234,614<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 234,614">
+16. after: click at 233,614<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 233,614">
 
-17. after: wait 1.5 s<br>
-   <img src="step-17.png" width="512" alt="step 17: after: wait 1.5 s">
+17. after: wait 1 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 1 s">
 
-18. after: click at 243,654<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 243,654">
+18. after: click at 36,78<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 36,78">
 
-19. after: click at 253,206<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click at 253,206">
+19. after: wait 1 s<br>
+   <img src="step-19.png" width="512" alt="step 19: after: wait 1 s">
 
-20. after: click at 259,251<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click at 259,251">
+20. after: click at 253,204<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click at 253,204">
 
-21. after: click at 237,336<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 237,336">
+21. after: click at 146,305<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click at 146,305">
 
-22. after: click at 145,305<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click at 145,305">
+22. after: click at 76,233<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click at 76,233">
 
-23. after: click at 77,233<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click at 77,233">
+23. after: click at 159,151<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click at 159,151">
 
 24. after: click at 252,50<br>
    <img src="step-24.png" width="512" alt="step 24: after: click at 252,50">
 
-25. after: click at 250,376<br>
-   <img src="step-25.png" width="512" alt="step 25: after: click at 250,376">
+25. after: click at 250,377<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click at 250,377">
 
-26. after: click at 234,614<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click at 234,614">
+26. after: click at 233,614<br>
+   <img src="step-26.png" width="512" alt="step 26: after: click at 233,614">
 
-27. after: wait 1.5 s<br>
-   <img src="step-27.png" width="512" alt="step 27: after: wait 1.5 s">
+27. after: wait 1 s<br>
+   <img src="step-27.png" width="512" alt="step 27: after: wait 1 s">
 
 28. after: click at 243,654<br>
    <img src="step-28.png" width="512" alt="step 28: after: click at 243,654">
 
-29. after: click at 65,209<br>
-   <img src="step-29.png" width="512" alt="step 29: after: click at 65,209">
+29. after: click at 65,207<br>
+   <img src="step-29.png" width="512" alt="step 29: after: click at 65,207">
 
 30. after: click at 86,476<br>
    <img src="step-30.png" width="512" alt="step 30: after: click at 86,476">
 
-31. after: click at 259,251<br>
-   <img src="step-31.png" width="512" alt="step 31: after: click at 259,251">
+31. after: click at 146,305<br>
+   <img src="step-31.png" width="512" alt="step 31: after: click at 146,305">
 
-32. after: click at 237,336<br>
-   <img src="step-32.png" width="512" alt="step 32: after: click at 237,336">
+32. after: click at 88,192<br>
+   <img src="step-32.png" width="512" alt="step 32: after: click at 88,192">
 
-33. after: click at 145,305<br>
-   <img src="step-33.png" width="512" alt="step 33: after: click at 145,305">
+33. after: click at 159,151<br>
+   <img src="step-33.png" width="512" alt="step 33: after: click at 159,151">
 
-34. after: click at 88,192<br>
-   <img src="step-34.png" width="512" alt="step 34: after: click at 88,192">
+34. after: click at 252,50<br>
+   <img src="step-34.png" width="512" alt="step 34: after: click at 252,50">
 
-35. after: click at 159,151<br>
-   <img src="step-35.png" width="512" alt="step 35: after: click at 159,151">
+35. after: click at 250,377<br>
+   <img src="step-35.png" width="512" alt="step 35: after: click at 250,377">
 
-36. after: click at 252,50<br>
-   <img src="step-36.png" width="512" alt="step 36: after: click at 252,50">
+36. after: click at 233,614<br>
+   <img src="step-36.png" width="512" alt="step 36: after: click at 233,614">
 
-37. after: click at 250,376<br>
-   <img src="step-37.png" width="512" alt="step 37: after: click at 250,376">
+37. after: wait 1 s<br>
+   <img src="step-37.png" width="512" alt="step 37: after: wait 1 s">
 
-38. after: click at 234,614<br>
-   <img src="step-38.png" width="512" alt="step 38: after: click at 234,614">
+38. after: click at 243,654<br>
+   <img src="step-38.png" width="512" alt="step 38: after: click at 243,654">
 
-39. after: click at 243,654<br>
-   <img src="step-39.png" width="512" alt="step 39: after: click at 243,654">
+39. after: click at 253,125<br>
+   <img src="step-39.png" width="512" alt="step 39: after: click at 253,125">
 
-40. after: click at 253,127<br>
-   <img src="step-40.png" width="512" alt="step 40: after: click at 253,127">
+40. after: click at 146,224<br>
+   <img src="step-40.png" width="512" alt="step 40: after: click at 146,224">
 
-41. after: click at 259,171<br>
-   <img src="step-41.png" width="512" alt="step 41: after: click at 259,171">
+41. after: click at 117,162<br>
+   <img src="step-41.png" width="512" alt="step 41: after: click at 117,162">
 
-42. after: click at 237,256<br>
-   <img src="step-42.png" width="512" alt="step 42: after: click at 237,256">
+42. after: click at 159,151<br>
+   <img src="step-42.png" width="512" alt="step 42: after: click at 159,151">
 
-43. after: click at 145,224<br>
-   <img src="step-43.png" width="512" alt="step 43: after: click at 145,224">
+43. after: click at 252,50<br>
+   <img src="step-43.png" width="512" alt="step 43: after: click at 252,50">
 
-44. after: click at 117,162<br>
-   <img src="step-44.png" width="512" alt="step 44: after: click at 117,162">
+44. after: click at 250,377<br>
+   <img src="step-44.png" width="512" alt="step 44: after: click at 250,377">
 
-45. after: click at 159,151<br>
-   <img src="step-45.png" width="512" alt="step 45: after: click at 159,151">
+45. after: click at 233,614<br>
+   <img src="step-45.png" width="512" alt="step 45: after: click at 233,614">
 
-46. after: click at 252,50<br>
-   <img src="step-46.png" width="512" alt="step 46: after: click at 252,50">
+46. after: wait 1 s<br>
+   <img src="step-46.png" width="512" alt="step 46: after: wait 1 s">
 
-47. after: click at 250,376<br>
-   <img src="step-47.png" width="512" alt="step 47: after: click at 250,376">
+47. after: click at 243,654<br>
+   <img src="step-47.png" width="512" alt="step 47: after: click at 243,654">
 
-48. after: wait 1.5 s<br>
-   <img src="step-48.png" width="512" alt="step 48: after: wait 1.5 s">
+48. after: click at 253,126<br>
+   <img src="step-48.png" width="512" alt="step 48: after: click at 253,126">
 
-49. after: click at 243,654<br>
-   <img src="step-49.png" width="512" alt="step 49: after: click at 243,654">
+49. after: click at 87,362<br>
+   <img src="step-49.png" width="512" alt="step 49: after: click at 87,362">
 
-50. after: click at 253,126<br>
-   <img src="step-50.png" width="512" alt="step 50: after: click at 253,126">
+50. after: click at 231,362<br>
+   <img src="step-50.png" width="512" alt="step 50: after: click at 231,362">
 
-51. after: click at 133,338<br>
-   <img src="step-51.png" width="512" alt="step 51: after: click at 133,338">
+51. after: click at 146,224<br>
+   <img src="step-51.png" width="512" alt="step 51: after: click at 146,224">
 
-52. after: click at 278,338<br>
-   <img src="step-52.png" width="512" alt="step 52: after: click at 278,338">
+52. after: click at 159,151<br>
+   <img src="step-52.png" width="512" alt="step 52: after: click at 159,151">
 
-53. after: click at 259,171<br>
-   <img src="step-53.png" width="512" alt="step 53: after: click at 259,171">
+53. after: click at 159,151<br>
+   <img src="step-53.png" width="512" alt="step 53: after: click at 159,151">
 
-54. after: click at 237,256<br>
-   <img src="step-54.png" width="512" alt="step 54: after: click at 237,256">
+54. after: click at 250,377<br>
+   <img src="step-54.png" width="512" alt="step 54: after: click at 250,377">
 
-55. after: click at 145,224<br>
-   <img src="step-55.png" width="512" alt="step 55: after: click at 145,224">
+55. after: click at 233,614<br>
+   <img src="step-55.png" width="512" alt="step 55: after: click at 233,614">
 
-56. after: click at 159,151<br>
-   <img src="step-56.png" width="512" alt="step 56: after: click at 159,151">
-
-57. after: click at 159,150<br>
-   <img src="step-57.png" width="512" alt="step 57: after: click at 159,150">
-
-58. after: click at 250,376<br>
-   <img src="step-58.png" width="512" alt="step 58: after: click at 250,376">
-
-59. after: click at 234,614<br>
-   <img src="step-59.png" width="512" alt="step 59: after: click at 234,614">
-
-**The screen it ended on**, after: click at 36,78
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="every kind of past entry is listed by its kind: the final screen">

@@ -7,14 +7,14 @@
       "file": "01-a-typical-day-needs-three-logged-days/final.png",
       "doc": "01-a-typical-day-needs-three-logged-days/README.md",
       "ok": true,
-      "why": "With a pee at 9:00 yesterday (Sun 20 Dec) and two days ago (Sat 19 Dec) logged in a new US install, the Statistics screen's Typical day card reads \"Last 30 days\" and \"A typical day shows once 3 days in this range are logged.\"",
+      "why": "With a pee logged at 09:00 on Sun 20 Dec (yesterday) and Sat 19 Dec (two days ago), the Statistics screen's Typical day card reads \"Last 30 days\" and \"A typical day shows once 3 days in this range are logged.\"",
       "data": [
         "typed “pee 1d 09:00; pee 2d 09:00”",
-        "a pee diaper on Sun 20 Dec at 09:00 and on Sat 19 Dec at 09:00 (now Mon 21 Dec)"
+        "a fresh US install with a pee diaper at 9:00 AM on Sun 20 Dec and on Sat 19 Dec (now Mon 21 Dec 18:05)"
       ],
       "steps": [
         {
-          "action": "type “pee 1d 09:00; pee 2d 09:00” at 640,526",
+          "action": "type “pee 1d 09:00; pee 2d 09:00” at 640,519",
           "file": "01-a-typical-day-needs-three-logged-days/step-01.png"
         },
         {
@@ -22,15 +22,15 @@
           "file": "01-a-typical-day-needs-three-logged-days/step-02.png"
         },
         {
-          "action": "type “pee 1d 09:00; pee 2d 09:00” at 640,526",
+          "action": "type “pee 1d 09:00; pee 2d 09:00” at 640,527",
           "file": "01-a-typical-day-needs-three-logged-days/step-03.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "01-a-typical-day-needs-three-logged-days/step-04.png"
         },
         {
-          "action": "click at 247,27",
+          "action": "click at 246,27",
           "file": "01-a-typical-day-needs-three-logged-days/step-05.png"
         },
         {
@@ -45,14 +45,15 @@
       "file": "02-the-usual-time-between-feeds-and-the-usu/final.png",
       "doc": "02-the-usual-time-between-feeds-and-the-usu/README.md",
       "ok": true,
-      "why": "The Typical day card reads \"Last 30 days\", \"By day\" and \"By night\". \"Between feeds\" shows \"3h 00m\" over \"3h 00m–3h 00m\" by day and \"–\" by night. \"Sleep\" shows \"1h 30m\" over \"1h 30m–1h 30m\" by day and \"–\" by night. \"Between diapers\" and \"Awake\" read \"–\" in both columns. TalkBack reads \"Between feeds. By day: about 3 hours, usually 3 hours to 3 hours. By night: not logged.\"",
+      "why": "The Typical day card reads \"Last 30 days\" with \"By day\" and \"By night\" columns. \"Between feeds\" shows \"3h 00m\" over \"3h 00m–3h 00m\" by day and \"–\" by night. \"Sleep\" shows \"1h 30m\" over \"1h 30m–1h 30m\" by day and \"–\" by night. \"Between diapers\" and \"Awake\" read \"–\" in both columns. TalkBack reads \"Between feeds. By day: about 3 hours, usually 3 hours to 3 hours. By night: not logged.\"",
       "data": [
-        "typed “feed 4d 08:00; feed 4d 11:00; sleep 4d …”",
-        "a fresh US install (now Mon 21 Dec 15:44) with, on each of the last four days (Thu 17 to Sun 20 Dec), a feed at 08:00, a feed at 11:00 and a sleep from 12:00 to 13:30"
+        "typed “feed 1d 08:00; feed 1d 11:00; sleep 1d …”",
+        "typed “feed 3d 08:00; feed 3d 11:00; sleep 3d …”",
+        "a fresh US install with, on each of four days (Fri 18 Dec to Mon 21 Dec), a feed at 08:00, a feed at 11:00 and a sleep from 12:00 to 13:30"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 640,526",
+          "action": "type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 640,519",
           "file": "02-the-usual-time-between-feeds-and-the-usu/step-01.png"
         },
         {
@@ -64,7 +65,7 @@
           "file": "02-the-usual-time-between-feeds-and-the-usu/step-03.png"
         },
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 640,526",
+          "action": "type “feed 3d 08:00; feed 3d 11:00; sleep 3d …” at 640,527",
           "file": "02-the-usual-time-between-feeds-and-the-usu/step-04.png"
         },
         {
@@ -76,20 +77,12 @@
           "file": "02-the-usual-time-between-feeds-and-the-usu/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "scroll down at 160,500",
           "file": "02-the-usual-time-between-feeds-and-the-usu/step-07.png"
         },
         {
-          "action": "scroll down at 160,500",
-          "file": "02-the-usual-time-between-feeds-and-the-usu/step-08.png"
-        },
-        {
-          "action": "scroll down at 160,500",
-          "file": "02-the-usual-time-between-feeds-and-the-usu/step-09.png"
-        },
-        {
           "action": "scroll down at 640,150",
-          "file": "02-the-usual-time-between-feeds-and-the-usu/step-10.png"
+          "file": "02-the-usual-time-between-feeds-and-the-usu/step-08.png"
         }
       ]
     }

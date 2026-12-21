@@ -1,6 +1,6 @@
 # RemoveBaby · removing the current baby
 
-❌ **Does not hold.** The app never shows again after a fresh start. After "New: US + a week" and then "New: US" (waited about 21 s, past the stated ~10 s), the phone area stays black. The screen-reader panel only says "(a fresh install: the app starts again)" and the close-up is empty. So I couldn't make two babies, Noa and Ida, with Ida current, nor remove Ida in Settings. I saw no Home top bar reading "Noa".
+✅ **Holds.** After removing Ida (the current baby) in Settings, Home's top bar reads "Noa" and Home shows Noa's figures (Last fed 7h 10m, Awake 4h 40m). The screen reader also lists "Noa" after the top-bar buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,21 +15,47 @@ Then Home shows Noa, its top bar reading "Noa"
 
 **Test data**
 
-- typed “Noa”
+- typed “Ida”
+- a second baby "Ida" added in Settings next to Noa
+- Ida made the current baby on Home through the top-bar switcher, then removed in Settings with Remove Ida → Remove
 
-**Steps** (3)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 644,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 644,712">
+2. after: click at 289,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: click at 364,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
+3. after: wait 1 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
 
-**The screen it ended on**, after: wait 8 s
+4. after: click at 73,317<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 73,317">
+
+5. after: type “Ida” at 159,89<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Ida” at 159,89">
+
+6. after: click at 275,287<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 275,287">
+
+7. after: click at 26,26<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 26,26">
+
+8. after: click at 159,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,647">
+
+9. after: click at 289,27<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 289,27">
+
+10. after: click at 283,332<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 283,332">
+
+11. after: click at 263,134<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 263,134">
+
+**The screen it ended on**, after: click at 26,26
 
 <img src="final.png" width="512" alt="removing the current baby: the final screen">

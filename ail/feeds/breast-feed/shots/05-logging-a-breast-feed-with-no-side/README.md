@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with no side
 
-✅ **Holds.** After one tap on Log feed with no side ticked, the sheet closed. The Lamp reads "Last fed" over "just now" with "2:08 PM · Breast" under it, which is the feed's time and the word Breast. The screen reader reads it as "Last feed, breast, just now, at 2:08 PM". The "Couldn't save" badge is the phone's own, from having no Play services.
+✅ **Holds.** After Log feed with neither side ticked, the Lamp reads "Last fed" over "1 m" (the clock minute moved on from 5:48), with "5:48 PM · Breast" under it; TalkBack reads "Last feed, breast, 1 minute ago, at 5:48 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the Lamp reads "Last fed" over the clock minutes since the feed ("just now"
 
 **Test data**
 
-- a breast feed logged now (2:08 PM) with no side ticked
+- a breast feed at 5:48 PM logged with no side ticked, after an earlier 5:28 PM Left → Right feed
 
 **Steps** (3)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 85,553<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 85,553">
 
-3. after: click at 160,431<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,431">
+3. after: click at 159,430<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,430">
 
 **The screen it ended on**, after: wait 1.5 s
 

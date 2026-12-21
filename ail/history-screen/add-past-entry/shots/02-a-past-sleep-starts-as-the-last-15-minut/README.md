@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep starts as the last 15 minutes
 
-✅ **Holds.** After tapping Add entry then Sleep, the sheet shows Fell asleep "Today" 2:53 PM and Woke up "Today" 3:08 PM (now), 15 minutes apart, with "Duration 15m" below.
+✅ **Holds.** After tapping Add entry and then Sleep, the sheet reads Fell asleep "Today" at 5:36 PM and Woke up "Today" at 5:51 PM, which is 15 minutes later. It also shows "Duration 15m", so Fell asleep is 15 minutes before Woke up, the time the sheet opened with as now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -33,12 +33,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 204,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
+5. after: click at 204,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-**The screen it ended on**, after: click at 65,128
+**The screen it ended on**, after: click at 65,127
 
 <img src="final.png" width="512" alt="a past sleep starts as the last 15 minutes: the final screen">

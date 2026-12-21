@@ -28,7 +28,7 @@
       ]
     },
     "AddPastEntry": {
-      "key": "ca7a44117537810cd12357c23ae6279cbdf2adf6f20b45965b44b7b9a9291eb8",
+      "key": "79e505aa80c37a4e5d0eb527ac3ab5705c1a456911e7d676444cd519f2e46e2b",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
@@ -86,7 +86,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "12bf631ab4cc824a7a97acb3c9d41ca1c423afcf86c2b0f9db8fb0255b5efec7",
+      "key": "506da8261e48e149d98fa329ca272c1c05dc2b35f8550e7f89541b13f8827670",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -121,7 +121,7 @@
       ]
     },
     "DeleteEntry": {
-      "key": "70801d39e32b5296b8ff5c78dbf1e2eccaab353cd6399a3a4fd8a1917a0fd23d",
+      "key": "feceb367637880ae7eec3ea05f8378f2b3915db2b5472b6937a614856f21de0b",
       "tests": [
         "deleting from History, and Undo",
         "deleting from Home, and Undo",
@@ -434,12 +434,12 @@
       ]
     },
     "RemoveBaby": {
-      "key": "b0b0483253b757e3aad94a9aae0b44ee4ee519d02988d8b3a62af08167585bf7",
-      "e2e": [
-        "removing the current baby",
-        "removing a baby",
+      "key": "6fb8f8fbc7941a083ac2d93303fe697ae36dc2c2c7dccbc5ec7f70bdb56f91db",
+      "tests": [
         "removing asks first",
-        "cancelling keeps the baby"
+        "cancelling keeps the baby",
+        "removing a baby",
+        "removing the current baby"
       ]
     },
     "RepeatDiaper": {
@@ -531,7 +531,7 @@
       ]
     },
     "Sleep": {
-      "key": "b2f3b0ae1097a6d9f0f9bb6b7092c021ea460abb161eb1f38cd9ee9858bd2c24",
+      "key": "0c446ec27778c4c0695d5c34e5ea872d164bff1de61a28c0969a6ea0042a2d46",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]
@@ -616,7 +616,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "632897f276b06590b69a64e487f857006672bcd062c3f4a5a18f1a9caab48bb6",
+      "key": "20e12bfbc9125bd72c58420cd612fb81f03b42b5b8151944cc0fac9b48ab8b66",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"

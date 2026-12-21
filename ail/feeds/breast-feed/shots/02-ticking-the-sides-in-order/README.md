@@ -1,6 +1,6 @@
 # BreastFeed · ticking the sides in order
 
-✅ **Holds.** After ticking Right and then Left, Right shows the badge "1" and Left "2", both boxes are checked, and the order under the tiles reads "Right → Left".
+✅ **Holds.** After ticking Right and then Left in the Breast step, the Right tile carries the "1" badge and the Left tile the "2" badge, both checked, and the order under the tiles reads "Right → Left".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Right is ticked first and Left second, and the order reads "Right → Left"
 
 **Test data**
 
-- a Breast step with nothing ticked, then Right ticked and then Left
+- nothing typed or made beyond what the steps below show
 
 **Steps** (2)
 

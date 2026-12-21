@@ -1,6 +1,6 @@
 # AddPastEntry · adding a past sleep
 
-✅ **Holds.** After Save the sheet closed on History's today, which still read "Nothing logged on this day." (seen before tapping Previous day). Previous day (Yesterday · Sun 20 Dec) now lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM.
+✅ **Holds.** After Save the sheet closed and History stayed on today, still reading "Nothing logged on this day." (checked at step 20). Tapping Previous day now shows "Yesterday · Sun 20 Dec" listing "Sleep · 1h 00m" from 1:00 PM to 2:00 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,17 +15,17 @@ Then the sheet closes on today, "Nothing logged on this day." still reads, and P
 
 **Test data**
 
-- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, added through Add entry on a fresh New: US install
+- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, added through Add past entry on a fresh US install
 
-**Steps** (20)
+**Steps** (21)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 363,711<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,711">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -80,6 +80,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 20. after: click at 233,614<br>
    <img src="step-20.png" width="512" alt="step 20: after: click at 233,614">
+
+21. after: wait 1.5 s<br>
+   <img src="step-21.png" width="512" alt="step 21: after: wait 1.5 s">
 
 **The screen it ended on**, after: click at 36,78
 
