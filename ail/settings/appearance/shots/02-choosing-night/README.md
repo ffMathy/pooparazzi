@@ -1,6 +1,6 @@
 # Appearance · choosing night
 
-✅ **Holds.** After tapping Night, Night showed the check and fill while Auto and Day did not. After going Back to Home and opening Settings again, Appearance still shows "✓ Night" as the chosen segment, with Auto and Day unfilled. The screen reader list agrees: "Night · selected · radiobutton", with Auto and Day as plain radiobuttons.
+✅ **Holds.** After tapping Night, Night showed the check and fill while Auto and Day were plain. After going back to Home and opening Settings again, Appearance still shows "✓ Night" chosen, with Auto and Day not chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And it is still chosen after going back to Home and opening Settings again
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,9 +31,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 26,26<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 26,26">
 
-4. after: click at 289,26<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 289,26">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 289,26
 
 <img src="final.png" width="512" alt="choosing night: the final screen">

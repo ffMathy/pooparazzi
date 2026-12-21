@@ -7,36 +7,11 @@
       "file": "01-what-your-baby-asks/final.png",
       "doc": "01-what-your-baby-asks/README.md",
       "ok": true,
-      "why": "After New: US (fresh install) the app opens on Your baby: \"Your baby\" over \"Both are optional. You can skip them now and add them later in Settings › Baby.\", a Name field, \"Add birth date\", Continue and \"Skip for now\"; the why line \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and the hint \"Names and birth dates stay on this phone and your watch.\" are shown.",
+      "why": "After a fresh install (New: US), the app opens on a screen that reads \"Your baby\" over \"Both are optional. You can skip them now and add them later in Settings › Baby.\" It offers a Name field, an \"Add birth date\" pill, Continue and \"Skip for now\". It says \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-what-your-baby-asks/step-01.png"
-        },
-        {
-          "action": "2.1 s after click at 363,712",
-          "file": "01-what-your-baby-asks/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 363,712",
-          "file": "01-what-your-baby-asks/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 363,712",
-          "file": "01-what-your-baby-asks/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 363,712",
-          "file": "01-what-your-baby-asks/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "10.1 s after click at 363,712",
-          "file": "01-what-your-baby-asks/step-06.png",
-          "watched": true
         }
       ]
     },
@@ -46,10 +21,10 @@
       "file": "02-naming-the-baby-and-giving-a-birth-date/final.png",
       "doc": "02-naming-the-baby-and-giving-a-birth-date/README.md",
       "ok": true,
-      "why": "On Your baby, after typing \"Noa\" and picking today (Dec 21, 2026) with OK, the pill read \"Born Dec 21, 2026\". After Continue and skipping the introduction, Home's top bar read \"Noa\". Settings › Baby now shows the Name field as \"Noa\" and the pill as \"Born Dec 21, 2026\", the same date.",
+      "why": "After typing \"Noa\" and picking today (Dec 21, 2026) with OK, the pill read \"Born Dec 21, 2026\". After Continue and skipping the introduction, Home's top bar read \"Noa\". Settings › Baby now shows the Name field \"Noa\" and the pill \"Born Dec 21, 2026\".",
       "data": [
         "typed “Noa”",
-        "a new install's first baby, named \"Noa\" and born today (Dec 21, 2026), entered on Your baby"
+        "the first baby, named \"Noa\", born Dec 21, 2026 (today), set on Your baby"
       ],
       "steps": [
         {
@@ -61,7 +36,7 @@
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-02.png"
         },
         {
-          "action": "click at 81,320",
+          "action": "click at 80,320",
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-03.png"
         },
         {
@@ -73,12 +48,20 @@
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 288,22",
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 2 s",
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-07.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "02-naming-the-baby-and-giving-a-birth-date/step-08.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-naming-the-baby-and-giving-a-birth-date/step-09.png"
         }
       ]
     },
@@ -88,19 +71,43 @@
       "file": "03-a-birth-date-can-t-be-in-the-future/final.png",
       "doc": "03-a-birth-date-can-t-be-in-the-future/README.md",
       "ok": true,
-      "why": "The picker opened from \"Add birth date\" was titled \"Birth date\" and showed the current month, December 2026. The 22nd (tomorrow) and later days were greyed out and couldn't be picked. After tapping Cancel, the pill still reads \"+ Add birth date\".",
+      "why": "With the picker open on Your baby, it was titled \"Birth date\" and showed December 2026. Today, the 21st, was circled; the 22nd to the 31st were greyed out and couldn't be tapped, and the next-month arrow was disabled. After tapping Cancel, the Your baby pill still reads \"Add birth date\" with the plus icon.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-01.png"
         },
         {
-          "action": "click at 83,204",
+          "action": "click at 83,203",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-02.png"
         },
         {
           "action": "click at 216,438",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-03.png"
+        },
+        {
+          "action": "click at 83,203",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-04.png"
+        },
+        {
+          "action": "click at 216,438",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-05.png"
+        },
+        {
+          "action": "click at 83,203",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-06.png"
+        },
+        {
+          "action": "click at 216,438",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-07.png"
+        },
+        {
+          "action": "click at 83,203",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-08.png"
+        },
+        {
+          "action": "click at 216,438",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-09.png"
         }
       ]
     },
@@ -110,14 +117,14 @@
       "file": "04-continuing-with-nothing-given/final.png",
       "doc": "04-continuing-with-nothing-given/README.md",
       "ok": true,
-      "why": "After I tapped Continue on Your baby with no name typed and no date picked, the introduction came next, and I skipped it. Home now shows \"Baby\" in its top bar, and TalkBack also reads \"Baby\".",
+      "why": "After tapping Continue on an empty Your baby screen, the introduction came up; I skipped it and Home's top bar now reads \"Baby\" (TalkBack also lists \"Baby\" under the top buttons).",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "04-continuing-with-nothing-given/step-01.png"
         },
         {
-          "action": "click at 159,377",
+          "action": "click at 160,377",
           "file": "04-continuing-with-nothing-given/step-02.png"
         },
         {
@@ -132,10 +139,9 @@
       "file": "05-going-back-skips-your-baby/final.png",
       "doc": "05-going-back-skips-your-baby/README.md",
       "ok": true,
-      "why": "With \"Noa\" typed on Your baby, going Back led to the introduction (page 1 of 6). After skipping it, Home's top bar reads \"Baby\", and the screen reader also lists \"Baby\". The name was not saved.",
+      "why": "After typing \"Noa\" on Your baby and pressing Back, the introduction followed. I skipped it, and Home now shows the top bar title \"Baby\", not \"Noa\", so going back saved nothing.",
       "data": [
-        "typed “Noa”",
-        "a new install (US) with \"Noa\" typed in Your baby's Name field, then left with Back"
+        "typed “Noa”"
       ],
       "steps": [
         {
@@ -143,7 +149,7 @@
           "file": "05-going-back-skips-your-baby/step-01.png"
         },
         {
-          "action": "type “Noa” at 159,150",
+          "action": "type “Noa” at 159,151",
           "file": "05-going-back-skips-your-baby/step-02.png"
         },
         {

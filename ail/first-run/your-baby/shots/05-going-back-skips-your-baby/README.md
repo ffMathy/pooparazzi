@@ -1,6 +1,6 @@
 # YourBaby · going back skips your baby
 
-✅ **Holds.** With "Noa" typed on Your baby, going Back led to the introduction (page 1 of 6). After skipping it, Home's top bar reads "Baby", and the screen reader also lists "Baby". The name was not saved.
+✅ **Holds.** After typing "Noa" on Your baby and pressing Back, the introduction followed. I skipped it, and Home now shows the top bar title "Baby", not "Noa", so going back saved nothing.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,6 @@ Then the introduction follows, and afterwards Home's top bar reads "Baby"
 **Test data**
 
 - typed “Noa”
-- a new install (US) with "Noa" typed in Your baby's Name field, then left with Back
 
 **Steps** (4)
 
@@ -28,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 363,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: type “Noa” at 159,150<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Noa” at 159,150">
+3. after: type “Noa” at 159,151<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Noa” at 159,151">
 
 4. after: click at 175,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 175,712">

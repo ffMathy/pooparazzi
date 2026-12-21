@@ -7,13 +7,10 @@
       "file": "01-a-new-install-follows-auto/final.png",
       "doc": "01-a-new-install-follows-auto/README.md",
       "ok": true,
-      "why": "Settings shows Appearance offering Auto, Night and Day. Auto is chosen: it is filled and has a check, and the screen reader reads it as \"Auto · selected\". Under it the hint reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
-      "data": [
-        "a fresh US install (New: US), its first run skipped"
-      ],
+      "why": "After a new install (New: US) with the first run skipped, Settings shows Appearance as a three-segment group: Auto, Night and Day. Auto is filled and has a check mark before its label. Under it the hint reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 363,711",
           "file": "01-a-new-install-follows-auto/step-01.png"
         },
         {
@@ -25,7 +22,7 @@
           "file": "01-a-new-install-follows-auto/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 289,26",
           "file": "01-a-new-install-follows-auto/step-04.png"
         }
       ]
@@ -36,7 +33,7 @@
       "file": "02-choosing-night/final.png",
       "doc": "02-choosing-night/README.md",
       "ok": true,
-      "why": "After tapping Night, Night showed the check and fill while Auto and Day did not. After going Back to Home and opening Settings again, Appearance still shows \"✓ Night\" as the chosen segment, with Auto and Day unfilled. The screen reader list agrees: \"Night · selected · radiobutton\", with Auto and Day as plain radiobuttons.",
+      "why": "After tapping Night, Night showed the check and fill while Auto and Day were plain. After going back to Home and opening Settings again, Appearance still shows \"✓ Night\" chosen, with Auto and Day not chosen.",
       "steps": [
         {
           "action": "click at 159,484",
@@ -49,10 +46,6 @@
         {
           "action": "click at 289,26",
           "file": "02-choosing-night/step-03.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-choosing-night/step-04.png"
         }
       ]
     },
@@ -62,19 +55,11 @@
       "file": "03-choosing-day/final.png",
       "doc": "03-choosing-day/README.md",
       "ok": true,
-      "why": "After tapping Day, the Day segment is filled and shows a check before its label. Night and Auto have no fill and no check. The screen reader reads \"Day · selected · radiobutton\", while \"Night · radiobutton\" has no selected state.",
+      "why": "After tapping Day, the Appearance group shows \"✓ Day\" filled as the chosen segment; Night (and Auto) have no fill and no check, so Night is not chosen.",
       "steps": [
         {
           "action": "click at 255,484",
           "file": "03-choosing-day/step-01.png"
-        },
-        {
-          "action": "click at 159,484",
-          "file": "03-choosing-day/step-02.png"
-        },
-        {
-          "action": "click at 255,484",
-          "file": "03-choosing-day/step-03.png"
         }
       ]
     }

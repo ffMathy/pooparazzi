@@ -39,7 +39,7 @@
       ]
     },
     "Appearance": {
-      "key": "e456c10817445af5605730efc16eac12c52c9e23d0f72610f799c14920151780",
+      "key": "b13fd76f77c296576872fbb5b415066aad70315889a1283aff183484a4fc1d8e",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -292,7 +292,7 @@
       ]
     },
     "Introduction": {
-      "key": "5cc41d5100249bb22bc9420ce2f4c3a494ed335ece02e93629ba6dc2a91219d7",
+      "key": "f3f2929933b8a144b495df30c3837970e457381dc89679aee0ed400f58a69758",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -315,7 +315,7 @@
       ]
     },
     "Language": {
-      "key": "12b1c315a6f259cdb2cd6b3c47d2d074fb55e80efb34c43642f9ccf265663de1",
+      "key": "2f18ad7282d2cd6a92528c439c910958603aec669242ed6540546684edd029ff",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -456,13 +456,13 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "b6e18b4ff7a15df360bdeb03642dfef2a23366596393f17f7bbcdd7022e57717",
+      "key": "7141bb0061d4eb6235561d344227f239fc30f4df2cdb28c21b4b0aaf61c7bfc8",
       "tests": [
         "a new install is not asked"
       ]
     },
     "Settings": {
-      "key": "4fd9b70608a9536d42e04c91fef0cc641e55d60640fba5d1fedd11984dca8029",
+      "key": "e4106461b97b0bdcc7805e4e1cdd9ba4951c09f4aaff44e89ccc854f09e89cad",
       "tests": [
         "the sections of settings",
         "back returns to home"
@@ -1062,7 +1062,7 @@
       ]
     },
     "YourBaby": {
-      "key": "7ec4cabee06eea17a08cd244d93675503cc955c1f57a5bdb59079488ba7a6641",
+      "key": "bdd20ffe972dd29196a1d02da5e1e2c44cf24ec11f0f70aa6fca430538ae8980",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",

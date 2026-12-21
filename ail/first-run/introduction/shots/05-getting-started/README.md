@@ -1,6 +1,6 @@
 # Introduction · getting started
 
-✅ **Holds.** After tapping "Get started" on the introduction's last page, the screen shows Home: the Baby header with History, Statistics and Settings, the Last fed card reading "No feeds yet", Today's counts, and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** After tapping "Get started" on the introduction's last page ("Always at hand"), Home shows: Baby's "Last fed" with "No feeds yet", the Today summary (0 feeds, 0 pee, 0 poop), and the Feed, Diaper and Start sleep buttons, with History, Statistics and Settings at the top.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Home shows
 
 **Test data**
 
-- a fresh US install where Your baby was skipped, leading into the first run's introduction
+- nothing typed or made beyond what the steps below show
 
 **Steps** (8)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 363,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
 
 4. after: click at 159,605<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 159,605">

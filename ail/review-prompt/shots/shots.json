@@ -7,10 +7,10 @@
       "file": "01-a-new-install-is-not-asked/final.png",
       "doc": "01-a-new-install-is-not-asked/README.md",
       "ok": true,
-      "why": "After a new install with its first run skipped, I started and ended a sleep (Today shows \"<1m sleep\"), then left Home idle for over 1.5 s. Home shows \"Last fed\", \"No feeds yet\", the Today row and the Feed, Diaper and Start sleep buttons, with no dialog over them. The screen reader list has no \"Enjoying Pooparazzi?\" either.",
+      "why": "After a fresh install (New: US), skipping the first run, and starting then ending a sleep, Home sat idle (Today shows 0 feeds, 0 pee, 0 poop, <1m sleep). On four watched screens over about 4 s, and on the screen now, no \"Enjoying Pooparazzi?\" dialog shows. The screen reader's list holds only the Home items.",
       "data": [
-        "a new US install, first run skipped",
-        "one sleep started and ended at once on Home (under a minute)"
+        "a fresh US install with its first run skipped",
+        "one short sleep started and ended at once (Today: <1m sleep)"
       ],
       "steps": [
         {
@@ -26,7 +26,7 @@
           "file": "01-a-new-install-is-not-asked/step-03.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 160,641",
           "file": "01-a-new-install-is-not-asked/step-04.png"
         },
         {
@@ -34,16 +34,36 @@
           "file": "01-a-new-install-is-not-asked/step-05.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 160,641",
           "file": "01-a-new-install-is-not-asked/step-06.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 175,712",
           "file": "01-a-new-install-is-not-asked/step-07.png"
         },
         {
-          "action": "wait 2.5 s",
+          "action": "wait 1 s",
           "file": "01-a-new-install-is-not-asked/step-08.png"
+        },
+        {
+          "action": "1.2 s after wait 1 s",
+          "file": "01-a-new-install-is-not-asked/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after wait 1 s",
+          "file": "01-a-new-install-is-not-asked/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.2 s after wait 1 s",
+          "file": "01-a-new-install-is-not-asked/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after wait 1 s",
+          "file": "01-a-new-install-is-not-asked/step-12.png",
+          "watched": true
         }
       ]
     }

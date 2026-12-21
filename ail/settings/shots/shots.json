@@ -7,14 +7,14 @@
       "file": "01-the-sections-of-settings/final.png",
       "doc": "01-the-sections-of-settings/README.md",
       "ok": true,
-      "why": "Settings opened from Home after a new install with its first run skipped. The top bar reads \"Settings\" and TalkBack speaks \"Back · button\". Scrolling down, the sections came in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom, centred, are \"Made with ❤️ by a father in Aarhus, Denmark\" and \"Pooparazzi is open source\", then the GitHub and LinkedIn logos. TalkBack speaks them as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\", the last items on the screen.",
+      "why": "Tapping Settings on Home (after a new US install with the first run skipped) opened a screen titled \"Settings\" with a back arrow. Scrolling showed its sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows \"Made with ❤️ by a father in Aarhus, Denmark\" and \"Pooparazzi is open source\". The screen reader reads the two logo buttons as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-the-sections-of-settings/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 159,429",
           "file": "01-the-sections-of-settings/step-02.png"
         },
         {
@@ -26,19 +26,19 @@
           "file": "01-the-sections-of-settings/step-04.png"
         },
         {
-          "action": "scroll down at 640,300",
+          "action": "scroll down at 159,500",
           "file": "01-the-sections-of-settings/step-05.png"
         },
         {
-          "action": "scroll down at 640,300",
+          "action": "scroll down at 159,500",
           "file": "01-the-sections-of-settings/step-06.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 600,150",
           "file": "01-the-sections-of-settings/step-07.png"
         },
         {
-          "action": "scroll down at 640,300",
+          "action": "scroll down at 600,150",
           "file": "01-the-sections-of-settings/step-08.png"
         }
       ]
@@ -49,27 +49,31 @@
       "file": "02-back-returns-to-home/final.png",
       "doc": "02-back-returns-to-home/README.md",
       "ok": true,
-      "why": "After tapping Back in Settings (which had been opened from Home's Settings button), Home shows again: the \"Baby\" header with the History, Statistics and Settings icons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. The screen reader reads Home's items.",
+      "why": "After tapping Back in Settings (opened from Home), Home shows again: the \"Baby\" header with the History, Statistics and Settings icons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons.",
       "steps": [
         {
           "action": "click at 26,26",
           "file": "02-back-returns-to-home/step-01.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "wait 1.5 s",
           "file": "02-back-returns-to-home/step-02.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 289,26",
           "file": "02-back-returns-to-home/step-03.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "wait 1.5 s",
           "file": "02-back-returns-to-home/step-04.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 26,26",
           "file": "02-back-returns-to-home/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-back-returns-to-home/step-06.png"
         }
       ]
     }

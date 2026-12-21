@@ -7,9 +7,9 @@
       "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
       "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
       "ok": true,
-      "why": "After 'New: US' (a fresh install on an English, US phone) and skipping the first run, Settings shows Language with three rows: \"System default\", \"English\" and \"Dansk\". \"System default\" has the filled radio, and TalkBack reads \"System default · selected · radiobutton\".",
+      "why": "After a new US install (English phone) with the first run skipped, Settings shows Language offering \"System default\", \"English\" and \"Dansk\"; only \"System default\" has its radio filled.",
       "data": [
-        "a new install on a US (English) phone, first run skipped, no baby added"
+        "a new install on a US phone (New: US), its first run skipped"
       ],
       "steps": [
         {
@@ -25,11 +25,11 @@
           "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 288,27",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,600",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
         }
       ]
@@ -40,19 +40,11 @@
       "file": "02-choosing-dansk/final.png",
       "doc": "02-choosing-dansk/README.md",
       "ok": true,
-      "why": "After tapping Dansk (with \"System default\" chosen before), the Dansk row's radio is now filled and System default and English are empty. The screen-reader list also reads \"Dansk · selected · radiobutton\". The choice showed after a short wait, not right after the tap.",
+      "why": "After tapping Dansk, the Language section shows the Dansk row with its radio filled. The 'System default' and 'English' radios are empty, so Dansk is chosen.",
       "steps": [
         {
-          "action": "click at 159,500",
+          "action": "click at 151,430",
           "file": "02-choosing-dansk/step-01.png"
-        },
-        {
-          "action": "click at 159,405",
-          "file": "02-choosing-dansk/step-02.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "02-choosing-dansk/step-03.png"
         }
       ]
     }

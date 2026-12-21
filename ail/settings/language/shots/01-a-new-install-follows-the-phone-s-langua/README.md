@@ -1,6 +1,6 @@
 # Language · a new install follows the phone's language
 
-✅ **Holds.** After 'New: US' (a fresh install on an English, US phone) and skipping the first run, Settings shows Language with three rows: "System default", "English" and "Dansk". "System default" has the filled radio, and TalkBack reads "System default · selected · radiobutton".
+✅ **Holds.** After a new US install (English phone) with the first run skipped, Settings shows Language offering "System default", "English" and "Dansk"; only "System default" has its radio filled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Language offers "System default", "English" and "Dansk", with "System defau
 
 **Test data**
 
-- a new install on a US (English) phone, first run skipped, no baby added
+- a new install on a US phone (New: US), its first run skipped
 
 **Steps** (5)
 
@@ -33,9 +33,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
-5. after: click at 289,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
+5. after: click at 288,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 288,27">
 
-**The screen it ended on**, after: scroll down at 160,500
+**The screen it ended on**, after: scroll down at 160,600
 
 <img src="final.png" width="512" alt="a new install follows the phone's language: the final screen">
