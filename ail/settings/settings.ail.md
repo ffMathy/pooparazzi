@@ -42,7 +42,8 @@ node Settings : flow   level: 2-experience
     On color.background: a top bar with the back icon (size.target) and "Settings" in type.titleLarge color.text; under it
       the sections scroll inside gutter.phone. Each section heading is type.labelMedium color.text.dim, 24dp above and 8dp
       under it. Grouped rows are color.surface.container, the first and last with radius.row corners and radius.row.inner between them,
-      2dp apart. The footer is centred: the two lines in type.bodySmall color.text.dim, then the GitHub and LinkedIn
+      2dp apart. The footer is centred: "Made with ❤️…" in type.bodyMedium, then 4dp under it "Pooparazzi is open
+      source" in type.bodySmall, both color.text.dim, then the GitHub and LinkedIn
       logos as size.target buttons tinted color.text.dim
   copy
     title     "Settings"                                         ; da "Indstillinger"

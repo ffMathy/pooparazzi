@@ -1,5 +1,9 @@
 package com.ffmathy.pooparazzi.live
 
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Point
 import android.os.Looper
 import android.os.SystemClock
 import android.view.InputDevice
@@ -8,6 +12,7 @@ import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
+import android.view.WindowManager
 import androidx.compose.ui.platform.ViewRootForTest
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsNode
@@ -31,6 +36,7 @@ import java.util.concurrent.ConcurrentLinkedQueue
 import java.util.concurrent.TimeUnit
 import org.junit.Assume.assumeTrue
 import org.junit.Test
+import org.robolectric.shadows.ShadowDisplay
 import org.junit.runner.RunWith
 import androidx.test.core.app.ApplicationProvider
 import com.ffmathy.pooparazzi.core.Core
@@ -341,15 +347,48 @@ class LivePhone(@Suppress("unused") private val install: Int) {
     /** Writes screen.png when it differs from [previous]; returns what it wrote, or null when nothing changed. */
     private fun shoot(previous: ByteArray?): ByteArray? {
         val next = File(dir, "screen.next.png")
-        // Every window, as the system composes them (Robolectric draws each root view where it sits). Not Roborazzi's
-        // screen capture: that waits for the main thread to go idle and for a frame, which never come from here.
-        val shot = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot() ?: return null
+        // Every window, as the system composes them. Not Roborazzi's screen capture: that waits for the main thread to go
+        // idle and for a frame, which never come from here.
+        val shot = screenshot()
         next.outputStream().use { shot.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
         shot.recycle()
         val bytes = next.readBytes()
         if (previous != null && bytes.contentEquals(previous)) return null
         Files.move(next.toPath(), File(dir, "screen.png").toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
         return bytes
+    }
+
+    /**
+     * The screen, as Robolectric's own screenshot (UiAutomation.takeScreenshot) draws it: each window's root view where
+     * it sits, the bottom one first; and, as Android's compositor does, a window that dims behind it (a dialog) first
+     * dims what is under it by its dimAmount. Robolectric's leaves the dim out, so a dialog showed over an undimmed
+     * screen, unlike on a phone (AddBaby and RemoveBaby's look: "a dialog over the settings screen with a color.scrim").
+     */
+    @Suppress("UNCHECKED_CAST")
+    private fun screenshot(): Bitmap {
+        val automation = Class.forName("org.robolectric.shadows.ShadowUiAutomation")
+        val root = Class.forName("org.robolectric.shadows.ShadowUiAutomation\$Root")
+        val roots = automation.getDeclaredMethod("getViewRoots").apply { isAccessible = true }.invoke(null) as List<Any>
+        val draw = automation.getDeclaredMethod("drawIntoBitmap", Bitmap::class.java, root).apply { isAccessible = true }
+        val view = root.getDeclaredMethod("getRootView").apply { isAccessible = true }
+        val params = root.getDeclaredField("params").apply { isAccessible = true }
+        val location = root.getDeclaredField("locationOnScreen").apply { isAccessible = true }
+        val size = Point().also { ShadowDisplay.getDefaultDisplay().getRealSize(it) }
+        val screen = Bitmap.createBitmap(size.x, size.y, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(screen)
+        for (window in roots.reversed().filter { (view.invoke(it) as View).isShown }) {
+            val layout = params.get(window) as WindowManager.LayoutParams
+            if (layout.flags and WindowManager.LayoutParams.FLAG_DIM_BEHIND != 0) {
+                canvas.drawColor(Color.argb((layout.dimAmount.coerceIn(0f, 1f) * 255).toInt(), 0, 0, 0))
+            }
+            val v = view.invoke(window) as View
+            val drawn = Bitmap.createBitmap(v.width.coerceAtLeast(1), v.height.coerceAtLeast(1), Bitmap.Config.ARGB_8888)
+            draw.invoke(null, drawn, window)
+            val at = location.get(window) as Point
+            canvas.drawBitmap(drawn, at.x.toFloat(), at.y.toFloat(), null)
+            drawn.recycle()
+        }
+        return screen
     }
 
     /**
