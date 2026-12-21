@@ -6,12 +6,39 @@
       "dir": "01-a-build-without-a-backup",
       "file": "01-a-build-without-a-backup/final.png",
       "doc": "01-a-build-without-a-backup/README.md",
-      "ok": false,
-      "why": "After \"New: US\" (a fresh install) and about 34 s of waiting, the app never appeared. The screen-reader list only reads \"(a fresh install: the app starts again)\", and the phone close-up stays black. Neither Your baby, its hint, nor Settings › Account is ever shown, so the scenario's Then lines can't be checked: the app did not open.",
+      "ok": true,
+      "why": "After the new install, Your baby came first with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\" and tapping it left the app on Settings. The Baby section follows Account directly, and the screen-reader list read to its end (About, Source code on GitHub, The maker on LinkedIn) has no Family section.",
+      "data": [
+        "a new US install, with the first-run tour skipped"
+      ],
       "steps": [
         {
-          "action": "wait 10 s",
+          "action": "click at 363,712",
           "file": "01-a-build-without-a-backup/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-build-without-a-backup/step-02.png"
+        },
+        {
+          "action": "click at 288,22",
+          "file": "01-a-build-without-a-backup/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-a-build-without-a-backup/step-04.png"
+        },
+        {
+          "action": "scroll down at 640,150",
+          "file": "01-a-build-without-a-backup/step-05.png"
+        },
+        {
+          "action": "scroll down at 640,150",
+          "file": "01-a-build-without-a-backup/step-06.png"
+        },
+        {
+          "action": "scroll down at 640,150",
+          "file": "01-a-build-without-a-backup/step-07.png"
         }
       ]
     }

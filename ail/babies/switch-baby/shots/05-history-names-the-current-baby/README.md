@@ -1,6 +1,6 @@
 # SwitchBaby · history names the current baby
 
-❌ **Does not hold.** The app never opened. I clicked New: US twice and waited over 20 s after the first click and 8 s after the second, against the panel's 'about 10 s'. The phone close-up stayed black, and the screen-reader panel still only says '(a fresh install: the app starts again)'. No Home, top bar or History ever appeared, so I could not add two babies or open History.
+✅ **Holds.** History is open with the title "History" and "Ida" directly under it (TalkBack reads "History" then "Ida"). Ida was the current baby: the Switch baby sheet showed Noa and Ida with Ida chosen, and it was cancelled first.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,13 +17,19 @@ Then "Ida" shows under the title "History"
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (1)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: wait 8 s
+2. after: click at 36,26<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 36,26">
+
+3. after: click at 264,547<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 264,547">
+
+**The screen it ended on**, after: click at 204,26
 
 <img src="final.png" width="512" alt="history names the current baby: the final screen">

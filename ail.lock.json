@@ -11,7 +11,7 @@
       ]
     },
     "Account": {
-      "key": "b7bbad4e5d31ec2a6d7e1469fcb7815167d4d9d8061ac2361ba4bd32f1105b5e",
+      "key": "1c370bc2b617f775f98d861e96e70c327c53a4f7a264e9105d15bb2c8637d66a",
       "tests": [
         "a build without a backup"
       ]
@@ -55,19 +55,19 @@
       ]
     },
     "BackupConsent": {
-      "key": "ac8516058e86376bd81dfb8763ea0e98669ddb0198ecf0322a80015940863967",
+      "key": "57dc91d8ae55b19b8a3b517a72cc6e3c6ed23c3a299ddf63f49841c77839f29d",
       "elsewhere": [
         {
           "test": "the consent after signing in",
-          "needs": "An Android phone with Google Play services, a Google account parent@example.com, and the app's Firebase backend (or its Firestore emulator) connected"
+          "needs": "An Android phone or emulator with Google Play services, running a build with Firebase backup set up (Google sign-in plus the Firestore emulator as its backend)"
         },
         {
           "test": "not now signs out",
-          "needs": "An Android phone with Google Play services and a Google account (parent@example.com), with a Firebase backend or emulator to sign in against"
+          "needs": "An Android phone with Google Play services and a Google account (parent@example.com), plus the Firestore emulator"
         },
         {
           "test": "agreeing starts the backup",
-          "needs": "An Android phone with Google Play services and a Google account (parent@example.com), on a new install of the app"
+          "needs": "An Android phone or emulator with Google Play services, running a build with Firebase backup set up (against the Firestore emulator) and signed in as parent@example.com"
         }
       ],
       "on": [
@@ -591,7 +591,7 @@
       ]
     },
     "SwitchBaby": {
-      "key": "b7959ecaf8e0a619f3ada1a15ff738f689c90fd35f7a5d1dbfe47fb237c101c5",
+      "key": "7a8026dc33cc90b02ef0fa24af3cf954392f46e491055a89d8570a3287f72e4f",
       "tests": [
         "the switch baby sheet",
         "switching to the other baby",
