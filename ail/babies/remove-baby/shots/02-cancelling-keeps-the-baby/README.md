@@ -1,6 +1,6 @@
 # RemoveBaby · cancelling keeps the baby
 
-✅ **Holds.** After tapping Cancel in the "Remove Ida?" dialog, the dialog closed. The Babies section still lists "Noa" and "Ida" (Name, Noa and Name, Ida, each with its Remove button).
+✅ **Holds.** After Cancel the dialog closed. The Babies section still lists both name fields, "Noa" and "Ida", each with its remove button. The screen reader reads "Name, Noa · text field" and "Name, Ida · text field".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

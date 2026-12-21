@@ -7,10 +7,10 @@
       "file": "01-the-switch-baby-sheet/final.png",
       "doc": "01-the-switch-baby-sheet/README.md",
       "ok": true,
-      "why": "After tapping the top bar's \"Noa\" button (spoken \"Noa. Switch baby · button\"), a bottom sheet titled \"Switch baby\" opened. It lists Noa with its radio filled (TalkBack: \"Noa · selected · radiobutton\") and Ida unselected, and has Cancel at the end of the title row.",
+      "why": "After tapping the top bar's \"Noa. Switch baby\" button, a bottom sheet titled \"Switch baby\" shows Cancel at the end of the title row, and lists Noa (its radio filled, read \"Noa · selected · radiobutton\") and Ida (radio empty).",
       "data": [
         "typed “Ida”",
-        "a second baby \"Ida\", added through Settings › Add a baby, with Noa still the current baby"
+        "a second baby \"Ida\" added in Settings, with Noa kept as the current baby"
       ],
       "steps": [
         {
@@ -18,7 +18,7 @@
           "file": "01-the-switch-baby-sheet/step-01.png"
         },
         {
-          "action": "click at 72,317",
+          "action": "click at 73,317",
           "file": "01-the-switch-baby-sheet/step-02.png"
         },
         {
@@ -30,16 +30,12 @@
           "file": "01-the-switch-baby-sheet/step-04.png"
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 26,26",
           "file": "01-the-switch-baby-sheet/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 40,26",
           "file": "01-the-switch-baby-sheet/step-06.png"
-        },
-        {
-          "action": "click at 40,27",
-          "file": "01-the-switch-baby-sheet/step-07.png"
         }
       ]
     },
@@ -49,13 +45,13 @@
       "file": "02-switching-to-the-other-baby/final.png",
       "doc": "02-switching-to-the-other-baby/README.md",
       "ok": true,
-      "why": "After tapping Ida in the Switch baby sheet (Noa chosen), the sheet closed. Home's top bar now shows \"Ida\", and the screen reader reads it as \"Ida. Switch baby · button\".",
+      "why": "After tapping Ida in the Switch baby sheet, the sheet has closed. Home's top bar shows \"Ida\" and is read as \"Ida. Switch baby · button\".",
       "data": [
-        "two babies, Noa and Ida, with Noa the current baby before the switch"
+        "two babies, Noa and Ida, with Noa current before the tap"
       ],
       "steps": [
         {
-          "action": "click at 150,647",
+          "action": "click at 158,647",
           "file": "02-switching-to-the-other-baby/step-01.png"
         }
       ]
@@ -66,22 +62,25 @@
       "file": "03-cancelling-keeps-the-baby/final.png",
       "doc": "03-cancelling-keeps-the-baby/README.md",
       "ok": true,
-      "why": "After tapping Cancel the Switch baby sheet is gone: Home shows with 'Noa' in the top bar, and the screen reader list's first item reads 'Noa. Switch baby · button', so the baby is unchanged.",
+      "why": "After tapping Cancel in the Switch baby sheet (Noa chosen), the sheet is gone, Home shows \"Noa\" in the top bar, and TalkBack's first item reads \"Noa. Switch baby · button\".",
+      "data": [
+        "two babies, Noa and Ida, with Noa made the current baby"
+      ],
       "steps": [
         {
-          "action": "click at 36,26",
+          "action": "click at 35,26",
           "file": "03-cancelling-keeps-the-baby/step-01.png"
         },
         {
-          "action": "click at 150,600",
+          "action": "click at 47,600",
           "file": "03-cancelling-keeps-the-baby/step-02.png"
         },
         {
-          "action": "click at 36,26",
+          "action": "click at 40,26",
           "file": "03-cancelling-keeps-the-baby/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 264,548",
           "file": "03-cancelling-keeps-the-baby/step-04.png"
         }
       ]
@@ -92,9 +91,9 @@
       "file": "04-each-baby-has-its-own-sleep/final.png",
       "doc": "04-each-baby-has-its-own-sleep/README.md",
       "ok": true,
-      "why": "After switching back to Ida, the top bar is spoken \"Ida. Switch baby\" and the sleep button reads \"Woke up\" (spoken \"Woke up, end sleep · Asleep since 7:42 AM\"). Ida's sleep started at 7:42 is still running. While Noa was current, the button read \"Start sleep\".",
+      "why": "With Noa chosen, Home's sleep button read \"Start sleep\". After switching back to Ida, the top bar is spoken \"Ida. Switch baby\" and the button reads \"Woke up\" (spoken \"Woke up, end sleep · Asleep since 8:24 AM\"), so Ida's sleep is still running.",
       "data": [
-        "a sleep for Ida started at 7:42 AM, then a switch to Noa and back to Ida"
+        "a sleep started for Ida at 8:24 AM, left running while Noa was the current baby"
       ],
       "steps": [
         {
@@ -102,7 +101,7 @@
           "file": "04-each-baby-has-its-own-sleep/step-01.png"
         },
         {
-          "action": "click at 150,647",
+          "action": "click at 158,647",
           "file": "04-each-baby-has-its-own-sleep/step-02.png"
         },
         {
@@ -114,19 +113,19 @@
           "file": "04-each-baby-has-its-own-sleep/step-04.png"
         },
         {
-          "action": "click at 36,26",
+          "action": "click at 34,26",
           "file": "04-each-baby-has-its-own-sleep/step-05.png"
         },
         {
-          "action": "click at 47,600",
+          "action": "click at 158,600",
           "file": "04-each-baby-has-its-own-sleep/step-06.png"
         },
         {
-          "action": "click at 36,26",
+          "action": "click at 40,26",
           "file": "04-each-baby-has-its-own-sleep/step-07.png"
         },
         {
-          "action": "click at 150,647",
+          "action": "click at 158,647",
           "file": "04-each-baby-has-its-own-sleep/step-08.png"
         }
       ]
@@ -137,10 +136,10 @@
       "file": "05-history-names-the-current-baby/final.png",
       "doc": "05-history-names-the-current-baby/README.md",
       "ok": true,
-      "why": "After opening History with Ida as the current baby, the top bar shows the title \"History\" with \"Ida\" directly beneath it. TalkBack also reads \"History\" then \"Ida\".",
+      "why": "With Ida the current baby (checked on the Switch baby sheet, then Cancel), opening History shows the title \"History\" with \"Ida\" under it. TalkBack reads \"History\" then \"Ida\".",
       "steps": [
         {
-          "action": "click at 36,26",
+          "action": "click at 37,26",
           "file": "05-history-names-the-current-baby/step-01.png"
         },
         {

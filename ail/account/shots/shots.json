@@ -7,57 +7,31 @@
       "file": "01-a-build-without-a-backup/final.png",
       "doc": "01-a-build-without-a-backup/README.md",
       "ok": true,
-      "why": "On the fresh install with no backup set up, Your baby came first, with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run, Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\", and tapping it opened nothing. The screen reader's list of every Settings line, scrolled to the end, has no Family section; the last lines are the About links.",
+      "why": "After New: US, the app opened on Your baby with no Welcome or sign-in. Its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first-run guide I opened Settings. The Account section reads \"Backup isn't set up in this build. Everything is saved on this phone.\" Tapping that row did nothing: Settings stayed open. TalkBack reads it as plain text, not a button. The reader list, read top to bottom and down past Language and Watch, shows the sections Account, Baby, Appearance, Language and Watch, and no Family section.",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-a-build-without-a-backup/step-01.png"
         },
         {
-          "action": "1.6 s after click at 363,712",
-          "file": "01-a-build-without-a-backup/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 363,712",
-          "file": "01-a-build-without-a-backup/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 363,712",
-          "file": "01-a-build-without-a-backup/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 363,712",
-          "file": "01-a-build-without-a-backup/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "7.6 s after click at 363,712",
-          "file": "01-a-build-without-a-backup/step-06.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "01-a-build-without-a-backup/step-07.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-02.png"
         },
         {
           "action": "click at 288,22",
-          "file": "01-a-build-without-a-backup/step-08.png"
+          "file": "01-a-build-without-a-backup/step-03.png"
         },
         {
-          "action": "click at 289,26",
-          "file": "01-a-build-without-a-backup/step-09.png"
-        },
-        {
-          "action": "scroll down at 640,300",
-          "file": "01-a-build-without-a-backup/step-10.png"
+          "action": "click at 289,27",
+          "file": "01-a-build-without-a-backup/step-04.png"
         },
         {
           "action": "scroll down at 640,300",
-          "file": "01-a-build-without-a-backup/step-11.png"
+          "file": "01-a-build-without-a-backup/step-05.png"
+        },
+        {
+          "action": "scroll up at 640,250",
+          "file": "01-a-build-without-a-backup/step-06.png"
         }
       ]
     }

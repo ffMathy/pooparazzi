@@ -1,6 +1,6 @@
 # SwitchBaby · cancelling keeps the baby
 
-✅ **Holds.** After tapping Cancel the Switch baby sheet is gone: Home shows with 'Noa' in the top bar, and the screen reader list's first item reads 'Noa. Switch baby · button', so the baby is unchanged.
+✅ **Holds.** After tapping Cancel in the Switch baby sheet (Noa chosen), the sheet is gone, Home shows "Noa" in the top bar, and TalkBack's first item reads "Noa. Switch baby · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sheet closes and the top bar is still spoken "Noa. Switch baby"
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- two babies, Noa and Ida, with Noa made the current baby
 
 **Steps** (4)
 
@@ -24,15 +24,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 36,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 36,26">
+2. after: click at 35,26<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 35,26">
 
-3. after: click at 150,600<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 150,600">
+3. after: click at 47,600<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 47,600">
 
-4. after: click at 36,26<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 36,26">
+4. after: click at 40,26<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 40,26">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 264,548
 
 <img src="final.png" width="512" alt="cancelling keeps the baby: the final screen">
