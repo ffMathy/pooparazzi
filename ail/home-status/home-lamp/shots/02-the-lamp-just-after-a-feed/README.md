@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp just after a feed
 
-✅ **Holds.** After logging a feed with Just the time, the Lamp shows the label "Last fed" over the hero "just now", with the feed's time "5:45 AM" on the line below. The screen reader list reads it as "Last feed, just now, at 5:45 AM · button".
+✅ **Holds.** After logging a feed now with Just the time, the Lamp shows the label "Last fed" over the hero "just now", with the feed's time "6:36 AM" on the line beneath. The screen reader panel reads it as "Last feed, just now, at 6:36 AM · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And it is spoken "Last feed, just now, at" the feed's time
 
 **Test data**
 
-- a feed logged now (5:45 AM) with Just the time, on the app as it was left
+- a feed logged now with Just the time (6:36 AM)
 
 **Steps** (2)
 

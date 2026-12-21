@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** After a breast feed logged 1h15m ago (at 4:30 AM, logged at 05:45) and a minute passing, the Lamp shows "Last fed" over "1h 16m" and the line "4:30 AM · Left → Right". The TalkBack listing reads "Last feed, breast, left then right, 1 hour 16 minutes ago, at 4:30 AM · button", the spoken form the spec gives for that duration.
+✅ **Holds.** Right after logging, the Lamp read "1h 15m" and was spoken "1 hour 15 minutes ago". Once the minute turned it reads "Last fed" over "1h 16m" and the line "5:22 AM · Left → Right". TalkBack reads "Last feed, breast, left then right, 1 hour 16 minutes ago, at 5:22 AM", which matches the feed's time 05:22 logged at 06:37.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 **Test data**
 
 - typed “breast 1h15m”
-- a breast feed, Left then Right, logged at 4:30 AM on a fresh US install whose clock read 5:45 AM
+- a breast feed, Left then Right, logged at 5:22 AM, 75 minutes before now (6:37 AM) on a fresh US install
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,9 +28,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “breast 1h15m” at 640,519<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “breast 1h15m” at 640,519">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. after: click at 364,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
-**The screen it ended on**, after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several
+4. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">
+
+**The screen it ended on**, after: wait 15 s
 
 <img src="final.png" width="512" alt="the Lamp counts the time since the last feed: the final screen">

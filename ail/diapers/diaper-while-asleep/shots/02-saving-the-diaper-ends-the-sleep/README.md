@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · saving the diaper ends the sleep
 
-✅ **Holds.** After Save, Home reads "Awake" &lt;1m · 5:34 AM (the change's time), the sleep button reads "Start sleep", the diaper row reads "Pee" · just now · 5:34 AM, and Today shows 1 pee and "20m" sleep (the sleep started at 5:14, ended at 5:34).
+✅ **Holds.** After Save, Home's Lamp reads "Awake" with "&lt;1m · 6:23 AM", which is the change's time, and the sleep button reads "Start sleep". The diaper row reads "Pee" ("just now · 6:23 AM"). Today counts "20m" sleep, from 6:03 to 6:23.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,24 +16,18 @@ And Home's diaper row reads "Pee", and Today counts the sleep from its start to 
 
 **Test data**
 
-- a fresh US install with a sleep logged from 20 minutes before now (5:14 AM), still running
-- a pee diaper saved at 5:34 AM while that sleep ran
+- a running sleep started at 6:03 (20 minutes before now, 6:23), logged with the harness's "sleep 20m to now"
+- a diaper change, Pee, saved at 6:23 from the Diaper sheet while that sleep ran
 
-**Steps** (4)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
-
-3. after: click at 233,553<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 233,553">
-
-4. after: click at 87,566<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 87,566">
+2. after: click at 87,566<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 87,566">
 
 **The screen it ended on**, after: click at 233,647
 

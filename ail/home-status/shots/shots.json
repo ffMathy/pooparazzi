@@ -7,7 +7,7 @@
       "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
       "ok": true,
-      "why": "After a New: US install with the first run skipped, Home shows the top bar \"Baby\" with History, Statistics and Settings buttons; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop, <1m sleep; Feed, Diaper and Start sleep carry no forecast line. The screen reader list confirms the same order.",
+      "why": "After New: US with no logs and the first run skipped, Home shows: \"Baby\" in the top bar with the History, Statistics and Settings buttons. The Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\". There are no since-rows between the Lamp and Today. Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep. Feed, Diaper and Start sleep show only their labels, with no forecast line.",
       "steps": [
         {
           "action": "click at 956,527",
@@ -22,16 +22,8 @@
           "file": "01-a-new-install-has-nothing-to-show-yet/step-03.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 288,22",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-04.png"
-        },
-        {
-          "action": "click at 26,26",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-05.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-06.png"
         }
       ]
     }
