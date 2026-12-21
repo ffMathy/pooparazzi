@@ -223,31 +223,31 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "c99e802fdd2143252e029729f5e69c6ac43e69301e1f51b897d47ec271fdbc93",
+      "key": "0547ff58f410948b0f250b15355e52cada63ada452a76fe911ff3b08ca2056ba",
       "elsewhere": [
         {
           "test": "the next feed in a notification",
-          "needs": "A real Android phone (or a full Android emulator) with a notification shade and notifications allowed"
+          "needs": "An Android phone (or emulator) with the system notification shade and notifications allowed for the app"
         },
         {
           "test": "the next feed soon",
-          "needs": "An Android phone (or emulator) with a real notification shade, notifications allowed for the app"
+          "needs": "an Android phone (or emulator) with a notification shade and notifications allowed for the app"
         },
         {
           "test": "the next feed due now",
-          "needs": "an Android phone or emulator with a notification shade, the app installed with notifications allowed"
+          "needs": "An Android phone (or emulator with system UI) with notifications allowed for the app"
         },
         {
           "test": "no week to go on, no prediction",
-          "needs": "An Android phone or emulator with notifications allowed and a system notification shade"
+          "needs": "An Android phone or emulator with its notification shade, the app freshly installed and notifications allowed"
         },
         {
           "test": "a kind turned off in the system's settings",
-          "needs": "A real Android phone or emulator, with its notification shade and Android's per-app notification settings"
+          "needs": "An Android phone or emulator with the notification shade and system notification settings"
         },
         {
           "test": "Settings opens a kind's system page",
-          "needs": "An Android phone with Pooparazzi installed and its notifications allowed"
+          "needs": "An Android phone or emulator running Pooparazzi, with notifications allowed"
         }
       ],
       "on": [
@@ -363,23 +363,23 @@
       ]
     },
     "Notifications": {
-      "key": "9e73ef2324302cfe4723f2e5bb503a7df7b8a2168ea46c783f05667cda3db202",
+      "key": "3eceff62ddc8cb0babe17c32091334387363103ed80fe3ef25f5200bbe03ee84",
       "elsewhere": [
         {
           "test": "the first sleep asks for notifications",
-          "needs": "An Android 13+ phone or emulator with the system notification permission dialog and notification shade"
+          "needs": "An Android phone or emulator with system UI (notification permission prompt and notification shade), on a fresh install"
         },
         {
           "test": "notifications not allowed show nothing",
-          "needs": "An Android phone or emulator (Android 13+) with a fresh install of the app, so the system's notification permission dialog and the notification shade are present"
+          "needs": "An Android 13 or later phone (or emulator) with a fresh install, where the system's notification permission dialog and the notification shade exist"
         },
         {
           "test": "notifications allowed later in the system's settings",
-          "needs": "An Android phone or emulator with its notification permission dialog, system app settings and notification shade"
+          "needs": "a real Android phone or emulator, with the system's notification permission dialog, its app notification settings and the notification shade"
         },
         {
           "test": "a tap on the notification opens Home",
-          "needs": "An Android phone (or emulator) with a system notification shade, where the app can post its Asleep notification"
+          "needs": "an Android phone or emulator with a working notification shade"
         }
       ],
       "on": [
@@ -1084,23 +1084,23 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "0329fc0f3c8899df17720cb04daed4cd8b206cb980ba35cc5674a812b39d6fc6",
+      "key": "68295f039863f76ef9fd41bee65ba8eec9eb4c5749b68c75fc817b81aa41ccc6",
       "elsewhere": [
         {
           "test": "the woke-up notification",
-          "needs": "an Android phone (or emulator) with notifications allowed and a pull-down notification shade"
+          "needs": "An Android phone or emulator with a notification shade, the app's notifications allowed and a sleep running"
         },
         {
           "test": "an Earlier offset moves the wake-up",
-          "needs": "an Android phone with notifications allowed for Pooparazzi, to see and tap the woke-up notification in the system shade"
+          "needs": "An Android phone with notifications allowed for the app and the system notification shade"
         },
         {
           "test": "the selected offset tapped again goes back to the tapped time",
-          "needs": "an Android phone (or Android emulator) with notifications allowed for the app and a notification shade to pull down"
+          "needs": "An Android phone or emulator with the system notification shade, and notifications allowed for the app"
         },
         {
           "test": "offsets before the start are left out",
-          "needs": "An Android phone (or emulator) with Pooparazzi installed and notifications allowed, so the running-sleep notification shows in the shade"
+          "needs": "An Android phone with notifications allowed for Pooparazzi, and its notification shade"
         }
       ],
       "on": [
