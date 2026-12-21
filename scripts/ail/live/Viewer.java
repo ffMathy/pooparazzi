@@ -28,6 +28,7 @@ public class Viewer {
     static final int PANEL = 660; // the screen reader's list, to the right of the phone
     static final int NOTES = 112; // the notes above the buttons
     static final int LOGS = 74; // the Logs box and what the phone made of it, above the notes
+    static final int ZOOM = 236; // the close-up of the phone at its own pixels, above the Logs box
 
     public static void main(String[] args) throws Exception {
         File dir = new File(args[0]);
@@ -91,17 +92,18 @@ public class Viewer {
                     if (box && e.getX() >= width + PANEL - 34) { logs.setLength(0); typing = true; repaint(); return; }
                     if (box != typing) { typing = box; repaint(); }
                     if (e.getY() < height && e.getX() < width) { down = true; send("down", e); }
+                    else if (inZoom(e.getX(), e.getY())) { down = true; sendZoomed("down", e); }
                 }
-                public void mouseDragged(MouseEvent e) { if (down) send("move", e); }
+                public void mouseDragged(MouseEvent e) { if (down) { if (zoomed) sendZoomed("move", e); else send("move", e); } }
                 public void mouseReleased(MouseEvent e) {
-                    if (down) { down = false; send("up", e); }
+                    if (down) { down = false; if (zoomed) sendZoomed("up", e); else send("up", e); zoomed = false; }
                     else if (e.getY() >= height && e.getX() < width) out.println("back"); // the bar's Back button
                     else {
                         int b = buttonAt(e.getX(), e.getY());
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
                         if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b == WAIT) { if (step > 0) out.println("wait"); }
-                        else if (b >= 0) { out.println(BUTTONS[b][0] + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); repaint(); }
+                        else if (b >= 0) { out.println(BUTTONS[b][0] + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); touchedY = -1; repaint(); }
                     }
                 }
                 public void mouseWheelMoved(MouseWheelEvent e) {
@@ -192,7 +194,37 @@ public class Viewer {
 
         int px(int windowCoordinate) { return (int) Math.round(windowCoordinate / scale); }
 
-        void send(String what, MouseEvent e) { out.println(what + " " + px(e.getX()) + " " + px(Math.min(e.getY(), height - 1))); }
+        void send(String what, MouseEvent e) {
+            int y = px(Math.min(e.getY(), height - 1));
+            if (what.equals("down")) touchedY = y;
+            out.println(what + " " + px(e.getX()) + " " + y);
+        }
+
+        // The close-up: a band of the phone at its own pixels (about twice the size of the phone beside it), around the
+        // last touch, so that small text (a chart's readout) can be read. A touch on it is a touch on the phone there.
+        volatile int touchedY = -1; // the phone's y of the last touch; -1 before any
+        int bandTop; // the phone's y at the close-up's top, as last drawn
+        boolean zoomed; // the touch going on began on the close-up
+
+        int zoomTop() { return logsTop() - ZOOM; }
+
+        int zoomLeft() { return width + 10; }
+
+        boolean inZoom(int x, int y) {
+            BufferedImage shown = image;
+            return shown != null && x >= zoomLeft() && x < zoomLeft() + shown.getWidth() && y >= zoomTop() + 22 && y < logsTop() - 4;
+        }
+
+        void sendZoomed(String what, MouseEvent e) {
+            BufferedImage shown = image;
+            if (shown == null) return;
+            if (what.equals("down")) zoomed = true;
+            int x = Math.max(0, Math.min(shown.getWidth() - 1, e.getX() - zoomLeft()));
+            int y = Math.max(0, Math.min(shown.getHeight() - 1, bandTop + e.getY() - (zoomTop() + 22)));
+            // The band stays where it is while this touch goes on (touchedY moves it at the next one).
+            out.println(what + " " + x + " " + y);
+            if (what.equals("up")) touchedY = y;
+        }
 
         void load() {
             try {
@@ -296,10 +328,27 @@ public class Viewer {
                 g2.drawString(said.substring(0, n), width + 16, ly + 55 + 13 * i);
                 said = said.substring(n);
             }
+            // The close-up.
+            g2.setColor(new Color(0x16, 0x16, 0x16));
+            g2.fillRect(width, zoomTop(), PANEL, ZOOM);
+            g2.setColor(new Color(0x9a, 0xc8, 0xff));
+            g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
+            g2.drawString(touchedY < 0 ? "Close-up, at the phone's own pixels (the top of the screen until something is touched):"
+                : "Close-up, at the phone's own pixels, around the last touch (touch it here too):", width + 16, zoomTop() + 15);
+            if (shown != null) {
+                int band = ZOOM - 26;
+                // A third of it above the touch and the rest under it: what a touch shows (a readout, a legend) mostly comes
+                // under the finger.
+                bandTop = Math.max(0, Math.min(shown.getHeight() - band, touchedY < 0 ? 0 : touchedY - band / 3));
+                int zx = zoomLeft(), zy = zoomTop() + 22, zw = Math.min(shown.getWidth(), PANEL - 20);
+                g2.drawImage(shown, zx, zy, zx + zw, zy + band, 0, bandTop, zw, bandTop + band, null);
+                g2.setColor(new Color(0x55, 0x55, 0x55));
+                g2.drawRect(zx - 1, zy - 1, zw + 1, band + 1);
+            }
             // The screen reader's list.
             int x = width + 16, y = 24, right = width + PANEL - 12;
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
-            g2.fillRect(width, 0, PANEL, logsTop());
+            g2.fillRect(width, 0, PANEL, zoomTop());
             g2.setColor(new Color(0x9a, 0xc8, 0xff));
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
             g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
@@ -320,7 +369,7 @@ public class Viewer {
                     if (rest.isBlank()) rest = "";
                 }
             }
-            int fit = (logsTop() - 4 - y) / 16;
+            int fit = (zoomTop() - 4 - y) / 16;
             if (rows.size() > fit) fit -= 2; // room for the hints above and below
             int from = Math.min(readFrom, Math.max(0, rows.size() - fit));
             readFrom = from;
