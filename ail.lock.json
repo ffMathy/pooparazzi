@@ -657,31 +657,31 @@
       ]
     },
     "WatchBottle": {
-      "key": "50716cc638d216504a8ba14fd24642f95dd251bd43bdc56dc923b5da27f9ee87",
+      "key": "ee3e0a998e3b2f58396a327c5dca6e616a9d059b91789851a6cda3aa27d86e82",
       "elsewhere": [
         {
           "test": "the bottle screen",
-          "needs": "the Pooparazzi Wear OS watch app on a watch (or Wear OS emulator) set to US English"
+          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
         },
         {
           "test": "a second tap within half a second keeps a choice",
-          "needs": "a Wear OS watch set to US English, paired with the phone, running Pooparazzi's watch app"
+          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
         },
         {
           "test": "stepping the amount",
-          "needs": "the Pooparazzi Wear OS watch app on a watch (or Wear OS emulator) set to US English"
+          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running Pooparazzi's watch app"
         },
         {
           "test": "an amount chip sets the amount",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch (or Wear OS emulator) set to US English"
+          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running Pooparazzi's watch app"
         },
         {
           "test": "saving a bottle",
-          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+          "needs": "the Pooparazzi Wear OS watch app on a watch (or Wear OS emulator) set to US English"
         },
         {
           "test": "the chips follow the last bottle",
-          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
+          "needs": "a Wear OS watch (or watch emulator) set to US English, paired with the Pooparazzi phone app"
         }
       ],
       "on": [
@@ -689,23 +689,23 @@
       ]
     },
     "WatchComplications": {
-      "key": "3daf2d299510f237dbe0f87fe052b353570b594e7bd73a60a164ed0e0eba056f",
+      "key": "8fd36703d8f1d452191f3699adda864eeefdeb1e1ca7d7575eb49e80242660d1",
       "elsewhere": [
         {
           "test": "complications before anything is logged",
-          "needs": "a Wear OS watch (or emulator) paired with the phone, with a face that has all four Pooparazzi complications"
+          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi freshly installed and a watch face holding all four Pooparazzi complications, with TalkBack on"
         },
         {
           "test": "complications after a feed and a pee",
-          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi installed and a face showing its complications"
+          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, with a watch face holding the Pooparazzi complications"
         },
         {
           "test": "complications while asleep",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with a watch face showing Pooparazzi's complications"
+          "needs": "A Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, with a face showing its complications"
         },
         {
           "test": "tapping a complication opens the app",
-          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app and a face showing its complications"
+          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi installed and a watch face holding the \"Asleep or awake\" complication"
         }
       ],
       "on": [
@@ -713,31 +713,31 @@
       ]
     },
     "WatchDiaper": {
-      "key": "64912d796752de3e22a4236ab85a52b137fdcf5f2a12801ff38d4ac8432553b1",
+      "key": "ee3af2dd0d902d61edfafaecda292a15065cc4bf20a6b6f6bc0b96777a754bfe",
       "elsewhere": [
         {
           "test": "the diaper screen",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator paired with the phone"
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, paired with the phone"
         },
         {
           "test": "poop shows its colour and texture",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
+          "needs": "A Wear OS watch (or watch emulator) running Pooparazzi's watch app, paired with the phone"
         },
         {
           "test": "logging pee and poop with a colour and texture",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app"
-        },
-        {
-          "test": "unticking poop keeps its choices hidden",
           "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
         },
         {
+          "test": "unticking poop keeps its choices hidden",
+          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator"
+        },
+        {
           "test": "a plain change",
-          "needs": "A Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, paired with the phone"
+          "needs": "A Wear OS watch (or watch emulator) running the Pooparazzi watch app, paired with the phone"
         },
         {
           "test": "pee alone",
-          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app, paired with the phone"
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
         }
       ],
       "on": [
@@ -817,19 +817,19 @@
       ]
     },
     "WatchOngoing": {
-      "key": "aae270945063a06ec4711ad467b775510ff187b48134f15e74239696686e3b04",
+      "key": "7fc72342d07527f3a7d052b5e22420810a459d65740db080403ce02f32acc992",
       "elsewhere": [
         {
           "test": "a running sleep shows on the watch face",
-          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone app, with notifications allowed"
+          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app"
         },
         {
           "test": "no ongoing activity while awake with nothing predicted",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app on a fresh install"
+          "needs": "A Wear OS watch (or emulator) paired with the phone, with the Pooparazzi watch app freshly installed"
         },
         {
           "test": "tapping the ongoing activity opens main",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with notification permission granted"
+          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app, paired with the phone"
         }
       ],
       "on": [
@@ -844,27 +844,27 @@
       ]
     },
     "WatchSide": {
-      "key": "5ffbdf2808000c8478d5c6e3d9a2800ed985e8e6b7e2712d20ce49eccd3b1e12",
+      "key": "db2a3c19313689ab5eb50ea5962c7d27fdca8d7cef6f50a808c63c55a680599b",
       "elsewhere": [
         {
           "test": "the side screen",
-          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app"
+          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
         },
         {
           "test": "ticking both sides records their order",
-          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, set to US English"
+          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app, set to US English"
         },
         {
           "test": "unticking a side moves the other one first",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, set to US English"
+          "needs": "a Wear OS watch (or Wear emulator) running the Pooparazzi watch app, set to US English"
         },
         {
           "test": "saving a breast feed with no side",
-          "needs": "a Wear OS watch (round, ~227dp) running the Pooparazzi watch app, set to US English"
+          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, set to US English"
         },
         {
           "test": "swiping back from side returns to feed type",
-          "needs": "a Wear OS watch (or Wear emulator) running Pooparazzi's watch app, set to US English"
+          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator"
         }
       ],
       "on": [
@@ -896,11 +896,11 @@
       ]
     },
     "WatchTile": {
-      "key": "15d83312cf21b61d2363a50e5a5127a88a078ad01236feeeb04f0073f57e3b91",
+      "key": "1d3d5cf785707832ee503979897d1d0a78d632c7ad6597be5981aea6e79199a5",
       "elsewhere": [
         {
           "test": "a fresh tile",
-          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app freshly installed, to swipe to its Tile"
+          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi installed fresh, its Tile added"
         },
         {
           "test": "the tile shows the last feed and diaper",
@@ -908,19 +908,19 @@
         },
         {
           "test": "starting a sleep from the tile",
-          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
+          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi installed and its Tile added"
         },
         {
           "test": "the tile's background opens logged with undo at once",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
+          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added, paired with the phone app"
         },
         {
           "test": "the tile's background moves a running sleep's start",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
+          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added"
         },
         {
           "test": "the tile's rows open the app",
-          "needs": "A Wear OS watch (or Wear OS emulator) paired with the phone, with the Pooparazzi Tile added"
+          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with its Tile added"
         }
       ],
       "on": [
