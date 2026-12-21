@@ -39,7 +39,7 @@
       ]
     },
     "Appearance": {
-      "key": "b13fd76f77c296576872fbb5b415066aad70315889a1283aff183484a4fc1d8e",
+      "key": "3f8124f793cb39df60d4f72035566b50bb5b25f149d6476193205c8dc707c738",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -204,7 +204,7 @@
       ]
     },
     "FirstRun": {
-      "key": "b4c314c3e2cfaee8b657185c64a6d7d258a817fa3a0aa600ab3d200292ec6c6b",
+      "key": "1d1296189066716a973eceed930e690f651d4d293c2da8ccaf82a26d07923c92",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -292,7 +292,7 @@
       ]
     },
     "Introduction": {
-      "key": "f3f2929933b8a144b495df30c3837970e457381dc89679aee0ed400f58a69758",
+      "key": "529deede17ae239162e69ce40badfd63e1bced2df3ff469b561e343f5940c379",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -456,13 +456,13 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "7141bb0061d4eb6235561d344227f239fc30f4df2cdb28c21b4b0aaf61c7bfc8",
+      "key": "583bbca6047c9c071340cb60c67381f529506500b3715544c0abe392f030658a",
       "tests": [
         "a new install is not asked"
       ]
     },
     "Settings": {
-      "key": "e4106461b97b0bdcc7805e4e1cdd9ba4951c09f4aaff44e89ccc854f09e89cad",
+      "key": "1dc14e650363637800f4e38e51f0a8234abd008d61824d9fb8d667d7c081c1cb",
       "tests": [
         "the sections of settings",
         "back returns to home"
@@ -1108,7 +1108,7 @@
       ]
     },
     "YourBaby": {
-      "key": "bdd20ffe972dd29196a1d02da5e1e2c44cf24ec11f0f70aa6fca430538ae8980",
+      "key": "f85d75aaf91128f065bc7aeaa3dbdf69a50443bc3a60df54e413f8c74f4f46ed",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",

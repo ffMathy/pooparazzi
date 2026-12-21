@@ -7,11 +7,41 @@
       "file": "01-a-new-install-starts-with-your-baby/final.png",
       "doc": "01-a-new-install-starts-with-your-baby/README.md",
       "ok": true,
-      "why": "After 'New: US' (a new install with nothing logged), the app opens on \"Your baby\" (name field, Add birth date, Continue, Skip for now), not Home. The screen reader reads only the baby's screen, with no account, sign-in or backup question before it.",
+      "why": "After \"New: US\" started a fresh install with nothing logged, the first screen is \"Your baby\": the Name field, \"Add birth date\", Continue and \"Skip for now\". It is not Home. Across the six screens watched over about 9 s and the screen now, nothing about an account, sign-in or backup was asked before it. The only related text is the note \"Names and birth dates stay on this phone and your watch\".",
       "steps": [
         {
           "action": "click at 363,712",
           "file": "01-a-new-install-starts-with-your-baby/step-01.png"
+        },
+        {
+          "action": "1.6 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "4.6 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "7.6 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after click at 363,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-07.png",
+          "watched": true
         }
       ]
     },
@@ -21,10 +51,10 @@
       "file": "02-deleting-the-last-entry-doesn-t-start-ov/final.png",
       "doc": "02-deleting-the-last-entry-doesn-t-start-ov/README.md",
       "ok": true,
-      "why": "After deleting the sleep from its edit sheet, History stays on 'Yesterday · Sun 20 Dec' showing 'Nothing logged on this day.', with a 'Sleep deleted' snackbar and its 'Undo' button; across all watched screens neither 'Your baby' nor the introduction appeared.",
+      "why": "After Delete in Edit sleep, History stays on 'Yesterday · Sun 20 Dec' reading 'Nothing logged on this day.' with a 'Sleep deleted' snackbar and Undo. Over 3 s of watched screens and now, neither 'Your baby' nor the introduction appeared; TalkBack lists only History's controls.",
       "data": [
         "typed “sleep 1d 13:00 to 1d 14:00”",
-        "a fresh US install with only a sleep logged yesterday (Sun 20 Dec) 1:00 PM – 2:00 PM, baby left unnamed, never asked about the baby"
+        "a new US install whose only log is a sleep yesterday (Sun 20 Dec) 13:00–14:00, baby unnamed; it opened on Home without asking about the baby"
       ],
       "steps": [
         {
@@ -32,53 +62,93 @@
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-01.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-02.png"
         },
         {
-          "action": "click at 204,27",
+          "action": "wait 2 s",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-03.png"
         },
         {
-          "action": "click at 36,78",
+          "action": "click at 204,26",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-04.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 36,78",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-05.png"
         },
         {
-          "action": "click at 264,59",
+          "action": "wait 1.5 s",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-06.png"
         },
         {
+          "action": "click at 263,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-07.png"
+        },
+        {
+          "action": "click at 264,591",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-08.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-09.png"
+        },
+        {
+          "action": "click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-10.png"
+        },
+        {
+          "action": "wait 2.5 s",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-11.png"
+        },
+        {
+          "action": "click at 364,712",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-12.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-13.png"
+        },
+        {
+          "action": "click at 36,78",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-14.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-15.png"
+        },
+        {
+          "action": "click at 264,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-16.png"
+        },
+        {
           "action": "0.6 s after click at 264,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-07.png",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-17.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 264,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-08.png",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-18.png",
           "watched": true
         },
         {
           "action": "1.6 s after click at 264,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-09.png",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-19.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 264,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-10.png",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-20.png",
           "watched": true
         },
         {
           "action": "2.6 s after click at 264,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-11.png",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-21.png",
           "watched": true
         },
         {
           "action": "3.1 s after click at 264,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-12.png",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-22.png",
           "watched": true
         }
       ]
@@ -89,7 +159,7 @@
       "file": "03-skipping-both-ends-on-home/final.png",
       "doc": "03-skipping-both-ends-on-home/README.md",
       "ok": true,
-      "why": "After tapping \"Skip for now\" on Your baby and then Skip on the introduction, Home shows. Its top bar reads \"Baby\" (the baby is unnamed), and Last fed reads \"No feeds yet\" with Today at 0 feeds, 0 pee, 0 poop, so nothing is logged.",
+      "why": "After 'Skip for now' and Skip on the introduction, Home shows. Its top bar reads \"Baby\" (unnamed), Last fed reads \"No feeds yet\", and Today shows 0 feeds, 0 pee and 0 poop, so nothing is logged.",
       "steps": [
         {
           "action": "click at 956,527",
@@ -104,7 +174,7 @@
           "file": "03-skipping-both-ends-on-home/step-03.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 288,23",
           "file": "03-skipping-both-ends-on-home/step-04.png"
         }
       ]

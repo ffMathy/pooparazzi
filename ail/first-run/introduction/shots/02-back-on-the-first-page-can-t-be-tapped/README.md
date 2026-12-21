@@ -1,6 +1,6 @@
 # Introduction · back on the first page can't be tapped
 
-✅ **Holds.** On the first page, "Welcome to Pooparazzi" with "Page 1 of 6", the screen reader reads "Skip · button" and "Next · button", both enabled, and "Back · button, disabled". Back keeps its place under Next but is invisible. Tapping that spot (step 6) left the first page showing, so Back is there but can't be tapped.
+✅ **Holds.** On page 1 ("Welcome to Pooparazzi", dots read "Page 1 of 6"), the screen reader lists "Skip · button" and "Next · button" as buttons that can be tapped, and "Back · button, disabled". Back is still in its place under Next, shown blank, and can't be tapped.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then Skip and Next can be tapped, and Back is there but can't be tapped
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,9 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 5. after: click at 159,650<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,650">
-
-6. after: click at 159,650<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,650">
 
 **The screen it ended on**, after: click at 159,650
 

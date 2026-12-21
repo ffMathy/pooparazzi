@@ -1,6 +1,6 @@
 # YourBaby · what your baby asks
 
-✅ **Holds.** After a fresh install (New: US), the app opens on a screen that reads "Your baby" over "Both are optional. You can skip them now and add them later in Settings › Baby." It offers a Name field, an "Add birth date" pill, Continue and "Skip for now". It says "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and "Names and birth dates stay on this phone and your watch."
+✅ **Holds.** After a fresh install (New: US), the screen reads "Your baby" over "Both are optional. You can skip them now and add them later in Settings › Baby." It offers a Name text field, an "Add birth date" button, Continue and "Skip for now". It says "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and "Names and birth dates stay on this phone and your watch." The TalkBack readout confirms the same order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # FirstRun · skipping both ends on Home
 
-✅ **Holds.** After tapping "Skip for now" on Your baby and then Skip on the introduction, Home shows. Its top bar reads "Baby" (the baby is unnamed), and Last fed reads "No feeds yet" with Today at 0 feeds, 0 pee, 0 poop, so nothing is logged.
+✅ **Holds.** After 'Skip for now' and Skip on the introduction, Home shows. Its top bar reads "Baby" (unnamed), Last fed reads "No feeds yet", and Today shows 0 feeds, 0 pee and 0 poop, so nothing is logged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -34,6 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 160,429<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
 
-**The screen it ended on**, after: click at 288,22
+**The screen it ended on**, after: click at 288,23
 
 <img src="final.png" width="512" alt="skipping both ends on Home: the final screen">

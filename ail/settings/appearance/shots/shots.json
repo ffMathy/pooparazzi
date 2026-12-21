@@ -7,10 +7,10 @@
       "file": "01-a-new-install-follows-auto/final.png",
       "doc": "01-a-new-install-follows-auto/README.md",
       "ok": true,
-      "why": "After a new install (New: US) with the first run skipped, Settings shows Appearance as a three-segment group: Auto, Night and Day. Auto is filled and has a check mark before its label. Under it the hint reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
+      "why": "After a new install (New: US), with the first run skipped, Settings shows Appearance as three segments: \"Auto\", \"Night\" and \"Day\". Auto is chosen: it is filled and has a check before its label. Under the group it reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 363,712",
           "file": "01-a-new-install-follows-auto/step-01.png"
         },
         {
@@ -22,7 +22,7 @@
           "file": "01-a-new-install-follows-auto/step-03.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 289,27",
           "file": "01-a-new-install-follows-auto/step-04.png"
         }
       ]
@@ -33,7 +33,7 @@
       "file": "02-choosing-night/final.png",
       "doc": "02-choosing-night/README.md",
       "ok": true,
-      "why": "After tapping Night, Night showed the check and fill while Auto and Day were plain. After going back to Home and opening Settings again, Appearance still shows \"✓ Night\" chosen, with Auto and Day not chosen.",
+      "why": "After tapping Night, Night was chosen and Auto and Day were not. I went Back to Home and reopened Settings, and Appearance still shows \"✓ Night\" filled while Auto and Day are plain outlined segments.",
       "steps": [
         {
           "action": "click at 159,484",
@@ -55,7 +55,7 @@
       "file": "03-choosing-day/final.png",
       "doc": "03-choosing-day/README.md",
       "ok": true,
-      "why": "After tapping Day, the Appearance group shows \"✓ Day\" filled as the chosen segment; Night (and Auto) have no fill and no check, so Night is not chosen.",
+      "why": "Night was chosen before the tap. After tapping Day, the Appearance group shows \"✓ Day\" filled and chosen, and Night (and Auto) are unfilled with no check.",
       "steps": [
         {
           "action": "click at 255,484",

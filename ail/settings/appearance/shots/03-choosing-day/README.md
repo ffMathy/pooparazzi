@@ -1,6 +1,6 @@
 # Appearance · choosing day
 
-✅ **Holds.** After tapping Day, the Appearance group shows "✓ Day" filled as the chosen segment; Night (and Auto) have no fill and no check, so Night is not chosen.
+✅ **Holds.** Night was chosen before the tap. After tapping Day, the Appearance group shows "✓ Day" filled and chosen, and Night (and Auto) are unfilled with no check.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

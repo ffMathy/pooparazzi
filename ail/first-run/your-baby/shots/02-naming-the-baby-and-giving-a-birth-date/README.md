@@ -1,6 +1,6 @@
 # YourBaby · naming the baby and giving a birth date
 
-✅ **Holds.** After typing "Noa" and picking today (Dec 21, 2026) with OK, the pill read "Born Dec 21, 2026". After Continue and skipping the introduction, Home's top bar read "Noa". Settings › Baby now shows the Name field "Noa" and the pill "Born Dec 21, 2026".
+✅ **Holds.** After typing "Noa" and picking today (Dec 21) in the birth date picker, the pill read "Born Dec 21, 2026". After Continue and skipping the introduction, Home's top bar read "Noa". Settings › Baby now shows the Name field with "Noa" and the pill "Born Dec 21, 2026".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And Settings shows the name "Noa" and the same "Born" date
 **Test data**
 
 - typed “Noa”
-- the first baby, named "Noa", born Dec 21, 2026 (today), set on Your baby
+- a new US install whose first baby is named Noa, born today (Dec 21, 2026)
 
 **Steps** (9)
 
@@ -28,26 +28,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Noa” at 159,150<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Noa” at 159,150">
+2. after: click at 363,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 83,202<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 83,202">
+3. after: type “Noa” at 159,150<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Noa” at 159,150">
 
-4. after: click at 80,320<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 80,320">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
-5. after: click at 277,438<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 277,438">
+5. after: click at 80,320<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 80,320">
 
-6. after: click at 159,375<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,375">
+6. after: click at 278,438<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 278,438">
 
-7. after: click at 288,22<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 288,22">
+7. after: click at 159,375<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,375">
 
-8. after: wait 2 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 2 s">
+8. after: click at 288,22<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 288,22">
 
 9. after: click at 289,26<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 289,26">

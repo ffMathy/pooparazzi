@@ -1,6 +1,6 @@
 # Introduction · back turns to the page before
 
-✅ **Holds.** After tapping the in-screen Back on the second page (Sleep), the first page shows again: heading "Welcome to Pooparazzi" with its paragraph, the screen reader reads "Page 1 of 6", and Back is now disabled.
+✅ **Holds.** After I tapped Next to reach page 2 (Sleep) and then tapped the in-screen Back, the first page shows again: the heading reads "Welcome to Pooparazzi" with its paragraph, the screen reader reads "Page 1 of 6", and Back is disabled again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,6 +27,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 159,605<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 159,605">
 
-**The screen it ended on**, after: click at 159,651
+**The screen it ended on**, after: click at 159,650
 
 <img src="final.png" width="512" alt="back turns to the page before: the final screen">
