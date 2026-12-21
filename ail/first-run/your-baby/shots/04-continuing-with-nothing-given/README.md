@@ -1,6 +1,6 @@
 # YourBaby · continuing with nothing given
 
-✅ **Holds.** I tapped Continue on Your baby with no name and no birth date. The introduction followed, and after I skipped it, Home's top bar reads "Baby" (the screen reader also reads "Baby").
+✅ **Holds.** After I tapped Continue on Your baby with no name typed and no date picked, the introduction came next, and I skipped it. Home now shows "Baby" in its top bar, and TalkBack also reads "Baby".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -30,6 +30,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 159,377<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,377">
 
-**The screen it ended on**, after: click at 288,22
+**The screen it ended on**, after: click at 288,23
 
 <img src="final.png" width="512" alt="continuing with nothing given: the final screen">

@@ -1,6 +1,6 @@
 # Introduction · back on the first page can't be tapped
 
-✅ **Holds.** On the first page ("Welcome to Pooparazzi", "Page 1 of 6"), the app's TalkBack read-out lists "Skip · button" and "Next · button" with nothing more, so both can be tapped. It also lists "Back · button, disabled": Back is there, keeping its place invisibly under Next, but can't be tapped.
+✅ **Holds.** On the first page, "Welcome to Pooparazzi" (Page 1 of 6), Skip shows at the top and Next is the filled button. The TalkBack readout lists "Skip · button" and "Next · button", both tappable, and "Back · button, disabled". So Back is there, kept in its place under Next, but invisible and can't be tapped.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

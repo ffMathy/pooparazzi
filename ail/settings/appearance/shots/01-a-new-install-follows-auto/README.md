@@ -1,6 +1,6 @@
 # Appearance · a new install follows auto
 
-✅ **Holds.** In Settings on the new install, Appearance offers Auto, Night and Day. Auto is chosen: it has a check and is filled, and TalkBack reads "Auto · selected · radiobutton". Under the group the hint reads "Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme."
+✅ **Holds.** Settings shows Appearance offering Auto, Night and Day. Auto is chosen: it is filled and has a check, and the screen reader reads it as "Auto · selected". Under it the hint reads "Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And under it "Auto uses Night in the evening and at night, while a sleep runs, a
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh US install (New: US), its first run skipped
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,14 +28,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 363,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
 
-3. after: click at 289,27<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 289,27">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 160,429<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
-
-5. after: click at 288,23<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
+4. after: click at 288,22<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
 
 **The screen it ended on**, after: click at 289,27
 

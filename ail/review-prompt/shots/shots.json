@@ -7,10 +7,10 @@
       "file": "01-a-new-install-is-not-asked/final.png",
       "doc": "01-a-new-install-is-not-asked/README.md",
       "ok": true,
-      "why": "After a fresh install (New: US) with the first run skipped and a sleep started and ended, Home was idle for over 1.5 s. Its Today row shows '<1m sleep'. No 'Enjoying Pooparazzi?' dialog shows, and the screen reader list has no such title.",
+      "why": "After a new install with its first run skipped, I started and ended a sleep (Today shows \"<1m sleep\"), then left Home idle for over 1.5 s. Home shows \"Last fed\", \"No feeds yet\", the Today row and the Feed, Diaper and Start sleep buttons, with no dialog over them. The screen reader list has no \"Enjoying Pooparazzi?\" either.",
       "data": [
-        "a new US install with the first run skipped",
-        "one sleep, started and ended at once (under a minute)"
+        "a new US install, first run skipped",
+        "one sleep started and ended at once on Home (under a minute)"
       ],
       "steps": [
         {
@@ -26,7 +26,7 @@
           "file": "01-a-new-install-is-not-asked/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 159,641",
           "file": "01-a-new-install-is-not-asked/step-04.png"
         },
         {
@@ -38,7 +38,7 @@
           "file": "01-a-new-install-is-not-asked/step-06.png"
         },
         {
-          "action": "click at 175,712",
+          "action": "click at 233,647",
           "file": "01-a-new-install-is-not-asked/step-07.png"
         },
         {

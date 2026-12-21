@@ -1,6 +1,6 @@
 # YourBaby · a birth date can't be in the future
 
-✅ **Holds.** The picker opened from "Add birth date" was titled "Birth date" and showed December 2026, the current month. Tomorrow (Dec 21) was read as disabled, so it couldn't be tapped. After tapping Cancel the dialog closed and the pill on Your baby still reads "Add birth date" with the plus icon.
+✅ **Holds.** The picker opened from "Add birth date" was titled "Birth date" and showed the current month, December 2026. The 22nd (tomorrow) and later days were greyed out and couldn't be picked. After tapping Cancel, the pill still reads "+ Add birth date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the pill still reads "Add birth date"
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,11 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 364,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
-3. after: click at 83,203<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 83,203">
-
-4. after: scroll down at 640,300<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 640,300">
+3. after: click at 83,204<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 83,204">
 
 **The screen it ended on**, after: click at 216,438
 

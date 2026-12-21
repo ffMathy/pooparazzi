@@ -1,6 +1,6 @@
 # Settings · back returns to home
 
-✅ **Holds.** Settings had been opened from Home with the Settings button. After one tap on Back, Home shows again: the "Baby" title with the History, Statistics and Settings buttons, "Last fed" with "No feeds yet", Today's counts, and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** After tapping Back in Settings (which had been opened from Home's Settings button), Home shows again: the "Baby" header with the History, Statistics and Settings icons, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. The screen reader reads Home's items.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Home shows again
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,6 +30,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 289,26<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 289,26">
 
-**The screen it ended on**, after: click at 26,26
+4. after: wait 1 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1 s">
+
+5. after: click at 26,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 26,26">
+
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="back returns to home: the final screen">

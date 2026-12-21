@@ -1,6 +1,6 @@
 # Appearance · choosing night
 
-✅ **Holds.** After tapping Night, Night had the check and Auto and Day were plain. I went Back to Home and opened Settings again, and Appearance still shows "✓ Night" filled, with Auto and Day unfilled. The screen-reader list also reads "Night · selected · radiobutton" and plain Auto and Day radiobuttons.
+✅ **Holds.** After tapping Night, Night showed the check and fill while Auto and Day did not. After going Back to Home and opening Settings again, Appearance still shows "✓ Night" as the chosen segment, with Auto and Day unfilled. The screen reader list agrees: "Night · selected · radiobutton", with Auto and Day as plain radiobuttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

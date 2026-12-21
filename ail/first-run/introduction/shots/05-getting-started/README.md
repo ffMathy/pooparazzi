@@ -1,6 +1,6 @@
 # Introduction · getting started
 
-✅ **Holds.** After tapping "Get started" on the introduction's last page ("Always at hand"), Home shows: Last fed "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** After tapping "Get started" on the introduction's last page, the screen shows Home: the Baby header with History, Statistics and Settings, the Last fed card reading "No feeds yet", Today's counts, and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Home shows
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh US install where Your baby was skipped, leading into the first run's introduction
 
 **Steps** (8)
 
