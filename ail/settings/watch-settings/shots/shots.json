@@ -7,7 +7,7 @@
       "file": "01-a-phone-that-can-t-reach-the-watch-servi/final.png",
       "doc": "01-a-phone-that-can-t-reach-the-watch-servi/README.md",
       "ok": true,
-      "why": "In Settings, after the new US install with its first run skipped, the Watch group reads \"Couldn't save · Tap to retry\" in red with the watch icon. The \"Sync now\" button is under it, and \"No watch yet\" is nowhere in the Watch section. I didn't catch the brief \"Syncing with watch…\" line before the attempt finished; the scenario only gives it in brackets.",
+      "why": "In Settings, after the app tried to sync, the Watch group reads \"Couldn't save · Tap to retry\" in the error color, with the \"Sync now\" pill under it. \"No watch yet\" is not shown in the Watch section or anywhere on the screen. I did not watch the brief \"Syncing with watch…\" phase.",
       "steps": [
         {
           "action": "click at 365,712",
@@ -22,7 +22,7 @@
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-03.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 289,27",
           "file": "01-a-phone-that-can-t-reach-the-watch-servi/step-04.png"
         },
         {
@@ -37,10 +37,10 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "Settings shows \"On the watch face\" listing \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", with the hint \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. All three were ticked on the screen before the tap (step 6). After one tap on \"Next poop\" its box is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "Under \"On the watch face\" the screen lists \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked after the scroll, with the hint \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After tapping \"Next poop\" its box is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 363,712",
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
@@ -60,7 +60,7 @@
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "click at 159,493",
+          "action": "click at 160,484",
           "file": "02-what-the-watch-face-shows/step-06.png"
         }
       ]

@@ -7,7 +7,10 @@
       "file": "01-notifications-not-allowed-yet/final.png",
       "doc": "01-notifications-not-allowed-yet/README.md",
       "ok": true,
-      "why": "On a new install (New: US, first run skipped), Settings shows the Notifications row \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\" the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Under them is the hint \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "why": "After a new US install with its first run skipped, Settings shows the Notifications row reading \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\" the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Under them is the hint \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "data": [
+        "a new install (New: US) whose first run was skipped and which was never allowed to notify"
+      ],
       "steps": [
         {
           "action": "click at 364,712",
@@ -22,7 +25,7 @@
           "file": "01-notifications-not-allowed-yet/step-03.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 289,27",
           "file": "01-notifications-not-allowed-yet/step-04.png"
         },
         {

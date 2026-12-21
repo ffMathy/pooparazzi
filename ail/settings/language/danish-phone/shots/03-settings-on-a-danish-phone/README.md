@@ -1,6 +1,6 @@
 # DanishPhone · settings on a danish phone
 
-✅ **Holds.** Indstillinger opened after the first run was skipped. Scrolling through it showed the sections "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" and "Om". The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." (also in the screen reader list). The footer on this screen reads "Lavet med ❤️ af en far i Aarhus" over "Pooparazzi er open source".
+✅ **Holds.** After skipping the introduction and the baby screen, Indstillinger opened. Scrolling through it showed the sections "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" and "Om". The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." The footer now reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er open source".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And the footer reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er op
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh install on a Danish phone, with the introduction and the baby screen skipped
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,15 +35,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 266,22<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 266,22">
 
-5. after: wait 2 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 2 s">
+5. after: click at 289,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
 
-6. after: click at 289,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 289,26">
+6. after: scroll down at 160,500<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 160,500">
 
-7. after: scroll down at 159,450<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 159,450">
-
-**The screen it ended on**, after: scroll down at 159,450
+**The screen it ended on**, after: scroll down at 160,500
 
 <img src="final.png" width="512" alt="settings on a danish phone: the final screen">

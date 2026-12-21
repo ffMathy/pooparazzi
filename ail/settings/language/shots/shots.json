@@ -7,13 +7,10 @@
       "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
       "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
       "ok": true,
-      "why": "After a new US install (English phone) with the first run skipped, Settings shows Language offering \"System default\", \"English\" and \"Dansk\"; only \"System default\" has its radio filled.",
-      "data": [
-        "a new install on a US phone (New: US), its first run skipped"
-      ],
+      "why": "After a new install on a US (English) phone with the first run skipped, Settings shows the Language section with three rows: \"System default\" (its radio filled, so chosen), \"English\" and \"Dansk\" (radios empty).",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 364,712",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
         },
         {
@@ -25,7 +22,7 @@
           "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
         },
         {
-          "action": "click at 288,27",
+          "action": "click at 289,27",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
         },
         {
@@ -40,10 +37,10 @@
       "file": "02-choosing-dansk/final.png",
       "doc": "02-choosing-dansk/README.md",
       "ok": true,
-      "why": "After tapping Dansk, the Language section shows the Dansk row with its radio filled. The 'System default' and 'English' radios are empty, so Dansk is chosen.",
+      "why": "After tapping Dansk, the Language list shows Dansk's radio button filled. System default and English are empty. The close-up also shows Dansk with a filled radio. The scenario says Dansk is chosen.",
       "steps": [
         {
-          "action": "click at 151,430",
+          "action": "wait 1.5 s",
           "file": "02-choosing-dansk/step-01.png"
         }
       ]

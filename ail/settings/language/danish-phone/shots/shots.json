@@ -7,7 +7,7 @@
       "file": "01-your-baby-on-a-danish-phone/final.png",
       "doc": "01-your-baby-on-a-danish-phone/README.md",
       "ok": true,
-      "why": "On a new install set to Danish (New: Denmark), the app opened on \"Dit barn\" over \"Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn.\" It offered Navn, Tilføj fødselsdato, Fortsæt and Spring over for nu. After tapping Tilføj fødselsdato, picking today (21) and tapping OK, the pill reads \"Født 21. dec. 2026\". That is today in the format the spec gives, \"Født 27. nov. 2026\".",
+      "why": "On a new install on a Danish phone, the first screen read \"Dit barn\" over \"Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn.\" It offered \"Navn\", \"Tilføj fødselsdato\", \"Fortsæt\" and \"Spring over for nu\". After tapping \"Tilføj fødselsdato\", picking today and tapping OK, the pill reads \"Født 21. dec. 2026\": today's date in the same Danish medium form as the spec's \"Født 27. nov. 2026\".",
       "steps": [
         {
           "action": "click at 528,712",
@@ -33,10 +33,7 @@
       "file": "02-the-introduction-on-a-danish-phone/final.png",
       "doc": "02-the-introduction-on-a-danish-phone/README.md",
       "ok": true,
-      "why": "After five taps on \"Næste\" the pages read in order: \"Velkommen til Pooparazzi\" (Side 1 af 6), \"Søvn\" (Side 2 af 6), \"Måltider og bleskift\" (Side 3 af 6), \"Ret hvad som helst\" (Side 4 af 6), \"Hvad kommer nu\" (Side 5 af 6) and \"Altid ved hånden\" (Side 6 af 6). The last page offers \"Kom i gang\" and \"Tilbage\"; the screen-reader list confirms there is no \"Spring over\".",
-      "data": [
-        "a fresh install on a Danish phone (New: Denmark), with \"Dit barn\" skipped via \"Spring over for nu\""
-      ],
+      "why": "After five taps on \"Næste\" from \"Velkommen til Pooparazzi\", the pages went through \"Søvn\", \"Måltider og bleskift\", \"Ret hvad som helst\" and \"Hvad kommer nu\" to the last page, \"Altid ved hånden\". The screen reader reads its dots as \"Side 6 af 6\". That page offers \"Kom i gang\" (and \"Tilbage\"); \"Spring over\" is no longer shown or spoken.",
       "steps": [
         {
           "action": "click at 528,712",
@@ -74,7 +71,10 @@
       "file": "03-settings-on-a-danish-phone/final.png",
       "doc": "03-settings-on-a-danish-phone/README.md",
       "ok": true,
-      "why": "Indstillinger opened after the first run was skipped. Scrolling through it showed the sections \"Konto\", \"Barn\", \"Udseende\", \"Sprog\", \"Ur\", \"Notifikationer\" and \"Om\". The account reads \"Backup er ikke sat op i denne version. Alt gemmes på denne telefon.\" (also in the screen reader list). The footer on this screen reads \"Lavet med ❤️ af en far i Aarhus\" over \"Pooparazzi er open source\".",
+      "why": "After skipping the introduction and the baby screen, Indstillinger opened. Scrolling through it showed the sections \"Konto\", \"Barn\", \"Udseende\", \"Sprog\", \"Ur\", \"Notifikationer\" and \"Om\". The account reads \"Backup er ikke sat op i denne version. Alt gemmes på denne telefon.\" The footer now reads \"Lavet med ❤️ af en far i Aarhus\" and \"Pooparazzi er open source\".",
+      "data": [
+        "a fresh install on a Danish phone, with the introduction and the baby screen skipped"
+      ],
       "steps": [
         {
           "action": "click at 528,712",
@@ -89,20 +89,16 @@
           "file": "03-settings-on-a-danish-phone/step-03.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 289,26",
           "file": "03-settings-on-a-danish-phone/step-04.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "scroll down at 160,500",
           "file": "03-settings-on-a-danish-phone/step-05.png"
         },
         {
-          "action": "scroll down at 159,450",
+          "action": "scroll down at 160,500",
           "file": "03-settings-on-a-danish-phone/step-06.png"
-        },
-        {
-          "action": "scroll down at 159,450",
-          "file": "03-settings-on-a-danish-phone/step-07.png"
         }
       ]
     },
@@ -112,10 +108,10 @@
       "file": "04-adding-and-removing-a-baby-in-danish/final.png",
       "doc": "04-adding-and-removing-a-baby-in-danish/README.md",
       "ok": true,
-      "why": "After adding Ida, the section read \"Børn\" and TalkBack spoke the buttons \"Fjern Baby 1\" and \"Fjern Ida\". Tapping Fjern Ida opened a dialog: \"Fjern Ida?\", \"Barnets log bliver slettet fra telefonen og dit ur. Det kan ikke fortrydes.\", with \"Annuller\" and \"Fjern\" buttons.",
+      "why": "The section heading reads \"Børn\". TalkBack reads \"Fjern Baby 1 · button\" and \"Fjern Ida · button\" (Baby 1's name field is empty; Ida's reads \"Navn, Ida\"). After tapping Fjern Ida, a dialog shows \"Fjern Ida?\" with \"Barnets log bliver slettet fra telefonen og dit ur. Det kan ikke fortrydes.\", plus \"Annuller\" and \"Fjern\".",
       "data": [
         "typed “Ida”",
-        "a second baby named \"Ida\", added beside the unnamed Baby 1 on a Danish phone"
+        "a second baby named \"Ida\", added beside the unnamed Baby 1 (left in place: the Fjern dialog is still open)"
       ],
       "steps": [
         {
@@ -123,20 +119,28 @@
           "file": "04-adding-and-removing-a-baby-in-danish/step-01.png"
         },
         {
-          "action": "click at 77,318",
+          "action": "scroll up at 160,300",
           "file": "04-adding-and-removing-a-baby-in-danish/step-02.png"
         },
         {
-          "action": "type “Ida” at 159,89",
+          "action": "click at 77,318",
           "file": "04-adding-and-removing-a-baby-in-danish/step-03.png"
         },
         {
-          "action": "click at 273,271",
+          "action": "type “Ida” at 159,89",
           "file": "04-adding-and-removing-a-baby-in-danish/step-04.png"
         },
         {
-          "action": "click at 283,334",
+          "action": "click at 273,271",
           "file": "04-adding-and-removing-a-baby-in-danish/step-05.png"
+        },
+        {
+          "action": "click at 283,334",
+          "file": "04-adding-and-removing-a-baby-in-danish/step-06.png"
+        },
+        {
+          "action": "scroll down at 650,150",
+          "file": "04-adding-and-removing-a-baby-in-danish/step-07.png"
         }
       ]
     }

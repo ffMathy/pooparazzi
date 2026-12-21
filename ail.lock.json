@@ -4,7 +4,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "4f9361ebd99987923a2a8b6089dd52c187fc4a718c6aab5d2c48206844e7b307",
+      "key": "bcb75b1316457092ac28c1a48c69c6291daf3cc3eb1d0a527bdf50f8827c0909",
       "tests": [
         "what about offers",
         "the font licences"
@@ -47,7 +47,7 @@
       ]
     },
     "Babies": {
-      "key": "f557520565bdde845e5cbd16c0b673097deba7bece52ea840e8dbf4110e84dbf",
+      "key": "026edd1e218eb44628bff43d00a3d70aab79521213b55bd496ced24242649749",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",
@@ -112,7 +112,7 @@
       ]
     },
     "DanishPhone": {
-      "key": "d22ec2edddf9198cb1b17f92c408b99afc5a1d4f18564bf5346e888975ef7c44",
+      "key": "6ac5f2398f47ccae7816ffad98237d08e82715308f65ead2066abebf05d44572",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -315,7 +315,7 @@
       ]
     },
     "Language": {
-      "key": "2f18ad7282d2cd6a92528c439c910958603aec669242ed6540546684edd029ff",
+      "key": "87fb9d27a606dacea71bf21219b05c52ad03bca4ad55290983133e844c2c71f1",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -387,7 +387,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "32160a933e5eb8438d3f7b96510116b913204ba4fef521c84e4db34ec244065e",
+      "key": "df0930108b65b454dac902920f555e55c970bbba00ea5866b615c1ce303a8015",
       "tests": [
         "notifications not allowed yet"
       ]
@@ -837,7 +837,7 @@
       ]
     },
     "WatchSettings": {
-      "key": "a2f496576c86ecab1584adfc01fbb51b014d424e16f656fea17aafacef2d1bb2",
+      "key": "7e476f48d355b2fa2128089646e52a190b3c7c65cadf58feecf59fe90c2d3c7e",
       "tests": [
         "a phone that can't reach the watch service",
         "what the watch face shows"

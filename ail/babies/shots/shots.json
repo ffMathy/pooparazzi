@@ -7,10 +7,10 @@
       "file": "01-naming-the-baby-in-settings/final.png",
       "doc": "01-naming-the-baby-in-settings/README.md",
       "ok": true,
-      "why": "After typing \"Noa\" into Settings › Baby › Name and going back, Home's top bar reads \"Noa\". The screen reader also lists \"Noa\" after the Settings button.",
+      "why": "After typing \"Noa\" into Settings › Baby › Name on a fresh install with its first run skipped, and going back, Home's top bar reads \"Noa\". The screen reader also reads \"Noa\" right after the Settings button.",
       "data": [
         "typed “Noa”",
-        "a fresh US install with its first run skipped, one baby named \"Noa\" in Settings"
+        "a fresh US install with its first run skipped and one baby, named \"Noa\" in Settings"
       ],
       "steps": [
         {
@@ -26,7 +26,7 @@
           "file": "01-naming-the-baby-in-settings/step-03.png"
         },
         {
-          "action": "click at 288,26",
+          "action": "click at 289,26",
           "file": "01-naming-the-baby-in-settings/step-04.png"
         },
         {
@@ -45,7 +45,7 @@
       "file": "02-one-baby-has-no-remove-button/final.png",
       "doc": "02-one-baby-has-no-remove-button/README.md",
       "ok": true,
-      "why": "Settings shows the section \"Baby\" with one Name field (\"Noa\") and no remove button. Below it are the \"Add birth date\" and \"Add a baby\" pills, then \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
+      "why": "Settings shows the section heading \"Baby\" with a single Name field (holding \"Noa\") and no remove button beside it. Under the field are the \"Add birth date\" pill and the \"Add a baby\" pill. Below those it reads \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\" The screen-reader list confirms the same order.",
       "steps": [
         {
           "action": "click at 289,27",
@@ -63,7 +63,7 @@
       "file": "03-giving-and-removing-a-birth-date-in-sett/final.png",
       "doc": "03-giving-and-removing-a-birth-date-in-sett/README.md",
       "ok": true,
-      "why": "After picking today (21) and OK, the pill read \"Born Dec 21, 2026\" and the why line was gone. After tapping that pill and Remove, the pill now reads \"Add birth date\" again, and the why line is shown again under \"Add a baby\".",
+      "why": "After picking today and OK the pill read \"Born Dec 21, 2026\" and the why line was gone. After tapping the pill and then Remove, the pill now reads \"Add birth date\" again, and the why line is back.",
       "steps": [
         {
           "action": "click at 83,274",

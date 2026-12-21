@@ -1,6 +1,6 @@
 # DanishPhone · your baby on a danish phone
 
-✅ **Holds.** On a new install set to Danish (New: Denmark), the app opened on "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn." It offered Navn, Tilføj fødselsdato, Fortsæt and Spring over for nu. After tapping Tilføj fødselsdato, picking today (21) and tapping OK, the pill reads "Født 21. dec. 2026". That is today in the format the spec gives, "Født 27. nov. 2026".
+✅ **Holds.** On a new install on a Danish phone, the first screen read "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn." It offered "Navn", "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After tapping "Tilføj fødselsdato", picking today and tapping OK, the pill reads "Født 21. dec. 2026": today's date in the same Danish medium form as the spec's "Født 27. nov. 2026".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
