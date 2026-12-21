@@ -1,6 +1,6 @@
 # EditSheet · nudges add up and back
 
-✅ **Holds.** After −5m once and +1m five times under Fell asleep, the Edit sleep sheet shows Fell asleep "1:00 PM" with no "was" text beside it, and the duration row reads "Duration 1h 00m" with no " · was" part.
+✅ **Holds.** Under Fell asleep the sheet reads "1:00 PM" again with no "was" beside it. The duration row reads "Duration 1h 00m" with no " · was" part. Woke up still reads 2:00 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Fell asleep reads 1:00 PM again, with no "was", and "Duration 1h 00m"
 
 **Test data**
 
-- a fresh US install with a sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM
+- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, logged with "sleep 1d 13:00 to 1d 14:00" and New: US
 
 **Steps** (14)
 
@@ -33,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 36,78<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
 
-5. after: click at 159,297<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,297">
+5. after: click at 158,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 158,298">
 
 6. after: click at 52,234<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 52,234">
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 60,614<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 60,614">
 
-9. after: click at 159,297<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 159,297">
+9. after: click at 158,298<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 158,298">
 
 10. after: click at 52,234<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 52,234">

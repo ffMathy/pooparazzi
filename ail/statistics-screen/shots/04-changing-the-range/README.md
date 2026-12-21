@@ -1,6 +1,6 @@
 # StatisticsScreen · changing the range
 
-✅ **Holds.** The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and "Choose dates…". Picking Last 7 days made the range read "Last 7 days", spoken with 14 to 20 December and "3 of 7 days logged". With All days chosen, TalkBack now reads "All days, 18 December to 20 December · button" with no days-logged count. Logging began 17 Dec, a day left out as partial, so 18 Dec is the first counted day and 20 Dec is yesterday.
+✅ **Holds.** The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and "Choose dates…". After choosing Last 7 days the chip read "Last 7 days", spoken "…14 December to 20 December, 3 of 7 days logged". After choosing All days, TalkBack now reads "All days, 18 December to 20 December · button". That runs from the first counted day (17 December, the first logged day, is left out) to yesterday (today is Mon 21 Dec), with no days-logged count.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And All days is spoken with the first counted day and yesterday, and no days-log
 
 **Test data**
 
-- typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”
-- on each of the four days 17–20 Dec: a feed at 08:00, a bottle at 11:00, a pee diaper at 09:00 (pee+poop on 17 and 19 Dec) and a sleep from 12:00 to 13:30, with today Mon 21 Dec
+- typed “feed 4d 08:00; feed 3d 08:00; feed 2d 0…”
+- a new US install with four days logged, 4 to 1 days ago: a feed at 8:00 (it failed on the 4-days-ago day), a bottle at 11:00, a pee diaper at 9:00 (pee + poop 4 and 2 days ago), and a sleep from 12:00 to 13:30
 
 **Steps** (7)
 
@@ -27,14 +27,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526">
+2. after: type “feed 4d 08:00; feed 3d 08:00; feed 2d 0…” at 640,519<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 3d 08:00; feed 2d 0…” at 640,519">
 
 3. after: click at 364,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 364,712">
 
-4. after: click at 246,26<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 246,26">
+4. after: click at 247,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 247,27">
 
 5. after: click at 86,78<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 86,78">
@@ -45,6 +45,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 86,78<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 86,78">
 
-**The screen it ended on**, after: click at 93,242
+**The screen it ended on**, after: click at 92,242
 
 <img src="final.png" width="512" alt="changing the range: the final screen">

@@ -1,6 +1,6 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** History opened with a Back button and a 'Statistics' button. The day reads 'Today · Mon 21 Dec'. TalkBack reads 'Previous day · button, disabled' and 'Next day · button, disabled'. The counts show 0 feeds, 0 pee, 0 poop and '&lt;1m' sleep, spoken 'Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep'. The list reads 'Nothing logged on this day.', with the 'Add entry' button.
+✅ **Holds.** The "History" screen is open with a Back button and a "Statistics" button, on "Today · Mon 21 Dec" (today is Mon 21 Dec). TalkBack reads "Previous day · button, disabled" and "Next day · button, disabled". The counts show 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day." and the "Add entry" button is shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 364,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">

@@ -1,6 +1,6 @@
 # EditSheet · waking up before falling asleep can't be saved
 
-✅ **Holds.** With Woke up set to 12:00 PM ("was 2:00 PM") on yesterday's sleep, the sheet reads "Waking up must come after falling asleep." in red and "Duration &lt;1m · was 1h 00m". Save is greyed out, and tapping it left the sheet open with nothing saved.
+✅ **Holds.** Woke up now reads 12:00 PM (was 2:00 PM). The sheet shows "Waking up must come after falling asleep." and "Duration &lt;1m · was 1h 00m". The Save button is greyed out (disabled) beside Cancel.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,24 +16,21 @@ And Save can't be tapped
 
 **Test data**
 
-- a sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, using the harness box "sleep 1d 13:00 to 1d 14:00"
+- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, logged with "sleep 1d 13:00 to 1d 14:00"
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 146,335<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 146,335">
+2. after: click at 159,335<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,335">
 
 3. after: click at 159,151<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,151">
 
-4. after: click at 250,377<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 250,377">
-
-**The screen it ended on**, after: click at 233,614
+**The screen it ended on**, after: click at 250,377
 
 <img src="final.png" width="512" alt="waking up before falling asleep can't be saved: the final screen">

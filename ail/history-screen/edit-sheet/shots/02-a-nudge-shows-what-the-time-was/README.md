@@ -1,6 +1,6 @@
 # EditSheet · a nudge shows what the time was
 
-✅ **Holds.** After one tap on −5m under Fell asleep, the sheet showed 12:55 PM with "was 1:00 PM" and "Duration 1h 05m · was 1h 00m". After tapping Save, the sheet closed and yesterday's History row reads "Sleep · 1h 05m" over "12:55 PM – 2:00 PM".
+✅ **Holds.** After one tap on −5m under Fell asleep, the sheet showed Fell asleep 12:55 PM with "was 1:00 PM" and "Duration 1h 05m · was 1h 00m". After Save, the sheet closed and yesterday's History row reads "Sleep · 1h 05m" over "12:55 PM – 2:00 PM", with 1h 05m sleep in the day's totals.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Save lists "Sleep · 1h 05m" over "12:55 PM – 2:00 PM"
 
 **Test data**
 
-- a sleep yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, logged with the test panel as "sleep 1d 13:00 to 1d 14:00"
+- a sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, through the test panel's log box "sleep 1d 13:00 to 1d 14:00"
 
 **Steps** (2)
 
@@ -28,6 +28,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 52,234<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 52,234">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 233,614
 
 <img src="final.png" width="512" alt="a nudge shows what the time was: the final screen">

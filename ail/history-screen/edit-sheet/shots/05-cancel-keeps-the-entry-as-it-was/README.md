@@ -1,6 +1,6 @@
 # EditSheet · Cancel keeps the entry as it was
 
-✅ **Holds.** After tapping Cancel on the Edit sleep sheet with Fell asleep nudged −5m, the sheet is closed. The History list for Yesterday · Sun 20 Dec still shows the row "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", and the summary shows 1h 00m sleep.
+✅ **Holds.** After Cancel the edit sheet has closed and History is back on "Yesterday · Sun 20 Dec". Its row still reads "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", and the totals show 1h 00m sleep, so the −5m nudge was not saved.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the sheet closes and the row still reads "Sleep · 1h 00m" over "1:00 PM �
 
 **Test data**
 
-- a sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM, on a fresh US install
+- a sleep logged yesterday (Sun 20 Dec) from 1:00 PM to 2:00 PM
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,9 +38,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 6. after: click at 52,234<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 52,234">
-
-7. after: click at 60,614<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 60,614">
 
 **The screen it ended on**, after: wait 1.5 s
 

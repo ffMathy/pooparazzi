@@ -148,7 +148,7 @@
       ]
     },
     "EditDiaper": {
-      "key": "aa994746342c75859f03e441f828b8a636f19548aaf09c731e2705d02fd17b0d",
+      "key": "0dd7bc247485c92dff6166ab9aee658100bd93bccd3ecc1ae4e8470256212d04",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -156,7 +156,7 @@
       ]
     },
     "EditFeed": {
-      "key": "0dd94952a607ee1a2230f8dbc8ef1f3156350ab0ec32dfc3d8a9c566644838d6",
+      "key": "3bdb3883e413f06f00591b7be5eff9351136a74633b2e8ae99943f695e2f5a4b",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -165,7 +165,7 @@
       ]
     },
     "EditSheet": {
-      "key": "4c4612ef2433c2f1c82b8a80b3c865df2023ee720a22bdb148f416da0e65ba53",
+      "key": "d4ea7f8e2ba21130a5fad743549178a7cb4b6cc3c714f8832086d8de88334000",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -266,7 +266,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "dd7c5e5795b925c9cde1ae6ab7497cf165270444ca530a892c1ce2128c964162",
+      "key": "49c41cc794e4976d794a6943fc62f3e8217f664804d6e8d852957b3d2d61d3a1",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
@@ -581,7 +581,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "df5403083d424c0dca1f9eebef5abc2455c761bda8b743b342bd39ff327c77bc",
+      "key": "e93ba694eb9c87b8cfaeca9fb2f85cbaf996423410e70af26d6ef0e6205d344f",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",
