@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Runs `ail build` in GitHub Actions (.github/workflows/ail.yml), in batches, committing and pushing the lock and the
-# screenshots after each batch: a full pass over every node takes longer than one job may run, and a run that stops
-# loses nothing, since the next run skips every node whose checks already passed (ail.lock.json).
+# Runs `ail build` in batches, committing and pushing the lock and the screenshots after each batch: a full pass over
+# every node takes hours, and a run that stops (a container that restarts) loses nothing, since the next run skips
+# every node whose checks already passed (ail.lock.json).
 #
 #   scripts/ail/ci-build.sh [Node…]
 #
 # With no nodes, it takes every node `ail owed` lists, BATCH at a time (default 6), and starts no batch once
-# BUDGET_MINUTES (default 300) have gone by. Needs AIL (the path of ail's cli.ts) and, for the agent, either
-# ANTHROPIC_API_KEY or Claude Code logged in (CLAUDE_CODE_OAUTH_TOKEN).
+# BUDGET_MINUTES (default 300) have gone by. Needs AIL (the path of ail's cli.ts) and, for the agent, the
+# Claude Code it runs in.
 set -uo pipefail
 cd "$(dirname "$0")/../.."
 : "${AIL:?the path of src/cli.ts in ail}"
