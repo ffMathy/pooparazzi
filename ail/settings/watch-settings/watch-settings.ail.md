@@ -8,10 +8,10 @@ node WatchSettings : flow   level: 2-experience
   why   A parent with a watch needs to see that it is in step with the phone, and a
         parent without one should learn that there is a watch app.   <- Settings
   what
-    Scenario: a phone that can't reach the watch service
-      Given a new install, its first run skipped, on a phone whose watch service fails
+    Scenario: a phone with its watch
+      Given a new install, its first run skipped, on a phone with its watch
       When the parent opens Settings
-      Then once it has tried, Watch reads "Couldn't save · Tap to retry" (while trying, "Syncing with watch…"), with "Sync now" and no "No watch yet"
+      Then once the watch has answered, Watch reads "Synced with watch ·" and a time, with "Sync now" and no "No watch yet"
     Scenario: what the watch face shows
       Given Settings on a new install
       Then "On the watch face" lists "Next feed", "Next poop" and "Next sleep and wake-up", all ticked
@@ -21,12 +21,12 @@ node WatchSettings : flow   level: 2-experience
   how
     decide the line says how the phone and the watch are getting on: "Synced with watch · 14:31", "Syncing with watch…", "Saved on phone · will sync" (the watch out of reach) or "Couldn't save · Tap to retry", always with "Sync now"
       because the parent must see that a log reached the other device, and be able to retry (DESIGN_SPEC §4.5)
-    decide without a watch or Google Play services the line is replaced by "No watch yet" and "Pooparazzi has a Wear OS watch app too. If you get a watch, log with a tap from your wrist; it syncs with this phone."
+    decide without a watch or Google Play services, and when the watch service fails before the phone has found a watch, the line is replaced by "No watch yet" and "Pooparazzi has a Wear OS watch app too. If you get a watch, log with a tap from your wrist; it syncs with this phone."
       because a parent without a watch should learn there is a watch app, not read an error (commit 88c22fa)
     decide a connected watch without Pooparazzi gets "Install on your watch" ("Pooparazzi isn't on your watch yet. Opens Google Play on the watch."), in place of "No watch yet" or after the line when another watch has the app; a tap opens its Play Store page on the watch and a toast says "Check your watch to install Pooparazzi." or "Couldn't reach your watch. Install Pooparazzi from Google Play on the watch."; asked again whenever Settings comes back to the front
       because the row should go away once the app is installed (commit f253184)
-    decide the JVM phone has a failing watch service (Google Play services can't run there), so the checks see the error line; "No watch yet" and "Install on your watch" need a phone with Google Play services
-      because the checks run the real app under Robolectric, without Google Play services (driven 2026-11-27)
+    decide "Syncing with watch…" and "Couldn't save · Tap to retry" come only after the phone has found its watch (connected or away) since the app started
+      because the owner, 2026-12-23: a phone with no watch shows no watch icon (TopBar), and this line says the same
     decide every estimate is ticked until the parent unticks some; the choice is synced to the watch, whose face shows the earliest of those ticked
       because they choose what the watch's ongoing activity shows (DESIGN_SPEC §3.3.5, §3.8)
   look
@@ -55,8 +55,7 @@ node WatchSettings : flow   level: 2-experience
     docs/design/DESIGN_SPEC.md §3.3.5 (Watch), §3.8, §4.5 (sync status)
     git log: 88c22fa "Settings › Watch: without a watch, say Pooparazzi has a watch app", f253184 "Settings › Watch:
       offer to install Pooparazzi on a watch without it"
-    driven on Robolectric, 2026-11-27: "Syncing with watch…", then "Couldn't save · Tap to retry" (Google Play
-      services' wearable API fails to load on the JVM), Sync now, the three ticks, Next poop unticked
+    driven on Robolectric, 2026-11-27: Sync now, the three ticks, Next poop unticked
     app/src/main/kotlin/com/ffmathy/pooparazzi/phone/ui/settings/SettingsScreen.kt, the sync row and the watch face group
     app/src/main/kotlin/com/ffmathy/pooparazzi/phone/watch/WatchInstall.kt
     core/src/main/kotlin/com/ffmathy/pooparazzi/core/sync/EntrySync.kt, the sync states

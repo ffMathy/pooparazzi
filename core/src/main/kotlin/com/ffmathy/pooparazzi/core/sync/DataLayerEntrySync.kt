@@ -32,7 +32,12 @@ class DataLayerEntrySync internal constructor(
 
     constructor(context: Context, clock: Clock = SystemClock) : this(DataLayerOverride.instance ?: PlayServicesDataLayer(context), clock)
 
-    private val state = MutableStateFlow<SyncStatus>(SyncStatus.Pending)
+    // No icon until a watch (or phone) is known: a device that never had one shows none (DESIGN_SPEC §4.5).
+    private val state = MutableStateFlow<SyncStatus>(SyncStatus.Unavailable)
+
+    /** Whether the other device has been seen, connected or away, since this process began. */
+    @Volatile
+    private var peerKnown = false
     override val status: StateFlow<SyncStatus> = state.asStateFlow()
 
     @Volatile
@@ -50,7 +55,7 @@ class DataLayerEntrySync internal constructor(
 
     override suspend fun pullAll(): Int {
         val sink = sink ?: return 0
-        if (state.value !is SyncStatus.Synced) state.value = SyncStatus.Pending
+        if (peerKnown && state.value !is SyncStatus.Synced) state.value = SyncStatus.Pending
         val items = attempt { dataLayer.items(SyncPaths.ENTRIES) + dataLayer.items(SyncPaths.SETTINGS) } ?: return 0
         val applied = merge(items, sink)
         refreshStatus()
@@ -70,6 +75,7 @@ class DataLayerEntrySync internal constructor(
         // deleted, whose deletion the other device must get. Without this they waited for the next process start.
         safe { sink.pushPendingEntries() }
         // Something just arrived from the other device, so it is connected.
+        peerKnown = true
         state.value = SyncStatus.Synced(clock.now())
         return applied
     }
@@ -84,6 +90,7 @@ class DataLayerEntrySync internal constructor(
     /** Re-reads whether the other device is reachable and updates [status]. */
     suspend fun refreshStatus() {
         val peers = attempt { dataLayer.peerState() } ?: return
+        if (peers != PeerState.NONE) peerKnown = true
         state.value = when (peers) {
             PeerState.CONNECTED -> SyncStatus.Synced(clock.now())
             PeerState.DISCONNECTED -> SyncStatus.Offline
@@ -136,7 +143,8 @@ class DataLayerEntrySync internal constructor(
     } catch (e: Throwable) {
         if (e is VirtualMachineError) throw e
         Log.w(TAG, "Wearable call failed", e)
-        if (reportFailure) state.value = if (isWearableUnavailable(e)) SyncStatus.Unavailable else SyncStatus.Error
+        // A failure says nothing about a device that was never seen: without one there is no icon to turn into an error.
+        if (reportFailure) state.value = if (!peerKnown || isWearableUnavailable(e)) SyncStatus.Unavailable else SyncStatus.Error
         null
     }
 

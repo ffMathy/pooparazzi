@@ -756,7 +756,7 @@ The state shows as a small icon, never as visible text: the **other device** wit
 | Syncing | `watchPending` · "Syncing with watch…" | `phonePending` in the footer (Logged hides it) · "Syncing with phone…" | "…" |
 | Saved locally | `watchOffline` · "Saved on phone · will sync" | `phoneOffline` · "Saved on watch · will sync" | slash |
 | Error | `watchError` in error colour, a 48 dp retry button · "Couldn't save · Tap to retry" | as saved locally (no error on the watch) | "!" |
-| No watch / phone | no icon | no icon ("Phone app not installed" + "Install on phone" where relevant) | — |
+| No watch / phone | no icon, until the phone has found its watch (connected or away) since the app started, even when the data layer fails | no icon ("Phone app not installed" + "Install on phone" where relevant) | — |
 
 The backup's cloud (phone only, hidden when nobody is signed in or the build has no backend):
 

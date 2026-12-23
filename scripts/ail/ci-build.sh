@@ -33,6 +33,9 @@ for ((i = 0; i < ${#nodes[@]}; i += BATCH)); do
   echo "::group::ail build ${batch[*]}"
   bun "$AIL" build "${batch[@]}" --repairs 0 ${FORCE:+--force} || failed=1
   echo "::endgroup::"
+  # Robolectric unpacks its 205 MB native runtime into a new temp folder for every test JVM and never removes it; a
+  # long run of live devices fills the disk with them. None is in use between batches.
+  find "${TMPDIR:-/tmp}" -maxdepth 1 -name 'robolectric-nativeruntime*' -mmin +5 -exec rm -rf {} + 2>/dev/null || true
   git add -A ail ail.lock.json checks
   if ! git diff --cached --quiet; then
     git commit -q -m "AIL: check ${batch[*]}" -m "Recorded by scripts/ail/ci-build.sh${GITHUB_ACTIONS:+ in GitHub Actions}." \

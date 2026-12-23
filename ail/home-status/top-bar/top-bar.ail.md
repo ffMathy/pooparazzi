@@ -24,8 +24,11 @@ node TopBar : flow   level: 2-experience
     decide with its watch, the watch icon reads "Synced with watch · {time}" once the watch has answered (seen on the
            live phone and watch, 2026-12-23, within about a second of Home)
       because the state is the last time the two devices agreed (DESIGN_SPEC §4.5)
-    decide on a phone with no watch ever paired, the watch icon reads "Syncing with watch…" from the start, and some seconds after a log (anywhere from 1 to over 20) it may turn into the error button "Couldn't save · Tap to retry"
-      because "unknown, confirm with the owner": the design shows no icon without a watch (DESIGN_SPEC §4.5 "No watch / phone: no icon"); seen on Robolectric, where the watch's data layer fails rather than saying it is unavailable; is this what a phone without a watch shows? It is too irregular here to be a checked scenario
+    decide on a phone with no watch, there is no watch icon: it shows only once the phone has found its watch (connected
+           or away) since the app started, and only then can it read "Syncing with watch…" or turn into the error button;
+           a failing data layer with no watch found keeps it hidden
+      because the owner, 2026-12-23: "It should show no watch icon in that case" (DESIGN_SPEC §4.5 "No watch / phone:
+              no icon"); before, a phone with no watch read "Syncing with watch…" and could turn into the error button
     decide History, Statistics and Settings are 48dp icon buttons, in that order, on the name's line
       because Statistics is found without going through History (V1_ADDITIONS §8; commits fd3435a, 2c8bab7)
   look
@@ -45,7 +48,6 @@ node TopBar : flow   level: 2-experience
   sources
     docs/design/DESIGN_SPEC.md §3.3.1 (Top bar), §4.5 (Sync state), §8.2 (lights-down); BABIES_AND_BACKUP.md §2.2, §3.2
     docs/design/V1_ADDITIONS.md §8 (Statistics' placement); commits fd3435a, 2c8bab7, 02d085f
-    driven on Robolectric, 2026-11-27: "Baby", "Syncing with watch…" on a new install, "Couldn't save · Tap to retry" after
-      the first feed; History, Statistics and Settings opened and closed with Back
+    driven on Robolectric, 2026-11-27: "Baby" on a new install; History, Statistics and Settings opened and closed with Back
     app/src/main/kotlin/com/ffmathy/pooparazzi/phone/ui/home/HomeTopBar.kt, ui/components/SyncIcons.kt
 ```
