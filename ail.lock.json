@@ -683,27 +683,12 @@
       ]
     },
     "Watch": {
-      "key": "a4decaffd408ac4b70b3738639454a3915f13bc2b63f629d6c68039bcd3e5f27",
-      "elsewhere": [
-        {
-          "test": "a fresh watch has nothing logged",
-          "needs": "A Wear OS watch or emulator running the Pooparazzi watch app, freshly installed"
-        },
-        {
-          "test": "main shows how long since the last feed and diaper",
-          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi watch app installed"
-        },
-        {
-          "test": "main while the baby sleeps",
-          "needs": "the Pooparazzi Wear OS watch app on a watch (or Wear OS emulator)"
-        },
-        {
-          "test": "main after waking up",
-          "needs": "the Pooparazzi Wear OS watch app on a watch or Wear OS emulator"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "0e0620cd63a1696df050ccf9bcbd1548b403d47c737fcebad3898b54ea98046c",
+      "tests": [
+        "a fresh watch has nothing logged",
+        "main shows how long since the last feed and diaper",
+        "main while the baby sleeps",
+        "main after waking up"
       ]
     },
     "WatchBottle": {

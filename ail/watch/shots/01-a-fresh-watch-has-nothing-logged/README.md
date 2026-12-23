@@ -1,6 +1,6 @@
 # Watch · a fresh watch has nothing logged
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After a fresh install of the watch (New watch), the app opened on Main: the Feed row reads "No feeds yet", the Diaper row reads "No diapers yet", the sleep edge button reads only "Start sleep" with no time under it, and the title line between the system time and the Feed row is empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,18 @@ And the title line says nothing
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (2)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="227" alt="a fresh watch has nothing logged: the final screen">
+2. after: click at 912,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 912,712">
+
+**The screen it ended on**, after: click at 572,712
+
+<img src="final.png" width="512" alt="a fresh watch has nothing logged: the final screen">
