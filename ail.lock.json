@@ -319,7 +319,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "b4b1ee401f84cedc3c92e9208289b1b5db90086ad5183723bb2b50cccb2f9f11",
+      "key": "24961b2b2b0319393e0f7ed151e477c9d8a60af219289ec30d2c5206fbe6fd5b",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -329,7 +329,7 @@
       ]
     },
     "HomeStatus": {
-      "key": "109e5dd7bfc4bc56a36b00dc55fd135c3a971db87ddcc321b5a4e669527d4f0c",
+      "key": "89e269cf1a4945377064e2ba0f825531bba2c066b0d2ec9070c5b0b9b2a5f352",
       "tests": [
         "a new install has nothing to show yet"
       ]
@@ -564,7 +564,7 @@
       ]
     },
     "SinceRows": {
-      "key": "3f7a806f547e85449a06c9d8ef2b356bf12e0af0e20aeaf57faa2a3c235109a1",
+      "key": "ed15fdd8313485d0f59e321248816b7fb00e7a9e5f0a8fb3e58cbbd921c2a8ff",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",

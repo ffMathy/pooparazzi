@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp just after a feed
 
-✅ **Holds.** The Lamp reads "Last fed" over "just now" with "7:16 PM" under it, the time the feed was logged. The clock is stepped, so it is still within the feed's minute. TalkBack reads the Lamp as "Last feed, just now, at 7:16 PM · button".
+✅ **Holds.** After logging a feed with Just the time at 1:21 PM, the Lamp reads "Last fed" over "just now" and "1:21 PM", and the screen reader list has "Last feed, just now, at 1:21 PM", matching the feed's time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ And it is spoken "Last feed, just now, at" the feed's time
 
 **Test data**
 
-- a feed logged now (7:15 PM) with Just the time, before the clock was stepped
-- a feed logged now (7:16 PM) with Just the time, on the stepped clock; it is the one the Lamp shows
+- a feed logged now (1:21 PM) with Just the time, on a fresh US install
 
-**Steps** (6)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,18 +27,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 85,553<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 85,553">
 
-3. after: click at 159,641<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,641">
+3. after: scroll down at 160,660<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,660">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
-
-5. after: click at 787,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 787,712">
-
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
-
-**The screen it ended on**, after: click at 159,641
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="the Lamp just after a feed: the final screen">
