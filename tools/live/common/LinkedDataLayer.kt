@@ -26,13 +26,14 @@ class LinkedDataLayer(private val root: File, private val node: String, private 
     private val delivering = AtomicBoolean(false)
 
     override suspend fun put(path: String, data: ByteArray, urgent: Boolean) {
-        val folder = File(root, "items/$node").apply { mkdirs() }
+        // Out of reach, what this device puts waits here (as Play services keeps it) until the devices meet again.
+        val folder = File(root, if (apart) "outbox/$node" else "items/$node").apply { mkdirs() }
         val next = File(folder, ".next-${System.nanoTime()}").apply { writeBytes(data) }
         Files.move(next.toPath(), File(folder, URLEncoder.encode(path, Charsets.UTF_8)).toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
     }
 
     override suspend fun items(pathPrefix: String): List<RemoteItem> =
-        listOf(node, other).flatMap { owner -> stored(owner).filter { it.path.startsWith(pathPrefix) } }
+        (listOf(node, other).flatMap { owner -> stored(owner) } + stored(node, "outbox")).filter { it.path.startsWith(pathPrefix) }
 
     override suspend fun localNodeId(): String = node
 
@@ -40,6 +41,7 @@ class LinkedDataLayer(private val root: File, private val node: String, private 
         val alive = File(root, "alive/$other")
         return when {
             !alive.exists() -> PeerState.NONE
+            apart -> PeerState.DISCONNECTED
             System.currentTimeMillis() - alive.lastModified() < ALIVE_MILLIS -> PeerState.CONNECTED
             else -> PeerState.DISCONNECTED
         }
@@ -61,6 +63,12 @@ class LinkedDataLayer(private val root: File, private val node: String, private 
      * their own, as Play Services calls the listener service, then the after-merge work (the watch's tile).
      */
     fun deliver() {
+        if (apart) return
+        // Back in reach: what waited goes over.
+        File(root, "outbox/$node").listFiles()?.filter { !it.name.startsWith(".") }?.forEach { file ->
+            val folder = File(root, "items/$node").apply { mkdirs() }
+            Files.move(file.toPath(), File(folder, file.name).toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
+        }
         if (delivering.get()) return
         val changed = File(root, "items/$other").listFiles().orEmpty().filter { !it.name.startsWith(".") && seen[it.name] != it.lastModified() }
         if (changed.isEmpty()) return
@@ -83,14 +91,22 @@ class LinkedDataLayer(private val root: File, private val node: String, private 
         }
     }
 
-    private fun stored(owner: String): List<RemoteItem> =
-        File(root, "items/$owner").listFiles().orEmpty().filter { !it.name.startsWith(".") }.mapNotNull { file ->
+    /** Whether the phone is out of the watch's reach (the watch's "Phone" button): both devices see the other away. */
+    var apart: Boolean
+        get() = File(root, "apart").exists()
+        set(value) {
+            if (value) File(root, "apart").createNewFile() else File(root, "apart").delete()
+        }
+
+    private fun stored(owner: String, box: String = "items"): List<RemoteItem> =
+        File(root, "$box/$owner").listFiles().orEmpty().filter { !it.name.startsWith(".") }.mapNotNull { file ->
             runCatching { RemoteItem(URLDecoder.decode(file.name, Charsets.UTF_8), file.readBytes(), owner) }.getOrNull()
         }
 
     /** What [node] put, gone: a new install of it. */
     fun forget(node: String) {
         File(root, "items/$node").deleteRecursively()
+        File(root, "outbox/$node").deleteRecursively()
         if (node == other) seen.clear()
     }
 

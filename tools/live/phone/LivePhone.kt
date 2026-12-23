@@ -186,6 +186,7 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
             LinkedDataLayer(root, "phone", "watch").apply {
                 forget("phone")
                 forget("watch")
+                apart = false
                 File(root, "new-install").writeText(System.currentTimeMillis().toString())
             }
         }

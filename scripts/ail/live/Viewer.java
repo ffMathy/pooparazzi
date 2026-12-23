@@ -25,8 +25,8 @@ public class Viewer {
     };
     static final int[] PHONE_WIDTHS = {60, 34, 60, 64, 68, 132, 96, 56};
     // The watch's: back to the phone, a new install of the watch alone, and its clock.
-    static final String[][] WATCH_BUTTONS = {{"switch", "Phone"}, {"reset", "New watch"}, {"clock", ""}, {"wait", "Wait one step"}};
-    static final int[] WATCH_WIDTHS = {60, 84, 150, 100};
+    static final String[][] WATCH_BUTTONS = {{"switch", "Phone"}, {"reset", "New watch"}, {"apart", ""}, {"clock", ""}, {"wait", "Wait one step"}};
+    static final int[] WATCH_WIDTHS = {60, 84, 140, 150, 100};
     static final int WATCH_SIZE = 454; // the watch at its own pixels (227 dp at xhdpi)
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
@@ -87,7 +87,7 @@ public class Viewer {
         String[][] buttons;
         int[] widths;
         final int panel, zoom, logsH, notesH;
-        final int clockAt, waitAt, weekAt, backupAt, switchAt;
+        final int clockAt, waitAt, weekAt, backupAt, switchAt, apartAt;
         int top; // where the device's screen starts (the watch's sits in the middle of the column)
         Runnable toOther = () -> { };
         long seen, heard, told, read = -1;
@@ -119,9 +119,9 @@ public class Viewer {
             widths = watch ? WATCH_WIDTHS : PHONE_WIDTHS;
             zoom = watch ? 0 : ZOOM;
             logsH = watch ? 0 : LOGS;
-            notesH = watch ? 112 : NOTES;
+            notesH = watch ? 127 : NOTES;
             panel = WINDOW_WIDTH - (watch ? WATCH_SIZE : 319);
-            clockAt = index("clock"); waitAt = index("wait"); weekAt = index("week"); backupAt = index("backup"); switchAt = index("switch");
+            clockAt = index("clock"); waitAt = index("wait"); weekAt = index("week"); backupAt = index("backup"); switchAt = index("switch"); apartAt = index("apart");
             load();
             setFocusable(true);
             MouseAdapter mouse = new MouseAdapter() {
@@ -147,6 +147,7 @@ public class Viewer {
                         if (b >= 0 && b == weekAt) { weekNext = !weekNext; repaint(); return; }
                         if (b >= 0 && b == backupAt) { backupNext = !backupNext; repaint(); return; }
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
+                        if (b >= 0 && b == apartAt) { out.println(apart ? "apart off" : "apart on"); return; }
                         if (b >= 0 && b == clockAt) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b >= 0 && b == waitAt) { if (step > 0) out.println("wait"); }
                         else if (b >= 0 && watch) { out.println("reset"); spoken = java.util.List.of("(a fresh install of the watch: the app starts again)"); repaint(); }
@@ -219,6 +220,7 @@ public class Viewer {
         volatile String region = "en-US";
         volatile boolean week, backup;
         volatile boolean weekNext, backupNext; // what the next New brings, as toggled
+        volatile boolean apart; // the watch's phone out of reach
         volatile int step; // ms per action of the step clock, 0 for real time
 
         void status(File file) {
@@ -228,6 +230,7 @@ public class Viewer {
                 java.util.List<String> rest = java.util.Arrays.asList(words).subList(Math.min(2, words.length), words.length);
                 week = rest.contains("week");
                 backup = rest.contains("backup");
+                apart = rest.contains("apart");
                 step = words.length > 1 && words[1].matches("\\d+") ? Integer.parseInt(words[1]) : 0;
                 repaint();
             } catch (IOException e) { /* being replaced */ }
@@ -341,8 +344,8 @@ public class Viewer {
             g2.fillRect(width, height, panel, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < buttons.length; i++) {
-                String label = i == clockAt ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : buttons[i][1];
-                boolean on = i == clockAt ? step > 0 : i == weekAt ? weekNext : i == backupAt ? backupNext : !watch && buttons[i][0].equals("reset " + region);
+                String label = i == apartAt ? (apart ? "Phone: out of reach" : "Phone: in reach") : i == clockAt ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : buttons[i][1];
+                boolean on = i == apartAt ? apart : i == clockAt ? step > 0 : i == weekAt ? weekNext : i == backupAt ? backupNext : !watch && buttons[i][0].equals("reset " + region);
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
                 // Waiting a step only means something on the stepped clock.
@@ -361,7 +364,8 @@ public class Viewer {
                 "complications and its Ongoing Activity; Tile: the app's tile. Tap either, or",
                 "the face's Pooparazzi, for the app. New watch: the watch alone as just installed",
                 "(the phone's New starts both again). Back: a swipe right; on the tile, the face.",
-                "Phone: back to the phone.",
+                "Phone: back to the phone. Phone: in reach / out of reach puts the phone away from the",
+                "watch and back: logs wait on each device until they meet again.",
             } : new String[] {
                 "New: the app as just installed (~10 s), on a phone in that region. Toggled on, for each New after: + a week: a",
                 "sample baby's last 9 days logged; + backup: the build with a backup, on the Firebase emulators (emptied at New).",

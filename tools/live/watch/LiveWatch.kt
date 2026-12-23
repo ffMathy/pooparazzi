@@ -96,6 +96,7 @@ class LiveWatch(@Suppress("unused") private val install: Int) : LiveDevice() {
             "rotary" -> rotary(words.getOrNull(1)?.toFloatOrNull() ?: 1f)
             "back" -> if (!system.back()) super.act(command)
             "face" -> system.face()
+            "apart" -> { link?.apart = words.getOrNull(1) == "on"; writeStatus() }
             "tile" -> system.tile()
             else -> super.act(command)
         }
@@ -125,7 +126,7 @@ class LiveWatch(@Suppress("unused") private val install: Int) : LiveDevice() {
     }
 
     override fun writeStatus() {
-        File(dir, "status.txt").writeText("watch ${System.getProperty("live.clock") ?: "real"}")
+        File(dir, "status.txt").writeText("watch ${System.getProperty("live.clock") ?: "real"}" + if (link?.apart == true) " apart" else "")
     }
 
     /**
