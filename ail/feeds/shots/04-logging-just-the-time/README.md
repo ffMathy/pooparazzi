@@ -1,6 +1,6 @@
 # Feeds · logging just the time
 
-✅ **Holds.** After one tap on Just the time, the Feed sheet closed and Home shows the Lamp reading "Last fed" over "just now", with the feed's time "12:37 PM" (the time the sheet was opened at) and no type beside it; the screen reader line is "Last feed, just now, at 12:37 PM", also with no type.
+✅ **Holds.** After one tap on Just the time, the Feed sheet closed and Home shows the Lamp reading "Last fed" over "just now" with "4:42 PM" (the time the sheet opened at) and no type; the screen reader reads "Last feed, just now, at 4:42 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sheet closes, and the Lamp reads "Last fed" over the clock minutes sinc
 
 **Test data**
 
-- a fresh US install with nothing logged, onboarding and welcome tour skipped
-- one feed with no type, logged at 12:37 PM with Just the time
+- a fresh US install with onboarding skipped and nothing logged
+- one feed with no type, logged at 4:42 PM with Just the time
 
 **Steps** (5)
 
@@ -37,6 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-**The screen it ended on**, after: click at 160,641
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="logging just the time: the final screen">

@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with nothing picked
 
-✅ **Holds.** After tapping Log feed with nothing picked, the Lamp reads "Last fed", "just now", "12:46 · Bottle", where 12:46 is the feed's time, and it is spoken "Last feed, bottle, just now, at 12:46", without any contents.
+✅ **Holds.** After tapping Log feed with neither Milk nor Formula picked and "No amount", the Lamp reads "Last fed", "1 m" and "16:47 · Bottle" (the feed's time), and the screen reader speaks "Last feed, bottle, 1 minute ago, at 16:47", with no contents mentioned.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the Lamp reads "Last fed" with the feed's time and "Bottle", spoken without
 
 **Test data**
 
-- a fresh UK install with one bottle feed logged at 12:46, with no contents and no amount
+- a fresh UK install with one bottle feed logged at 16:47, no contents and no amount picked
 
 **Steps** (6)
 
