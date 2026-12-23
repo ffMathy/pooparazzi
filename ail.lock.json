@@ -208,7 +208,7 @@
       ]
     },
     "EditSheet": {
-      "key": "d4ea7f8e2ba21130a5fad743549178a7cb4b6cc3c714f8832086d8de88334000",
+      "key": "9a8697842133e4d02c94667658be9631b831532cc0746ce2f9032295cba80804",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -309,7 +309,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "49c41cc794e4976d794a6943fc62f3e8217f664804d6e8d852957b3d2d61d3a1",
+      "key": "f9f41dab6835251dbc29058dbd1642bb75cb677edbe9b86da51eed73a276b817",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
