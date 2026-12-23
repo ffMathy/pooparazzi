@@ -30,7 +30,7 @@ class DataLayerEntrySync internal constructor(
     private val clock: Clock,
 ) : EntrySync {
 
-    constructor(context: Context, clock: Clock = SystemClock) : this(PlayServicesDataLayer(context), clock)
+    constructor(context: Context, clock: Clock = SystemClock) : this(DataLayerOverride.instance ?: PlayServicesDataLayer(context), clock)
 
     private val state = MutableStateFlow<SyncStatus>(SyncStatus.Pending)
     override val status: StateFlow<SyncStatus> = state.asStateFlow()

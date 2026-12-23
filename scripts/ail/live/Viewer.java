@@ -1,4 +1,5 @@
-// The window of the live phone (tools/live/LivePhone.kt), run with `java Viewer.java <live dir> <port>` by
+// The window of the live phone (tools/live/phone/LivePhone.kt) and the watch joined to it (tools/live/watch/LiveWatch.kt),
+// run with `java Viewer.java <live dir> <port> [<watch dir> <watch port>]` by
 // scripts/ail/run-live.sh: it shows the phone's screen (screen.png in the live dir, rewritten whenever the screen
 // changes), scaled to fit, over Android's navigation bar (Back, Home, and the notification shade), and sends the mouse and the keyboard to the phone as
 // a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
@@ -18,70 +19,109 @@ import javax.swing.*;
 public class Viewer {
     // The buttons under the screen reader's list: a fresh install in each region, the phone's clock, and a step of
     // it with nothing touched.
-    static final String[][] BUTTONS = {
+    static final String[][] PHONE_BUTTONS = {
         {"reset en-US", "New: US"}, {"reset en-GB", "UK"}, {"reset da-DK", "Denmark"},
-        {"week", "+ a week"}, {"backup", "+ backup"}, {"clock", ""}, {"wait", "Wait one step"},
+        {"week", "+ a week"}, {"backup", "+ backup"}, {"clock", ""}, {"wait", "Wait one step"}, {"switch", "Watch"},
     };
-    static final int WEEK = 3, BACKUP = 4, CLOCK = 5, WAIT = 6;
-    static final int[] WIDTHS = {66, 44, 68, 72, 76, 150, 100};
+    static final int[] PHONE_WIDTHS = {60, 34, 60, 64, 68, 132, 96, 56};
+    // The watch's: back to the phone, a new install of the watch alone, and its clock.
+    static final String[][] WATCH_BUTTONS = {{"switch", "Phone"}, {"reset", "New watch"}, {"clock", ""}, {"wait", "Wait one step"}};
+    static final int[] WATCH_WIDTHS = {60, 84, 150, 100};
+    static final int WATCH_SIZE = 454; // the watch at its own pixels (227 dp at xhdpi)
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
-    static final int PANEL = 660; // the screen reader's list, to the right of the phone
-    static final int NOTES = 142; // the notes above the buttons
-    static final int LOGS = 74; // the Logs box and what the phone made of it, above the notes
-    static final int ZOOM = 236; // the close-up of the phone at its own pixels, above the Logs box
+    static final int WINDOW_WIDTH = 979; // the window: the phone (about 319 wide) and the panel
+    // The phone's panel, top to bottom: the screen reader's list, the close-up of the phone at its own pixels (ZOOM),
+    // the Logs box and what the phone made of it (LOGS), the notes (NOTES), the buttons. The watch's has no close-up
+    // (the watch shows at its own pixels) and no Logs box.
+    static final int NOTES = 142, LOGS = 74, ZOOM = 236;
 
     public static void main(String[] args) throws Exception {
-        File dir = new File(args[0]);
-        int port = Integer.parseInt(args[1]);
-        File png = new File(dir, "screen.png");
-        Socket socket = null;
-        for (int i = 0; i < 600 && socket == null; i++) {
-            try { socket = new Socket("127.0.0.1", port); } catch (IOException e) { Thread.sleep(500); }
-        }
-        if (socket == null) throw new IOException("the live phone does not answer on port " + port);
-        PrintWriter out = new PrintWriter(new OutputStreamWriter(socket.getOutputStream(), StandardCharsets.UTF_8), true);
-        while (!png.exists()) Thread.sleep(200);
-        Phone phone = new Phone(png, out);
+        Phone phone = connect(new File(args[0]), Integer.parseInt(args[1]), false);
+        // The watch joined to the phone, when run-live.sh started one: the window's Watch button shows it instead.
+        Phone watch = args.length >= 4 ? connect(new File(args[2]), Integer.parseInt(args[3]), true) : null;
+        if (watch == null) { phone.buttons = java.util.Arrays.copyOf(PHONE_BUTTONS, PHONE_BUTTONS.length - 1); }
         SwingUtilities.invokeAndWait(() -> {
             JFrame frame = new JFrame("Pooparazzi phone");
             frame.setUndecorated(true);
             frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            frame.add(phone);
+            CardLayout cards = new CardLayout();
+            JPanel both = new JPanel(cards);
+            both.add(phone, "phone");
+            if (watch != null) both.add(watch, "watch");
+            Runnable toWatch = () -> { cards.show(both, "watch"); watch.requestFocusInWindow(); };
+            Runnable toPhone = () -> { cards.show(both, "phone"); phone.requestFocusInWindow(); };
+            phone.toOther = toWatch;
+            if (watch != null) watch.toOther = toPhone;
+            frame.add(both);
             frame.pack();
             frame.setLocation(0, 0);
             frame.setVisible(true);
             phone.requestFocusInWindow();
         });
-        File spoken = new File(dir, "spoken.txt");
-        File status = new File(dir, "status.txt");
-        File logged = new File(dir, "logs.txt");
-        long seen = 0, heard = 0, told = 0, read = -1;
         while (true) {
-            long given = logged.exists() ? logged.lastModified() : 0;
-            if (given != read) { read = given; phone.logged(logged); }
-            long now = status.lastModified();
-            if (now != told) { told = now; phone.status(status); }
-            long modified = png.lastModified();
-            if (modified != seen) { seen = modified; phone.load(); }
-            long said = spoken.lastModified();
-            if (said != heard) { heard = said; phone.hear(spoken); }
+            phone.poll();
+            if (watch != null) watch.poll();
             Thread.sleep(50);
         }
     }
 
+    /** The window's side of one device: its socket, and the files it writes in its live dir. */
+    static Phone connect(File dir, int port, boolean watch) throws Exception {
+        File png = new File(dir, "screen.png");
+        Socket socket = null;
+        for (int i = 0; i < 600 && socket == null; i++) {
+            try { socket = new Socket("127.0.0.1", port); } catch (IOException e) { Thread.sleep(500); }
+        }
+        if (socket == null) throw new IOException("the live " + (watch ? "watch" : "phone") + " does not answer on port " + port);
+        PrintWriter out = new PrintWriter(new OutputStreamWriter(socket.getOutputStream(), StandardCharsets.UTF_8), true);
+        while (!png.exists()) Thread.sleep(200);
+        return new Phone(png, out, watch);
+    }
+
+    /** A device on the window: the phone, or the watch (round, at its own pixels, with its crown on the wheel). */
     static class Phone extends JComponent {
         final File png;
         final PrintWriter out;
+        final boolean watch;
+        String[][] buttons;
+        int[] widths;
+        final int panel, zoom, logsH, notesH;
+        final int clockAt, waitAt, weekAt, backupAt, switchAt;
+        int top; // where the device's screen starts (the watch's sits in the middle of the column)
+        Runnable toOther = () -> { };
+        long seen, heard, told, read = -1;
+
+        /** Reads what the device wrote since the last look. */
+        void poll() {
+            File dir = png.getParentFile();
+            File logged = new File(dir, "logs.txt"), status = new File(dir, "status.txt"), spoken = new File(dir, "spoken.txt");
+            long given = logged.exists() ? logged.lastModified() : 0;
+            if (given != read) { read = given; logged(logged); }
+            long now = status.lastModified();
+            if (now != told) { told = now; status(status); }
+            long modified = png.lastModified();
+            if (modified != seen) { seen = modified; load(); }
+            long said = spoken.lastModified();
+            if (said != heard) { heard = said; hear(spoken); }
+        }
         volatile BufferedImage image;
         volatile java.util.List<String> spoken = java.util.List.of();
         double scale = 1;
         int width = 1, height = 1;
         boolean painted; // the phone has been drawn on the window once
 
-        Phone(File png, PrintWriter out) {
+        Phone(File png, PrintWriter out, boolean watch) {
             this.png = png;
             this.out = out;
+            this.watch = watch;
+            buttons = watch ? WATCH_BUTTONS : PHONE_BUTTONS;
+            widths = watch ? WATCH_WIDTHS : PHONE_WIDTHS;
+            zoom = watch ? 0 : ZOOM;
+            logsH = watch ? 0 : LOGS;
+            notesH = watch ? 112 : NOTES;
+            panel = WINDOW_WIDTH - (watch ? WATCH_SIZE : 319);
+            clockAt = index("clock"); waitAt = index("wait"); weekAt = index("week"); backupAt = index("backup"); switchAt = index("switch");
             load();
             setFocusable(true);
             MouseAdapter mouse = new MouseAdapter() {
@@ -89,29 +129,34 @@ public class Viewer {
                 public void mousePressed(MouseEvent e) {
                     requestFocusInWindow();
                     // The Logs box takes the keys while it is clicked; a click anywhere else gives them back to the phone.
-                    boolean box = e.getX() >= width + 10 && e.getY() >= logsTop() + 4 && e.getY() <= logsTop() + 40;
-                    if (box && e.getX() >= width + PANEL - 34) { logs.setLength(0); typing = true; repaint(); return; }
+                    boolean box = logsH > 0 && e.getX() >= width + 10 && e.getY() >= logsTop() + 4 && e.getY() <= logsTop() + 40;
+                    if (box && e.getX() >= width + panel - 34) { logs.setLength(0); typing = true; repaint(); return; }
                     if (box != typing) { typing = box; repaint(); }
-                    if (e.getY() < height && e.getX() < width) { down = true; send("down", e); }
+                    if (onScreen(e.getX(), e.getY())) { down = true; send("down", e); }
                     else if (inZoom(e.getX(), e.getY())) { down = true; sendZoomed("down", e); }
                 }
                 public void mouseDragged(MouseEvent e) { if (down) { if (zoomed) sendZoomed("move", e); else send("move", e); } }
                 public void mouseReleased(MouseEvent e) {
                     if (down) { down = false; if (zoomed) sendZoomed("up", e); else send("up", e); zoomed = false; }
-                    // The navigation bar: Back, Home, and the notification shade, each a third of it.
-                    else if (e.getY() >= height && e.getX() < width) out.println(new String[] {"back", "home", "shade"}[Math.min(2, e.getX() * 3 / width)]);
+                    // The navigation bar: Back, Home, and the notification shade, each a third of it (the watch's: Back,
+                    // its face, its tile).
+                    else if (e.getY() >= height && e.getX() < width) out.println(nav()[Math.min(2, e.getX() * 3 / width)]);
                     else {
                         int b = buttonAt(e.getX(), e.getY());
-                        if (b == WEEK) { weekNext = !weekNext; repaint(); return; }
-                        if (b == BACKUP) { backupNext = !backupNext; repaint(); return; }
+                        if (b >= 0 && b == switchAt) { toOther.run(); return; }
+                        if (b >= 0 && b == weekAt) { weekNext = !weekNext; repaint(); return; }
+                        if (b >= 0 && b == backupAt) { backupNext = !backupNext; repaint(); return; }
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
-                        if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
-                        else if (b == WAIT) { if (step > 0) out.println("wait"); }
-                        else if (b >= 0) { out.println(BUTTONS[b][0] + (weekNext ? " week" : "") + (backupNext ? " backup" : "") + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); touchedY = -1; repaint(); }
+                        if (b >= 0 && b == clockAt) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
+                        else if (b >= 0 && b == waitAt) { if (step > 0) out.println("wait"); }
+                        else if (b >= 0 && watch) { out.println("reset"); spoken = java.util.List.of("(a fresh install of the watch: the app starts again)"); repaint(); }
+                        else if (b >= 0) { out.println(buttons[b][0] + (weekNext ? " week" : "") + (backupNext ? " backup" : "") + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); touchedY = -1; repaint(); }
                     }
                 }
                 public void mouseWheelMoved(MouseWheelEvent e) {
-                    if (e.getY() < height && e.getX() < width) out.println("scroll " + px(e.getX()) + " " + px(e.getY()) + " " + e.getWheelRotation());
+                    // On the watch the wheel is its crown, wherever the pointer is on the watch.
+                    if (watch && e.getX() < width && e.getY() < height) out.println("rotary " + e.getWheelRotation());
+                    else if (onScreen(e.getX(), e.getY())) out.println("scroll " + px(e.getX()) + " " + px(e.getY() - top) + " " + e.getWheelRotation());
                     // Over the screen reader's list: scrolls the list.
                     else if (e.getX() >= width) { readFrom = Math.max(0, readFrom + 3 * e.getWheelRotation()); repaint(); }
                 }
@@ -163,7 +208,7 @@ public class Viewer {
         volatile boolean typing; // whether keys go to the Logs box, not the phone
         volatile String logsSaid = ""; // what the phone logged from it at the last New (logs.txt)
 
-        int logsTop() { return height - NOTES - LOGS; }
+        int logsTop() { return height - notesH - logsH; }
 
         void logged(File file) {
             try { logsSaid = file.exists() ? java.nio.file.Files.readString(file.toPath(), StandardCharsets.UTF_8).trim() : ""; repaint(); }
@@ -188,21 +233,30 @@ public class Viewer {
             } catch (IOException e) { /* being replaced */ }
         }
 
-        int buttonLeft(int i) { int x = width + 10; for (int j = 0; j < i; j++) x += WIDTHS[j] + 6; return x; }
+        int buttonLeft(int i) { int x = width + 10; for (int j = 0; j < i; j++) x += widths[j] + 6; return x; }
 
-        int buttonWidth(int i) { return WIDTHS[i]; }
+        int buttonWidth(int i) { return widths[i]; }
+
+        String[] nav() { return watch ? new String[] {"back", "face", "tile"} : new String[] {"back", "home", "shade"}; }
 
         /** Which of [BUTTONS], at the foot of the screen reader's list beside the Back bar, is at x, y; -1 for none. */
         int buttonAt(int x, int y) {
             if (y < height + 6 || y > height + BAR - 6) return -1;
-            for (int i = 0; i < BUTTONS.length; i++) if (x >= buttonLeft(i) && x <= buttonLeft(i) + buttonWidth(i)) return i;
+            for (int i = 0; i < buttons.length; i++) if (x >= buttonLeft(i) && x <= buttonLeft(i) + buttonWidth(i)) return i;
             return -1;
         }
 
         int px(int windowCoordinate) { return (int) Math.round(windowCoordinate / scale); }
 
+        int index(String command) { for (int i = 0; i < buttons.length; i++) if (buttons[i][0].equals(command)) return i; return -1; }
+
+        /** Whether x, y is on the device's screen. */
+        boolean onScreen(int x, int y) { return x < width && y >= top && y < top + imageHeight; }
+
+        int imageHeight = 1;
+
         void send(String what, MouseEvent e) {
-            int y = px(Math.min(e.getY(), height - 1));
+            int y = px(Math.max(0, Math.min(e.getY() - top, imageHeight - 1)));
             if (what.equals("down")) touchedY = y;
             out.println(what + " " + px(e.getX()) + " " + y);
         }
@@ -213,7 +267,7 @@ public class Viewer {
         int bandTop; // the phone's y at the close-up's top, as last drawn
         boolean zoomed; // the touch going on began on the close-up
 
-        int zoomTop() { return logsTop() - ZOOM; }
+        int zoomTop() { return logsTop() - zoom; }
 
         int zoomLeft() { return width + 10; }
 
@@ -238,22 +292,28 @@ public class Viewer {
                 BufferedImage next = ImageIO.read(png);
                 if (next == null) return;
                 image = next;
-                scale = (double) SCREEN_HEIGHT / next.getHeight();
-                width = (int) Math.round(next.getWidth() * scale);
+                scale = watch ? 1 : (double) SCREEN_HEIGHT / next.getHeight();
+                width = watch ? WATCH_SIZE : (int) Math.round(next.getWidth() * scale);
+                imageHeight = (int) Math.round(next.getHeight() * scale);
                 height = SCREEN_HEIGHT;
+                top = watch ? (SCREEN_HEIGHT - imageHeight) / 2 : 0;
                 repaint();
             } catch (IOException e) { /* being replaced: the next look reads it */ }
         }
 
-        public Dimension getPreferredSize() { return new Dimension(width + PANEL, height + BAR); }
+        public Dimension getPreferredSize() { return new Dimension(WINDOW_WIDTH, SCREEN_HEIGHT + BAR); }
 
         protected void paintComponent(Graphics g) {
             Graphics2D g2 = (Graphics2D) g;
             g2.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BICUBIC);
             g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
             BufferedImage shown = image;
+            if (watch) { g2.setColor(new Color(0x0c, 0x0c, 0x0c)); g2.fillRect(0, 0, width, height); }
             if (shown != null) {
-                g2.drawImage(shown, 0, 0, width, height, null);
+                // The watch round, as its screen is: what Robolectric draws past the circle is not on a watch.
+                if (watch) g2.setClip(new java.awt.geom.Ellipse2D.Float(0, top, width, imageHeight));
+                g2.drawImage(shown, 0, top, width, imageHeight, null);
+                g2.setClip(null);
                 // The phone is on the window: run-live.sh says ready only now (a cold JVM can map it black for seconds).
                 if (!painted) {
                     painted = true;
@@ -271,31 +331,38 @@ public class Viewer {
             g2.drawString("Back", bx + 12, cy + 4);
             int hx = width / 2 - 16;
             g2.fillOval(hx - 8, cy - 8, 16, 16);
-            g2.drawString("Home", hx + 12, cy + 4);
+            g2.drawString(watch ? "Face" : "Home", hx + 12, cy + 4);
             int sx = width * 5 / 6 - 26;
             g2.drawLine(sx - 8, cy - 4, sx, cy + 4);
             g2.drawLine(sx, cy + 4, sx + 8, cy - 4);
-            g2.drawString("Shade", sx + 12, cy + 4);
+            g2.drawString(watch ? "Tile" : "Shade", sx + 12, cy + 4);
             // Beside it, in the panel: a fresh install (the app's data gone, the app started again).
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
-            g2.fillRect(width, height, PANEL, BAR);
+            g2.fillRect(width, height, panel, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
-            for (int i = 0; i < BUTTONS.length; i++) {
-                String label = i == CLOCK ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : BUTTONS[i][1];
-                boolean on = i == CLOCK ? step > 0 : i == WEEK ? weekNext : i == BACKUP ? backupNext : BUTTONS[i][0].equals("reset " + region);
+            for (int i = 0; i < buttons.length; i++) {
+                String label = i == clockAt ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : buttons[i][1];
+                boolean on = i == clockAt ? step > 0 : i == weekAt ? weekNext : i == backupAt ? backupNext : !watch && buttons[i][0].equals("reset " + region);
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
                 // Waiting a step only means something on the stepped clock.
-                g2.setColor(i == WAIT && step == 0 ? new Color(0x80, 0x80, 0x80) : new Color(0xe8, 0xe8, 0xe8));
+                g2.setColor(i == waitAt && step == 0 ? new Color(0x80, 0x80, 0x80) : new Color(0xe8, 0xe8, 0xe8));
                 g2.drawString(label, buttonLeft(i) + (buttonWidth(i) - g2.getFontMetrics().stringWidth(label)) / 2, cy + 4);
             }
             // What the buttons do, and what this phone lacks, so it is not taken for the app's doing.
-            int ny = height - NOTES + 16;
+            int ny = height - notesH + 16;
             g2.setColor(new Color(0x2a, 0x2a, 0x2a));
-            g2.fillRect(width, height - NOTES - LOGS, PANEL, NOTES + LOGS);
+            g2.fillRect(width, height - notesH - logsH, panel, notesH + logsH);
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
-            String[] notes = {
+            String[] notes = watch ? new String[] {
+                "The watch joined to the phone: what either logs reaches the other, as through",
+                "Play services. The wheel turns its crown. Face: the watch face, with the app's",
+                "complications and its Ongoing Activity; Tile: the app's tile. Tap either, or",
+                "the face's Pooparazzi, for the app. New watch: the watch alone as just installed",
+                "(the phone's New starts both again). Back: a swipe right; on the tile, the face.",
+                "Phone: back to the phone.",
+            } : new String[] {
                 "New: the app as just installed (~10 s), on a phone in that region. Toggled on, for each New after: + a week: a",
                 "sample baby's last 9 days logged; + backup: the build with a backup, on the Firebase emulators (emptied at New).",
                 "Home: the home screen, its widgets (long-press one to resize it) and Mail (the emails the app sent). Shade, or a drag",
@@ -306,15 +373,16 @@ public class Viewer {
                 "phone's time stands still between actions. No Play services or watch: \"Couldn't save\" is the phone's.",
             };
             for (int i = 0; i < notes.length; i++) g2.drawString(notes[i], width + 16, ny + 15 * i);
+            if (logsH > 0) {
             // The Logs box, and what the phone made of it at the last New.
             int ly = logsTop();
             g2.setColor(typing ? new Color(0x14, 0x14, 0x14) : new Color(0x22, 0x22, 0x22));
-            g2.fillRoundRect(width + 10, ly + 4, PANEL - 20, 36, 8, 8);
+            g2.fillRoundRect(width + 10, ly + 4, panel - 20, 36, 8, 8);
             g2.setColor(typing ? new Color(0x9a, 0xc8, 0xff) : new Color(0x55, 0x55, 0x55));
-            g2.drawRoundRect(width + 10, ly + 4, PANEL - 20, 36, 8, 8);
+            g2.drawRoundRect(width + 10, ly + 4, panel - 20, 36, 8, 8);
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 12));
             FontMetrics lm = g2.getFontMetrics();
-            int boxText = PANEL - 64;
+            int boxText = panel - 64;
             String typed = logs.toString();
             java.util.List<String> logRows = new java.util.ArrayList<>();
             for (String rest = typed; !rest.isEmpty(); ) {
@@ -333,39 +401,42 @@ public class Viewer {
                 g2.drawString(row, width + 18, ly + 19 + 15 * i);
             }
             g2.setColor(new Color(0xb0, 0xb0, 0xb0));
-            g2.drawString("×", width + PANEL - 26, ly + 27);
+            g2.drawString("×", width + panel - 26, ly + 27);
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             String said = logsSaid.replace('\n', ' ');
             g2.setColor(!said.startsWith("Logged") ? new Color(0xff, 0x90, 0x80) : new Color(0xa8, 0xd8, 0xa0));
             FontMetrics sm = g2.getFontMetrics();
             for (int i = 0; i < 2 && !said.isEmpty(); i++) {
                 int n = said.length();
-                while (n > 1 && sm.stringWidth(said.substring(0, n)) > PANEL - 32) n--;
-                if (i == 1 && n < said.length()) { while (n > 1 && sm.stringWidth(said.substring(0, n) + "…") > PANEL - 32) n--; g2.drawString(said.substring(0, n) + "…", width + 16, ly + 55 + 13 * i); break; }
+                while (n > 1 && sm.stringWidth(said.substring(0, n)) > panel - 32) n--;
+                if (i == 1 && n < said.length()) { while (n > 1 && sm.stringWidth(said.substring(0, n) + "…") > panel - 32) n--; g2.drawString(said.substring(0, n) + "…", width + 16, ly + 55 + 13 * i); break; }
                 g2.drawString(said.substring(0, n), width + 16, ly + 55 + 13 * i);
                 said = said.substring(n);
             }
+            }
+            if (zoom > 0) {
             // The close-up.
             g2.setColor(new Color(0x16, 0x16, 0x16));
-            g2.fillRect(width, zoomTop(), PANEL, ZOOM);
+            g2.fillRect(width, zoomTop(), panel, zoom);
             g2.setColor(new Color(0x9a, 0xc8, 0xff));
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             g2.drawString(touchedY < 0 ? "Close-up, at the phone's own pixels (the top of the screen until something is touched):"
                 : "Close-up, at the phone's own pixels, around the last touch (touch it here too):", width + 16, zoomTop() + 15);
             if (shown != null) {
-                int band = ZOOM - 26;
+                int band = zoom - 26;
                 // A third of it above the touch and the rest under it: what a touch shows (a readout, a legend) mostly comes
                 // under the finger.
                 bandTop = Math.max(0, Math.min(shown.getHeight() - band, touchedY < 0 ? 0 : touchedY - band / 3));
-                int zx = zoomLeft(), zy = zoomTop() + 22, zw = Math.min(shown.getWidth(), PANEL - 20);
+                int zx = zoomLeft(), zy = zoomTop() + 22, zw = Math.min(shown.getWidth(), panel - 20);
                 g2.drawImage(shown, zx, zy, zx + zw, zy + band, 0, bandTop, zw, bandTop + band, null);
                 g2.setColor(new Color(0x55, 0x55, 0x55));
                 g2.drawRect(zx - 1, zy - 1, zw + 1, band + 1);
             }
+            }
             // The screen reader's list.
-            int x = width + 16, y = 24, right = width + PANEL - 12;
+            int x = width + 16, y = 24, right = width + panel - 12;
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
-            g2.fillRect(width, 0, PANEL, zoomTop());
+            g2.fillRect(width, 0, panel, zoomTop());
             g2.setColor(new Color(0x9a, 0xc8, 0xff));
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 13));
             g2.drawString("Screen reader (TalkBack) reads, top to bottom:", x, y);
