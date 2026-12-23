@@ -1,6 +1,6 @@
 # RepeatFeed · another type within five seconds is a feed of its own
 
-✅ **Holds.** After the second Feed sheet (opened within the 5 s window on the stepped clock, at 6:43 PM like the first) was answered with Just the time, no 'Already logged at' notice shows. The Today row is in its usual place and reads 2 feeds, 0 pee, 0 poop, &lt;1m sleep.
+✅ **Holds.** After Food was logged, Feed was opened again about 3.4 s of phone time after the first tap on Feed (stepped clock), and Just the time was tapped. Today now reads "2 feeds" (screen reader: "Today: 2 feeds, 0 pee, 0 poop"). No "Already logged at" notice shows: the Today counts are in their usual place, and there was no notice on the screen right after the sheet closed either.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,38 +15,44 @@ Then no notice shows, and Today counts 2 feeds
 
 **Test data**
 
-- a fresh US install with onboarding skipped
-- a Food feed logged from the Feed sheet at 6:43 PM
-- a Just-the-time feed logged from a second Feed sheet a few seconds later, also 6:43 PM
+- a fresh US install with onboarding and the welcome tour skipped, and the phone clock stepped at 0.85 s a step
+- a Food feed logged from the Feed sheet at 12:49 PM
+- a second feed logged with Just the time, its sheet opened about 3.4 s after the first tap on Feed
 
-**Steps** (8)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 787,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 787,712">
+5. after: click at 710,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 710,712">
 
-6. after: click at 918,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 918,712">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
 
-7. after: click at 918,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 918,712">
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
 
-8. after: click at 918,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 918,712">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
-**The screen it ended on**, after: click at 918,712
+9. after: wait 1 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
+
+10. after: wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+
+**The screen it ended on**, after: click at 204,27
 
 <img src="final.png" width="512" alt="another type within five seconds is a feed of its own: the final screen">

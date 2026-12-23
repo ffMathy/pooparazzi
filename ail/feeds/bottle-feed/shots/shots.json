@@ -7,10 +7,10 @@
       "file": "01-the-bottle-step/final.png",
       "doc": "01-the-bottle-step/README.md",
       "ok": true,
-      "why": "After tapping Bottle the sheet's title reads \"Bottle\" over \"18:34\", and the nudges −15m, −10m, −5m and +5m stay. \"Contents · Optional\" is over Milk and Formula, and neither is filled or checked. \"Amount · Optional\" is over \"No amount\" and the full-width slider, with Log feed below it.",
+      "why": "After tapping Bottle on a fresh UK install, the sheet's title reads \"Bottle\" over \"12:44\" and the nudges −15m, −10m, −5m and +5m are still there. \"Contents · Optional\" stands over Milk and Formula, both only outlined with no fill or check, so neither is picked. \"Amount · Optional\" stands over \"No amount\" and the slider at its start, followed by Log feed.",
       "steps": [
         {
-          "action": "click at 439,712",
+          "action": "click at 411,712",
           "file": "01-the-bottle-step/step-01.png"
         },
         {
@@ -18,7 +18,7 @@
           "file": "01-the-bottle-step/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 288,23",
           "file": "01-the-bottle-step/step-03.png"
         },
         {
@@ -26,8 +26,12 @@
           "file": "01-the-bottle-step/step-04.png"
         },
         {
-          "action": "click at 160,502",
+          "action": "wait 1.5 s",
           "file": "01-the-bottle-step/step-05.png"
+        },
+        {
+          "action": "click at 160,503",
+          "file": "01-the-bottle-step/step-06.png"
         }
       ]
     },
@@ -37,51 +41,34 @@
       "file": "02-picking-the-contents-and-the-amount/final.png",
       "doc": "02-picking-the-contents-and-the-amount/README.md",
       "ok": true,
-      "why": "Formula shows as picked, filled and with a check, and Milk does not. After the slider was moved 12 steps (10 ml each), the amount read \"120 ml\". It took a few drags and arrow presses to land on exactly 12 steps. With the thumb dragged to the slider's end, the amount now reads \"300 ml\", and dragging past the end keeps it at 300 ml.",
+      "why": "On the UK phone's Bottle step, Formula is picked (filled, with a check). With the slider moved to 12 steps the amount read \"120 ml\", as seen on an earlier screen, and at the slider's end it now reads \"300 ml\".",
+      "data": [
+        "a Bottle step on a UK phone with Formula picked and the amount slid to 120 ml, then to 300 ml (not logged)"
+      ],
       "steps": [
         {
-          "action": "click at 439,711",
+          "action": "click at 216,473",
           "file": "02-picking-the-contents-and-the-amount/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "drag from 22,592 to 130,592",
           "file": "02-picking-the-contents-and-the-amount/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "drag from 115,592 to 134,592",
           "file": "02-picking-the-contents-and-the-amount/step-03.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "drag from 124,592 to 143,592",
           "file": "02-picking-the-contents-and-the-amount/step-04.png"
         },
         {
-          "action": "click at 159,502",
+          "action": "drag from 133,592 to 300,592",
           "file": "02-picking-the-contents-and-the-amount/step-05.png"
         },
         {
-          "action": "click at 216,473",
+          "action": "drag from 282,592 to 312,592",
           "file": "02-picking-the-contents-and-the-amount/step-06.png"
-        },
-        {
-          "action": "drag from 21,592 to 129,592",
-          "file": "02-picking-the-contents-and-the-amount/step-07.png"
-        },
-        {
-          "action": "drag from 115,592 to 134,592",
-          "file": "02-picking-the-contents-and-the-amount/step-08.png"
-        },
-        {
-          "action": "click at 133,592",
-          "file": "02-picking-the-contents-and-the-amount/step-09.png"
-        },
-        {
-          "action": "drag from 132,592 to 305,592",
-          "file": "02-picking-the-contents-and-the-amount/step-10.png"
-        },
-        {
-          "action": "drag from 283,592 to 315,592",
-          "file": "02-picking-the-contents-and-the-amount/step-11.png"
         }
       ]
     },
@@ -91,13 +78,13 @@
       "file": "03-tapping-the-picked-contents-again-clears/final.png",
       "doc": "03-tapping-the-picked-contents-again-clears/README.md",
       "ok": true,
-      "why": "The Bottle step was showing with Formula picked, left from the previous scenario. After tapping Formula again, both \"Milk\" and \"Formula\" show only an outline, with no color.primary.container fill and no check, so neither is picked.",
+      "why": "With Formula picked on the Bottle step, tapping Formula again left both Milk and Formula outlined, with no fill and no check on either, so neither is picked.",
       "data": [
-        "the Bottle step with Formula picked and the amount at 300 ml, left by the previous scenario"
+        "a Bottle step (12:44, UK phone) with Formula picked and the amount at 300 ml, not logged"
       ],
       "steps": [
         {
-          "action": "click at 215,473",
+          "action": "click at 216,473",
           "file": "03-tapping-the-picked-contents-again-clears/step-01.png"
         }
       ]
@@ -108,50 +95,66 @@
       "file": "04-logging-a-bottle-with-its-contents-and-a/final.png",
       "doc": "04-logging-a-bottle-with-its-contents-and-a/README.md",
       "ok": true,
-      "why": "After Log feed the sheet closed and no receipt followed. The Lamp read \"Last fed\" with the minutes since the feed, and \"18:37 · Bottle\", spoken with \"bottle, formula\". History now lists \"Bottle · Formula\" over \"18:37 · 120 ml\" under Today.",
+      "why": "After one tap on Log feed the sheet closed and no receipt appeared on any of the 8 watched screens. The Lamp read \"Last fed\" over \"1 m\" with \"12:44 · Bottle\", and its spoken line included \"bottle, formula\". History now lists \"Bottle · Formula\" over \"12:44 · 120 ml\".",
       "data": [
-        "a fresh UK install, onboarding skipped, with one bottle feed of Formula, 120 ml, logged at 18:37 today"
+        "a bottle feed logged at 12:44 with Formula and 120 ml, on a phone set to the United Kingdom"
       ],
       "steps": [
         {
-          "action": "click at 439,712",
+          "action": "click at 216,473",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 131,592",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 233,648",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-03.png"
         },
         {
-          "action": "click at 85,553",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-04.png"
+          "action": "0.6 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 159,502",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-05.png"
+          "action": "1.1 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-05.png",
+          "watched": true
         },
         {
-          "action": "click at 216,473",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-06.png"
+          "action": "1.6 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-06.png",
+          "watched": true
         },
         {
-          "action": "drag from 21,591 to 129,591",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-07.png"
+          "action": "2.1 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-07.png",
+          "watched": true
         },
         {
-          "action": "click at 134,591",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-08.png"
+          "action": "2.6 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 233,647",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-09.png"
+          "action": "3.1 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click at 233,648",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-10.png",
+          "watched": true
         },
         {
           "action": "click at 204,26",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-10.png"
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-12.png"
         }
       ]
     },
@@ -161,33 +164,33 @@
       "file": "05-logging-a-bottle-with-nothing-picked/final.png",
       "doc": "05-logging-a-bottle-with-nothing-picked/README.md",
       "ok": true,
-      "why": "After tapping Log feed with nothing picked, the sheet is closed. The Lamp reads \"Last fed\" over \"just now\", with \"18:39 · Bottle\" beneath. The screen reader speaks it as \"Last feed, bottle, just now, at 18:39\", which names no contents (no Milk or Formula). The \"Couldn't save\" line comes from the phone having no Play services, as the harness notes say, and the scenario doesn't mention it.",
+      "why": "After tapping Log feed with nothing picked, the Lamp reads \"Last fed\", \"just now\", \"12:46 · Bottle\", where 12:46 is the feed's time, and it is spoken \"Last feed, bottle, just now, at 12:46\", without any contents.",
       "data": [
-        "a bottle feed logged now on a fresh UK phone, with no contents and no amount"
+        "a fresh UK install with one bottle feed logged at 12:46, with no contents and no amount"
       ],
       "steps": [
         {
-          "action": "click at 439,712",
+          "action": "click at 411,712",
           "file": "05-logging-a-bottle-with-nothing-picked/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "click at 160,429",
           "file": "05-logging-a-bottle-with-nothing-picked/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 288,23",
           "file": "05-logging-a-bottle-with-nothing-picked/step-03.png"
         },
         {
-          "action": "click at 85,552",
+          "action": "click at 85,553",
           "file": "05-logging-a-bottle-with-nothing-picked/step-04.png"
         },
         {
-          "action": "click at 159,502",
+          "action": "click at 160,503",
           "file": "05-logging-a-bottle-with-nothing-picked/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 234,648",
           "file": "05-logging-a-bottle-with-nothing-picked/step-06.png"
         }
       ]
@@ -198,10 +201,14 @@
       "file": "06-a-phone-in-the-united-states-picks-ounce/final.png",
       "doc": "06-a-phone-in-the-united-states-picks-ounce/README.md",
       "ok": true,
-      "why": "This is the Bottle step on a New: US phone. With the slider moved 8 steps (½ fl oz each) the amount read \"4 fl oz\". With the slider at its end the amount reads \"10 fl oz\", as the scenario says.",
+      "why": "On a fresh US phone, the Bottle step's amount slider read \"4 fl oz\" at 8 steps (seen on the screen before the last drag), and now, with the thumb at the slider's end, the amount reads \"10 fl oz\".",
+      "data": [
+        "a freshly installed app on a US phone, onboarding skipped, no feeds logged",
+        "the Bottle step open with the amount slid to 8 steps (4 fl oz), then to the end (10 fl oz), not logged"
+      ],
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 359,712",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-01.png"
         },
         {
@@ -209,7 +216,7 @@
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "click at 288,23",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-03.png"
         },
         {
@@ -217,24 +224,20 @@
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-04.png"
         },
         {
-          "action": "click at 159,502",
+          "action": "click at 160,503",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-05.png"
         },
         {
-          "action": "drag from 21,591 to 129,591",
+          "action": "drag from 22,592 to 129,592",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-06.png"
         },
         {
-          "action": "click at 137,591",
+          "action": "click at 133,592",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-07.png"
         },
         {
-          "action": "drag from 133,591 to 298,591",
+          "action": "drag from 133,592 to 312,592",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-08.png"
-        },
-        {
-          "action": "click at 291,591",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-09.png"
         }
       ]
     }

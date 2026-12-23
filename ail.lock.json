@@ -112,7 +112,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "f29084556bc7d4b42c757670e1dc9fee82ad80aef24f4e5d22393231f860d2cc",
+      "key": "9147650942787a73655009d592931f488eb8eb5b7d827d158d23268ab87072c9",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -237,7 +237,7 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "4572a17e765c0cd96120097f4bca30b878c82bdd91dd22659dbce7daba8bd8a9",
+      "key": "df5503291c423133395790be4ad65b87caa21b30d7f0bc9bb9d6aaff6124d042",
       "tests": [
         "the sheet says the sleep will end",
         "a nudge to before the sleep began hides the note",
@@ -492,7 +492,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "b1adc9ac56e37a6cd019d7bfb0a0b2c84b9c8394ece642ecaabc0ea58c6035cb",
+      "key": "28b350ccc75696bc97385a0c1a29c4f78644e08e78bb063870b3962a24a57c16",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"

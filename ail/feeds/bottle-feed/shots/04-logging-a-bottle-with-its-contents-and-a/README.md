@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with its contents and amount
 
-✅ **Holds.** After Log feed the sheet closed and no receipt followed. The Lamp read "Last fed" with the minutes since the feed, and "18:37 · Bottle", spoken with "bottle, formula". History now lists "Bottle · Formula" over "18:37 · 120 ml" under Today.
+✅ **Holds.** After one tap on Log feed the sheet closed and no receipt appeared on any of the 8 watched screens. The Lamp read "Last fed" over "1 m" with "12:44 · Bottle", and its spoken line included "bottle, formula". History now lists "Bottle · Formula" over "12:44 · 120 ml".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,42 +17,48 @@ And History lists it as "Bottle · Formula" over the feed's time and "120 ml"
 
 **Test data**
 
-- a fresh UK install, onboarding skipped, with one bottle feed of Formula, 120 ml, logged at 18:37 today
+- a bottle feed logged at 12:44 with Formula and 120 ml, on a phone set to the United Kingdom
 
-**Steps** (10)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 439,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 439,712">
+2. after: click at 216,473<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 216,473">
 
-3. after: click at 159,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+3. after: click at 131,592<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 131,592">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. 👁 watched, 0.6 s after click at 233,648<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click at 233,648">
 
-5. after: click at 85,553<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
+5. 👁 watched, 1.1 s after click at 233,648<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 233,648">
 
-6. after: click at 159,502<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,502">
+6. 👁 watched, 1.6 s after click at 233,648<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.6 s after click at 233,648">
 
-7. after: click at 216,473<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 216,473">
+7. 👁 watched, 2.1 s after click at 233,648<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 233,648">
 
-8. after: drag from 21,591 to 129,591<br>
-   <img src="step-08.png" width="512" alt="step 8: after: drag from 21,591 to 129,591">
+8. 👁 watched, 2.6 s after click at 233,648<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.6 s after click at 233,648">
 
-9. after: click at 134,591<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 134,591">
+9. 👁 watched, 3.1 s after click at 233,648<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3.1 s after click at 233,648">
 
-10. after: click at 233,647<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 233,647">
+10. 👁 watched, 3.6 s after click at 233,648<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.6 s after click at 233,648">
 
-**The screen it ended on**, after: click at 204,26
+11. 👁 watched, click at 204,26<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 204,26">
+
+12. after: click at 233,648<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 233,648">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="logging a bottle with its contents and amount: the final screen">
