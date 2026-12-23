@@ -1,6 +1,6 @@
 # WatchTile · starting a sleep from the tile
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After one tap on Start sleep at 11:19 PM, the Tile's title read "Asleep · Undo" (the time left out, as the spec allows where a two-digit 12-hour time does not fit), spoken "Asleep at 11:19 PM. Tap the tile to undo". The sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 11:19 PM". The confirmation stayed through the watched screen at 10.1 s, and on the screen now the title is "Asleep &lt;1m" with the confirmation gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,12 +18,46 @@ And ten seconds later the title is "Asleep" and how long in clock minutes ("Asle
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a sleep started from the Tile at 11:19 PM, still running
+- a feed and a diaper already logged before this scenario, shown as 1m and just now
 
-**Steps** (0)
+**Steps** (11)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="227" alt="starting a sleep from the tile: the final screen">
+2. 👁 watched, 1.1 s after click at 227,464<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 1.1 s after click at 227,464">
+
+3. 👁 watched, 2.1 s after click at 227,464<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 227,464">
+
+4. 👁 watched, 3.1 s after click at 227,464<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 3.1 s after click at 227,464">
+
+5. 👁 watched, 4.1 s after click at 227,464<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 4.1 s after click at 227,464">
+
+6. 👁 watched, 5.1 s after click at 227,464<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 5.1 s after click at 227,464">
+
+7. 👁 watched, 6.1 s after click at 227,464<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 6.1 s after click at 227,464">
+
+8. 👁 watched, 7.1 s after click at 227,464<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 7.1 s after click at 227,464">
+
+9. 👁 watched, 8.1 s after click at 227,464<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 8.1 s after click at 227,464">
+
+10. 👁 watched, 9.1 s after click at 227,464<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 9.1 s after click at 227,464">
+
+11. 👁 watched, 10.1 s after click at 227,464<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 10.1 s after click at 227,464">
+
+**The screen it ended on**, after: click at 227,464
+
+<img src="final.png" width="512" alt="starting a sleep from the tile: the final screen">

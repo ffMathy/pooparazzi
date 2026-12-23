@@ -1,6 +1,6 @@
 # WatchComplications · tapping a complication opens the app
 
-✅ **Holds.** Tapping "Asleep or awake" on the face opened the app on Main (title line, Feed row, Diaper row, sleep edge button), not on Feed type where it was left. The sleep is running: the title reads "Asleep &lt;1m", the edge button reads "Woke up, just now", and the screen reader says "Asleep, less than a minute, since 11:10 PM".
+✅ **Holds.** The app was left on Feed type; after tapping "Asleep or awake" on the face it opened on Main: the title "Asleep 1m", the Feed row, the Diaper row and the "Woke up" edge button. The sleep is still running ("Asleep, 1 minute, since 11:26 PM").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,8 @@ Then the app opens on Main, with the sleep running
 
 **Test data**
 
-- a sleep started on the watch at 11:10 PM, still running
-- a food feed and a pee logged at 11:09 PM, left from an earlier scenario
-- the app left on Feed type before going to the watch face
+- a sleep running on the watch since 11:26 PM
+- a food feed and a pee diaper logged at 11:25 PM, already there from earlier
 
 **Steps** (4)
 
@@ -29,11 +28,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 226,527<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 226,527">
 
-3. after: click at 227,271<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
+3. after: click at 226,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 226,271">
 
-4. after: click at 226,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 226,712">
+4. after: click at 225,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 225,712">
 
 **The screen it ended on**, after: click at 141,394
 

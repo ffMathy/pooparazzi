@@ -706,7 +706,7 @@
       ]
     },
     "WatchComplications": {
-      "key": "f4128bf143efab6159147a6b62a1243d1fe499142d7f335b49cb42c455005611",
+      "key": "dcba9247364f6b30ec2b0205732532162bc2f36325bae8817602678bcf4882d6",
       "tests": [
         "complications before anything is logged",
         "complications after a feed and a pee",
@@ -758,23 +758,11 @@
       ]
     },
     "WatchOngoing": {
-      "key": "7fc72342d07527f3a7d052b5e22420810a459d65740db080403ce02f32acc992",
-      "elsewhere": [
-        {
-          "test": "a running sleep shows on the watch face",
-          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, running the Pooparazzi watch app"
-        },
-        {
-          "test": "no ongoing activity while awake with nothing predicted",
-          "needs": "A Wear OS watch (or emulator) paired with the phone, with the Pooparazzi watch app freshly installed"
-        },
-        {
-          "test": "tapping the ongoing activity opens main",
-          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app, paired with the phone"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "81b4ab7898754f3f1d6e34e17a667900d06244779f28c752edf40becc22c42f8",
+      "tests": [
+        "a running sleep shows on the watch face",
+        "no ongoing activity while awake with nothing predicted",
+        "tapping the ongoing activity opens main"
       ]
     },
     "WatchSettings": {
@@ -804,35 +792,14 @@
       ]
     },
     "WatchTile": {
-      "key": "1d3d5cf785707832ee503979897d1d0a78d632c7ad6597be5981aea6e79199a5",
-      "elsewhere": [
-        {
-          "test": "a fresh tile",
-          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi installed fresh, its Tile added"
-        },
-        {
-          "test": "the tile shows the last feed and diaper",
-          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi installed and its Tile added"
-        },
-        {
-          "test": "starting a sleep from the tile",
-          "needs": "a Wear OS watch (or Wear OS emulator) with Pooparazzi installed and its Tile added"
-        },
-        {
-          "test": "the tile's background opens logged with undo at once",
-          "needs": "A Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added, paired with the phone app"
-        },
-        {
-          "test": "the tile's background moves a running sleep's start",
-          "needs": "a Wear OS watch (or Wear OS emulator) with the Pooparazzi Tile added"
-        },
-        {
-          "test": "the tile's rows open the app",
-          "needs": "A Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app, with its Tile added"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "025b42d28343f30443fa952d536c962975cc2319205fd4655c206966f2d5c387",
+      "tests": [
+        "a fresh tile",
+        "the tile shows the last feed and diaper",
+        "starting a sleep from the tile",
+        "the tile's background opens logged with undo at once",
+        "the tile's background moves a running sleep's start",
+        "the tile's rows open the app"
       ]
     },
     "WatchTime": {

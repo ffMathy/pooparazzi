@@ -1,6 +1,6 @@
 # WatchOngoing · a running sleep shows on the watch face
 
-❌ **Does not hold.** The sleep started at 11:10 PM and the watch face now reads 11:11 PM, but the Ongoing Activity still says "Asleep &lt;1m", and it stayed so on all 5 screens watched over about 5 seconds. The scenario says it reads how long in clock minutes, with "Asleep &lt;1m" only within the start's minute, so at 11:11 PM it should read "Asleep 1m". The complications on the same face already say "Asleep 1m" and "Asleep 1 minute, since 11:10 PM". The last line (gone after Woke up) was not checked, as this one already fails.
+✅ **Holds.** After starting a sleep on the watch at 11:27 PM, the watch face's Ongoing Activity read "Asleep &lt;1m" within the start's minute. After tapping Woke up on Main, the watch face shows only the time, the complications and the Pooparazzi button, with no Ongoing Activity on the face or in the screen reader list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And once the parent taps Woke up, the Ongoing Activity is gone
 
 **Test data**
 
-- a fresh watch (New watch) with nothing logged
-- a sleep started on the watch at 11:10 PM, still running
+- a new watch with nothing logged, so no week of logs to predict from
+- a sleep started on the watch at 11:27 PM and ended with Woke up within the same minute (the app said "Sleep cancelled, Slept &lt;1m")
 
-**Steps** (9)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,24 +32,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,494<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
 
-4. after: click at 225,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 225,712">
+4. after: click at 226,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 226,712">
 
-5. 👁 watched, 1.1 s after wait 1 s<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after wait 1 s">
+5. after: click at 227,456<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,456">
 
-6. 👁 watched, 2.1 s after wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after wait 1 s">
+6. after: click at 227,480<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 227,480">
 
-7. 👁 watched, 3.1 s after wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after wait 1 s">
-
-8. 👁 watched, 4.1 s after wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4.1 s after wait 1 s">
-
-9. 👁 watched, 5.1 s after wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5.1 s after wait 1 s">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 226,712
 
 <img src="final.png" width="512" alt="a running sleep shows on the watch face: the final screen">

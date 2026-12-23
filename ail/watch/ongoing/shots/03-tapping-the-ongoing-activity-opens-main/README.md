@@ -1,6 +1,6 @@
 # WatchOngoing · tapping the ongoing activity opens main
 
-✅ **Holds.** With a sleep started at 11:11 PM and the app left on Diaper, tapping the Ongoing Activity on the watch face opened Main (title "Asleep 1m", the rows "No feeds yet" and "No diapers yet"), and its sleep edge button reads "Woke up" with 1m below it.
+✅ **Holds.** With a sleep running since 11:28 PM and the app left on Diaper, one tap on the face's Ongoing Activity opened the app on Main: the title "Asleep &lt;1m", the Feed and Diaper rows, and the sleep edge button reading "Woke up" ("just now").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then the app opens on Main, its sleep edge button reading "Woke up"
 
 **Test data**
 
-- a sleep started on the watch at 11:11 PM, still running, with no feeds or diapers logged
+- a sleep started on the watch at 11:28 PM, still running
+- the app left on the Diaper screen before going to the watch face
 
 **Steps** (7)
 
@@ -24,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 227,430<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 227,430">
+2. after: click at 226,430<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 226,430">
 
 3. after: click at 227,494<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
