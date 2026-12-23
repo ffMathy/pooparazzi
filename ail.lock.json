@@ -123,7 +123,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "506da8261e48e149d98fa329ca272c1c05dc2b35f8550e7f89541b13f8827670",
+      "key": "453f51a3e9532c2e92e966c6319c400b1d55257c8c6baf02e42663d6ea66172a",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -228,7 +228,7 @@
       ]
     },
     "Feeds": {
-      "key": "08b0885196c622a85f9913610572c463f22b7ea120a6492300ab5353b0b3acab",
+      "key": "b1151583acb5eda4ce1d04ef322c7dd2d73c526523eb097dedcdd06d0405dfe1",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",
@@ -672,7 +672,7 @@
       ]
     },
     "WakeUp": {
-      "key": "24440e7ffd1d93dc8cfb7aa7f5f869641a737ef2e7a8382d240e3eb84e6fd120",
+      "key": "cf027a9623b2e54d0222b9ded3ed9bb4f56d3572a7e9b9a971c4463577b6166c",
       "tests": [
         "waking up",
         "undoing a wake-up",

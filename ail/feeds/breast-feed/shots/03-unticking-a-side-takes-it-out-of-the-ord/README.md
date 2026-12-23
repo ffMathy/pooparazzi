@@ -1,6 +1,6 @@
 # BreastFeed · unticking a side takes it out of the order
 
-✅ **Holds.** After Right was unticked (Left became 1, order 'Left') and ticked again, the Left tile shows badge "1" and the Right tile shows badge "2", both checked, and the order line reads "Left → Right".
+✅ **Holds.** Starting from Right first and Left second, unticking Right left only Left ticked, and ticking Right again put it last: Left now shows badge "1", Right shows badge "2", both boxes are checked, and the order reads "Left → Right".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Left is first and Right second, and the order reads "Left → Right"
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a Breast step on a feed sheet nudged back 20 minutes (12:17 PM, was 12:37 PM), with Right and then Left ticked
 
 **Steps** (2)
 
@@ -24,9 +24,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1 s">
+2. after: click at 231,566<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 231,566">
 
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 231,566
 
 <img src="final.png" width="512" alt="unticking a side takes it out of the order: the final screen">
