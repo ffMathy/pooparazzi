@@ -1,6 +1,6 @@
 # WatchTime · turning the crown on logged opens time
 
-✅ **Holds.** Logged read "Diaper at 9:08 PM"; after one turn of the crown, Time opened with the heading "Diaper" over "9:08 PM", the diaper's own time with no offset, and with −5m, +5m and Done (the screen reader reads "Diaper, 9:08 PM").
+✅ **Holds.** Turning the crown one notch on Logged ("Diaper at 10:26 PM") opened Time, which reads "Diaper" over "10:26 PM", the diaper's own time, with −5m, +5m and Done below.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then Time reads "Diaper" over the diaper's time
 
 **Test data**
 
-- a new watch, just installed, with one plain diaper change (nothing checked) logged at 9:08 PM
+- a plain diaper change (neither Pee nor Poop) logged on the watch at 10:26 PM, after New watch, with the clock stepped at 0.85 s a step
 
-**Steps** (6)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,14 +30,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,376<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,376">
 
-4. after: click at 695,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 695,712">
+4. after: click at 227,496<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,496">
 
-5. after: click at 227,497<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,497">
+5. 👁 watched, 0.6 s after scroll down at 227,345<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after scroll down at 227,345">
 
-6. after: click at 825,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 825,712">
+6. 👁 watched, 1.1 s after scroll down at 227,345<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after scroll down at 227,345">
+
+7. 👁 watched, click at 695,712<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 695,712">
+
+8. after: scroll down at 227,345<br>
+   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 227,345">
+
+9. after: click at 572,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 572,712">
+
+10. after: click at 695,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 695,712">
+
+11. after: click at 825,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 825,712">
+
+12. after: click at 825,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 825,712">
 
 **The screen it ended on**, after: scroll down at 227,345
 
