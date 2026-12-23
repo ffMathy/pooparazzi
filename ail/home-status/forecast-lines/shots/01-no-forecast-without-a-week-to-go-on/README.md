@@ -1,6 +1,6 @@
 # ForecastLines · no forecast without a week to go on
 
-✅ **Holds.** After a new install and a feed logged now with Just the time, Home shows "Last fed just now" and Today shows 1 feed. Feed, Diaper and Start sleep each show only their label with no forecast line under it, and TalkBack reads them as just "Feed · button", "Diaper · button" and "Start sleep · button".
+✅ **Holds.** After a new install and one feed logged now with Just the time (Home shows "Last fed just now, 1:31 PM" and Today "1 feed"), the Feed, Diaper and Start sleep buttons show only their labels with no second line, and the screen reader reads just "Feed", "Diaper" and "Start sleep" with no forecast.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,7 +14,8 @@ Then Feed, Diaper and Start sleep have no second line
 
 **Test data**
 
-- one feed logged now with Just the time, on a new install
+- a fresh US install with onboarding skipped
+- one feed logged now (1:31 PM) with Just the time
 
 **Steps** (5)
 
@@ -23,14 +24,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">

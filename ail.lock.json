@@ -255,7 +255,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "f29f86af05c75e37e84b72283dae03ecd285f55142bd36e2d33066f2c8b7f941",
+      "key": "62aa90f70df43ed1b4e84d4e660b2724cab9a390188b5950a6afeb4054481127",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -650,7 +650,7 @@
       "key": "3b72334821e4c928c05e57bdcec04aad9ad630b442211dc03f822152b0655cea"
     },
     "TodayGrid": {
-      "key": "fc2bef9ba2438dfcb7cdf57689dd076908f91a12847c6875bcedad309f44b68d",
+      "key": "8a15975ae0dc764348002eed9094f056079561b54b6884851c60fd047609fa0e",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
