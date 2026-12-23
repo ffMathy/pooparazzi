@@ -7,26 +7,26 @@
       "file": "01-a-pee-diaper-s-sheet/final.png",
       "doc": "01-a-pee-diaper-s-sheet/README.md",
       "ok": true,
-      "why": "After tapping the Pee 9:00 row on yesterday, the sheet titled \"Edit diaper\" opened. It shows one Time block, with the day picker reading \"Yesterday\" and the time \"9:00 AM\", followed by the Pee tile (ticked) and the Poop tile.",
+      "why": "Tapping the Pee row on yesterday opened a sheet titled \"Edit diaper\" (Yesterday · Tue 22 Dec) with one Time block whose day reads \"Yesterday\" and whose time reads \"9:00 AM\", and with the Pee tile (ticked) and the Poop tile (unticked) below it.",
       "data": [
-        "typed “pee 1d 9:00”",
-        "a pee diaper logged yesterday (Sun 20 Dec) at 9:00 AM, on a newly set-up US install"
+        "typed “pee 1d 09:00”",
+        "a pee diaper logged yesterday (Tue 22 Dec) at 9:00 AM, on a fresh US install with now at Wed 23 Dec 14:00"
       ],
       "steps": [
         {
-          "action": "type “pee 1d 9:00” at 640,519",
+          "action": "type “pee 1d 09:00” at 600,489",
           "file": "01-a-pee-diaper-s-sheet/step-01.png"
         },
         {
-          "action": "click at 956,527",
+          "action": "click at 956,498",
           "file": "01-a-pee-diaper-s-sheet/step-02.png"
         },
         {
-          "action": "type “pee 1d 9:00” at 640,527",
+          "action": "type “pee 1d 09:00” at 600,497",
           "file": "01-a-pee-diaper-s-sheet/step-03.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 359,712",
           "file": "01-a-pee-diaper-s-sheet/step-04.png"
         },
         {
@@ -34,16 +34,12 @@
           "file": "01-a-pee-diaper-s-sheet/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 36,78",
           "file": "01-a-pee-diaper-s-sheet/step-06.png"
         },
         {
-          "action": "click at 36,78",
-          "file": "01-a-pee-diaper-s-sheet/step-07.png"
-        },
-        {
           "action": "click at 159,298",
-          "file": "01-a-pee-diaper-s-sheet/step-08.png"
+          "file": "01-a-pee-diaper-s-sheet/step-07.png"
         }
       ]
     },
@@ -53,17 +49,17 @@
       "file": "02-ticking-poop-shows-its-colour-and-textur/final.png",
       "doc": "02-ticking-poop-shows-its-colour-and-textur/README.md",
       "ok": true,
-      "why": "After I ticked Poop, the Edit diaper sheet showed a Colour section with Yellow, Green, Brown, Black, Red and Pale, and a Texture section with Watery, Seedy, Mushy, Formed and Hard. After Save, the History list for Yesterday (Sun 20 Dec) shows \"Pee + poop\" at 9:00 AM, and the summary reads 1 pee and 1 poop.",
+      "why": "After ticking Poop, the sheet showed \"Colour\" with Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" with Watery, Seedy, Mushy, Formed and Hard. After Save, History for Yesterday · Tue 22 Dec lists \"Pee + poop\" at 9:00 AM, with 1 pee and 1 poop counted.",
       "data": [
-        "a pee diaper logged yesterday (Sun 20 Dec) at 9:00 AM, made with the harness's 'pee 1d 9:00' and later ticked Poop"
+        "a pee diaper logged yesterday (Tue 22 Dec) at 9:00 AM, via the log line \"pee 1d 09:00\", then edited to Pee + poop"
       ],
       "steps": [
         {
-          "action": "click at 232,312",
+          "action": "click at 232,313",
           "file": "02-ticking-poop-shows-its-colour-and-textur/step-01.png"
         },
         {
-          "action": "click at 233,614",
+          "action": "click at 234,615",
           "file": "02-ticking-poop-shows-its-colour-and-textur/step-02.png"
         }
       ]
@@ -74,17 +70,17 @@
       "file": "03-a-diaper-with-nothing-ticked-is-a-plain/final.png",
       "doc": "03-a-diaper-with-nothing-ticked-is-a-plain/README.md",
       "ok": true,
-      "why": "After unticking Pee and tapping Save, History for Yesterday · Sun 20 Dec lists one row reading \"Diaper\" with \"9:00 AM\" below it.",
+      "why": "After unticking Pee and tapping Save, the sheet closed and History on \"Yesterday · Tue 22 Dec\" lists one row reading \"Diaper\" at \"9:00 AM\".",
       "data": [
-        "a pee diaper logged yesterday (Sun 20 Dec) at 9:00 AM on a fresh US install, then changed to a plain change"
+        "a pee diaper logged yesterday (Tue 22 Dec) at 9:00 AM, then edited to have neither Pee nor Poop ticked"
       ],
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 359,712",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-01.png"
         },
         {
-          "action": "click at 204,27",
+          "action": "click at 204,26",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-02.png"
         },
         {
@@ -92,15 +88,15 @@
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-03.png"
         },
         {
-          "action": "click at 159,297",
+          "action": "click at 159,298",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-04.png"
         },
         {
-          "action": "click at 87,312",
+          "action": "click at 87,313",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-05.png"
         },
         {
-          "action": "click at 234,615",
+          "action": "click at 233,615",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-06.png"
         }
       ]

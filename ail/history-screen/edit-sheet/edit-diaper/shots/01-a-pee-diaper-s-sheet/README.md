@@ -1,6 +1,6 @@
 # EditDiaper · a pee diaper's sheet
 
-✅ **Holds.** After tapping the Pee 9:00 row on yesterday, the sheet titled "Edit diaper" opened. It shows one Time block, with the day picker reading "Yesterday" and the time "9:00 AM", followed by the Pee tile (ticked) and the Poop tile.
+✅ **Holds.** Tapping the Pee row on yesterday opened a sheet titled "Edit diaper" (Yesterday · Tue 22 Dec) with one Time block whose day reads "Yesterday" and whose time reads "9:00 AM", and with the Pee tile (ticked) and the Poop tile (unticked) below it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,36 +15,33 @@ Then "Edit diaper" opens with one Time block reading "Yesterday" and 9:00 AM, an
 
 **Test data**
 
-- typed “pee 1d 9:00”
-- a pee diaper logged yesterday (Sun 20 Dec) at 9:00 AM, on a newly set-up US install
+- typed “pee 1d 09:00”
+- a pee diaper logged yesterday (Tue 22 Dec) at 9:00 AM, on a fresh US install with now at Wed 23 Dec 14:00
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “pee 1d 9:00” at 640,519<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “pee 1d 9:00” at 640,519">
+2. after: type “pee 1d 09:00” at 600,489<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “pee 1d 09:00” at 600,489">
 
-3. after: click at 956,527<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
+3. after: click at 956,498<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
 
-4. after: type “pee 1d 9:00” at 640,527<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “pee 1d 9:00” at 640,527">
+4. after: type “pee 1d 09:00” at 600,497<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “pee 1d 09:00” at 600,497">
 
-5. after: click at 363,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 363,712">
+5. after: click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
 6. after: click at 204,27<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
-
-8. after: click at 36,78<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 36,78">
+7. after: click at 36,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
 **The screen it ended on**, after: click at 159,298
 
