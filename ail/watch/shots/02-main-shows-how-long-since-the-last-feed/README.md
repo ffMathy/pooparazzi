@@ -1,6 +1,6 @@
 # Watch · main shows how long since the last feed and diaper
 
-✅ **Holds.** Back on Main at 2:34, the Feed row reads "1m" after the history icon, spoken "Feed. Last feed, food, 1 minute ago, at 2:33 PM" (it read "just now" earlier, within the feed's minute). The Diaper row reads "just now" after the history icon, spoken "Diaper. Last diaper, pee, just now, at 2:34 PM". The title line reads "Pee just now", spoken "Last diaper, pee, just now".
+✅ **Holds.** Back on Main at 6:10, the Feed row reads "1m" after the history icon, spoken "Feed. Last feed, food, 1 minute ago, at 6:09 PM"; the Diaper row reads "just now" after the history icon, spoken "Diaper. Last diaper, pee, just now, at 6:10 PM"; the title line reads "Pee just now", spoken "Last diaper, pee, just now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,10 @@ And the title line is the last diaper, spoken "Last diaper, pee, just now"
 
 **Test data**
 
-- a food feed logged on the watch at 2:32 PM
-- a pee diaper logged on the watch at 2:32 PM
-- a second food feed logged on the watch at 2:33 PM
-- a second pee diaper logged on the watch at 2:34 PM
+- a food feed logged on the watch at 6:09 PM
+- a pee diaper logged on the watch at 6:10 PM
 
-**Steps** (18)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 227,271<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 227,271">
 
-3. after: click at 200,484<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 200,484">
+3. after: click at 227,484<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,484">
 
 4. after: click at 227,250<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,250">
@@ -44,42 +42,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 227,376<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 227,376">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+7. after: click at 133,254<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 133,254">
 
-8. after: click at 133,254<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 133,254">
+8. 👁 watched, 1.1 s after click at 227,496<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 227,496">
 
-9. after: click at 227,496<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 227,496">
+9. 👁 watched, 2.1 s after click at 227,496<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 227,496">
 
-10. after: click at 227,250<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 227,250">
+10. 👁 watched, 3.1 s after click at 227,496<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click at 227,496">
 
-11. after: click at 75,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 75,712">
+11. 👁 watched, 4.1 s after click at 227,496<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 4.1 s after click at 227,496">
 
-12. after: click at 695,712<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 695,712">
+12. 👁 watched, 5.1 s after click at 227,496<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 5.1 s after click at 227,496">
 
-13. after: click at 825,712<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 825,712">
-
-14. after: click at 825,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 825,712">
-
-15. after: click at 227,250<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 227,250">
-
-16. after: click at 825,712<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 825,712">
-
-17. after: click at 825,712<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 825,712">
-
-18. after: click at 825,712<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 825,712">
-
-**The screen it ended on**, after: click at 227,250
+**The screen it ended on**, after: click at 227,496
 
 <img src="final.png" width="512" alt="main shows how long since the last feed and diaper: the final screen">
