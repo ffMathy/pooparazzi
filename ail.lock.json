@@ -879,31 +879,13 @@
       ]
     },
     "WatchSide": {
-      "key": "db2a3c19313689ab5eb50ea5962c7d27fdca8d7cef6f50a808c63c55a680599b",
-      "elsewhere": [
-        {
-          "test": "the side screen",
-          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
-        },
-        {
-          "test": "ticking both sides records their order",
-          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app, set to US English"
-        },
-        {
-          "test": "unticking a side moves the other one first",
-          "needs": "a Wear OS watch (or Wear emulator) running the Pooparazzi watch app, set to US English"
-        },
-        {
-          "test": "saving a breast feed with no side",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, set to US English"
-        },
-        {
-          "test": "swiping back from side returns to feed type",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "ab50e7041fc3ba4ee0ca2c9c2adfa6e5fdc8d1280df97f2beb39b16067b36c9c",
+      "tests": [
+        "the side screen",
+        "ticking both sides records their order",
+        "unticking a side moves the other one first",
+        "saving a breast feed with no side",
+        "swiping back from side returns to feed type"
       ]
     },
     "WatchSleep": {
