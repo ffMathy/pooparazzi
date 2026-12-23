@@ -706,27 +706,12 @@
       ]
     },
     "WatchComplications": {
-      "key": "8fd36703d8f1d452191f3699adda864eeefdeb1e1ca7d7575eb49e80242660d1",
-      "elsewhere": [
-        {
-          "test": "complications before anything is logged",
-          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi freshly installed and a watch face holding all four Pooparazzi complications, with TalkBack on"
-        },
-        {
-          "test": "complications after a feed and a pee",
-          "needs": "a Wear OS watch (or Wear OS emulator) paired with the phone, with a watch face holding the Pooparazzi complications"
-        },
-        {
-          "test": "complications while asleep",
-          "needs": "A Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, with a face showing its complications"
-        },
-        {
-          "test": "tapping a complication opens the app",
-          "needs": "A Wear OS watch (or Wear OS emulator) with Pooparazzi installed and a watch face holding the \"Asleep or awake\" complication"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "f4128bf143efab6159147a6b62a1243d1fe499142d7f335b49cb42c455005611",
+      "tests": [
+        "complications before anything is logged",
+        "complications after a feed and a pee",
+        "complications while asleep",
+        "tapping a complication opens the app"
       ]
     },
     "WatchDiaper": {

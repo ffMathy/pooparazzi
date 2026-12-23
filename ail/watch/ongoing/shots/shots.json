@@ -1,0 +1,127 @@
+{
+  "node": "WatchOngoing",
+  "shots": [
+    {
+      "test": "a running sleep shows on the watch face",
+      "dir": "01-a-running-sleep-shows-on-the-watch-face",
+      "file": "01-a-running-sleep-shows-on-the-watch-face/final.png",
+      "doc": "01-a-running-sleep-shows-on-the-watch-face/README.md",
+      "ok": false,
+      "why": "The sleep started at 11:10 PM and the watch face now reads 11:11 PM, but the Ongoing Activity still says \"Asleep <1m\", and it stayed so on all 5 screens watched over about 5 seconds. The scenario says it reads how long in clock minutes, with \"Asleep <1m\" only within the start's minute, so at 11:11 PM it should read \"Asleep 1m\". The complications on the same face already say \"Asleep 1m\" and \"Asleep 1 minute, since 11:10 PM\". The last line (gone after Woke up) was not checked, as this one already fails.",
+      "data": [
+        "a fresh watch (New watch) with nothing logged",
+        "a sleep started on the watch at 11:10 PM, still running"
+      ],
+      "steps": [
+        {
+          "action": "click at 572,712",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-01.png"
+        },
+        {
+          "action": "click at 227,494",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-02.png"
+        },
+        {
+          "action": "click at 225,712",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-03.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-04.png"
+        },
+        {
+          "action": "1.1 s after wait 1 s",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 1 s",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 1 s",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 1 s",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after wait 1 s",
+          "file": "01-a-running-sleep-shows-on-the-watch-face/step-09.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "no ongoing activity while awake with nothing predicted",
+      "dir": "02-no-ongoing-activity-while-awake-with-not",
+      "file": "02-no-ongoing-activity-while-awake-with-not/final.png",
+      "doc": "02-no-ongoing-activity-while-awake-with-not/README.md",
+      "ok": true,
+      "why": "On a new install with nothing logged, the watch face shows only the time 11:11 PM, the four empty complications (\"--\" Last diaper, \"--\" Since last feed, \"--\" Asleep or awake, \"No sleep yet\" Sleep and last feed) and the Pooparazzi button. No Ongoing Activity is shown on the face, and the TalkBack list reads none either.",
+      "steps": [
+        {
+          "action": "click at 494,712",
+          "file": "02-no-ongoing-activity-while-awake-with-not/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "02-no-ongoing-activity-while-awake-with-not/step-02.png"
+        },
+        {
+          "action": "click at 912,712",
+          "file": "02-no-ongoing-activity-while-awake-with-not/step-03.png"
+        },
+        {
+          "action": "click at 226,712",
+          "file": "02-no-ongoing-activity-while-awake-with-not/step-04.png"
+        }
+      ]
+    },
+    {
+      "test": "tapping the ongoing activity opens main",
+      "dir": "03-tapping-the-ongoing-activity-opens-main",
+      "file": "03-tapping-the-ongoing-activity-opens-main/final.png",
+      "doc": "03-tapping-the-ongoing-activity-opens-main/README.md",
+      "ok": true,
+      "why": "With a sleep started at 11:11 PM and the app left on Diaper, tapping the Ongoing Activity on the watch face opened Main (title \"Asleep 1m\", the rows \"No feeds yet\" and \"No diapers yet\"), and its sleep edge button reads \"Woke up\" with 1m below it.",
+      "data": [
+        "a sleep started on the watch at 11:11 PM, still running, with no feeds or diapers logged"
+      ],
+      "steps": [
+        {
+          "action": "click at 227,430",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-01.png"
+        },
+        {
+          "action": "click at 227,494",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-02.png"
+        },
+        {
+          "action": "click at 227,250",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-03.png"
+        },
+        {
+          "action": "click at 75,712",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-04.png"
+        },
+        {
+          "action": "click at 227,376",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-05.png"
+        },
+        {
+          "action": "click at 225,712",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-06.png"
+        },
+        {
+          "action": "click at 227,456",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-07.png"
+        }
+      ]
+    }
+  ]
+}
