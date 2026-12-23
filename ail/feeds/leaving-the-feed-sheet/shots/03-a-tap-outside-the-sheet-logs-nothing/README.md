@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · a tap outside the sheet logs nothing
 
-✅ **Holds.** After the tap on the dimmed Home above the open Feed sheet, the sheet is gone. Home shows no sheet or dimming, the Lamp still reads "No feeds yet", and Today shows 0 feeds, so nothing was logged.
+✅ **Holds.** After one tap on the dimmed Home above the open Feed sheet, the sheet closed and Home is back. The Lamp still reads "No feeds yet", and Today shows 0 feeds, so nothing was logged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,6 +27,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 85,553<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 85,553">
 
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a tap outside the sheet logs nothing: the final screen">

@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** After tapping Diaper on an empty Home, a bottom sheet opened titled "Diaper" over "6:56 PM", the time it was tapped, with Cancel at the top end. It offers the nudges −15m, −10m, −5m and +5m. The screen reader reads "5 minutes later · button, disabled", and the +5m chip is greyed out. Below are the Pee and Poop tiles with empty checkboxes (TalkBack: "Pee · not checked · checkbox"), and Save sits at the bottom end.
+✅ **Holds.** Tapping Diaper on an empty Home (baby awake) opened the sheet "Diaper" over 12:58 PM, the phone's time now, with Cancel. It offers −15m, −10m, −5m and +5m; +5m is dimmed and TalkBack reads it as "5 minutes later · button, disabled". Pee and Poop both show empty boxes and read "not checked", and Save is shown at the bottom end.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,24 +17,27 @@ And Pee and Poop, both unticked, and Save
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh US install with the baby setup and intro tour skipped, nothing logged
 
-**Steps** (4)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-**The screen it ended on**, after: click at 233,553
+5. after: click at 233,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
+
+**The screen it ended on**, after: scroll down at 640,130
 
 <img src="final.png" width="512" alt="opening the Diaper sheet: the final screen">

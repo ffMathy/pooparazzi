@@ -169,7 +169,7 @@
       ]
     },
     "Diapers": {
-      "key": "26db1c41a0c32ab242d87bad975193b2ad3bde70c60185e70e92268eaaa2255d",
+      "key": "caf8df850d74d42f5b5f8dd746210b8795352a74c0927440b78b631f87a1d9b4",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -365,7 +365,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "9a4c552d82339a8b3ff53a5200af57540b88b60dc1258d42c7d770a19df9c0c7",
+      "key": "c8b0c697d51df0a6c605bd35fbb622af5a5c5e5d66aeebb0aca2e27c91c6e0de",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -439,7 +439,7 @@
       "key": "c7f733885c1f5fcb9c5355612f0ed418a25df3f2a4c9234831e4e373a954e430"
     },
     "PoopDetails": {
-      "key": "00baa762285091cad843ebfb9f8fcf854e852616eaf233d46c543f6ed3b74c5d",
+      "key": "613080ebfd5c9f9ef8cffb2b90d4018ac4f16a38c454391b816b42fe6bfc210e",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
