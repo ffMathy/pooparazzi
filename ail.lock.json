@@ -648,7 +648,7 @@
       ]
     },
     "TimeShift": {
-      "key": "3b72334821e4c928c05e57bdcec04aad9ad630b442211dc03f822152b0655cea"
+      "key": "2fc93ab8c5364d8eacd3455993084eb8f4ce0101211ccc94ec0b04695c511594"
     },
     "Timing": {
       "key": "2012a326be98113b65369e37a1eee0663f8c436699f116596b8cdfe5ba45c416"
@@ -686,7 +686,7 @@
       ]
     },
     "Watch": {
-      "key": "0e0620cd63a1696df050ccf9bcbd1548b403d47c737fcebad3898b54ea98046c",
+      "key": "f40ba3d61c80a92d14ea4fcef3081fc326b60f41e32800a2d1faa5a913318f6e",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",
@@ -811,43 +811,21 @@
       ]
     },
     "WatchLogged": {
-      "key": "4f0f8aed8787d97b6b0576d3f01cdfdcfbec9b019b80be00f9823b3f1055ada8",
+      "key": "9759d6183a572efb7fe42c993568004637b940ea0feaa59f2943a00230033f6f",
+      "tests": [
+        "logged closes after five seconds",
+        "logged ignores taps for its first second",
+        "tapping the background closes logged",
+        "undo takes a watch log back",
+        "undoing a wake-up resumes the sleep",
+        "a feed during a sleep wakes the baby too",
+        "undoing a feed during a sleep leaves the sleep running",
+        "a log within a minute of falling asleep cancels the sleep"
+      ],
       "elsewhere": [
         {
-          "test": "logged closes after five seconds",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
-        },
-        {
-          "test": "logged ignores taps for its first second",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
-        },
-        {
-          "test": "tapping the background closes logged",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or watch emulator"
-        },
-        {
-          "test": "undo takes a watch log back",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
-        },
-        {
-          "test": "undoing a wake-up resumes the sleep",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
-        },
-        {
-          "test": "a feed during a sleep wakes the baby too",
-          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi's watch app"
-        },
-        {
-          "test": "undoing a feed during a sleep leaves the sleep running",
-          "needs": "a Wear OS watch (or Wear OS emulator) running the Pooparazzi watch app"
-        },
-        {
-          "test": "a log within a minute of falling asleep cancels the sleep",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or watch emulator"
-        },
-        {
           "test": "logged says the log is kept on the watch",
-          "needs": "a Wear OS watch (or watch emulator) running Pooparazzi, with its paired phone out of reach"
+          "needs": "A Wear OS watch or emulator with the app installed and no phone in reach (unpaired, or Bluetooth and Wi-Fi off), with TalkBack"
         }
       ],
       "on": [
