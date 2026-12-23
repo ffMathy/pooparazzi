@@ -1,6 +1,6 @@
 # DeleteEntry · deleting from Home, and Undo
 
-✅ **Holds.** After Delete the receipt read "Feed deleted" with only Undo and Done (no nudges, no Edit) and the Lamp read "No feeds yet". Tapping Undo closed the receipt, showed the notice "Undone", and the Lamp counts from the feed again: "Last fed 15 m, 5:42 PM".
+✅ **Holds.** After Delete the receipt read "Feed deleted" with only Undo and Done (no nudges, no Edit) and the Lamp read "No feeds yet". After tapping Undo the notice "Undone" showed, and the Lamp counts from the feed again: "Last fed 16 m, 7:59 PM" (a minute had passed since the feed was logged as 15 minutes ago).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And tapping Undo shows the notice "Undone" and the Lamp counts from the feed aga
 **Test data**
 
 - typed “feed 15m”
-- a feed logged 15 minutes ago (5:42 PM) with Just the time, on a fresh US install
+- a feed logged 15 minutes ago (7:59 PM) with Just the time, on a fresh US install
 
 **Steps** (24)
 
@@ -26,17 +26,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 15m” at 600,489<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 600,489">
+2. after: type “feed 15m” at 620,489<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 620,489">
 
 3. after: click at 956,498<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
 
-4. after: type “feed 15m” at 600,497<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 600,497">
+4. after: type “feed 15m” at 620,489<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 620,489">
 
-5. 👁 watched, 3.1 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.1 s after click at 359,712">
+5. 👁 watched, 3.2 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.2 s after click at 359,712">
 
 6. 👁 watched, 6.2 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.2 s after click at 359,712">

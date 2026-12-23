@@ -162,7 +162,7 @@
       ]
     },
     "DeleteEntry": {
-      "key": "28479e792bb1ffba880aa24980169510112b97eb0fd736683cef2d29ff2c2c51",
+      "key": "dfaf09ae16804270dd77a2e902dca1bf4b04c8feeaedc67673ac580304e11399",
       "tests": [
         "deleting from History, and Undo",
         "deleting from Home, and Undo",
@@ -192,7 +192,7 @@
       "key": "42ba64fe71880122c6c7d067dc731e1c290ee7f703b9782fcc2ee4d6958f78c5"
     },
     "EditDiaper": {
-      "key": "b2b639c52676cf8414942669b09251f238ce7b4566bd601eb0ddd960a5ec8a83",
+      "key": "70ae3290ead269c7b73dd685ff21d676a69a837f1c8ddbafc3e8240ab0bcaeef",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -200,7 +200,7 @@
       ]
     },
     "EditFeed": {
-      "key": "1edde95a02be3c9f9922d3159d1f7100a88f6b6e3d3c52136b45be57c01efa81",
+      "key": "a2045d478bf6f60bdc7bf56115b1b5cc0e7d752ca3eae496c7c6c177fc45afa5",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
