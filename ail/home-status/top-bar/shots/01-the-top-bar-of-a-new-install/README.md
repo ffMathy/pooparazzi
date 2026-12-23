@@ -1,6 +1,6 @@
 # TopBar · the top bar of a new install
 
-✅ **Holds.** After a new install with the first run skipped without a name, the top bar reads "Baby" with three icon buttons, spoken "History", "Statistics" and "Settings". The watch icon under the name is spoken "Synced with watch · 5:30 PM".
+✅ **Holds.** On Home after a new install whose first run was skipped without a name, the top bar reads "Baby" with three icon buttons, spoken "History · button", "Statistics · button" and "Settings · button". The watch icon under the name is spoken "Synced with watch · 7:47 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ And the watch icon is spoken "Synced with watch ·" and a time, once the watch h
 
 **Test data**
 
-- a new US install with no logs, its first run skipped without a baby name and its welcome tour skipped
+- a new US install with no logs, its first run skipped without a baby name
 
-**Steps** (16)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,14 +42,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, click at 160,429<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 160,429">
 
-8. 👁 watched, 1.6 s after click at 160,429<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.6 s after click at 160,429">
+8. 👁 watched, 1.1 s after click at 160,429<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 160,429">
 
-9. 👁 watched, 3.1 s after click at 160,429<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3.1 s after click at 160,429">
+9. 👁 watched, 2.1 s after click at 160,429<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 160,429">
 
-10. 👁 watched, 4.6 s after click at 160,429<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 4.6 s after click at 160,429">
+10. 👁 watched, 3.1 s after click at 160,429<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click at 160,429">
 
 11. 👁 watched, click at 288,23<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 288,23">
@@ -57,17 +57,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. 👁 watched, 1.1 s after click at 288,23<br>
    <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 288,23">
 
-13. 👁 watched, 2.1 s after click at 288,23<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click at 288,23">
+13. 👁 watched, 2.2 s after click at 288,23<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.2 s after click at 288,23">
 
-14. 👁 watched, 3.1 s after click at 288,23<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click at 288,23">
+14. 👁 watched, 3.2 s after click at 288,23<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.2 s after click at 288,23">
 
-15. 👁 watched, 4.1 s after click at 288,23<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.1 s after click at 288,23">
-
-16. 👁 watched, 5.1 s after click at 288,23<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 5.1 s after click at 288,23">
+15. 👁 watched, 4.2 s after click at 288,23<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.2 s after click at 288,23">
 
 **The screen it ended on**, after: click at 358,712
 
