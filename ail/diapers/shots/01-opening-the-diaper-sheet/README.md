@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** Tapping Diaper on an empty Home (baby awake) opened the sheet "Diaper" over 12:58 PM, the phone's time now, with Cancel. It offers −15m, −10m, −5m and +5m; +5m is dimmed and TalkBack reads it as "5 minutes later · button, disabled". Pee and Poop both show empty boxes and read "not checked", and Save is shown at the bottom end.
+✅ **Holds.** Tapping Diaper on Home (awake, "No feeds yet") opened the sheet "Diaper" over 4:58 PM, the time now, with Cancel. It shows −15m, −10m, −5m and a dimmed +5m, which TalkBack reads as "5 minutes later · button, disabled". Pee and Poop both have empty boxes and are read as "not checked", and Save is at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,26 +17,32 @@ And Pee and Poop, both unticked, and Save
 
 **Test data**
 
-- a fresh US install with the baby setup and intro tour skipped, nothing logged
+- nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 160,429<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 288,23<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 288,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+4. after: click at 233,553<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 233,553">
 
-5. after: click at 233,553<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+
+6. after: scroll down at 640,130<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 640,130">
+
+7. after: scroll up at 640,130<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll up at 640,130">
 
 **The screen it ended on**, after: scroll down at 640,130
 
