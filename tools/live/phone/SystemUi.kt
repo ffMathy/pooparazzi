@@ -314,7 +314,7 @@ internal class SystemUi(
 
     private fun shade(): View {
         val list = column(SHADE_BACKGROUND, padding = 12)
-        list.addView(text(DateFormat.getTimeInstance(DateFormat.SHORT).format(Date()), 40f, top = 24))
+        list.addView(text(DateFormat.getTimeInstance(DateFormat.SHORT).format(Date(phoneNow())), 40f, top = 24))
         val shown = visible()
         if (shown.isEmpty()) list.addView(text("No notifications", 16f, dim = true, top = 24))
         for (sbn in shown) list.addView(notificationCard(sbn))
@@ -526,7 +526,7 @@ internal class SystemUi(
 
     private fun homeScreen(): View {
         val list = column(WALLPAPER, padding = 16)
-        list.addView(text(DateFormat.getTimeInstance(DateFormat.SHORT).format(Date()), 14f, top = 4))
+        list.addView(text(DateFormat.getTimeInstance(DateFormat.SHORT).format(Date(phoneNow())), 14f, top = 4))
         for (p in placed.filter { it.receiver.className != CoverWidgetReceiver::class.java.name }) {
             list.addView(widgetLabel(p))
             list.addView(runCatching { widgetView(p) }.getOrElse { problem("widget ${p.name}", it); text("(${p.name} could not be drawn)", 14f) },
@@ -787,3 +787,6 @@ internal class SystemUi(
         }
     }
 }
+
+/** The phone's time: the app's own clock (it stands still on the step clock), else the wall clock. */
+private fun phoneNow(): Long = com.ffmathy.pooparazzi.core.data.ClockOverride.instance?.now() ?: System.currentTimeMillis()

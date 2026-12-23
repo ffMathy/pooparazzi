@@ -182,7 +182,7 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
 
     /** What the face shows: the minute, each complication's lines, and the Ongoing Activity's. */
     private fun faceSource(): Any = Triple(
-        System.currentTimeMillis() / 60_000,
+        watchNow() / 60_000,
         complicationNames().map { name -> runCatching { complication(name) }.getOrDefault("") },
         ongoing()?.let { it.extras.getCharSequence(Notification.EXTRA_TITLE)?.toString() + it.extras.getCharSequence(Notification.EXTRA_TEXT) },
     )
@@ -195,7 +195,7 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
             background = GradientDrawable().apply { shape = GradientDrawable.OVAL; setColor(Color.BLACK) }
             setPadding(dp(28), dp(22), dp(28), dp(16))
         }
-        face.addView(text(DateFormat.getTimeInstance(DateFormat.SHORT).format(Date()), 30f, center = true))
+        face.addView(text(DateFormat.getTimeInstance(DateFormat.SHORT).format(Date(watchNow())), 30f, center = true))
         val grid = LinearLayout(app).apply { orientation = LinearLayout.VERTICAL }
         complicationNames().chunked(2).forEach { pair ->
             val row = LinearLayout(app).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER }
@@ -432,3 +432,6 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
         const val TILE_REFRESH_MILLIS = 5_000L
     }
 }
+
+/** The watch's time: the app's own clock on the live watch (it stands still on the step clock), else the wall clock. */
+private fun watchNow(): Long = com.ffmathy.pooparazzi.core.data.ClockOverride.instance?.now() ?: System.currentTimeMillis()

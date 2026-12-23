@@ -44,6 +44,7 @@ import com.ffmathy.pooparazzi.core.Core
 import com.ffmathy.pooparazzi.core.CoreGraph
 import com.ffmathy.pooparazzi.core.sync.DataLayerOverride
 import com.ffmathy.pooparazzi.core.data.Clock
+import com.ffmathy.pooparazzi.core.data.ClockOverride
 import com.ffmathy.pooparazzi.core.model.BreastSide
 import com.ffmathy.pooparazzi.core.model.Entry
 import com.ffmathy.pooparazzi.core.model.FeedType
@@ -173,6 +174,8 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
         val wall = System.currentTimeMillis()
         val uptime = SystemClock.uptimeMillis()
         val clock = Clock { wall + SystemClock.uptimeMillis() - uptime }
+        // The shade and the lock screen show this time too, not the wall clock's (SystemUi).
+        ClockOverride.instance = clock
         // The app's start set its accounts up before this install's backend was chosen ([backend]): again, for it.
         AppAccounts.reset()
         val backend = AppAccounts.init(app)
