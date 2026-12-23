@@ -16,6 +16,7 @@ import com.ffmathy.pooparazzi.core.cloud.CloudSync
 import com.ffmathy.pooparazzi.core.cloud.DataStoreCloudBookkeepingStore
 import com.ffmathy.pooparazzi.core.cloud.NoopCloudSync
 import com.ffmathy.pooparazzi.core.data.Clock
+import com.ffmathy.pooparazzi.core.data.ClockOverride
 import com.ffmathy.pooparazzi.core.data.EntryRepository
 import com.ffmathy.pooparazzi.core.data.RoomEntryRepository
 import com.ffmathy.pooparazzi.core.data.SystemClock
@@ -244,7 +245,7 @@ object Core {
      * the graph as it is). The phone app passes its [cloud] backend, when the build has one, and [migrate]
      * ([CoreGraph.create]).
      */
-    fun init(context: Context, clock: Clock = SystemClock, cloud: CloudBackend? = null, migrate: Boolean = false): CoreGraph =
+    fun init(context: Context, clock: Clock = ClockOverride.instance ?: SystemClock, cloud: CloudBackend? = null, migrate: Boolean = false): CoreGraph =
         current ?: synchronized(this) {
             current ?: CoreGraph.create(context, clock, cloud, migrate).also {
                 current = it

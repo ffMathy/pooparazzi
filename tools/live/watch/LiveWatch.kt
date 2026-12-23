@@ -10,6 +10,7 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.IdlingPolicies
 import com.ffmathy.pooparazzi.core.Core
+import com.ffmathy.pooparazzi.core.data.ClockOverride
 import com.ffmathy.pooparazzi.core.sync.DataLayerOverride
 import com.ffmathy.pooparazzi.wear.MainActivity
 import java.io.File
@@ -55,11 +56,14 @@ class LiveWatch(@Suppress("unused") private val install: Int) : LiveDevice() {
         // starts: the first install sets it and ends at once; every later one starts with it.
         if (root != null && DataLayerOverride.instance == null) {
             DataLayerOverride.instance = LinkedDataLayer(root, "watch", "phone")
+            // The app's time follows the watch's own, as the live phone's does (LivePhone.phoneClock).
+            ClockOverride.instance = UptimeClock()
             Core.reset()
             forgetDataStores()
             return
         }
         link = DataLayerOverride.instance as? LinkedDataLayer
+        (ClockOverride.instance as? UptimeClock)?.restart()
         phoneInstall = root?.let { File(it, "new-install").lastModified() } ?: 0L
         val app = ApplicationProvider.getApplicationContext<Application>()
         // As a parent allows it when the first sleep asks (the watch's tests do the same).
