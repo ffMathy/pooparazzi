@@ -32,7 +32,7 @@ node TopBar : flow   level: 2-experience
     The bar under the status bar inset: the name in type.titleLarge color.text at gutter.phone, on one line with the three
       48dp icon buttons at the end (history, chart and settings icons, 24dp, color.text.dim); the status icons hang under the
       name: 20dp glyphs 12dp apart in color.text.dim (an error in color.error, as a 48dp button reaching up over the name).
-      Lights-down: the name in color.text.dim
+      With no name given, the placeholder "Baby" in color.text.dim, as a hint. Lights-down: the name in color.text.dim
   copy
     topbar.history      "History"
     topbar.statistics   "Statistics"
