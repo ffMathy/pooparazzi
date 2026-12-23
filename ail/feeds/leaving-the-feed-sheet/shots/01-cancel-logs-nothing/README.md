@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · cancel logs nothing
 
-✅ **Holds.** Tapping Cancel closed the Feed sheet and the Lamp still read "No feeds yet". Tapping Feed right after opened the sheet again (Feed, 4:55 PM, with Breast, Bottle, Food and Just the time), already showing 0.6 s after the tap, and the Lamp behind it still reads "No feeds yet".
+✅ **Holds.** After one tap on Cancel the Feed sheet closed and the Lamp on Home still read "No feeds yet". The next tap on Feed opened the sheet again at once: it was up 0.6 s after the tap, showing "Feed 7:12 PM" with Breast, Bottle, Food and Just the time, and the dimmed Lamp behind it still reads "No feeds yet".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And Feed opens the sheet again at once
 
 **Test data**
 
-- a freshly installed app (US region) with no feeds logged, onboarding and welcome tour skipped
+- a freshly installed app (New: US) with nothing logged, onboarding and the welcome tour skipped
 
-**Steps** (10)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,21 +37,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 288,23<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
 
-6. after: click at 86,553<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 86,553">
+6. after: click at 85,553<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
 
-7. after: click at 265,322<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 265,322">
+7. 👁 watched, 0.6 s after click at 265,323<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 265,323">
 
-8. 👁 watched, 0.6 s after click at 86,553<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click at 86,553">
+8. 👁 watched, 1.1 s after click at 265,323<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 265,323">
 
-9. 👁 watched, 1.1 s after click at 86,553<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 86,553">
+9. 👁 watched, click at 85,553<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 85,553">
 
-10. 👁 watched, 1.6 s after click at 86,553<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 86,553">
+10. 👁 watched, 0.6 s after click at 85,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click at 85,553">
 
-**The screen it ended on**, after: click at 86,553
+11. 👁 watched, 1.1 s after click at 85,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 85,553">
+
+12. 👁 watched, 1.6 s after click at 85,553<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click at 85,553">
+
+**The screen it ended on**, after: click at 265,323
 
 <img src="final.png" width="512" alt="cancel logs nothing: the final screen">

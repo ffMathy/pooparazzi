@@ -1,6 +1,6 @@
 # RepeatFeed · another type within five seconds is a feed of its own
 
-✅ **Holds.** After Food was logged, Feed was tapped again about 3.4-4.25 s (stepped app clock) after the first tap on Feed, and Just the time was tapped. Today now reads "2 feeds" in its usual place, and no "Already logged at" notice shows on the screen or in the screen reader list.
+✅ **Holds.** After Food, Feed was tapped again about 3.4-4.25 s after the first tap on Feed (clock stepped at 0.85 s a step), then Just the time. No notice shows: Today is in its usual place, with no "Already logged at" on the screen or in the screen reader's list. Today reads "2 feeds", up from 1 before the second feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then no notice shows, and Today counts 2 feeds
 
 **Test data**
 
-- a fresh US install with onboarding skipped and 0 feeds
-- a Food feed logged from the Feed sheet at 4:51 PM
-- a Just the time feed logged from the Feed sheet at 4:51 PM, its sheet opened within 5 s of the first
+- a fresh install (New: US), onboarding skipped, with 0 feeds
+- a Food feed logged from the Feed sheet at about 7:08 PM
+- a Just the time feed logged from a Feed sheet opened about 3.4-4.25 s after the first tap on Feed
 
 **Steps** (8)
 

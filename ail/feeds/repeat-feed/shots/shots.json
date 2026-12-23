@@ -7,10 +7,10 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": true,
-      "why": "With the second Feed tap about 3.4 s after the first, tapping Food again showed the notice \"Food\" over \"Already logged at 4:50 PM\" (the first feed's time) in place of Today. It was still there one 0.85 s step after it was first seen and gone at the next step, about 2 s in. Today is now back and still counts 1 feed, with Last fed at 4:50 PM · Food.",
+      "why": "Feed was tapped again about 3.4 s after the first tap on Feed, and Food was chosen. The notice then showed \"Food\" over \"Already logged at 7:07 PM\", the first feed's time, in place of Today (seen on the two screens before this one). About two seconds later the notice is gone, and Today is back showing 1 feed, with the last feed still Food at 7:07 PM.",
       "data": [
-        "one Food feed logged from the Feed sheet at 4:50 PM on a newly installed app",
-        "a second Food tap from a Feed sheet opened about 3.4 s after the first, refused as a repeat"
+        "one Food feed logged from the Feed sheet at 7:07 PM on a freshly installed app with no earlier feeds",
+        "a second Food tap from a Feed sheet opened about 3.4 s after the first, which was refused as a repeat"
       ],
       "steps": [
         {
@@ -18,7 +18,7 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 288,23",
           "file": "01-the-same-feed-again-within-five-seconds/step-02.png"
         },
         {
@@ -53,11 +53,11 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After Food was logged, Feed was tapped again about 3.4-4.25 s (stepped app clock) after the first tap on Feed, and Just the time was tapped. Today now reads \"2 feeds\" in its usual place, and no \"Already logged at\" notice shows on the screen or in the screen reader list.",
+      "why": "After Food, Feed was tapped again about 3.4-4.25 s after the first tap on Feed (clock stepped at 0.85 s a step), then Just the time. No notice shows: Today is in its usual place, with no \"Already logged at\" on the screen or in the screen reader's list. Today reads \"2 feeds\", up from 1 before the second feed.",
       "data": [
-        "a fresh US install with onboarding skipped and 0 feeds",
-        "a Food feed logged from the Feed sheet at 4:51 PM",
-        "a Just the time feed logged from the Feed sheet at 4:51 PM, its sheet opened within 5 s of the first"
+        "a fresh install (New: US), onboarding skipped, with 0 feeds",
+        "a Food feed logged from the Feed sheet at about 7:08 PM",
+        "a Just the time feed logged from a Feed sheet opened about 3.4-4.25 s after the first tap on Feed"
       ],
       "steps": [
         {
