@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** The feed was set to 4:02 PM, 75 minutes before the sheet's 5:17 PM, and the minute had turned to 5:18 PM by the time it was logged. The Lamp reads "Last fed" over "1h 16m", the scenario's value once the minute turns, with "4:02 PM · Left → Right" under it. The "1h 15m" reading was not seen, because the minute turned before the save. The screen reader list says "Last feed, breast, left then right, 1 hour 16 minutes ago, at 4:02 PM", which agrees with the duration and time shown.
+✅ **Holds.** Right after logging, the Lamp read "1h 15m" over "6:19 PM · Left → Right", spoken "Last feed, breast, left then right, 1 hour 15 minutes ago, at 6:19 PM". Once the minute turned it reads "1h 16m" over the same line, spoken "Last feed, breast, left then right, 1 hour 16 minutes ago, at 6:19 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,7 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 
 **Test data**
 
-- a new US install with onboarding skipped
-- a breast feed at 4:02 PM, Left then Right, set 75 minutes back from 5:17 PM with five taps on -15m
+- a breast feed, Left then Right, at 6:19 PM, logged through the Feed sheet at 7:34 PM (75 minutes earlier) on a fresh US install
 
 **Steps** (16)
 
@@ -55,21 +54,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 160,431<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 160,431">
 
-12. after: click at 86,566<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 86,566">
+12. after: click at 87,566<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 87,566">
 
 13. after: click at 231,566<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 231,566">
 
-14. 👁 watched, 1.1 s after click at 234,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 234,647">
+14. 👁 watched, 1.1 s after click at 233,647<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 233,647">
 
-15. 👁 watched, 2.1 s after click at 234,647<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 234,647">
+15. 👁 watched, 2.1 s after click at 233,647<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 233,647">
 
-16. 👁 watched, 3.1 s after click at 234,647<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 234,647">
+16. 👁 watched, 3.1 s after click at 233,647<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 233,647">
 
-**The screen it ended on**, after: click at 234,647
+**The screen it ended on**, after: click at 233,647
 
 <img src="final.png" width="512" alt="the Lamp counts the time since the last feed: the final screen">

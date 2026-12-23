@@ -1,6 +1,6 @@
 # SinceRows · tapping the diaper row opens the diaper
 
-✅ **Holds.** Tapping the Poop row opened "Edit diaper" (Today · Wed 23 Dec) with Time at 5:20 PM, the Pee and Poop choices (Poop ticked), Colour (Yellow, Green, Brown, Black, Red, Pale) and Texture (Watery, Seedy, Mushy, Formed, Hard).
+✅ **Holds.** Tapping the Poop row opened the sheet titled "Edit diaper" (Today · Wed 23 Dec). It shows Time 7:37 PM, Pee (unchecked), Poop (checked), Colour (Yellow, Green, Brown, Black, Red, Pale) and Texture (Watery, Seedy, Mushy, Formed, Hard).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,43 +15,24 @@ Then "Edit diaper" opens with its Time, Pee, Poop, Colour and Texture
 
 **Test data**
 
-- typed “poop now”
-- a poop diaper logged now (Wed 23 Dec 17:20) on a freshly installed US-region app
+- a poop diaper logged now, at 7:37 PM on Wed 23 Dec, with no colour or texture chosen
 
-**Steps** (10)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “poop now” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “poop now” at 630,490">
+2. after: click at 233,553<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 233,553">
 
-3. after: click at 956,498<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
+3. after: click at 232,566<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 232,566">
 
-4. after: type “poop now”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “poop now”">
+4. after: click at 233,647<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 233,647">
 
-5. 👁 watched, 3.2 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.2 s after click at 359,712">
-
-6. 👁 watched, 6.2 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.2 s after click at 359,712">
-
-7. 👁 watched, click at 150,356<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 150,356">
-
-8. 👁 watched, 1.1 s after click at 150,356<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 150,356">
-
-9. 👁 watched, 2.1 s after click at 150,356<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 150,356">
-
-10. 👁 watched, 3.1 s after click at 150,356<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click at 150,356">
-
-**The screen it ended on**, after: click at 359,712
+**The screen it ended on**, after: click at 150,356
 
 <img src="final.png" width="512" alt="tapping the diaper row opens the diaper: the final screen">
