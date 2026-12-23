@@ -1,6 +1,6 @@
 # ForgotToLog · a forgotten feed is offered its expected time
 
-✅ **Holds.** With Food last logged at 12:15 PM (1h 00m ago, now 1:15 PM), tapping Feed showed "Expected 12:45 PM" under the nudges, outlined and not picked: 30 minutes after that feed. The Diaper sheet now on screen shows only the nudges (−15m, −10m, −5m, +5m), Pee, Poop and Save, with no Expected.
+✅ **Holds.** With the last Food at 4:10 PM and the time now 5:10 PM, the Feed sheet showed an outlined, not picked chip "Expected 4:40 PM" under the nudges, 30 minutes after that feed. The Diaper sheet, open now, shows only the nudges (−15m, −10m, −5m, +5m), Pee, Poop, Cancel and Save, with no Expected.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,30 +16,42 @@ And the Diaper sheet offers no Expected
 
 **Test data**
 
-- typed “food 3d 12:30; food 3d 13:00; food 2d 1…”
-- Food logged 3 days ago at 12:30 and 13:00
-- Food logged 2 days ago at 12:30, 13:00 and 13:30
-- Food logged 1 day ago at 12:30, 13:00 and 13:30
-- Food logged today an hour ago (12:15 PM, with the phone's time at 1:15 PM)
+- typed “food 3d 16:00; food 3d 16:30; food 2d 1…”
+- Food 3 days ago at 16:00 and 16:30
+- Food 2 days ago at 16:00, 16:30 and 17:00
+- Food 1 day ago at 16:00, 16:30 and 17:00
+- Food an hour ago (4:10 PM, with the time now 5:10 PM)
 
-**Steps** (5)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “food 3d 12:30; food 3d 13:00; food 2d 1…” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 12:30; food 3d 13:00; food 2d 1…” at 630,490">
+2. after: type “food 3d 16:00; food 3d 16:30; food 2d 1…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 16:00; food 3d 16:30; food 2d 1…” at 630,496">
 
-3. after: click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
+3. 👁 watched, 2.2 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.2 s after click at 359,712">
 
-4. after: click at 85,553<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
+4. 👁 watched, 4.2 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.2 s after click at 359,712">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. 👁 watched, 6.2 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.2 s after click at 359,712">
+
+6. 👁 watched, 8.2 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.2 s after click at 359,712">
+
+7. 👁 watched, click at 86,553<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 86,553">
+
+8. after: click at 359,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
+
+9. after: click at 265,283<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 265,283">
 
 **The screen it ended on**, after: click at 233,553
 

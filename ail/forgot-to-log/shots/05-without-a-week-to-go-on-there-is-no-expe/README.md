@@ -1,6 +1,6 @@
 # ForgotToLog · without a week to go on there is no Expected
 
-✅ **Holds.** On a fresh install with only Food logged an hour ago (12:18 PM, now 1:18 PM), tapping Feed opened the Feed sheet at 1:18 PM. Under the nudges −15m, −10m, −5m and +5m come Breast, Bottle, Food and Just the time directly, with no "Expected" chip anywhere on the sheet.
+✅ **Holds.** On a fresh install with only Food logged an hour ago (4:12 PM, Lamp "1h 01m"), tapping Feed opened the Feed sheet at 5:13 PM. It shows the nudges −15m, −10m, −5m and +5m, directly followed by Breast, Bottle, Food and Just the time. No "Expected" chip appears under the nudges or anywhere else on the sheet, and none appeared while watching for 3 s.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then the sheet offers no Expected
 **Test data**
 
 - typed “food 1h”
-- a fresh US install with one log: Food at 12:18 PM, an hour before the phone's time of 1:18 PM
+- a fresh US install with + a week off and one log: Food an hour ago (Wed 23 Dec 16:12)
 
-**Steps** (5)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,14 +28,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “food 1h” at 630,496<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “food 1h” at 630,496">
 
-3. after: click at 957,498<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 957,498">
+3. after: click at 956,497<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
 
 4. after: type “food 1h” at 630,496<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “food 1h” at 630,496">
 
-5. after: click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
+5. 👁 watched, 3.1 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.1 s after click at 359,712">
+
+6. 👁 watched, 6.2 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.2 s after click at 359,712">
+
+7. 👁 watched, 9.1 s after click at 359,712<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 9.1 s after click at 359,712">
+
+8. after: click at 359,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
+
+9. 👁 watched, 1.1 s after click at 85,553<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 85,553">
+
+10. 👁 watched, 2.1 s after click at 85,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 85,553">
+
+11. 👁 watched, 3.1 s after click at 85,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click at 85,553">
 
 **The screen it ended on**, after: click at 85,553
 

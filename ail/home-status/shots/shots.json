@@ -7,15 +7,26 @@
       "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
       "ok": true,
-      "why": "On the new install with its first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.",
+      "why": "On a fresh install with the first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.",
+      "data": [
+        "a new US install with no logs, its first run and welcome tour skipped"
+      ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 957,498",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 359,712",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-02.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-03.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-04.png"
         }
       ]
     }

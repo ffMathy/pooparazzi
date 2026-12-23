@@ -1,6 +1,6 @@
 # RepeatDiaper · the same diaper again within five seconds
 
-✅ **Holds.** The second tap on Diaper came about 2.1 s of phone time after the first (7 steps of 0.3 s). After saving a pee again, the notice read "Pee" over "Already logged at 1:12 PM", the first pee's time, in place of Today. It stayed for about five 0.3 s steps after it was first seen, roughly the two seconds stated. It is now gone, and Today is back in its place showing 0 feeds, 1 pee, 0 poop; the last diaper is still Pee at 1:12 PM.
+✅ **Holds.** After the second pee was saved (Diaper tapped again about 4 s after the first tap), the notice read "Pee" over "Already logged at 5:08 PM" in Today's place, 5:08 PM being the first change's time. It stayed for about seven steps of 0.3 s (about 2 s), and is now gone: Today is back in its place, showing 0 feeds, 1 pee, 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,34 +16,33 @@ And two seconds later the notice is gone, and Today is back in its place, still 
 
 **Test data**
 
-- a fresh app (New: US) with onboarding skipped and the clock stepped at 0.3 s a step
-- a pee saved from the Diaper sheet at 1:12 PM
-- a second pee saved from the Diaper sheet, opened about 2.1 s after the first tap on Diaper, refused as a repeat
+- a pee saved from the Diaper sheet at 5:08 PM
+- a second pee saved from the Diaper sheet, with Diaper tapped about 4 s after the first tap (refused as a repeat)
 
-**Steps** (23)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 957,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 957,498">
+2. after: click at 160,429<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
+3. after: click at 288,23<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 160,429<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
+4. after: wait 3 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 3 s">
 
-5. after: click at 288,23<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
+5. after: click at 710,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 710,712">
 
-6. after: click at 710,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 710,712">
+6. after: click at 830,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
 
-7. after: click at 830,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
+7. after: click at 233,647<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 233,647">
 
 8. after: click at 710,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 710,712">
@@ -54,44 +53,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 830,712<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
 
-11. after: click at 359,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 359,712">
-
-12. after: click at 160,429<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 160,429">
-
-13. after: click at 288,23<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 288,23">
-
-14. after: click at 710,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 710,712">
-
-15. after: click at 710,712<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 710,712">
-
-16. after: click at 233,553<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 233,553">
-
-17. after: click at 87,566<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 87,566">
-
-18. after: click at 87,566<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 87,566">
-
-19. after: click at 233,647<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click at 233,647">
-
-20. after: click at 233,553<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click at 233,553">
-
-21. after: click at 830,712<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 830,712">
-
-22. after: click at 87,566<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click at 87,566">
-
-23. after: click at 830,712<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click at 830,712">
+11. after: click at 830,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 830,712">
 
 **The screen it ended on**, after: click at 830,712
 
