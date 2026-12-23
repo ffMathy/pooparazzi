@@ -1,6 +1,6 @@
 # WatchSide · saving a breast feed with no side
 
-✅ **Holds.** After tapping Save on Side with nothing ticked, Logged read "Breast at 3:55 PM", the time of the Feed tap. No second line with a side or order appeared: the screen reader listed only Dismiss, "Breast at 3:55 PM", "Synced with phone · 3:55 PM" and Undo. The title only wraps within itself.
+✅ **Holds.** After tapping Save with neither side ticked, Logged showed "Breast at 10:47 PM", the time of the Feed tap, with no side line under it; the large text only wraps "PM". The screen reader list read only Dismiss, "Breast at 10:47 PM", "Synced with phone · 10:47 PM" and Undo, with no side or order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then Logged reads "Breast at" the time of the Feed tap, with no second line
 **Test data**
 
 - a new watch with nothing logged
-- a breast feed with no side, logged from the watch at 3:55 PM
+- a breast feed with no side, logged at 10:47 PM through Feed, Breast, Save
 
 **Steps** (10)
 

@@ -695,35 +695,14 @@
       ]
     },
     "WatchBottle": {
-      "key": "ee3e0a998e3b2f58396a327c5dca6e616a9d059b91789851a6cda3aa27d86e82",
-      "elsewhere": [
-        {
-          "test": "the bottle screen",
-          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
-        },
-        {
-          "test": "a second tap within half a second keeps a choice",
-          "needs": "A Wear OS watch (or Wear OS emulator) set to US English, running the Pooparazzi watch app"
-        },
-        {
-          "test": "stepping the amount",
-          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running Pooparazzi's watch app"
-        },
-        {
-          "test": "an amount chip sets the amount",
-          "needs": "a Wear OS watch (or Wear OS emulator) set to US English, running Pooparazzi's watch app"
-        },
-        {
-          "test": "saving a bottle",
-          "needs": "the Pooparazzi Wear OS watch app on a watch (or Wear OS emulator) set to US English"
-        },
-        {
-          "test": "the chips follow the last bottle",
-          "needs": "a Wear OS watch (or watch emulator) set to US English, paired with the Pooparazzi phone app"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "a0c1314c07c362d246990e4c31dfd7f7c2d1ec0701d0e0c0987e1778869878be",
+      "tests": [
+        "the bottle screen",
+        "a second tap within half a second keeps a choice",
+        "stepping the amount",
+        "an amount chip sets the amount",
+        "saving a bottle",
+        "the chips follow the last bottle"
       ]
     },
     "WatchComplications": {
@@ -751,35 +730,14 @@
       ]
     },
     "WatchDiaper": {
-      "key": "ee3af2dd0d902d61edfafaecda292a15065cc4bf20a6b6f6bc0b96777a754bfe",
-      "elsewhere": [
-        {
-          "test": "the diaper screen",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app, paired with the phone"
-        },
-        {
-          "test": "poop shows its colour and texture",
-          "needs": "A Wear OS watch (or watch emulator) running Pooparazzi's watch app, paired with the phone"
-        },
-        {
-          "test": "logging pee and poop with a colour and texture",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
-        },
-        {
-          "test": "unticking poop keeps its choices hidden",
-          "needs": "the Pooparazzi Wear OS watch app, on a watch or Wear OS emulator"
-        },
-        {
-          "test": "a plain change",
-          "needs": "A Wear OS watch (or watch emulator) running the Pooparazzi watch app, paired with the phone"
-        },
-        {
-          "test": "pee alone",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "3f26f73f34abab77f792d88d33fdc39678022a37a5030c23dedf52d2cc5a4c2e",
+      "tests": [
+        "the diaper screen",
+        "poop shows its colour and texture",
+        "logging pee and poop with a colour and texture",
+        "unticking poop keeps its choices hidden",
+        "a plain change",
+        "pee alone"
       ]
     },
     "WatchFeed": {
@@ -842,7 +800,7 @@
       ]
     },
     "WatchSide": {
-      "key": "ab50e7041fc3ba4ee0ca2c9c2adfa6e5fdc8d1280df97f2beb39b16067b36c9c",
+      "key": "9084c830e777600b396c12fa29f0b0c83606ffd453678c60bdc07c4063a4d410",
       "tests": [
         "the side screen",
         "ticking both sides records their order",

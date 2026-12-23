@@ -1,6 +1,6 @@
 # WatchSide · swiping back from side returns to feed type
 
-✅ **Holds.** On Side, just opened with nothing ticked, a swipe right (the simulator's Back, which its panel labels "a swipe right"; a mouse drag did not register as a swipe) brought Feed type back with no Logged screen. A second swipe right returned to Main, whose Feed row still reads "No feeds yet" (screen reader: "Feed. No feeds yet"), so nothing was logged.
+✅ **Holds.** From Side, opened just now, the first swipe right (done with the app's Back control, which it documents as "a swipe right", because a mouse drag across the watch did nothing) brought Feed type back with nothing logged. The second returned to Main, whose Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And a second swipe right returns to Main, its Feed row still reading "No feeds y
 
 **Test data**
 
-- a new watch with no feeds or diapers logged
-- Feed tapped at 3:56 PM, then Breast, to open Side with nothing ticked
+- a new watch with no feeds or diapers logged (New watch)
+- Side opened through Feed and then Breast at 10:48 PM, with no side ticked and nothing saved
 
 **Steps** (6)
 
@@ -35,12 +35,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 227,264<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,264">
 
-5. after: drag from 60,345 to 430,345<br>
-   <img src="step-05.png" width="512" alt="step 5: after: drag from 60,345 to 430,345">
+5. after: drag from 60,326 to 420,326<br>
+   <img src="step-05.png" width="512" alt="step 5: after: drag from 60,326 to 420,326">
 
-6. after: click at 76,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 76,712">
+6. after: click at 75,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">
 
-**The screen it ended on**, after: click at 76,712
+**The screen it ended on**, after: click at 75,712
 
 <img src="final.png" width="512" alt="swiping back from side returns to feed type: the final screen">

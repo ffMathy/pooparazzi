@@ -1,6 +1,6 @@
 # WatchBottle · an amount chip sets the amount
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Tapping the 3 fl oz chip once from "No amount" chose the chip and the amount read "3 fl oz". One tap on + then made the amount read "3.5 fl oz" (spoken "Amount, 3.5 fl oz"), and none of the 2, 3 and 4 fl oz chips is chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,33 @@ And a step up makes it "3.5 fl oz", with no chip chosen
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a newly installed watch (New watch) with no bottle logged, Bottle opened from Feed with no amount
 
-**Steps** (0)
+**Steps** (7)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="227" alt="an amount chip sets the amount: the final screen">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
+
+3. after: click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
+
+4. after: click at 227,376<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,376">
+
+5. after: scroll down at 227,330<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 227,330">
+
+6. after: scroll down at 227,330<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 227,330">
+
+7. after: click at 227,380<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 227,380">
+
+**The screen it ended on**, after: click at 361,286
+
+<img src="final.png" width="512" alt="an amount chip sets the amount: the final screen">

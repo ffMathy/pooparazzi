@@ -7,14 +7,13 @@
       "file": "01-the-side-screen/final.png",
       "doc": "01-the-side-screen/README.md",
       "ok": true,
-      "why": "After tapping Breast on Feed type (Feed tapped at 3:53 PM), Side read \"Which side?\" over \"Breast · 3:53 PM\", spoken \"Breast, 3:53 PM\". Left and Right are both \"not checked\" and Save is shown. The order line was hidden at rest, and once the list was scrolled it reads \"No side\" under Right, above Save.",
+      "why": "Tapping Breast on Feed type opened Side with \"Which side?\" over \"Breast · 10:45 PM\" (the time of the Feed tap), read by TalkBack as \"Breast, 10:45 PM\". Left and Right are both unticked (\"not checked\") and Save is shown. At rest the order line was hidden behind Save; once the list is scrolled it reads \"No side\" under Right.",
       "data": [
-        "a fresh watch (New watch) with no feeds logged",
-        "Feed tapped on Main at 3:53 PM, then Breast, nothing saved"
+        "a breast feed started from Main's Feed at 10:45 PM on the watch, not saved"
       ],
       "steps": [
         {
-          "action": "click at 75,712",
+          "action": "click at 912,712",
           "file": "01-the-side-screen/step-01.png"
         },
         {
@@ -22,291 +21,12 @@
           "file": "01-the-side-screen/step-02.png"
         },
         {
-          "action": "click at 227,430",
+          "action": "click at 227,264",
           "file": "01-the-side-screen/step-03.png"
         },
         {
-          "action": "0.6 s after click at 227,430",
-          "file": "01-the-side-screen/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,430",
-          "file": "01-the-side-screen/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,430",
-          "file": "01-the-side-screen/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,430",
-          "file": "01-the-side-screen/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 227,430",
-          "file": "01-the-side-screen/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "click at 312,281",
-          "file": "01-the-side-screen/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 312,281",
-          "file": "01-the-side-screen/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 312,281",
-          "file": "01-the-side-screen/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 312,281",
-          "file": "01-the-side-screen/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click at 364,712",
-          "file": "01-the-side-screen/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 364,712",
-          "file": "01-the-side-screen/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 364,712",
-          "file": "01-the-side-screen/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 364,712",
-          "file": "01-the-side-screen/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,239",
-          "file": "01-the-side-screen/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 227,239",
-          "file": "01-the-side-screen/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,239",
-          "file": "01-the-side-screen/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,239",
-          "file": "01-the-side-screen/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,239",
-          "file": "01-the-side-screen/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 227,239",
-          "file": "01-the-side-screen/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,239",
-          "file": "01-the-side-screen/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 227,239",
-          "file": "01-the-side-screen/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,239",
-          "file": "01-the-side-screen/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,271",
-          "file": "01-the-side-screen/step-26.png"
-        },
-        {
-          "action": "0.6 s after click at 227,271",
-          "file": "01-the-side-screen/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,271",
-          "file": "01-the-side-screen/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 227,271",
-          "file": "01-the-side-screen/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "wait 3 s",
-          "file": "01-the-side-screen/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after wait 3 s",
-          "file": "01-the-side-screen/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after wait 3 s",
-          "file": "01-the-side-screen/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after wait 3 s",
-          "file": "01-the-side-screen/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,271",
-          "file": "01-the-side-screen/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "click at 572,712",
-          "file": "01-the-side-screen/step-42.png"
-        },
-        {
-          "action": "1.1 s after click at 572,712",
-          "file": "01-the-side-screen/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 572,712",
-          "file": "01-the-side-screen/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 572,712",
-          "file": "01-the-side-screen/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 572,712",
-          "file": "01-the-side-screen/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,271",
-          "file": "01-the-side-screen/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,271",
-          "file": "01-the-side-screen/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,264",
-          "file": "01-the-side-screen/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,264",
-          "file": "01-the-side-screen/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,264",
-          "file": "01-the-side-screen/step-54.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,264",
-          "file": "01-the-side-screen/step-55.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 227,350",
-          "file": "01-the-side-screen/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 227,350",
-          "file": "01-the-side-screen/step-57.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 227,350",
-          "file": "01-the-side-screen/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll down at 227,350",
-          "file": "01-the-side-screen/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after scroll down at 227,350",
-          "file": "01-the-side-screen/step-60.png",
-          "watched": true
+          "action": "scroll down at 227,330",
+          "file": "01-the-side-screen/step-04.png"
         }
       ]
     },
@@ -316,10 +36,10 @@
       "file": "02-ticking-both-sides-records-their-order/final.png",
       "doc": "02-ticking-both-sides-records-their-order/README.md",
       "ok": true,
-      "why": "Left was ticked first (spoken \"Left, first\") and Right second (spoken \"Right, second\"); the order line, once scrolled to, read \"Left → Right\", spoken \"Left then right\"; Save showed Logged \"Breast at 3:54 PM\", the time of the Feed tap, over \"Left → Right\", spoken \"Left then right\".",
+      "why": "Ticking Left then Right showed Left with badge 1, spoken \"Left, first\", and Right second, spoken \"Right, second\". The order line, seen after scrolling, read \"Left → Right\", spoken \"Left then right\". Save then showed Logged with \"Breast at 10:46 PM\" (the time of the Feed tap) over \"Left → Right\", which the screen reader reads as \"Left then right\".",
       "data": [
         "a new watch with nothing logged",
-        "a breast feed at 3:54 PM, Left then Right, logged from the watch"
+        "a breast feed at 10:46 PM, Left then Right, logged on the watch"
       ],
       "steps": [
         {
@@ -351,53 +71,33 @@
           "file": "02-ticking-both-sides-records-their-order/step-07.png"
         },
         {
-          "action": "0.4 s after click at 227,500",
+          "action": "0.6 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-08.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 227,500",
+          "action": "1.1 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-09.png",
           "watched": true
         },
         {
-          "action": "1 s after click at 227,500",
+          "action": "1.6 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-10.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 227,500",
+          "action": "2.1 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,500",
+          "action": "2.6 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-12.png",
           "watched": true
         },
         {
-          "action": "1.9 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.8 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-16.png",
-          "watched": true
-        },
-        {
           "action": "3.1 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-17.png",
+          "file": "02-ticking-both-sides-records-their-order/step-13.png",
           "watched": true
         }
       ]
@@ -408,9 +108,9 @@
       "file": "03-unticking-a-side-moves-the-other-one-fir/final.png",
       "doc": "03-unticking-a-side-moves-the-other-one-fir/README.md",
       "ok": true,
-      "why": "After unticking Left, Left is not checked and Right is ticked with the badge \"1\", spoken \"Right, first · checked\". The order line under Right, seen once the list was scrolled out from behind Save, reads \"Right\".",
+      "why": "After unticking Left (with Left 1 and Right 2 ticked before), Left is unticked, Right is ticked with badge 1 and spoken \"Right, first · checked\", and the order line, seen by scrolling the list, reads \"Right\".",
       "data": [
-        "an unsaved breast feed opened from Feed at 3:55 PM, with Left ticked and then Right"
+        "an unsaved breast feed at 10:46 PM with Left ticked first and Right second, then Left unticked"
       ],
       "steps": [
         {
@@ -445,10 +145,10 @@
       "file": "04-saving-a-breast-feed-with-no-side/final.png",
       "doc": "04-saving-a-breast-feed-with-no-side/README.md",
       "ok": true,
-      "why": "After tapping Save on Side with nothing ticked, Logged read \"Breast at 3:55 PM\", the time of the Feed tap. No second line with a side or order appeared: the screen reader listed only Dismiss, \"Breast at 3:55 PM\", \"Synced with phone · 3:55 PM\" and Undo. The title only wraps within itself.",
+      "why": "After tapping Save with neither side ticked, Logged showed \"Breast at 10:47 PM\", the time of the Feed tap, with no side line under it; the large text only wraps \"PM\". The screen reader list read only Dismiss, \"Breast at 10:47 PM\", \"Synced with phone · 10:47 PM\" and Undo, with no side or order.",
       "data": [
         "a new watch with nothing logged",
-        "a breast feed with no side, logged from the watch at 3:55 PM"
+        "a breast feed with no side, logged at 10:47 PM through Feed, Breast, Save"
       ],
       "steps": [
         {
@@ -505,10 +205,10 @@
       "file": "05-swiping-back-from-side-returns-to-feed-t/final.png",
       "doc": "05-swiping-back-from-side-returns-to-feed-t/README.md",
       "ok": true,
-      "why": "On Side, just opened with nothing ticked, a swipe right (the simulator's Back, which its panel labels \"a swipe right\"; a mouse drag did not register as a swipe) brought Feed type back with no Logged screen. A second swipe right returned to Main, whose Feed row still reads \"No feeds yet\" (screen reader: \"Feed. No feeds yet\"), so nothing was logged.",
+      "why": "From Side, opened just now, the first swipe right (done with the app's Back control, which it documents as \"a swipe right\", because a mouse drag across the watch did nothing) brought Feed type back with nothing logged. The second returned to Main, whose Feed row still reads \"No feeds yet\" (spoken \"Feed. No feeds yet\").",
       "data": [
-        "a new watch with no feeds or diapers logged",
-        "Feed tapped at 3:56 PM, then Breast, to open Side with nothing ticked"
+        "a new watch with no feeds or diapers logged (New watch)",
+        "Side opened through Feed and then Breast at 10:48 PM, with no side ticked and nothing saved"
       ],
       "steps": [
         {
@@ -524,15 +224,15 @@
           "file": "05-swiping-back-from-side-returns-to-feed-t/step-03.png"
         },
         {
-          "action": "drag from 60,345 to 430,345",
+          "action": "drag from 60,326 to 420,326",
           "file": "05-swiping-back-from-side-returns-to-feed-t/step-04.png"
         },
         {
-          "action": "click at 76,712",
+          "action": "click at 75,712",
           "file": "05-swiping-back-from-side-returns-to-feed-t/step-05.png"
         },
         {
-          "action": "click at 76,712",
+          "action": "click at 75,712",
           "file": "05-swiping-back-from-side-returns-to-feed-t/step-06.png"
         }
       ]
