@@ -1,6 +1,6 @@
 # AddPastEntry · every kind of past diaper is listed by its kind
 
-✅ **Holds.** History on "Yesterday · Tue 22 Dec" lists "Pee + poop" 12:00 PM first and "Diaper" 11:00 AM below it: newest first, each with its time.
+✅ **Holds.** History on "Yesterday · Tue 22 Dec" lists "Pee + poop" 12:00 PM above "Diaper" 11:00 AM: both kinds are named as the scenario says, newest first, each with its time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -48,8 +48,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 237,256<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 237,256">
 
-10. after: click at 145,225<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 145,225">
+10. after: click at 146,225<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 146,225">
 
 11. after: click at 118,162<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 118,162">
@@ -63,8 +63,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. after: click at 250,377<br>
    <img src="step-14.png" width="512" alt="step 14: after: click at 250,377">
 
-15. after: click at 233,615<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 233,615">
+15. after: click at 233,614<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 233,614">
 
 16. after: click at 243,654<br>
    <img src="step-16.png" width="512" alt="step 16: after: click at 243,654">
@@ -78,8 +78,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. after: click at 237,256<br>
    <img src="step-19.png" width="512" alt="step 19: after: click at 237,256">
 
-20. after: click at 145,225<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click at 145,225">
+20. after: click at 146,225<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click at 146,225">
 
 21. after: click at 159,151<br>
    <img src="step-21.png" width="512" alt="step 21: after: click at 159,151">
@@ -93,11 +93,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 24. after: click at 87,362<br>
    <img src="step-24.png" width="512" alt="step 24: after: click at 87,362">
 
-25. after: click at 232,362<br>
-   <img src="step-25.png" width="512" alt="step 25: after: click at 232,362">
+25. after: click at 231,362<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click at 231,362">
 
-26. after: click at 233,615<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click at 233,615">
+26. after: click at 233,614<br>
+   <img src="step-26.png" width="512" alt="step 26: after: click at 233,614">
 
 **The screen it ended on**, after: click at 36,78
 

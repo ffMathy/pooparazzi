@@ -1,6 +1,6 @@
 # HistoryScreen · History opens Statistics, and Back returns
 
-✅ **Holds.** On a new install, tapping Statistics in History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows "Baby", "Last fed", "No feeds yet", the Today counts and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows "Last fed", "No feeds yet", Feed, Diaper and Start sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Statistics opens, Back returns to History, and Back again to Home
 
 **Test data**
 
-- a new US install with nothing logged, onboarding skipped
+- a new US install with nothing logged, baby step and welcome tour skipped
 
 **Steps** (17)
 
@@ -45,32 +45,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, 1.2 s after click at 288,23<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.2 s after click at 288,23">
 
-9. 👁 watched, click at 204,27<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 204,27">
+9. 👁 watched, click at 204,26<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 204,26">
 
-10. 👁 watched, 1.1 s after click at 204,27<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 204,27">
+10. 👁 watched, 1.1 s after click at 204,26<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 204,26">
 
-11. 👁 watched, click at 264,27<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 264,27">
+11. 👁 watched, click at 264,26<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 264,26">
 
-12. 👁 watched, 1.1 s after click at 264,27<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 264,27">
+12. 👁 watched, 1.1 s after click at 264,26<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 264,26">
 
-13. 👁 watched, click at 26,27<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 26,27">
+13. 👁 watched, click at 26,26<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 26,26">
 
-14. 👁 watched, 1.1 s after click at 26,27<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 26,27">
+14. 👁 watched, 1.1 s after click at 26,26<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 26,26">
 
-15. 👁 watched, click at 26,27<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, click at 26,27">
+15. 👁 watched, click at 26,26<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, click at 26,26">
 
-16. 👁 watched, 1.1 s after click at 26,27<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 26,27">
+16. 👁 watched, 1.1 s after click at 26,26<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 26,26">
 
-17. 👁 watched, 2.2 s after click at 26,27<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.2 s after click at 26,27">
+17. 👁 watched, 2.2 s after click at 26,26<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.2 s after click at 26,26">
 
 **The screen it ended on**, after: click at 359,712
 

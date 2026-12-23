@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep can't overlap another
 
-✅ **Holds.** With the new sleep set to Yesterday 1:30 PM to Yesterday 3:00 PM (Duration 1h 30m), the sheet reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." Save is greyed out, and tapping it did nothing: the sheet stayed open with the same times and error.
+✅ **Holds.** With Fell asleep Yesterday 1:30 PM and Woke up Yesterday 3:00 PM, the sheet reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." Save is dimmed, and tapping it did nothing: the sheet stayed open with the same times and message.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then it reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." and Save can't
 
 **Test data**
 
-- a sleep yesterday (Tue 22 Dec) from 1:00 PM to 2:00 PM
-- an unsaved new sleep yesterday from 1:30 PM to 3:00 PM, refused as overlapping
+- a sleep yesterday from 1:00 PM to 2:00 PM
+- an unsaved new sleep yesterday from 1:30 PM to 3:00 PM
 
 **Steps** (11)
 
@@ -55,6 +55,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 250,377<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 250,377">
 
-**The screen it ended on**, after: click at 234,615
+**The screen it ended on**, after: click at 233,615
 
 <img src="final.png" width="512" alt="a past sleep can't overlap another: the final screen">

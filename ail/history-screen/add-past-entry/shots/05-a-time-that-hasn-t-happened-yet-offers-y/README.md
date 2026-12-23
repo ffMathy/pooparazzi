@@ -1,6 +1,6 @@
 # AddPastEntry · a time that hasn't happened yet offers yesterday
 
-✅ **Holds.** With the past feed set to 11:25 PM today (phone time about 5:40 PM), the sheet read "11:25 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday", and Save was greyed. Tapping Use yesterday moved the day chip to "Yesterday" and cleared the message. After Save, History's "Yesterday · Tue 22 Dec" lists "Breast 11:25 PM" and counts 1 feed.
+✅ **Holds.** With the past feed's time set to 11:43 PM today, the sheet read "11:43 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping it moved the day chip to "Yesterday" and enabled Save. After Save, History on "Yesterday · Tue 22 Dec" lists "Breast" at 11:43 PM, with 1 feed counted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the 
 
 **Test data**
 
-- a new US install with nothing logged
-- a past Breast feed set to 11:25 PM today, moved to yesterday with Use yesterday and saved
+- a new US install with onboarding skipped and nothing logged
+- a past Breast feed set to 11:43 PM today (later than the phone's time, about 7:57 PM), then moved to yesterday with Use yesterday and saved
 
 **Steps** (12)
 
@@ -35,14 +35,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 204,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
+5. after: click at 204,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 146,311<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 146,311">
+7. after: click at 146,305<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 146,305">
 
 8. after: click at 118,162<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 118,162">
@@ -53,8 +53,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: scroll down at 160,480<br>
    <img src="step-10.png" width="512" alt="step 10: after: scroll down at 160,480">
 
-11. after: click at 244,551<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 244,551">
+11. after: click at 244,552<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 244,552">
 
 12. after: click at 234,615<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 234,615">

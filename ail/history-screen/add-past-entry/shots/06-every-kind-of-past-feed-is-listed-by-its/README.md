@@ -1,6 +1,6 @@
 # AddPastEntry · every kind of past feed is listed by its kind
 
-✅ **Holds.** History on "Yesterday · Tue 22 Dec" lists "Breast · Left" 10:00 AM, "Food" 9:00 AM and "Bottle · Milk" 8:00 AM, in that order, newest first, each with its time; the summary counts 3 feeds.
+✅ **Holds.** History on "Yesterday · Tue 22 Dec" lists, newest first, "Breast · Left" 10:00 AM, "Food" 9:00 AM and "Bottle · Milk" 8:00 AM, each with its time, and the summary counts 3 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 160,205<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 160,205">
+7. after: click at 160,207<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 160,207">
 
 8. after: click at 75,450<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 75,450">
@@ -52,14 +52,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 237,337<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 237,337">
 
-11. after: click at 146,306<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 146,306">
+11. after: click at 146,305<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 146,305">
 
 12. after: click at 88,275<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 88,275">
 
-13. after: click at 159,152<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 159,152">
+13. after: click at 159,151<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 159,151">
 
 14. after: click at 252,50<br>
    <img src="step-14.png" width="512" alt="step 14: after: click at 252,50">
@@ -73,8 +73,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 17. after: click at 243,654<br>
    <img src="step-17.png" width="512" alt="step 17: after: click at 243,654">
 
-18. after: click at 253,209<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 253,209">
+18. after: click at 253,205<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 253,205">
 
 19. after: click at 259,252<br>
    <img src="step-19.png" width="512" alt="step 19: after: click at 259,252">
@@ -82,14 +82,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 20. after: click at 237,337<br>
    <img src="step-20.png" width="512" alt="step 20: after: click at 237,337">
 
-21. after: click at 146,306<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 146,306">
+21. after: click at 146,305<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click at 146,305">
 
 22. after: click at 77,233<br>
    <img src="step-22.png" width="512" alt="step 22: after: click at 77,233">
 
-23. after: click at 159,152<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click at 159,152">
+23. after: click at 159,151<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click at 159,151">
 
 24. after: click at 252,50<br>
    <img src="step-24.png" width="512" alt="step 24: after: click at 252,50">
@@ -115,14 +115,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 31. after: click at 237,337<br>
    <img src="step-31.png" width="512" alt="step 31: after: click at 237,337">
 
-32. after: click at 146,306<br>
-   <img src="step-32.png" width="512" alt="step 32: after: click at 146,306">
+32. after: click at 146,305<br>
+   <img src="step-32.png" width="512" alt="step 32: after: click at 146,305">
 
 33. after: click at 88,192<br>
    <img src="step-33.png" width="512" alt="step 33: after: click at 88,192">
 
-34. after: click at 159,152<br>
-   <img src="step-34.png" width="512" alt="step 34: after: click at 159,152">
+34. after: click at 159,151<br>
+   <img src="step-34.png" width="512" alt="step 34: after: click at 159,151">
 
 35. after: click at 252,50<br>
    <img src="step-35.png" width="512" alt="step 35: after: click at 252,50">

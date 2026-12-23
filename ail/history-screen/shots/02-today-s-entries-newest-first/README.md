@@ -1,6 +1,6 @@
 # HistoryScreen · today's entries, newest first
 
-✅ **Holds.** Under "Today", History lists "Pee" 5:32 PM over "Feed" 5:32 PM. TalkBack reads "Pee, 5:32 PM" then "Feed, 5:32 PM". The counts read "1" "feed" and "1" "pee".
+✅ **Holds.** History on "Today · Wed 23 Dec" lists "Pee" 7:50 PM over "Feed" 7:49 PM. The screen reader list reads "Pee, 7:50 PM" then "Feed, 7:49 PM". The counts read "1" "feed" and "1" "pee".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,27 +16,27 @@ And the counts read "1" "feed" and "1" "pee"
 
 **Test data**
 
-- a feed logged now (5:32 PM) from Home with Just the time
-- a pee diaper logged now (5:32 PM) from Home, after the feed
+- a feed logged now with Just the time, at 7:49 PM
+- a pee diaper logged now from Home, at 7:50 PM
 
-**Steps** (9)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 26,27<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 26,27">
+2. after: click at 27,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 27,27">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 85,553<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 85,553<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
+4. after: scroll down at 160,670<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 160,670">
 
-5. after: click at 159,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
 6. after: click at 234,553<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 234,553">
@@ -44,12 +44,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 87,566<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 87,566">
 
-8. after: wait 1.5 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
+8. after: click at 234,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 234,647">
 
 9. after: click at 204,27<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 204,27">
 
-**The screen it ended on**, after: scroll down at 600,130
+10. after: wait 1.5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1.5 s">
+
+**The screen it ended on**, after: scroll down at 500,120
 
 <img src="final.png" width="512" alt="today's entries, newest first: the final screen">

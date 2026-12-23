@@ -1,6 +1,6 @@
 # HistoryScreen · stepping back to yesterday
 
-✅ **Holds.** After one tap on Previous day, the day read "Yesterday · Tue 22 Dec" with "1h 00m" sleep. The list showed "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After one tap on Next day, the day reads "Today · Wed 23 Dec" again, the list says "Nothing logged on this day.", and Previous day is enabled (bright, and read as "Previous day · button" without "disabled").
+✅ **Holds.** After Previous day, the day read "Yesterday · Tue 22 Dec" with "1h 00m" sleep, the row "Sleep · 1h 00m" over "1:00 PM – 2:00 PM" was spoken as the spec says, and Previous day was disabled. After Next day, the day reads "Today · Wed 23 Dec", the list says "Nothing logged on this day.", and Previous day is an enabled button again (TalkBack: "Previous day · button", while Next day is "button, disabled").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then the day reads "Today ·" and today's short date again, its list "Nothing lo
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a new US install with one sleep logged yesterday (Tue 22 Dec), 1:00 PM to 2:00 PM, and nothing before it
+- a new US install with one sleep yesterday, Tue 22 Dec, 1:00 PM to 2:00 PM, and nothing before it
 
 **Steps** (6)
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 1d 13:00 to 1d 14:00” at 620,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 620,490">
+2. after: type “sleep 1d 13:00 to 1d 14:00” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 630,496">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
@@ -38,12 +38,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 204,27<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 204,27">
 
-5. after: click at 36,78<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 36,78">
+5. after: click at 36,79<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 36,79">
 
-6. after: scroll down at 620,130<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 620,130">
+6. after: scroll down at 600,130<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 600,130">
 
-**The screen it ended on**, after: click at 283,78
+**The screen it ended on**, after: click at 283,79
 
 <img src="final.png" width="512" alt="stepping back to yesterday: the final screen">
