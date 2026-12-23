@@ -22,6 +22,7 @@ review-prompt/         ReviewPrompt: "Enjoying Pooparazzi?", when it is due and 
 settings/              Settings: Appearance, Language (and a Danish phone), Watch, Notifications, About
 babies/                Babies: names and birth dates, Add a baby, Remove, the Switch baby sheet
 account/               Account: a build without a backup; the Welcome, sign-in, consent, family and joining
+timing/                Timing: the shared rules of time (clock minutes, durations, the one-minute cancel, Time's limits), with derived checks
 ```
 
 ## Target
@@ -43,6 +44,8 @@ target
   structure    core (an Android library) holds the model, its rules, the database, sync and formatting; app is the phone app; wear is the watch app
   naming       Kotlin conventions: UpperCamelCase types, lowerCamelCase functions and properties, a file named after the node
   copy         user-visible text comes from the string resources, in English (values) and Danish (values-da), never from code
+  package      a fn or data node declares the package com.ffmathy.pooparazzi.core.ail followed by its spec folders below ail/, each without its hyphens (ail/timing/time-shift/ is com.ffmathy.pooparazzi.core.ail.timing.timeshift)
+  types        integer is Int, except a moment (milliseconds since 1970-01-01 00:00 UTC, as the app stores times) and a length in milliseconds, which are Long; a choice of texts ("feed" | "sleepStart") is an enum class whose entries are the texts in UPPER_SNAKE_CASE (FEED, SLEEP_START); a record is a data class with those fields; T? is a nullable T; list of T is List<T>; a constant is a top-level const val
   path.fn      core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/{dir}/{name}.kt
   path.data    core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/{dir}/{name}.kt
   generated    core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/**
@@ -209,7 +212,7 @@ node Pooparazzi : system   level: 1-product
     14. Home-screen widgets start and end a sleep in place, with Undo, and open the app's Feed and Diaper sheets, showing how long since each.   refined-by: Widgets
     15. A running sleep shows in a silent notification that ends it from the lock screen and then lets its end be moved; a feed or diaper that ends a sleep says so; and what comes next shows as notifications the parent can turn off.   refined-by: Notifications
   entry     Sleep
-  children  Sleep, Feeds, Diapers, ForgotToLog, HomeStatus, HistoryScreen, StatisticsScreen, Watch, FirstRun, ReviewPrompt, Settings, Babies, Account, Widgets, Notifications
+  children  Sleep, Feeds, Diapers, ForgotToLog, HomeStatus, HistoryScreen, StatisticsScreen, Watch, FirstRun, ReviewPrompt, Settings, Babies, Account, Widgets, Notifications, Timing
   sources
     README.md, "Pooparazzi", "Sleep" and "Watch"
     docs/design/DESIGN_SPEC.md §1, the core requirement in the owner's words: "register start and stop actions for

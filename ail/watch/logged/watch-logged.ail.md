@@ -93,6 +93,7 @@ node WatchLogged : flow   level: 2-experience
     sync.offline      "Saved on watch · will sync"
     sync.synced       "Synced with phone · {time}"
     undone            "Undone"
+  uses      SleepEnding
   sources
     pull request #103 "Watch: show a crown hint beside the crown on Logged and Time" (commit 04ac346), wear/…/ui/CrownHint.kt
     docs/design/DESIGN_SPEC.md §3.5.6 (W6 Logged), §3.5.7 (W7 Undone), §3.5.11, §4.4, §5.9, §5.12

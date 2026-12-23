@@ -1,6 +1,43 @@
 {
   "version": 1,
-  "nodes": {},
+  "nodes": {
+    "ClockMinutes": {
+      "hash": "97bea8ad38831309957656595025d47fdb4f26561ef1358a34a1089e3a0807a0",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/timing/clock-minutes/ClockMinutes.kt": "69675fddeb4a8106f81339b5d6769b8f3b9df52cc13a04f685ab629ec83da97c"
+      },
+      "by": "claude-code",
+      "intent": "e979fb47021d71d4eb05a2d94a275ea46db390cbd8d710fed569323d033ed38f",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
+    "DurationText": {
+      "hash": "60c15b2a34b374e1776b3b7feabdb4a20594f524cbc605edccdfd3da57b125b8",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/timing/duration-text/DurationText.kt": "fd5b5b5eb9487a63ebdca48dbc4961f2503846561c985447cf109c6eab10ae38"
+      },
+      "by": "claude-code",
+      "intent": "2bc357b287c64704e93a5e0aab6ed39844cb8e7276898718a761bf34816d941c",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
+    "SleepEnding": {
+      "hash": "2f24b41c7a974bd1e843ba0edbe96931a46fb8f249c869fe2ca9429e8aebbb2a",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/timing/sleep-ending/SleepEnding.kt": "243f91154cfd29de754caafd3b2f1da285e891d9c0762ea0721c470ef220339d"
+      },
+      "by": "claude-code",
+      "intent": "d99b92ea3e494827f8444c8950b82a9b86bae6273205dbfb2174dcb891a80e72",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
+    "TimeShift": {
+      "hash": "f9b8f8969090fe857822354cd5c68d8b3f1dc5f450dd35a38ce5fd22df492050",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/timing/time-shift/TimeShift.kt": "7f0ff22cfcfe709d77cbc65f11e88879d3d7360989144ace6671f5cec5fabd35"
+      },
+      "by": "claude-code",
+      "intent": "c3a8aacb747226be95b357976d79969b68e7036f36a23a7e62481e798d2ae520",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    }
+  },
   "glue": {},
   "checked": {
     "About": {
@@ -95,6 +132,9 @@
         "logging a breast feed with no side"
       ]
     },
+    "ClockMinutes": {
+      "key": "c83692e449f2d2c9c1923932c7d59538e8f04ba4de9979f660de536de0ebe0ff"
+    },
     "CoverWidget": {
       "key": "c6952693db583896f05a318ed158c06b206734d7d39523498270700508a31c7c",
       "elsewhere": [
@@ -146,6 +186,9 @@
         "saving the diaper ends the sleep",
         "a diaper before the sleep began leaves it running"
       ]
+    },
+    "DurationText": {
+      "key": "813067919b1bab647f72ac176e06cd64fb9665985905e9cb37a05f0721880a50"
     },
     "EditDiaper": {
       "key": "0dd7bc247485c92dff6166ab9aee658100bd93bccd3ecc1ae4e8470256212d04",
@@ -536,6 +579,9 @@
         "a second tap within two seconds changes nothing"
       ]
     },
+    "SleepEnding": {
+      "key": "15e1673dfc71df30851a7b8d1aae129f675ffe3f6558fe8a2291499eb3709e3b"
+    },
     "SleepNotification": {
       "key": "040e641d879affd35b732bec2a9ccb6cc282a77d249d0a52021cd10432c7ec9d",
       "elsewhere": [
@@ -599,6 +645,9 @@
         "each baby has its own sleep",
         "history names the current baby"
       ]
+    },
+    "TimeShift": {
+      "key": "3b72334821e4c928c05e57bdcec04aad9ad630b442211dc03f822152b0655cea"
     },
     "TodayGrid": {
       "key": "fc2bef9ba2438dfcb7cdf57689dd076908f91a12847c6875bcedad309f44b68d",

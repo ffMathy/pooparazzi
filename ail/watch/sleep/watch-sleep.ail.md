@@ -62,7 +62,7 @@ node WatchSleep : flow   level: 2-experience
     logged.slept        "Slept {duration}"         ; "Slept 10m", "Slept <1m"; spoken "Slept 10 minutes", "Slept less than a minute"
     guard.asleep        "Already\nasleep"          ; spoken "Already asleep"
     guard.awake         "Already\nawake"           ; spoken "Already awake"
-  uses      WatchLogged, WatchTime
+  uses      WatchLogged, WatchTime, SleepEnding
   sources
     docs/design/DESIGN_SPEC.md §3.5.2 (W2 and the guard state), §3.5.6 (Logged's kinds), §3.5.11, §4.4, §5.12 (2 s)
     commit be99c60 "Move a sleep's start on the watch, as a feed's or diaper's time (#97)"

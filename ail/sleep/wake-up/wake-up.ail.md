@@ -59,7 +59,7 @@ node WakeUp : flow   level: 2-experience
     receipt.slept       "Slept {duration}"         ; "Slept 20m", "Slept <1m"
     notice.undone       "Undone"
     home.awake          "Awake"
-  uses      StartSleep
+  uses      StartSleep, SleepEnding, DurationText
   sources
     docs/design/DESIGN_SPEC.md §3.3.1 (the receipt table: Woke up, Sleep cancelled), §4.4 (mis-tap sleep), §11
     docs/design/V1_ADDITIONS.md §1 (mis-taps: a sleep that ends less than 60 s after its start is discarded)

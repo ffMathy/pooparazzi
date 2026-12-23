@@ -112,7 +112,7 @@ node WatchTime : flow   level: 2-experience
     time.earlier      "−5m"                       ; spoken "5 minutes earlier"
     time.later        "+5m"                       ; spoken "5 minutes later"
     time.done         "Done"
-  uses      WatchLogged
+  uses      WatchLogged, TimeShift
   sources
     pull request #103 "Watch: show a crown hint beside the crown on Logged and Time" (commit 04ac346), wear/…/ui/CrownHint.kt
     docs/design/DESIGN_SPEC.md §3.5.4 (W4 Time), §3.5.11; V1_ADDITIONS.md §2.2 ("every watch log's time is moved afterwards")

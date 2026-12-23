@@ -53,6 +53,7 @@ node SinceRows : flow   level: 2-experience
     row.spoken.diaper   "Last diaper, {kind}, {since}, at {time}"   ; "Last diaper, pee, just now, at 4:58 PM"
     row.spoken.feed     "Last feed, {since}, at {time}"
     kind                "Pee" "Poop" "Both" "Diaper"
+  uses      ClockMinutes, DurationText
   sources
     docs/design/DESIGN_SPEC.md §3.3.1 (since-rows: states, kind icon, tap), §4.2, §7, §9.4
     docs/design/V1_ADDITIONS.md §2.1 (since-row 1, the short breast order)

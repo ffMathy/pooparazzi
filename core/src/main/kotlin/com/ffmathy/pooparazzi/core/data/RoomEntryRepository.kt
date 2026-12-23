@@ -501,7 +501,7 @@ class RoomEntryRepository(
             val ended = stored.copy(endMillis = at, updatedAtMillis = nextStamp(stored.updatedAtMillis))
             if (at < stored.startMillis) throw InvalidEntryException(EntryViolation.END_BEFORE_START, ended)
             checkNotInFuture(at) { ended }
-            if (at - stored.startMillis < EntryRules.MIS_TAP_MILLIS) {
+            if (com.ffmathy.pooparazzi.core.ail.timing.sleepending.endsAsCancel(stored.startMillis, at)) {
                 val discarded = ended.copy(deleted = true).requireValid()
                 writeLocal(discarded, row)
                 EndResult.Discarded(discarded, stored)

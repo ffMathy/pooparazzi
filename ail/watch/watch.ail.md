@@ -89,6 +89,7 @@ node Watch : flow   level: 2-experience
     toggle.end        "Woke up"                      ; spoken "Woke up, end sleep"
     state.asleep      "Asleep since {time}"
     state.awake       "Awake since {time}"
+  uses      ClockMinutes, DurationText
   children  WatchSleep, WatchFeed, WatchDiaper, WatchLogged, WatchTime, WatchTile, WatchComplications, WatchOngoing
   sources
     docs/design/DESIGN_SPEC.md §3.5 (the Wear app), §3.5.1 (W1 Main idle), §3.5.2 (W2 Main asleep), §3.5.10, §5.4

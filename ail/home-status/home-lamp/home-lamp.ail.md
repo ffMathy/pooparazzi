@@ -58,6 +58,7 @@ node HomeLamp : flow   level: 2-experience
     lamp.spoken.asleep  "Asleep, {duration}, since {time}"
     lamp.spoken.none    "Last fed, No feeds yet"
     side.order          "Left → Right" "Right → Left" "Left" "Right"   ; spoken "left then right"
+  uses      ClockMinutes, DurationText
   sources
     docs/design/DESIGN_SPEC.md §2.1–§2.4 (the Lamp, its states, geometry and content), §3.3.1 (Home interactions: Lamp text),
       §7 (formatting), §9.4, §9.5

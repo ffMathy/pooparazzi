@@ -121,7 +121,7 @@ data class TimeDraft(
 }
 
 /** How far the Time screen moves a time: 12 hours either way. */
-const val MAX_SHIFT_MINUTES = 12 * 60
+const val MAX_SHIFT_MINUTES = com.ffmathy.pooparazzi.core.ail.timing.timeshift.MAX_SHIFT_MINUTES
 
 /** The Time screen buttons' step; the crown moves a minute per step. */
 const val TIME_BUTTON_STEP_MINUTES = 5
