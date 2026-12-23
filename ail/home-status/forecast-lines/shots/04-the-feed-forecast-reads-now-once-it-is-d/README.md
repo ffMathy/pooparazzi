@@ -1,6 +1,6 @@
 # ForecastLines · the feed forecast reads now once it is due
 
-✅ **Holds.** With the last feed 3 h 10 m ago (10:23 AM, now 1:33 PM), Feed's second line reads "now" and the screen reader list reads it as "next feed expected now".
+✅ **Holds.** With the last feed at 2:17 PM (3h 10m ago when the app opened, now 3h 11m), Feed's second line reads "now" and the screen reader reads "next feed expected now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Feed's second line reads "now", spoken "next feed expected now"
 - typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”
 - feeds at 8:00 AM and 11:00 AM four days ago
 - feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago and two days ago
-- a feed 3 hours 10 minutes ago (10:23 AM)
+- a feed 3 hours 10 minutes ago (2:17 PM)
 
 **Steps** (7)
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 6.1 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.1 s after click at 359,712">
 
-7. 👁 watched, 9.2 s after click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 9.2 s after click at 359,712">
+7. 👁 watched, 9.1 s after click at 359,712<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 9.1 s after click at 359,712">
 
 **The screen it ended on**, after: click at 359,712
 
