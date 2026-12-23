@@ -1,10 +1,11 @@
 // The window of the live phone (tools/live/LivePhone.kt), run with `java Viewer.java <live dir> <port>` by
 // scripts/ail/run-live.sh: it shows the phone's screen (screen.png in the live dir, rewritten whenever the screen
-// changes), scaled to fit, over a bar with Android's Back button, and sends the mouse and the keyboard to the phone as
+// changes), scaled to fit, over Android's navigation bar (Back, Home, and the notification shade), and sends the mouse and the keyboard to the phone as
 // a finger and keys: a click or a drag on the screen is a tap or a swipe, the wheel a swipe, Escape is Back. To the
 // right of the phone it lists what a screen reader (TalkBack) reads on the screen (spoken.txt in the live dir), and under
 // that list its buttons start the app again with no data, as a new install on a phone in the US, the UK or Denmark,
-// and switch the phone's clock between real time, 0.85 s per action and 0.3 s per action.
+// (with the last week of a sample baby logged, and on the build with a backup, on the Firebase emulators, as toggled), and
+// switch the phone's clock between real time, 0.85 s per action and 0.3 s per action.
 import java.awt.*;
 import java.awt.event.*;
 import java.awt.image.BufferedImage;
@@ -18,15 +19,15 @@ public class Viewer {
     // The buttons under the screen reader's list: a fresh install in each region, the phone's clock, and a step of
     // it with nothing touched.
     static final String[][] BUTTONS = {
-        {"reset en-US", "New: US"}, {"reset en-GB", "New: UK"}, {"reset da-DK", "New: Denmark"},
-        {"reset en-US week", "New: US + a week"}, {"clock", ""}, {"wait", "Wait one step"},
+        {"reset en-US", "New: US"}, {"reset en-GB", "UK"}, {"reset da-DK", "Denmark"},
+        {"week", "+ a week"}, {"backup", "+ backup"}, {"clock", ""}, {"wait", "Wait one step"},
     };
-    static final int CLOCK = 4, WAIT = 5;
-    static final int[] WIDTHS = {70, 70, 96, 124, 150, 100};
+    static final int WEEK = 3, BACKUP = 4, CLOCK = 5, WAIT = 6;
+    static final int[] WIDTHS = {66, 44, 68, 72, 76, 150, 100};
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
     static final int BAR = 44;
     static final int PANEL = 660; // the screen reader's list, to the right of the phone
-    static final int NOTES = 112; // the notes above the buttons
+    static final int NOTES = 142; // the notes above the buttons
     static final int LOGS = 74; // the Logs box and what the phone made of it, above the notes
     static final int ZOOM = 236; // the close-up of the phone at its own pixels, above the Logs box
 
@@ -97,13 +98,16 @@ public class Viewer {
                 public void mouseDragged(MouseEvent e) { if (down) { if (zoomed) sendZoomed("move", e); else send("move", e); } }
                 public void mouseReleased(MouseEvent e) {
                     if (down) { down = false; if (zoomed) sendZoomed("up", e); else send("up", e); zoomed = false; }
-                    else if (e.getY() >= height && e.getX() < width) out.println("back"); // the bar's Back button
+                    // The navigation bar: Back, Home, and the notification shade, each a third of it.
+                    else if (e.getY() >= height && e.getX() < width) out.println(new String[] {"back", "home", "shade"}[Math.min(2, e.getX() * 3 / width)]);
                     else {
                         int b = buttonAt(e.getX(), e.getY());
+                        if (b == WEEK) { weekNext = !weekNext; repaint(); return; }
+                        if (b == BACKUP) { backupNext = !backupNext; repaint(); return; }
                         // Real time, then 0.85 s per action, then 0.3 s, then real time again.
                         if (b == CLOCK) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b == WAIT) { if (step > 0) out.println("wait"); }
-                        else if (b >= 0) { out.println(BUTTONS[b][0] + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); touchedY = -1; repaint(); }
+                        else if (b >= 0) { out.println(BUTTONS[b][0] + (weekNext ? " week" : "") + (backupNext ? " backup" : "") + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); touchedY = -1; repaint(); }
                     }
                 }
                 public void mouseWheelMoved(MouseWheelEvent e) {
@@ -168,14 +172,17 @@ public class Viewer {
 
         volatile int readFrom; // the first line of the screen reader's list shown, as scrolled
         volatile String region = "en-US";
-        volatile boolean week;
+        volatile boolean week, backup;
+        volatile boolean weekNext, backupNext; // what the next New brings, as toggled
         volatile int step; // ms per action of the step clock, 0 for real time
 
         void status(File file) {
             try {
                 String[] words = java.nio.file.Files.readString(file.toPath(), StandardCharsets.UTF_8).trim().split(" ");
                 region = words[0];
-                week = words.length > 2 && words[2].equals("week");
+                java.util.List<String> rest = java.util.Arrays.asList(words).subList(Math.min(2, words.length), words.length);
+                week = rest.contains("week");
+                backup = rest.contains("backup");
                 step = words.length > 1 && words[1].matches("\\d+") ? Integer.parseInt(words[1]) : 0;
                 repaint();
             } catch (IOException e) { /* being replaced */ }
@@ -253,21 +260,29 @@ public class Viewer {
                     try { new File(png.getParentFile(), "painted").createNewFile(); } catch (IOException e) { /* run-live.sh waits on */ }
                 }
             }
-            // Android's navigation bar: Back.
+            // Android's navigation bar: Back, Home, and (for Recents) the notification shade.
             g2.setColor(new Color(0x10, 0x10, 0x10));
             g2.fillRect(0, height, width, BAR);
             g2.setColor(new Color(0xE0, 0xE0, 0xE0));
-            int cx = width / 2, cy = height + BAR / 2;
-            g2.fillPolygon(new int[] {cx - 9, cx + 7, cx + 7}, new int[] {cy, cy - 9, cy + 9}, 3);
+            int cy = height + BAR / 2;
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
-            g2.drawString("Back", cx + 14, cy + 4);
+            int bx = width / 6 - 14;
+            g2.fillPolygon(new int[] {bx - 9, bx + 7, bx + 7}, new int[] {cy, cy - 9, cy + 9}, 3);
+            g2.drawString("Back", bx + 12, cy + 4);
+            int hx = width / 2 - 16;
+            g2.fillOval(hx - 8, cy - 8, 16, 16);
+            g2.drawString("Home", hx + 12, cy + 4);
+            int sx = width * 5 / 6 - 26;
+            g2.drawLine(sx - 8, cy - 4, sx, cy + 4);
+            g2.drawLine(sx, cy + 4, sx + 8, cy - 4);
+            g2.drawString("Shade", sx + 12, cy + 4);
             // Beside it, in the panel: a fresh install (the app's data gone, the app started again).
             g2.setColor(new Color(0x1c, 0x1c, 0x1c));
             g2.fillRect(width, height, PANEL, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < BUTTONS.length; i++) {
                 String label = i == CLOCK ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : BUTTONS[i][1];
-                boolean on = i == CLOCK ? step > 0 : BUTTONS[i][0].equals("reset " + region + (week ? " week" : ""));
+                boolean on = i == CLOCK ? step > 0 : i == WEEK ? weekNext : i == BACKUP ? backupNext : BUTTONS[i][0].equals("reset " + region);
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
                 // Waiting a step only means something on the stepped clock.
@@ -281,12 +296,14 @@ public class Viewer {
             g2.setColor(new Color(0xff, 0xd0, 0x80));
             g2.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 11));
             String[] notes = {
-                "New: the app as just installed (~10 s), on a phone in that region; + a week: a sample baby's last 9 days logged; Lit: now.",
-                "Logs: what New logs first, for a Given (click the box, type, then New; it stays for the next New; × clears). Split by ;",
-                "each is food, breast, bottle, feed (just the time), pee, poop, pee+poop or sleep, then when: 4d 08:00 (4 days ago at",
-                "8:00; 0d: today), 2h58m or 15m (that long ago), or now. Sleeps: sleep 1d 13:00 to 1d 14:00, sleep 20m to now (running).",
-                "Clock (real time, 0.85 s, 0.3 s a step; New sets real time): stepped, the phone's time stands still between actions and",
-                "each lets one step go by (Wait one step: nothing touched). No Play services or watch: \"Couldn't save\" is the phone's.",
+                "New: the app as just installed (~10 s), on a phone in that region. Toggled on, for each New after: + a week: a",
+                "sample baby's last 9 days logged; + backup: the build with a backup, on the Firebase emulators (emptied at New).",
+                "Home: the home screen, its widgets (long-press one to resize it) and Mail (the emails the app sent). Shade, or a drag",
+                "down from the top edge: the notifications. Logs: what New logs first, for a Given (click the box, type, then New;",
+                "it stays for the next New; × clears). Split by ; each is food, breast, bottle, feed (just the time), pee, poop,",
+                "pee+poop or sleep, then when: 4d 08:00 (4 days ago at 8:00; 0d: today), 2h58m or 15m (that long ago), or now.",
+                "Sleeps: sleep 1d 13:00 to 1d 14:00, sleep 20m to now (running). Clock (real time, 0.85 s, 0.3 s a step): stepped, the",
+                "phone's time stands still between actions. No Play services or watch: \"Couldn't save\" is the phone's.",
             };
             for (int i = 0; i < notes.length; i++) g2.drawString(notes[i], width + 16, ny + 15 * i);
             // The Logs box, and what the phone made of it at the last New.

@@ -91,6 +91,34 @@ import org.robolectric.shadows.ShadowSystemClock
 class LivePhone(@Suppress("unused") private val install: Int) {
     private val dir = File(System.getProperty("live.dir").orEmpty())
     private var downTime = 0L
+    private lateinit var system: SystemUi
+
+    /** A finger is down on the screen (between `down` and `up`). */
+    private var fingerDown = false
+
+    /** The finger went down at the top edge: a pull of the shade, not a touch for the app. */
+    private var pulling = false
+
+    /**
+     * The app's backend for this install. Without `backup`, the build without one (no Firebase configuration), as the
+     * app's tests run. With it, the build with a backup, on the local Firebase emulators
+     * (scripts/ail/firebase-emulators.sh), emptied first: no accounts, no families, no sign-in emails.
+     */
+    private fun backend() {
+        // What was shared from the last install (an invite) went to its family, which is gone with it.
+        File(dir, "shared.txt").delete()
+        if (System.getProperty("live.backup") == "on") {
+            System.clearProperty(AppAccounts.DISABLED_PROPERTY)
+            System.setProperty("pooparazzi.firebase.emulators", "${SystemUi.AUTH}:${SystemUi.FIRESTORE.substringAfter(':')}")
+            runCatching { SystemUi.clearBackend() }.onFailure {
+                File(dir, "logs.txt").appendText("\nThe backup's emulators don't answer: start them with scripts/ail/firebase-emulators.sh ($it)")
+                problem("emptying the backend", it)
+            }
+        } else {
+            System.setProperty(AppAccounts.DISABLED_PROPERTY, "true")
+            System.clearProperty("pooparazzi.firebase.emulators")
+        }
+    }
 
     @Test
     fun run() {
@@ -109,6 +137,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         RuntimeEnvironment.setQualifiers("+${locale.language}-r${locale.country}")
         Locale.setDefault(locale)
         writeStatus()
+        backend()
         val graph = phoneClock()
         try {
             if (System.getProperty("live.week") == "yes") logWeek(graph)
@@ -121,7 +150,9 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             throw e
         }
         try {
-            ActivityScenario.launch(MainActivity::class.java).use {
+            system = SystemUi(ApplicationProvider.getApplicationContext(), dir, ::problem)
+            system.start(ActivityScenario.launch(MainActivity::class.java))
+            try {
                 // From here frames come as the phone's clock passes their vsync, as on a phone, never by themselves: an
                 // animation that asks for frame after frame (a popup's) would otherwise move the clock on with each
                 // one and keep an idle main thread (which the screenshot waits for) from ever coming.
@@ -132,6 +163,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                     problem("the install", e)
                     throw e
                 }
+            } finally {
+                runCatching { system.scenario.close() }
             }
         } finally {
             // As the app's tests do between installs.
@@ -157,7 +190,9 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                     val head = command.substringBefore(" logs ").trim().split(" ")
                     head.getOrNull(1)?.let { System.setProperty("live.locale", it) }
                     // `reset en-US week`: with the last week and a bit of logs, for what needs days of them.
-                    if (head.getOrNull(2) == "week") System.setProperty("live.week", "yes") else System.clearProperty("live.week")
+                    if ("week" in head.drop(2)) System.setProperty("live.week", "yes") else System.clearProperty("live.week")
+                    // `reset en-US backup`: the build with a backup, on the Firebase emulators.
+                    if ("backup" in head.drop(2)) System.setProperty("live.backup", "on") else System.clearProperty("live.backup")
                     // `reset en-US logs food 1d 08:00; …`: with the logs a scenario's Given names.
                     val logs = command.substringAfter(" logs ", "").trim()
                     if (logs.isNotEmpty()) System.setProperty("live.logs", logs) else System.clearProperty("live.logs")
@@ -173,6 +208,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
                     continue
                 }
                 runCatching { act(command) }.onFailure { problem(command, it) }
+                runCatching { system.tick() }.onFailure { problem("the system", it) }
                 acted = true
                 // A finger still down (`down`, `move`) is the action going on, as long as a quick tap's touch; the
                 // step comes when it lifts.
@@ -183,6 +219,7 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             // With the step clock the phone's time stands still between actions: each one lets its step go by.
             if (stepMillis() == null) idle(now - last) else idle(0)
             last = now
+            runCatching { system.tick(); system.runDue(); system.refresh(fingerDown) }.onFailure { problem("the system", it) }
             // The screen, a few times a second, and at once after a command.
             if (acted || now - lastShot >= 250) {
                 lastShot = now
@@ -206,6 +243,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         val wall = System.currentTimeMillis()
         val uptime = SystemClock.uptimeMillis()
         val clock = Clock { wall + SystemClock.uptimeMillis() - uptime }
+        // The app's start set its accounts up before this install's backend was chosen ([backend]): again, for it.
+        AppAccounts.reset()
         val backend = AppAccounts.init(app)
         Core.reset()
         val graph = Core.init(app, clock = clock, cloud = backend, migrate = true)
@@ -320,7 +359,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
     /** status.txt in live.dir, for the window: the phone's region and its clock. */
     private fun writeStatus() {
         val week = if (System.getProperty("live.week") == "yes") " week" else ""
-        File(dir, "status.txt").writeText("${System.getProperty("live.locale") ?: "en-US"} ${System.getProperty("live.clock") ?: "real"}$week")
+        val backup = if (System.getProperty("live.backup") == "on") " backup" else ""
+        File(dir, "status.txt").writeText("${System.getProperty("live.locale") ?: "en-US"} ${System.getProperty("live.clock") ?: "real"}$week$backup")
     }
 
     /**
@@ -416,13 +456,18 @@ class LivePhone(@Suppress("unused") private val install: Int) {
      */
     private fun writeSpoken() {
         // The window on top first (a dialog, a sheet), as TalkBack reads it, then what lies under it.
-        val lines = rootViews().reversed().flatMap { composeViews(it) }.flatMap { view ->
-            view.semanticsOwner.getAllSemanticsNodes(mergingEnabled = true)
-                // By where each sits on the whole screen, scrolled out of view or not (boundsInWindow is clipped to
-                // what shows, which puts all that is scrolled away at the visible edge, out of order).
-                .mapNotNull { node -> spoken(node)?.let { node.positionInWindow to it } }
-                .sortedWith(compareBy({ it.first.y.toInt() / 8 }, { it.first.x }))
-                .map { it.second }
+        // The system's screens (the home screen, the shade) cover the app: what is under them is not read.
+        val roots = if (system.covering) listOf(system.view) else rootViews().reversed()
+        val lines = roots.flatMap { root ->
+            val compose = composeViews(root)
+            if (compose.isEmpty()) plainSpoken(root) else compose.flatMap { view ->
+                view.semanticsOwner.getAllSemanticsNodes(mergingEnabled = true)
+                    // By where each sits on the whole screen, scrolled out of view or not (boundsInWindow is clipped to
+                    // what shows, which puts all that is scrolled away at the visible edge, out of order).
+                    .mapNotNull { node -> spoken(node)?.let { node.positionInWindow to it } }
+                    .sortedWith(compareBy({ it.first.y.toInt() / 8 }, { it.first.x }))
+                    .map { it.second }
+            }
         }.let { all -> all.filterIndexed { i, line -> i == 0 || all[i - 1] != line } }
         val text = lines.joinToString("\n")
         val file = File(dir, "spoken.txt")
@@ -430,6 +475,52 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             val next = File(dir, "spoken.next.txt").apply { writeText(text) }
             Files.move(next.toPath(), file.toPath(), StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
         }
+    }
+
+    /**
+     * What TalkBack reads in plain Android views (the system's screens, a widget, a notification): a view that can be
+     * tapped is read as one button, its spoken name or else the texts inside it; otherwise each text on its own.
+     */
+    private fun plainSpoken(view: View): List<String> {
+        if (!view.isShown || view.importantForAccessibility == View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS) return emptyList()
+        val described = view.contentDescription?.toString()?.takeIf { it.isNotBlank() }
+        fun texts(v: View): List<String> = when {
+            !v.isShown -> emptyList()
+            v.contentDescription?.isNotBlank() == true && v !== view -> listOf(v.contentDescription.toString())
+            v is android.widget.TextView -> listOfNotNull(v.text?.toString()?.takeIf { it.isNotBlank() })
+            v is ViewGroup -> (0 until v.childCount).flatMap { texts(v.getChildAt(it)) }
+            else -> emptyList()
+        }
+        fun tappable(v: View) = v.isClickable && v.hasOnClickListeners()
+        fun holdsTappable(v: View): Boolean = v is ViewGroup && (0 until v.childCount).any { v.getChildAt(it).let { c -> c.isShown && (tappable(c) || holdsTappable(c)) } }
+        // A tappable view holding others (a widget's background around its buttons): TalkBack reads them each, and it
+        // as a button of its own when it has a name.
+        if (tappable(view) && view is ViewGroup && holdsTappable(view)) {
+            // Its own name: what it says outside the buttons in it (a notification's title and text).
+            fun own(v: View): List<String> = when {
+                !v.isShown || (v !== view && tappable(v)) -> emptyList()
+                v !== view && v.contentDescription?.isNotBlank() == true -> listOf(v.contentDescription.toString())
+                v is android.widget.TextView -> listOfNotNull(v.text?.toString()?.takeIf { it.isNotBlank() })
+                v is ViewGroup -> (0 until v.childCount).flatMap { own(v.getChildAt(it)) }
+                else -> emptyList()
+            }
+            fun inner(v: View): List<String> = when {
+                !v.isShown -> emptyList()
+                tappable(v) -> plainSpoken(v)
+                v is ViewGroup -> (0 until v.childCount).flatMap { inner(v.getChildAt(it)) }
+                else -> emptyList()
+            }
+            val name = described ?: own(view).joinToString(", ").replace('\n', ' ').ifBlank { null }
+            return listOfNotNull(name?.let { "$it · button" }) + (0 until view.childCount).flatMap { inner(view.getChildAt(it)) }
+        }
+        if (tappable(view)) {
+            val label = described ?: texts(view).joinToString(", ").ifBlank { null } ?: return emptyList()
+            return listOf("${label.replace('\n', ' ')} · button")
+        }
+        if (described != null && view.importantForAccessibility != View.IMPORTANT_FOR_ACCESSIBILITY_NO) return listOf(described)
+        if (view is android.widget.TextView) return listOfNotNull(view.text?.toString()?.takeIf { it.isNotBlank() }?.replace('\n', ' '))
+        if (view is ViewGroup) return (0 until view.childCount).flatMap { plainSpoken(view.getChildAt(it)) }
+        return emptyList()
     }
 
     private fun spoken(node: SemanticsNode): String? {
@@ -484,12 +575,24 @@ class LivePhone(@Suppress("unused") private val install: Int) {
         val parts = command.trim().split(" ", limit = 2)
         val args = parts.getOrNull(1).orEmpty()
         val numbers by lazy { args.split(" ").mapNotNull { it.toFloatOrNull() } }
+        // A finger put down at the very top of the screen pulls the shade down, as on a phone, when it is dragged.
+        val edge = 12 * app().resources.displayMetrics.density
         when (parts[0]) {
-            "down" -> { downTime = SystemClock.uptimeMillis(); touch(MotionEvent.ACTION_DOWN, numbers[0], numbers[1]) }
-            "move" -> touch(MotionEvent.ACTION_MOVE, numbers[0], numbers[1])
-            "up" -> touch(MotionEvent.ACTION_UP, numbers[0], numbers[1])
+            "down" -> {
+                fingerDown = true
+                pulling = numbers[1] < edge
+                if (!pulling) { downTime = SystemClock.uptimeMillis(); touch(MotionEvent.ACTION_DOWN, numbers[0], numbers[1]) }
+            }
+            "move" -> if (!pulling) touch(MotionEvent.ACTION_MOVE, numbers[0], numbers[1])
+            "up" -> {
+                fingerDown = false
+                if (pulling) { pulling = false; if (numbers[1] > edge * 4) system.pullShade() } else touch(MotionEvent.ACTION_UP, numbers[0], numbers[1])
+            }
             "scroll" -> swipe(numbers[0], numbers[1], numbers[2])
-            "back" -> key(KeyEvent.KEYCODE_BACK)
+            // The system's Back closes its own screen first (the shade, a prompt), else the app has it.
+            "back" -> if (!system.back()) key(KeyEvent.KEYCODE_BACK)
+            "home" -> system.home()
+            "shade" -> system.pullShade()
             "key" -> key(KeyEvent.keyCodeFromString(if (args.startsWith("KEYCODE_")) args else "KEYCODE_$args"))
             // A step of the clock with nothing touched (the window's Wait one step).
             "wait" -> Unit
@@ -497,6 +600,8 @@ class LivePhone(@Suppress("unused") private val install: Int) {
             else -> System.err.println("live: unknown command $command")
         }
     }
+
+    private fun app(): android.app.Application = ApplicationProvider.getApplicationContext()
 
     /** A wheel turn as a finger's swipe: dy notches down (positive) move the content up, as a wheel does. */
     private fun swipe(x: Float, y: Float, dy: Float) {
