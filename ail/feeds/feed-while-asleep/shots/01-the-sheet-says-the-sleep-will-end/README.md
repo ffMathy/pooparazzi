@@ -1,6 +1,6 @@
 # FeedWhileAsleep · the sheet says the sleep will end
 
-✅ **Holds.** With a sleep running since 12:31 PM (about 20 minutes before), tapping Feed opened the Feed sheet at 12:52 PM, and it reads "Woke up will be logged too" directly under the nudges −15m, −10m, −5m and +5m.
+✅ **Holds.** With a sleep running since 4:32 PM (20m), tapping Feed opened the Feed sheet at 4:52 PM, and it reads "Woke up will be logged too" directly under the nudges −15m, −10m, −5m and +5m.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,17 +16,17 @@ Then the Feed sheet reads "Woke up will be logged too" under the nudges
 **Test data**
 
 - typed “sleep 20m to now”
-- a running sleep that started 20 minutes ago (12:31 PM), logged on a newly installed US phone with "sleep 20m to now"
+- a running sleep that started 20 minutes ago (Wed 23 Dec 16:32, now 16:52), logged on a fresh US install
 
-**Steps** (7)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 20m to now” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 630,490">
+2. after: type “sleep 20m to now” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 630,496">
 
 3. 👁 watched, 2.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
@@ -42,6 +42,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. 👁 watched, click at 86,553<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 86,553">
+
+8. 👁 watched, 1.1 s after click at 86,553<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 86,553">
+
+9. 👁 watched, 2.1 s after click at 86,553<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 86,553">
+
+10. 👁 watched, 3.1 s after click at 86,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click at 86,553">
 
 **The screen it ended on**, after: click at 359,712
 

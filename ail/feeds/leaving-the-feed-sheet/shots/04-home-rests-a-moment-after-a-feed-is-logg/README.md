@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · Home rests a moment after a feed is logged
 
-✅ **Holds.** After Food was logged (Lamp: "just now", "12:57 PM · Food") and the sheet had just closed, tapping Feed at once opened nothing: Home stayed with no sheet through three further 0.3 s steps. Tapping Feed again about a second later opened the Feed sheet, which now shows "Feed 12:57 PM", Cancel, and the Breast, Bottle, Food and Just the time rows.
+✅ **Holds.** After Food was logged (Lamp: "just now", "4:57 PM · Food") and the sheet had just closed, tapping Feed at once opened nothing: Home stayed as it was, also over the next 0.3 s steps. About a second later, tapping Feed opened the sheet, which now shows "Feed 4:57 PM" with Cancel, Breast, Bottle, Food and Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And a second later Feed opens the sheet
 
 **Test data**
 
-- a feed logged with Food at 12:57 PM, through the Feed sheet
+- a feed logged now with Food (4:57 PM) from the Feed sheet
 
-**Steps** (6)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,17 +28,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 710,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 710,712">
 
-3. after: click at 830,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 830,712">
+3. after: click at 710,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 710,712">
 
-4. after: click at 710,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
+4. after: click at 85,553<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
 
-5. after: click at 830,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 830,712">
+5. after: click at 159,576<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,576">
 
 6. after: click at 830,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
+
+7. after: click at 830,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
 
 **The screen it ended on**, after: click at 830,712
 
