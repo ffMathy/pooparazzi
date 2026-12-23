@@ -1,6 +1,6 @@
 # HomeLamp · tapping the Lamp opens the last feed
 
-✅ **Holds.** Tapping the Lamp opened "Edit feed" with Time at "1:08 PM" (Today, Wed 23 Dec), which matches the feed logged at 13:08, 15 minutes before 13:23. No type is selected, as for Just the time, and Delete, Cancel and Save are all shown.
+✅ **Holds.** After one tap on the Lamp, the "Edit feed" sheet opened with Time at 5:03 PM, Today (Wed 23 Dec), which is the feed's logged time (17:03, 15 minutes before 17:18). Delete, Cancel and Save are all shown, and no type is selected, as for a Just the time feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then "Edit feed" opens with Time at the feed's time, Delete, Cancel and Save
 **Test data**
 
 - typed “feed 15m”
-- a feed with just the time, logged 15 minutes ago (Wed 23 Dec 13:08, with the phone's clock at 13:23), on a new US install
+- a new US install with one feed, just the time, logged 15 minutes ago (Wed 23 Dec 17:03, now 17:18)
 
 **Steps** (8)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 15m” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 630,496">
+2. after: type “feed 15m” at 640,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 640,490">
 
 3. 👁 watched, 3.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
