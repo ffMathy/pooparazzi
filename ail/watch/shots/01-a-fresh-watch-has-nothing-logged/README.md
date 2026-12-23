@@ -1,6 +1,6 @@
 # Watch · a fresh watch has nothing logged
 
-✅ **Holds.** After a fresh install of the watch the app opened on Main: the Feed row reads "No feeds yet", the Diaper row reads "No diapers yet", the sleep edge button reads only "Start sleep" with no time under it, and the title line between the system time 8:27 and the Feed row is empty.
+✅ **Holds.** After a fresh install (New watch) the app opened on Main: the Feed row reads "No feeds yet", the Diaper row reads "No diapers yet", the sleep edge button reads "Start sleep" with no time under it, and the title line between the system time 9:48 and the Feed row is empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And the title line says nothing
 
 **Test data**
 
-- a fresh install of the watch app (New watch), with nothing logged
+- a fresh install of the watch app, made with New watch, with nothing logged
 
 **Steps** (2)
 

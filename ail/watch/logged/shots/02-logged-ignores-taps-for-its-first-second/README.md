@@ -1,6 +1,6 @@
 # WatchLogged · logged ignores taps for its first second
 
-✅ **Holds.** The clock moves 0.85 s per action, so only one tap fits in Logged's first second; I tapped the background and Undo in two separate runs, each as the first action after a new food feed was logged. In both runs Dismiss, the time and Undo were disabled when Logged appeared, and Logged stayed after the tap. After the Undo tap it still reads "Food at 8:33 PM" with "Synced with phone · 8:33 PM", not "Undone", so the feed is kept. Now, past the first second, the screen reader list gives "Food at 8:33 PM · button" and "Undo · button" as enabled. I judged that they can be tapped from this list and did not tap them again.
+✅ **Holds.** With the clock stepped, I tapped the background (first run) and Undo (second run) as the first tap on a just-opened Logged. Both times Logged stayed on "Food at 9:54 PM" with Dismiss, the time and Undo all read as disabled. One clock step later, past the first second, all three read as enabled. The feed was kept: after closing Logged, Main's Feed row reads "just now" ("Last feed, food, just now, at 9:54 PM"), not "No feeds yet". The two early taps were made in separate runs because each tap moves the stepped clock on by 0.85 s.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,11 +16,10 @@ And a second after Logged appeared, Undo and the time can be tapped
 
 **Test data**
 
-- run 1: a food feed logged on a freshly reset watch, background tapped in Logged's first second
-- run 2: a food feed logged at 8:33 PM on a freshly reset watch, Undo tapped in Logged's first second
-- the watch clock set to step mode, 0.85 s a step
+- a food feed logged on a freshly reset watch at 9:54 PM, for the early background tap
+- a food feed logged on a freshly reset watch at 9:54 PM, for the early Undo tap
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,8 +38,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 227,484<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 227,484">
 
-6. after: click at 60,270<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 60,270">
+6. after: click at 100,270<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 100,270">
 
 7. after: click at 572,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 572,712">
@@ -48,12 +47,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 695,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 695,712">
 
-9. after: click at 227,271<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 227,271">
+9. after: wait 1 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
 
-10. after: click at 227,484<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 227,484">
+10. after: wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
 
-**The screen it ended on**, after: click at 227,508
+11. after: click at 825,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 825,712">
+
+**The screen it ended on**, after: click at 100,270
 
 <img src="final.png" width="512" alt="logged ignores taps for its first second: the final screen">

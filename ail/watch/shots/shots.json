@@ -7,9 +7,9 @@
       "file": "01-a-fresh-watch-has-nothing-logged/final.png",
       "doc": "01-a-fresh-watch-has-nothing-logged/README.md",
       "ok": true,
-      "why": "After a fresh install of the watch the app opened on Main: the Feed row reads \"No feeds yet\", the Diaper row reads \"No diapers yet\", the sleep edge button reads only \"Start sleep\" with no time under it, and the title line between the system time 8:27 and the Feed row is empty.",
+      "why": "After a fresh install (New watch) the app opened on Main: the Feed row reads \"No feeds yet\", the Diaper row reads \"No diapers yet\", the sleep edge button reads \"Start sleep\" with no time under it, and the title line between the system time 9:48 and the Feed row is empty.",
       "data": [
-        "a fresh install of the watch app (New watch), with nothing logged"
+        "a fresh install of the watch app, made with New watch, with nothing logged"
       ],
       "steps": [
         {
@@ -28,10 +28,11 @@
       "file": "02-main-shows-how-long-since-the-last-feed/final.png",
       "doc": "02-main-shows-how-long-since-the-last-feed/README.md",
       "ok": true,
-      "why": "Back on Main at 8:28, the Feed row reads \"1m\" after the history icon, spoken \"Feed. Last feed, food, 1 minute ago, at 8:27 PM\"; the Diaper row reads \"just now\" after the history icon, spoken \"Diaper. Last diaper, pee, just now, at 8:28 PM\"; the title line reads \"Pee just now\", spoken \"Last diaper, pee, just now\".",
+      "why": "Back on Main at 9:49, the Feed row reads \"1m\" after the history icon, spoken \"Feed. Last feed, food, 1 minute ago, at 9:48 PM\" (the feed was logged at 9:48). The Diaper row reads \"just now\" after the history icon, spoken \"Diaper. Last diaper, pee, just now, at 9:49 PM\". The title line reads \"Pee just now\", spoken \"Last diaper, pee, just now\".",
       "data": [
-        "a food feed logged on the watch at 8:27 PM",
-        "a pee diaper logged on the watch at 8:28 PM"
+        "a food feed logged on the watch at 9:48 PM",
+        "a pee diaper logged on the watch at 9:48 PM",
+        "a second pee diaper logged on the watch at 9:49 PM, to see \"just now\" within its minute"
       ],
       "steps": [
         {
@@ -43,52 +44,111 @@
           "file": "02-main-shows-how-long-since-the-last-feed/step-02.png"
         },
         {
-          "action": "click at 227,484",
+          "action": "wait 1 s",
           "file": "02-main-shows-how-long-since-the-last-feed/step-03.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "click at 227,376",
           "file": "02-main-shows-how-long-since-the-last-feed/step-04.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "wait 1 s",
           "file": "02-main-shows-how-long-since-the-last-feed/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 133,254",
           "file": "02-main-shows-how-long-since-the-last-feed/step-06.png"
         },
         {
-          "action": "click at 133,254",
+          "action": "click at 227,496",
           "file": "02-main-shows-how-long-since-the-last-feed/step-07.png"
         },
         {
-          "action": "click at 227,496",
-          "file": "02-main-shows-how-long-since-the-last-feed/step-08.png"
+          "action": "0.6 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-08.png",
+          "watched": true
         },
         {
-          "action": "0.9 s after click at 227,496",
+          "action": "1.1 s after click at 227,496",
           "file": "02-main-shows-how-long-since-the-last-feed/step-09.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 227,496",
+          "action": "1.6 s after click at 227,496",
           "file": "02-main-shows-how-long-since-the-last-feed/step-10.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click at 227,496",
+          "action": "2.1 s after click at 227,496",
           "file": "02-main-shows-how-long-since-the-last-feed/step-11.png",
           "watched": true
         },
         {
-          "action": "3.3 s after click at 227,496",
+          "action": "2.6 s after click at 227,496",
           "file": "02-main-shows-how-long-since-the-last-feed/step-12.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 227,496",
+          "action": "3.1 s after click at 227,496",
           "file": "02-main-shows-how-long-since-the-last-feed/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,376",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-14.png"
+        },
+        {
+          "action": "0.6 s after click at 227,376",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,376",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 133,254",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-18.png"
+        },
+        {
+          "action": "0.8 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2.9 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "4.3 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after click at 227,496",
+          "file": "02-main-shows-how-long-since-the-last-feed/step-25.png",
           "watched": true
         }
       ]
@@ -99,9 +159,9 @@
       "file": "03-main-while-the-baby-sleeps/final.png",
       "doc": "03-main-while-the-baby-sleeps/README.md",
       "ok": true,
-      "why": "The sleep start was set to 8:18 PM, 10 minutes before the sleep was logged at 8:28 PM. The minute had turned by the time Main showed, so at 8:29 the title line reads \"Asleep 11m\", the scenario's value once the minute turns; \"Asleep 10m\" itself was not seen on Main. The title is spoken \"Asleep, 11 minutes, since 8:18 PM\". The sleep edge button reads \"Woke up\" over the history icon and \"11m\", spoken \"Woke up, end sleep\" with the state \"Asleep since 8:18 PM\".",
+      "why": "With a sleep started at 9:40 PM, Main at 9:50 read \"Asleep 10m\" with the edge button \"Woke up\" over the history icon and 10m. Once the clock turned to 9:51 the title reads \"Asleep 11m\", spoken \"Asleep, 11 minutes, since 9:40 PM\", and the edge button reads \"Woke up\" over the history icon and 11m, spoken \"Woke up, end sleep\" in the state \"Asleep since 9:40 PM\".",
       "data": [
-        "a running sleep started on the watch at 8:28 PM, its start moved 10 minutes earlier to 8:18 PM on the time screen"
+        "a running sleep started on the watch, its start set back to 9:40 PM, 10 minutes before the clock's 9:50 PM"
       ],
       "steps": [
         {
@@ -109,7 +169,7 @@
           "file": "03-main-while-the-baby-sleeps/step-01.png"
         },
         {
-          "action": "click at 227,381",
+          "action": "click at 227,382",
           "file": "03-main-while-the-baby-sleeps/step-02.png"
         },
         {
@@ -129,22 +189,41 @@
           "file": "03-main-while-the-baby-sleeps/step-06.png"
         },
         {
-          "action": "click at 227,508",
+          "action": "scroll down at 227,240",
           "file": "03-main-while-the-baby-sleeps/step-07.png"
         },
         {
-          "action": "1.1 s after click at 227,508",
-          "file": "03-main-while-the-baby-sleeps/step-08.png",
-          "watched": true
+          "action": "click at 227,508",
+          "file": "03-main-while-the-baby-sleeps/step-08.png"
         },
         {
-          "action": "2.1 s after click at 227,508",
+          "action": "1.1 s after click at 227,508",
           "file": "03-main-while-the-baby-sleeps/step-09.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,508",
+          "action": "2.1 s after click at 227,508",
           "file": "03-main-while-the-baby-sleeps/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 227,508",
+          "file": "03-main-while-the-baby-sleeps/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-main-while-the-baby-sleeps/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-main-while-the-baby-sleeps/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 1 s",
+          "file": "03-main-while-the-baby-sleeps/step-14.png",
           "watched": true
         }
       ]
@@ -155,11 +234,10 @@
       "file": "04-main-after-waking-up/final.png",
       "doc": "04-main-after-waking-up/README.md",
       "ok": true,
-      "why": "Back on Main at 8:32, the sleep edge button reads \"Start sleep\" over the history icon and \"just now\", and the screen reader gives its state as \"Awake since 8:32 PM\", the time the confirmation gave for the wake-up (\"Woke up at 8:32 PM\"). There is no title line: only the system time 8:32 is above the rows, and the screen reader reads nothing before the Feed row. In an earlier run the button read \"1m\" at 8:31 after waking at 8:30, so it counts clock minutes.",
+      "why": "Back on Main after Woke up, the sleep edge button reads \"Start sleep\" over the history icon and \"just now\" (the clock still says 9:51, the wake-up's minute), and the screen reader reads it as \"Start sleep · Awake since 9:51 PM\". The title line is empty: nothing shows between the system time and the Feed row, and the screen reader lists only the Feed, Diaper and Start sleep buttons.",
       "data": [
-        "a new watch with no feeds or diapers logged",
-        "a sleep started on the watch, its start moved 10 minutes back to 8:21 PM, ended with Woke up at 8:32 PM",
-        "an earlier run on another new watch: a sleep from 8:19 PM ended with Woke up at 8:30 PM"
+        "a watch reset with New watch, with no feeds or diapers logged",
+        "a sleep whose start was set back 10 minutes to 9:41 PM, ended with Woke up at 9:51 PM"
       ],
       "steps": [
         {
@@ -171,7 +249,7 @@
           "file": "04-main-after-waking-up/step-02.png"
         },
         {
-          "action": "click at 248,382",
+          "action": "click at 227,382",
           "file": "04-main-after-waking-up/step-03.png"
         },
         {
@@ -183,387 +261,118 @@
           "file": "04-main-after-waking-up/step-05.png"
         },
         {
-          "action": "click at 695,712",
+          "action": "click at 228,191",
           "file": "04-main-after-waking-up/step-06.png"
         },
         {
-          "action": "click at 228,191",
+          "action": "click at 155,324",
           "file": "04-main-after-waking-up/step-07.png"
         },
         {
-          "action": "click at 825,712",
+          "action": "click at 155,324",
           "file": "04-main-after-waking-up/step-08.png"
         },
         {
-          "action": "0.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-09.png",
-          "watched": true
+          "action": "click at 227,508",
+          "file": "04-main-after-waking-up/step-09.png"
         },
         {
-          "action": "1.1 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-10.png",
-          "watched": true
+          "action": "click at 227,494",
+          "file": "04-main-after-waking-up/step-10.png"
         },
         {
-          "action": "1.6 s after click at 825,712",
+          "action": "1.1 s after click at 227,494",
           "file": "04-main-after-waking-up/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 155,324",
+          "action": "2.1 s after click at 227,494",
           "file": "04-main-after-waking-up/step-12.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 155,324",
+          "action": "3.1 s after click at 227,494",
           "file": "04-main-after-waking-up/step-13.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 155,324",
+          "action": "4.1 s after click at 227,494",
           "file": "04-main-after-waking-up/step-14.png",
           "watched": true
         },
         {
-          "action": "click at 155,324",
+          "action": "5.1 s after click at 227,494",
           "file": "04-main-after-waking-up/step-15.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 155,324",
+          "action": "click at 825,712",
           "file": "04-main-after-waking-up/step-16.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 155,324",
+          "action": "0.6 s after click at 825,712",
           "file": "04-main-after-waking-up/step-17.png",
           "watched": true
         },
         {
-          "action": "click at 227,508",
+          "action": "1.1 s after click at 825,712",
           "file": "04-main-after-waking-up/step-18.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 227,508",
+          "action": "1.6 s after click at 825,712",
           "file": "04-main-after-waking-up/step-19.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,508",
+          "action": "click at 695,712",
           "file": "04-main-after-waking-up/step-20.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,508",
+          "action": "1.1 s after click at 695,712",
           "file": "04-main-after-waking-up/step-21.png",
           "watched": true
         },
         {
-          "action": "click at 227,490",
+          "action": "2.1 s after click at 695,712",
           "file": "04-main-after-waking-up/step-22.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 227,490",
+          "action": "3.1 s after click at 695,712",
           "file": "04-main-after-waking-up/step-23.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,490",
+          "action": "4.1 s after click at 695,712",
           "file": "04-main-after-waking-up/step-24.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,490",
+          "action": "5.1 s after click at 695,712",
           "file": "04-main-after-waking-up/step-25.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,490",
+          "action": "click at 227,236",
           "file": "04-main-after-waking-up/step-26.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,490",
+          "action": "1.1 s after click at 227,236",
           "file": "04-main-after-waking-up/step-27.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,490",
+          "action": "2.1 s after click at 227,236",
           "file": "04-main-after-waking-up/step-28.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 227,490",
+          "action": "3.1 s after click at 227,236",
           "file": "04-main-after-waking-up/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "click at 825,712",
-          "file": "04-main-after-waking-up/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click at 825,712",
-          "file": "04-main-after-waking-up/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 825,712",
-          "file": "04-main-after-waking-up/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "click at 695,712",
-          "file": "04-main-after-waking-up/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "3.8 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "5.3 s after click at 695,712",
-          "file": "04-main-after-waking-up/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "click at 572,712",
-          "file": "04-main-after-waking-up/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 572,712",
-          "file": "04-main-after-waking-up/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 572,712",
-          "file": "04-main-after-waking-up/step-54.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 572,712",
-          "file": "04-main-after-waking-up/step-55.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,494",
-          "file": "04-main-after-waking-up/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,494",
-          "file": "04-main-after-waking-up/step-57.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,494",
-          "file": "04-main-after-waking-up/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,494",
-          "file": "04-main-after-waking-up/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,494",
-          "file": "04-main-after-waking-up/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 227,494",
-          "file": "04-main-after-waking-up/step-61.png",
-          "watched": true
-        },
-        {
-          "action": "click at 228,191",
-          "file": "04-main-after-waking-up/step-62.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 228,191",
-          "file": "04-main-after-waking-up/step-63.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 228,191",
-          "file": "04-main-after-waking-up/step-64.png",
-          "watched": true
-        },
-        {
-          "action": "click at 155,324",
-          "file": "04-main-after-waking-up/step-65.png"
-        },
-        {
-          "action": "0.6 s after click at 155,324",
-          "file": "04-main-after-waking-up/step-66.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 155,324",
-          "file": "04-main-after-waking-up/step-67.png",
-          "watched": true
-        },
-        {
-          "action": "click at 155,324",
-          "file": "04-main-after-waking-up/step-68.png"
-        },
-        {
-          "action": "0.6 s after click at 155,324",
-          "file": "04-main-after-waking-up/step-69.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 155,324",
-          "file": "04-main-after-waking-up/step-70.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,508",
-          "file": "04-main-after-waking-up/step-71.png"
-        },
-        {
-          "action": "0.6 s after click at 227,508",
-          "file": "04-main-after-waking-up/step-72.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,508",
-          "file": "04-main-after-waking-up/step-73.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,508",
-          "file": "04-main-after-waking-up/step-74.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,490",
-          "file": "04-main-after-waking-up/step-75.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-76.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-77.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-78.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-79.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-80.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-81.png",
-          "watched": true
-        },
-        {
-          "action": "7.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-82.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 227,490",
-          "file": "04-main-after-waking-up/step-83.png",
           "watched": true
         }
       ]

@@ -648,7 +648,7 @@
       ]
     },
     "TimeShift": {
-      "key": "2fc93ab8c5364d8eacd3455993084eb8f4ce0101211ccc94ec0b04695c511594"
+      "key": "d50dadaafa7240abe389282d58bf41b39b84bfe2ea50d05fc51666b9463d2c8d"
     },
     "Timing": {
       "key": "2012a326be98113b65369e37a1eee0663f8c436699f116596b8cdfe5ba45c416"
@@ -686,7 +686,7 @@
       ]
     },
     "Watch": {
-      "key": "f40ba3d61c80a92d14ea4fcef3081fc326b60f41e32800a2d1faa5a913318f6e",
+      "key": "515e8869f64561f29abf7b60e5101845f7fc6474aa814d4fc00712cd9ce48279",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",
@@ -811,7 +811,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "9759d6183a572efb7fe42c993568004637b940ea0feaa59f2943a00230033f6f",
+      "key": "1343ec41c0cbe61962c2f5428c0256fd62209ae1bffbd868a2ee4a30b29c5260",
       "tests": [
         "logged closes after five seconds",
         "logged ignores taps for its first second",
@@ -825,7 +825,7 @@
       "elsewhere": [
         {
           "test": "logged says the log is kept on the watch",
-          "needs": "A Wear OS watch or emulator with the app installed and no phone in reach (unpaired, or Bluetooth and Wi-Fi off), with TalkBack"
+          "needs": "A Wear OS watch or emulator running the app, with no phone in reach (unpaired, or Bluetooth and Wi-Fi off)"
         }
       ],
       "on": [
