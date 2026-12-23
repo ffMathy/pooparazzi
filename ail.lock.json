@@ -113,7 +113,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "9bbd1741e5fafec4ad17fc206e5befc438f5f4caf27ed13d73e02d760d0249b2",
+      "key": "6430272a8dff4ea4c7586ef9955a8c437dc2ac5547e8241cc7e8f53b2968507b",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -124,7 +124,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "7e952f257e75c8a04f6d8fa1196f6c7741ea77bdf39e5f784171ae57a9681536",
+      "key": "c378ae7974b9eda12a65c73abed3f38a1d9f646a8e79ea756eb0478a94dc9467",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -229,7 +229,7 @@
       ]
     },
     "Feeds": {
-      "key": "38f220d7d685c5dc8466e4d4b47e2323e35594526687e0d62ce785eb7d3a4866",
+      "key": "109fce074d6b874e03d606d9bbc0e985bc4c8860c9275ce7b8b185e651ce17f9",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",

@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** After tapping −15m and then −5m once each on a freshly opened Feed sheet, the time line reads "4:21 PM · was 4:41 PM": 20 minutes before the 4:41 PM stamp, followed by "was" and that time. +5m, dimmed when the sheet opened, is now as bright as the other nudges, and the screen reader list reads "5 minutes later · button" with no disabled mark.
+✅ **Holds.** After −15m and then −5m on a sheet opened at 6:55 PM, the time line reads "6:35 PM · was 6:55 PM": 20 minutes ago, followed by "was" and the time the sheet opened. +5m, dimmed when the sheet opened, is now shown at full strength like the other nudges, so it can be tapped again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,17 +16,17 @@ And +5m can be tapped again
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a Feed sheet opened at 6:55 PM with no feeds logged, nudged back 20 minutes to 6:35 PM (not logged)
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 265,323<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 265,323">
+2. after: wait 1.5 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
@@ -34,9 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 52,372<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 52,372">
 
-5. after: click at 195,372<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 195,372">
-
-**The screen it ended on**, after: scroll down at 600,130
+**The screen it ended on**, after: click at 195,372
 
 <img src="final.png" width="512" alt="nudging the feed earlier: the final screen">
