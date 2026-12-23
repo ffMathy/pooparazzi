@@ -29,7 +29,6 @@ import android.widget.ScrollView
 import android.widget.TextView
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
-import android.app.AlarmManager
 import android.content.BroadcastReceiver
 import android.os.Bundle
 import android.util.SizeF
@@ -510,8 +509,7 @@ internal class SystemUi(
         val now = System.currentTimeMillis()
         if (now - lastDue < 500) return
         lastDue = now
-        val alarms = shadowOf(app.getSystemService(AlarmManager::class.java))
-        alarms.scheduledAlarms.filter { it.triggerAtMs <= now }.forEach { runCatching { alarms.fireAlarm(it) }.onFailure { e -> problem("an alarm", e) } }
+        fireDueAlarms(app, phoneNow(), problem)
         val driver = WorkManagerTestInitHelper.getTestDriver(app) ?: return
         runCatching {
             WorkManager.getInstance(app).getWorkInfos(WorkQuery.fromStates(WorkInfo.State.ENQUEUED)).get()

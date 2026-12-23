@@ -107,6 +107,7 @@ class LiveWatch(@Suppress("unused") private val install: Int) : LiveDevice() {
         link?.beat()
         link?.deliver()
         system.tick()
+        system.runDue()
         system.refresh(fingerDown)
         // A new install of the phone: the watch starts again too, with nothing logged.
         val root = LinkedDataLayer.root() ?: return

@@ -94,6 +94,16 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
         if (!covering && activity() == null) face()
     }
 
+    private var lastDue = 0L
+
+    /** Fires the app's alarms that have come due (the Ongoing Activity's minute), a few times a second. */
+    fun runDue() {
+        val now = System.currentTimeMillis()
+        if (now - lastDue < 500) return
+        lastDue = now
+        fireDueAlarms(app, watchNow(), problem)
+    }
+
     private var drawnFrom: Any? = null
     private var lastDraw = 0L
 
@@ -106,7 +116,8 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
         runCatching {
             if (screen == Screen.TILE) {
                 // The host asks again as the tile's freshness runs out; here, every few seconds.
-                if (now - tileAt > TILE_REFRESH_MILLIS) draw()
+                // By the watch's time, which the step clock holds still: asking the tile again lets time go by.
+                if (watchNow() - tileAt > TILE_REFRESH_MILLIS) draw()
             } else if (faceSource() != drawnFrom) {
                 draw()
             }
@@ -292,13 +303,13 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
     private var tileAt = 0L
 
     private fun tileScreen(): View {
-        tileAt = System.currentTimeMillis()
+        tileAt = watchNow()
         val clicked = pendingTileClick
         pendingTileClick = null
         val frame = FrameLayout(app).apply { setBackgroundColor(Color.BLACK) }
         val tile = runCatching { renderTile(clicked) }.getOrElse { problem("the tile", it); text("The tile could not be drawn: $it", 12f, center = true) }
         frame.addView(tile, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
-        tileAt = System.currentTimeMillis()
+        tileAt = watchNow()
         return frame
     }
 
