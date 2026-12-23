@@ -1,6 +1,6 @@
 # StartSleep · starting a sleep
 
-✅ **Holds.** After one tap on Start sleep at 4:32 PM the receipt read "Sleep started" over "4:32 PM" with Undo, the nudges −15m, −10m, −5m and +5m, then Edit and Done. +5m was dimmed and tapping it changed nothing (still 4:32 PM, no "was"). The Lamp read "Asleep", "just now", since 4:32 PM while the minute hadn't turned (now "1m" since 4:32 PM), and the sleep button reads "Woke up".
+✅ **Holds.** After one tap on Start sleep, the receipt reads "Sleep started" over "6:47 PM" with Undo. It offers −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and tapping it changed nothing: the time stayed 6:47 PM with no "was". The sleep button, behind the receipt, is listed by the screen reader as "Woke up, end sleep · Asleep since 6:47 PM". The Lamp reads "Asleep", "just now", 6:47 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,10 @@ And the Lamp reads "Asleep" since the time now, "just now" while the minute hasn
 
 **Test data**
 
-- a fresh US install with onboarding skipped, baby awake with no logs
-- a sleep started at 4:32 PM by tapping Start sleep, still running
+- a fresh US install with onboarding skipped, no logs and the baby awake
+- a sleep started at 6:47 PM by tapping Start sleep once
 
-**Steps** (17)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -65,17 +65,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. 👁 watched, 0.6 s after click at 267,592<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 267,592">
 
-14. 👁 watched, click at 234,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, click at 234,647">
-
-15. 👁 watched, 0.6 s after click at 234,647<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.6 s after click at 234,647">
-
-16. 👁 watched, 1.1 s after click at 234,647<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 234,647">
-
-17. 👁 watched, 1.6 s after click at 234,647<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click at 234,647">
+14. 👁 watched, 1.1 s after click at 267,592<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 267,592">
 
 **The screen it ended on**, after: click at 267,592
 

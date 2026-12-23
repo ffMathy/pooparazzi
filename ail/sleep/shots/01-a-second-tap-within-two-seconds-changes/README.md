@@ -1,6 +1,6 @@
 # Sleep · a second tap within two seconds changes nothing
 
-✅ **Holds.** After the second tap on Woke up, within two seconds of the sleep's start and with its receipt closed by Done, the notice read "Asleep" over "Already asleep since 4:29 PM" in place of Today, and the button still read "Woke up". About two seconds later (stepped at 0.3 s a step) the notice is gone and Today is back. The sleep is still running: the ring reads "Asleep, just now, 4:29 PM" and the button still reads "Woke up".
+✅ **Holds.** Woke up was tapped within two seconds of the sleep's start, after its receipt was closed with Done. The sleep kept running ("Asleep", since 6:44 PM) and the button still read "Woke up". The notice in place of Today read "Asleep" over "Already asleep since 6:44 PM", matching the sleep's start. About two seconds later (7 clock steps of 0.3 s) the notice is gone: Today is back, the sleep still runs since 6:44 PM and the button still reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a running sleep started at 4:29 PM with Start sleep, its receipt closed with Done
-- two earlier sleeps started at 4:29 PM and ended within the minute, both shown as "Sleep cancelled" (setup attempts that missed the two-second window)
+- a first sleep, started and ended within a minute to clear the notification permission dialog
+- a running sleep started at 6:44 PM, its receipt closed with Done
 
-**Steps** (20)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,11 +36,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 710,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
 
-5. after: click at 830,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 830,712">
+5. after: wait 1 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
 
-6. after: click at 234,647<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 234,647">
+6. after: click at 830,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
 
 7. after: click at 830,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
@@ -54,35 +54,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 830,712<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
 
-11. after: click at 830,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 830,712">
+11. after: click at 234,647<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 234,647">
 
-12. after: click at 830,712<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 830,712">
+12. after: click at 710,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 710,712">
 
 13. after: click at 830,712<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 830,712">
-
-14. after: click at 830,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 830,712">
-
-15. after: click at 710,712<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 710,712">
-
-16. after: click at 830,712<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 830,712">
-
-17. after: click at 830,712<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 830,712">
-
-18. after: click at 830,712<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 830,712">
-
-19. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.6 s after click at 830,712">
-
-20. 👁 watched, click at 830,712<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, click at 830,712">
 
 **The screen it ended on**, after: click at 830,712
 
