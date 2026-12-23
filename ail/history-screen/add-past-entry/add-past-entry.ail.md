@@ -31,9 +31,12 @@ node AddPastEntry : flow   level: 2-experience
       When the parent sets a past feed's time later today
       Then it reads that time and "hasn't happened yet. Log it for yesterday?" with "Use yesterday"
       And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the feed on yesterday
-    Scenario: every kind of past entry is listed by its kind
-      Given past entries yesterday: a Bottle of Milk at 8:00 AM, a Food at 9:00 AM, a Breast on the Left at 10:00 AM, a diaper with nothing ticked at 11:00 AM and one with Pee and Poop at 12:00 PM
-      Then yesterday lists "Pee + poop", "Diaper", "Breast · Left", "Food" and "Bottle · Milk", newest first, each with its time
+    Scenario: every kind of past feed is listed by its kind
+      Given past feeds yesterday: a Bottle of Milk at 8:00 AM, a Food at 9:00 AM and a Breast on the Left at 10:00 AM
+      Then yesterday lists "Breast · Left", "Food" and "Bottle · Milk", newest first, each with its time
+    Scenario: every kind of past diaper is listed by its kind
+      Given past diapers yesterday: one with nothing ticked at 11:00 AM and one with Pee and Poop at 12:00 PM
+      Then yesterday lists "Pee + poop" and "Diaper", newest first, each with its time
   how
     decide Add entry opens the edit sheet in its add mode, titled "Add past entry", with the connected group Sleep | Feed | Diaper, Feed picked, and the time now − 15 minutes; a sleep from then to now
       because DESIGN_SPEC §3.3.4 "Add past entry mode (from the FAB)"
