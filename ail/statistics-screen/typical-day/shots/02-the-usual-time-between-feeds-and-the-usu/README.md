@@ -18,40 +18,37 @@ And "Between feeds" is spoken "Between feeds. By day: about 3 hours, usually 3 h
 
 **Test data**
 
-- typed “feed 4d 08:00; feed 4d 11:00; sleep 4d …”
-- a feed at 8:00 AM and a feed at 11:00 AM on each of the last four days (19 to 22 Dec)
-- a sleep from 12:00 PM to 1:30 PM on each of the last four days (19 to 22 Dec)
+- typed “feed 1d 08:00; feed 1d 11:00; sleep 1d …”
+- a feed at 8:00 AM and a feed at 11:00 AM on each of the last four days
+- a sleep from 12:00 PM to 1:30 PM on each of the last four days
 
-**Steps** (9)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 630,490">
+2. after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,490">
 
-3. 👁 watched, 4.1 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 4.1 s after click at 359,712">
+3. after: click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
-4. 👁 watched, click at 957,497<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 957,497">
+4. after: click at 957,497<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 957,497">
 
-5. after: click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
+5. after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,497<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,497">
 
-6. after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 630,497<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 630,497">
+6. after: click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. 👁 watched, click at 247,27<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 247,27">
+7. after: click at 247,27<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 247,27">
 
-8. after: click at 359,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
-
-9. after: scroll down at 160,500<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,500">
+8. after: scroll down at 160,500<br>
+   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,500">
 
 **The screen it ended on**, after: scroll down at 600,120
 

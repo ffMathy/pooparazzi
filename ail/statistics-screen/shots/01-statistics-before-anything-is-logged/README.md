@@ -1,6 +1,6 @@
 # StatisticsScreen · Statistics before anything is logged
 
-✅ **Holds.** On a new install with nothing logged, tapping Statistics on Home opened a screen titled "Statistics" with a Back button and a History button (the screen reader lists "Back · button" and "History · button"), and it reads "Statistics start as soon as something is logged."
+✅ **Holds.** On a new install with nothing logged, tapping Statistics on Home opened a screen titled "Statistics" with a Back button and a "History" button (both also listed as buttons by the screen reader), and it reads "Statistics start as soon as something is logged."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then "Statistics" opens with Back and a History button, and reads "Statistics st
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a new install with onboarding skipped and nothing logged
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -27,12 +27,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 160,429<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: wait 2 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 2 s">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: click at 247,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 247,27">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click at 247,27
 
 <img src="final.png" width="512" alt="Statistics before anything is logged: the final screen">
