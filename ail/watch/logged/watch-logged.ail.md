@@ -80,7 +80,7 @@ node WatchLogged : flow   level: 2-experience
       pill, where the top edge of Undo covers its lower part, so only its top shows; Undo as a
       size.edge.small edge button in watch.surface.container with the undo icon and "Undo" in wear.labelMedium color.text;
       where the time can be changed (every receipt but "Sleep cancelled"), a crown hint at 3 o'clock, beside the crown, just inside the bezel: a short 2dp track in color.outline
-      along the edge with a small chevron at each end, and a 4dp thumb in the time's colour that swings up and down
+      at 55 % opacity (full in ambient) along the edge with a small chevron at each end in the same, and a 4dp thumb in the time's colour that swings up and down
       twice when the screen appears, then rests in the middle (still with reduced motion), so a picture may catch it
       anywhere along the track
     Undone: the undo icon in color.text.dim over "Undone" in wear.titleLarge color.text, centred, no time text
