@@ -870,27 +870,12 @@
       ]
     },
     "WatchSleep": {
-      "key": "07143929a36a5f5dce9dc048f0e8cb9b34a818e54f1abeed09ebf18f011488ff",
-      "elsewhere": [
-        {
-          "test": "starting a sleep on the watch",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
-        },
-        {
-          "test": "a second tap within two seconds changes nothing on the watch",
-          "needs": "A Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
-        },
-        {
-          "test": "waking up on the watch",
-          "needs": "a Wear OS watch (or Wear OS emulator) running Pooparazzi's watch app"
-        },
-        {
-          "test": "waking up within a minute cancels the sleep on the watch",
-          "needs": "the Pooparazzi Wear OS watch app, on a Wear OS watch or emulator with a crown"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "77830ab353171a57081b7d252066c4883fc35530a0dcbb854a7eb3b1c290b347",
+      "tests": [
+        "starting a sleep on the watch",
+        "a second tap within two seconds changes nothing on the watch",
+        "waking up on the watch",
+        "waking up within a minute cancels the sleep on the watch"
       ]
     },
     "WatchTile": {
