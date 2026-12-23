@@ -7,31 +7,19 @@
       "file": "01-statistics-before-anything-is-logged/final.png",
       "doc": "01-statistics-before-anything-is-logged/README.md",
       "ok": true,
-      "why": "After tapping Statistics on Home of a fresh US install, the screen titled \"Statistics\" shows a Back button, a \"History\" button at the end of the top bar, and reads \"Statistics start as soon as something is logged.\" (TalkBack: Back · button, History · button, Statistics, then the text).",
+      "why": "After tapping Statistics on Home in a new install, the screen titled \"Statistics\" opened with a Back button at the top left and a History button at the top right (the screen reader lists \"Back · button\" and \"History · button\"), and it reads \"Statistics start as soon as something is logged.\"",
       "steps": [
         {
-          "action": "click at 363,711",
+          "action": "click at 160,429",
           "file": "01-statistics-before-anything-is-logged/step-01.png"
         },
         {
-          "action": "click at 956,527",
+          "action": "click at 288,23",
           "file": "01-statistics-before-anything-is-logged/step-02.png"
         },
         {
-          "action": "click at 363,711",
-          "file": "01-statistics-before-anything-is-logged/step-03.png"
-        },
-        {
-          "action": "click at 159,429",
-          "file": "01-statistics-before-anything-is-logged/step-04.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-statistics-before-anything-is-logged/step-05.png"
-        },
-        {
           "action": "click at 247,27",
-          "file": "01-statistics-before-anything-is-logged/step-06.png"
+          "file": "01-statistics-before-anything-is-logged/step-03.png"
         }
       ]
     },
@@ -41,27 +29,45 @@
       "file": "02-averages-per-day-over-the-last-30-days/final.png",
       "doc": "02-averages-per-day-over-the-last-30-days/README.md",
       "ok": true,
-      "why": "The range chip reads \"Last 30 days\", with \"21 Nov – 20 Dec\" and \"3 of 30 days logged\" under it. It is spoken \"Last 30 days, 21 November to 20 December, 3 of 30 days logged\". The cards read Feeds \"2.0\", Pee \"1.0\", Poop \"0.3\" and Sleep \"1h 30m\". They are spoken \"Feeds. Last 30 days: 2.0 a day.\", \"Pee. Last 30 days: 1.0 a day.\", \"Poop. Last 30 days: 0.3 a day.\" and \"Sleep. Last 30 days: 1 hour 30 minutes a day.\" The footnote begins \"Averages count whole days up to yesterday.\", shown under the cards and spoken in full.",
+      "why": "Statistics opened with the range \"Last 30 days\" (chart dates 23 Nov to 22 Dec), spoken with its first and last day and \"3 of 30 days logged\". Feeds read \"2.0\", Pee \"1.0\", Poop \"0.3\" and Sleep \"1h 30m\", with the Feeds, Pee and Poop rows spoken in the form \"Feeds. Last 30 days: 2.0 a day.\" and Sleep spoken \"Sleep. Last 30 days: 1 hour 30 minutes a day.\" The footnote begins \"Averages count whole days up to yesterday.\"",
       "data": [
-        "typed “feed 4d 08:00; pee+poop 4d 09:00; bottl…”",
-        "on each of Thu 17 to Sun 20 Dec: a feed at 08:00, a bottle at 11:00, a pee diaper at 09:00 (pee + poop on 17 and 19 Dec) and a sleep from 12:00 to 13:30"
+        "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
+        "A new US install with the phone's time at Wed 23 Dec 14:05",
+        "On each of the last four days (19 to 22 Dec): a feed at 08:00, a bottle at 11:00 and a sleep from 12:00 to 13:30",
+        "Diapers at 09:00: pee and poop four and two days ago, pee only three days ago and one day ago"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; pee+poop 4d 09:00; bottl…” at 640,526",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496",
           "file": "02-averages-per-day-over-the-last-30-days/step-01.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 359,712",
           "file": "02-averages-per-day-over-the-last-30-days/step-02.png"
         },
         {
-          "action": "click at 246,27",
-          "file": "02-averages-per-day-over-the-last-30-days/step-03.png"
+          "action": "3.7 s after click at 359,712",
+          "file": "02-averages-per-day-over-the-last-30-days/step-03.png",
+          "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-averages-per-day-over-the-last-30-days/step-04.png"
+          "action": "click at 247,27",
+          "file": "02-averages-per-day-over-the-last-30-days/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 247,27",
+          "file": "02-averages-per-day-over-the-last-30-days/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "02-averages-per-day-over-the-last-30-days/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 630,130",
+          "file": "02-averages-per-day-over-the-last-30-days/step-07.png"
         }
       ]
     },
@@ -71,35 +77,49 @@
       "file": "03-today-so-far-until-a-whole-day-is-logged/final.png",
       "doc": "03-today-so-far-until-a-whole-day-is-logged/README.md",
       "ok": true,
-      "why": "Statistics shows Feeds \"1.0\" (spoken \"Feeds. Last 30 days: 1.0 a day.\"), and the footnote reads \"No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday.\"",
+      "why": "After a fresh install with a single feed logged now using Just the time, Statistics shows Feeds \"1.0\", and the footnote reads \"No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday.\"",
       "data": [
-        "typed “feed now”",
-        "a new US install with one feed (just the time) logged now, Mon 21 Dec 19:48, and nothing before it"
+        "a fresh US install with baby setup and the welcome tour skipped",
+        "one feed logged now with Just the time, and nothing before it"
       ],
       "steps": [
         {
-          "action": "type “feed now” at 640,526",
+          "action": "click at 956,497",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-01.png"
         },
         {
-          "action": "click at 956,527",
+          "action": "click at 359,712",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-02.png"
         },
         {
-          "action": "type “feed now” at 640,526",
-          "file": "03-today-so-far-until-a-whole-day-is-logged/step-03.png"
+          "action": "4.1 s after click at 359,712",
+          "file": "03-today-so-far-until-a-whole-day-is-logged/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 364,712",
-          "file": "03-today-so-far-until-a-whole-day-is-logged/step-04.png"
+          "action": "click at 160,429",
+          "file": "03-today-so-far-until-a-whole-day-is-logged/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 247,27",
+          "action": "click at 288,23",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 85,553",
           "file": "03-today-so-far-until-a-whole-day-is-logged/step-06.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "03-today-so-far-until-a-whole-day-is-logged/step-07.png"
+        },
+        {
+          "action": "click at 247,26",
+          "file": "03-today-so-far-until-a-whole-day-is-logged/step-08.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-today-so-far-until-a-whole-day-is-logged/step-09.png"
         }
       ]
     },
@@ -109,39 +129,97 @@
       "file": "04-changing-the-range/final.png",
       "doc": "04-changing-the-range/README.md",
       "ok": true,
-      "why": "The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and \"Choose dates…\". After choosing Last 7 days the chip read \"Last 7 days\", spoken \"…14 December to 20 December, 3 of 7 days logged\". After choosing All days, TalkBack now reads \"All days, 18 December to 20 December · button\". That runs from the first counted day (17 December, the first logged day, is left out) to yesterday (today is Mon 21 Dec), with no days-logged count.",
+      "why": "The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and \"Choose dates…\". After choosing Last 7 days the range read \"Last 7 days\", spoken \"16 December to 22 December, 3 of 7 days logged\". After choosing All days it is spoken \"All days, 20 December to 22 December\": the first counted day (19 December, the first logged day, is left out) to yesterday (now is Wed 23 December), with no days-logged count.",
       "data": [
-        "typed “feed 4d 08:00; feed 3d 08:00; feed 2d 0…”",
-        "a new US install with four days logged, 4 to 1 days ago: a feed at 8:00 (it failed on the 4-days-ago day), a bottle at 11:00, a pee diaper at 9:00 (pee + poop 4 and 2 days ago), and a sleep from 12:00 to 13:30"
+        "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
+        "On each of the last four days (19 to 22 December): a feed at 8:00 AM, a Bottle at 11:00 AM, a pee diaper at 9:00 AM (with Poop too four and two days ago) and a sleep from 12:00 PM to 1:30 PM"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 3d 08:00; feed 2d 0…” at 640,519",
+          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496",
           "file": "04-changing-the-range/step-01.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 359,712",
           "file": "04-changing-the-range/step-02.png"
         },
         {
+          "action": "3.6 s after click at 359,712",
+          "file": "04-changing-the-range/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 247,27",
-          "file": "04-changing-the-range/step-03.png"
+          "file": "04-changing-the-range/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 86,78",
-          "file": "04-changing-the-range/step-04.png"
-        },
-        {
-          "action": "click at 105,124",
+          "action": "wait 1.5 s",
           "file": "04-changing-the-range/step-05.png"
         },
         {
-          "action": "click at 86,78",
+          "action": "click at 87,78",
           "file": "04-changing-the-range/step-06.png"
         },
         {
-          "action": "click at 92,242",
-          "file": "04-changing-the-range/step-07.png"
+          "action": "0.6 s after click at 87,78",
+          "file": "04-changing-the-range/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 87,78",
+          "file": "04-changing-the-range/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click at 105,125",
+          "file": "04-changing-the-range/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 105,125",
+          "file": "04-changing-the-range/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 105,125",
+          "file": "04-changing-the-range/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 82,78",
+          "file": "04-changing-the-range/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 82,78",
+          "file": "04-changing-the-range/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 82,78",
+          "file": "04-changing-the-range/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 93,242",
+          "file": "04-changing-the-range/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 93,242",
+          "file": "04-changing-the-range/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 93,242",
+          "file": "04-changing-the-range/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 93,242",
+          "file": "04-changing-the-range/step-18.png",
+          "watched": true
         }
       ]
     },
@@ -151,40 +229,22 @@
       "file": "05-a-row-opens-its-chart/final.png",
       "doc": "05-a-row-opens-its-chart/README.md",
       "ok": true,
-      "why": "When Statistics opened, Poop's row was the one with its chart open; the step before the tap shows it. After tapping Feeds, the Feeds card shows its chart: '2' marked dashed, 21 Nov to 20 Dec, legend Breast 0.0 / Bottle 1.0 / Food 0.0 / Just the time 1.0. Poop now reads only '0.3' with a chevron, so it is closed, and Pee and Sleep are closed too. The screen reader also lists Feeds as the 'selected' radiobutton.",
+      "why": "Statistics opened with Poop's chart showing and Feeds, Pee and Sleep closed. After one tap on Feeds, the Feeds card shows its chart (23 Nov to 22 Dec, with legend) and is read as selected, while Poop is closed to a row with a chevron and only its average, 0.3.",
       "data": [
-        "typed “feed 4d 08:00; feed 3d 08:00; feed 2d 0…”",
-        "typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”",
-        "on each of the four days before today: a feed at 8:00, a bottle at 11:00, a pee diaper at 9:00 (pee+poop 4 and 2 days ago), and a sleep from 12:00 to 13:30"
+        "a new US install with four days logged: on each of the last four days a feed at 8:00 AM, a bottle at 11:00 AM, a pee diaper at 9:00 AM (with poop too four and two days ago) and a sleep from 12:00 PM to 1:30 PM"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 3d 08:00; feed 2d 0…” at 640,526",
+          "action": "click at 359,712",
           "file": "05-a-row-opens-its-chart/step-01.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 247,27",
           "file": "05-a-row-opens-its-chart/step-02.png"
         },
         {
-          "action": "click at 956,527",
+          "action": "click at 160,180",
           "file": "05-a-row-opens-its-chart/step-03.png"
-        },
-        {
-          "action": "type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 640,526",
-          "file": "05-a-row-opens-its-chart/step-04.png"
-        },
-        {
-          "action": "click at 364,712",
-          "file": "05-a-row-opens-its-chart/step-05.png"
-        },
-        {
-          "action": "click at 247,27",
-          "file": "05-a-row-opens-its-chart/step-06.png"
-        },
-        {
-          "action": "click at 150,175",
-          "file": "05-a-row-opens-its-chart/step-07.png"
         }
       ]
     }
