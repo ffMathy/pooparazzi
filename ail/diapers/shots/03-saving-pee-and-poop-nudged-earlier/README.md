@@ -1,6 +1,6 @@
 # Diapers · saving pee and poop, nudged earlier
 
-✅ **Holds.** While the sheet was open, after two −5m taps, its time read "4:50 PM" followed by "was 5:00 PM", 10 minutes before the time now. After Save, Home's diaper row reads "Both" over "10m · 4:50 PM", and Today counts 1 pee and 1 poop.
+✅ **Holds.** With the sheet opened at 7:17 PM, Pee and Poop ticked and −5m tapped twice, its time read "7:07 PM · was 7:17 PM". After Save, Home's diaper row reads "Both" over "10m · 7:07 PM", and Today counts 1 pee and 1 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And Today counts 1 pee and 1 poop
 
 **Test data**
 
-- a fresh US install with onboarding and the welcome tour skipped, nothing logged
-- one diaper change with Pee and Poop ticked, opened at 5:00 PM and nudged back to 4:50 PM
+- a fresh US install with nothing logged, baby onboarding and tour skipped, clock set to stepped
+- one diaper change with pee and poop, opened at 7:17 PM and nudged back to 7:07 PM
 
-**Steps** (9)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -51,6 +51,36 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 195,272<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 195,272">
 
-**The screen it ended on**, after: click at 234,647
+10. after: click at 233,647<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 233,647">
+
+11. after: click at 359,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 359,712">
+
+12. after: click at 160,429<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 160,429">
+
+13. after: click at 288,23<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 288,23">
+
+14. after: click at 711,712<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 711,712">
+
+15. after: click at 830,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 830,712">
+
+16. after: click at 830,712<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 830,712">
+
+17. after: click at 830,712<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 830,712">
+
+18. after: click at 830,712<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 830,712">
+
+19. after: click at 830,712<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click at 830,712">
+
+**The screen it ended on**, after: click at 830,712
 
 <img src="final.png" width="512" alt="saving pee and poop, nudged earlier: the final screen">

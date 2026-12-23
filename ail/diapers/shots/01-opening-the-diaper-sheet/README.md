@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** Tapping Diaper on Home (awake, "No feeds yet") opened the sheet "Diaper" over 4:58 PM, the time now, with Cancel. It shows −15m, −10m, −5m and a dimmed +5m, which TalkBack reads as "5 minutes later · button, disabled". Pee and Poop both have empty boxes and are read as "not checked", and Save is at the bottom.
+✅ **Holds.** After tapping Diaper on an awake Home with nothing logged, the sheet "Diaper" is open over the time now, 7:15 PM, with Cancel. It offers −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader list reads "5 minutes later · button, disabled". Pee and Poop show empty boxes and read "not checked", and Save is shown as a button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -38,12 +38,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: wait 1.5 s<br>
    <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
-6. after: scroll down at 640,130<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 640,130">
+6. after: scroll down at 600,130<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 600,130">
 
-7. after: scroll up at 640,130<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll up at 640,130">
+7. after: scroll up at 600,130<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll up at 600,130">
 
-**The screen it ended on**, after: scroll down at 640,130
+**The screen it ended on**, after: scroll down at 600,130
 
 <img src="final.png" width="512" alt="opening the Diaper sheet: the final screen">

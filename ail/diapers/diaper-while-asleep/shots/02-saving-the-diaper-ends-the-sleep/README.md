@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · saving the diaper ends the sleep
 
-✅ **Holds.** After Save, Home reads "Awake" with "&lt;1m · 5:06 PM" (the change's time) and the sleep button reads "Start sleep". The diaper row reads "Pee", "just now · 5:06 PM", and Today shows "20m" sleep, which matches 4:46 PM to 5:06 PM.
+✅ **Holds.** After Save, Home reads "Awake" with "&lt;1m · 7:23 PM" (the change's time) and the sleep button reads "Start sleep". The diaper row reads "Pee", "just now · 7:23 PM", and Today shows "20m" sleep, matching the sleep's start at 7:03 PM to the change at 7:23 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,34 +16,19 @@ And Home's diaper row reads "Pee", and Today counts the sleep from its start to 
 
 **Test data**
 
-- a running sleep started 20 minutes ago (4:46 PM, now 5:06 PM), logged on a fresh US install
-- a Pee diaper saved at 5:06 PM from the Diaper sheet
+- a running sleep started 20 minutes ago (Wed 23 Dec 19:03, logged as "sleep 20m to now")
+- a pee diaper saved from the Diaper sheet at 7:23 PM
 
-**Steps** (7)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 87,566<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 87,566">
 
-3. after: click at 233,553<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 233,553">
-
-4. after: click at 87,566<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 87,566">
-
-5. 👁 watched, 1.1 s after click at 233,648<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 233,648">
-
-6. 👁 watched, 2.1 s after click at 233,648<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after click at 233,648">
-
-7. 👁 watched, 3.1 s after click at 233,648<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click at 233,648">
-
-**The screen it ended on**, after: click at 233,648
+**The screen it ended on**, after: click at 234,648
 
 <img src="final.png" width="512" alt="saving the diaper ends the sleep: the final screen">
