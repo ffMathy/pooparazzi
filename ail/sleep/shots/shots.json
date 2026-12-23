@@ -6,107 +6,52 @@
       "dir": "01-a-second-tap-within-two-seconds-changes",
       "file": "01-a-second-tap-within-two-seconds-changes/final.png",
       "doc": "01-a-second-tap-within-two-seconds-changes/README.md",
-      "ok": true,
-      "why": "I tapped Woke up once, about 0.6 s after closing the receipt with Done and within 2 s of starting the sleep. The tap changed nothing: the sleep keeps running (Home says Asleep since 5:43 PM) and the button still reads \"Woke up\". The screen after the tap showed a notice in Today's place reading \"Asleep\" over \"Already asleep since 5:43 PM\". About 2.1 s of steps later that notice is gone and Today shows again.",
-      "data": [
-        "a fresh US install (New: US), onboarding skipped, a sleep started at 5:43 PM and its receipt closed with Done"
-      ],
+      "ok": false,
+      "why": "The app never drew anything: the whole 1024 × 768 screen stayed black after a 5 s wait, a click in the centre and Escape followed by 10 s of watching, with only one untitled full-screen window open. No sleep button could be found, so no sleep could be started and \"Woke up\" could not be tapped. The scenario says the sleep button still reads \"Woke up\" and a notice reads \"Asleep\" over \"Already asleep since\" the start; the app shows neither.",
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 512,384",
           "file": "01-a-second-tap-within-two-seconds-changes/step-01.png"
         },
         {
-          "action": "click at 288,22",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-02.png"
+          "action": "1.1 s after click at 512,384",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-02.png",
+          "watched": true
         },
         {
-          "action": "click at 787,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-03.png"
+          "action": "2.2 s after click at 512,384",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-04.png"
+          "action": "3.1 s after click at 512,384",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 787,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-05.png"
+          "action": "press Escape",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-05.png",
+          "watched": true
         },
         {
-          "action": "click at 233,647",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-06.png"
+          "action": "2.6 s after press Escape",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-07.png"
+          "action": "5.1 s after press Escape",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-07.png",
+          "watched": true
         },
         {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-08.png"
+          "action": "7.6 s after press Escape",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 365,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-09.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-10.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-11.png"
-        },
-        {
-          "action": "click at 787,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-12.png"
-        },
-        {
-          "action": "click at 787,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-13.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-14.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-15.png"
-        },
-        {
-          "action": "click at 365,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-16.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-17.png"
-        },
-        {
-          "action": "click at 288,22",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-18.png"
-        },
-        {
-          "action": "click at 787,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-19.png"
-        },
-        {
-          "action": "click at 787,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-20.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-21.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-22.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-23.png"
-        },
-        {
-          "action": "click at 918,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-24.png"
+          "action": "10.1 s after press Escape",
+          "file": "01-a-second-tap-within-two-seconds-changes/step-09.png",
+          "watched": true
         }
       ]
     }

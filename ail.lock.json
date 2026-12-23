@@ -436,7 +436,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "805717ef54891a92aa893649312265d5742294d4cf4bb946aa9f70d25eed543d"
+      "key": "c7f733885c1f5fcb9c5355612f0ed418a25df3f2a4c9234831e4e373a954e430"
     },
     "PoopDetails": {
       "key": "00baa762285091cad843ebfb9f8fcf854e852616eaf233d46c543f6ed3b74c5d",
@@ -607,7 +607,7 @@
       ]
     },
     "StartSleep": {
-      "key": "2fcc90d8818fe026684a4a9b6ed6c9b986237f41535ca21219b2316e5cec81a6",
+      "key": "5a8de041e8dd59363854fc67b1ed0f6c3025f5d77b89c000d43a176fd7a05b64",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
