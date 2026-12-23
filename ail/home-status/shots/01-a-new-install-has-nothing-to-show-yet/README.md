@@ -18,7 +18,7 @@ And Feed, Diaper and Start sleep have no forecast line
 
 **Test data**
 
-- a new US install with no logs, its first run and welcome tour skipped
+- a new US install with no logs, its first run skipped ("Skip for now" on Your baby, then the welcome tour skipped)
 
 **Steps** (4)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 957,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 957,498">
+2. after: click at 956,497<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 956,497">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">

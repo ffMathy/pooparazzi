@@ -9,11 +9,11 @@
       "ok": true,
       "why": "On a fresh install with the first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.",
       "data": [
-        "a new US install with no logs, its first run and welcome tour skipped"
+        "a new US install with no logs, its first run skipped (\"Skip for now\" on Your baby, then the welcome tour skipped)"
       ],
       "steps": [
         {
-          "action": "click at 957,498",
+          "action": "click at 956,497",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
         },
         {
