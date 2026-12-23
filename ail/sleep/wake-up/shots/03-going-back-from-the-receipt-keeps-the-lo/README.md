@@ -1,6 +1,6 @@
 # WakeUp · going back from the receipt keeps the log
 
-✅ **Holds.** After Back on the Woke up receipt, the receipt is gone and Home shows "Awake" (&lt;1m · 4:38 PM) with the button reading "Start sleep". Today still shows 21m sleep, so the ended sleep stayed in the log.
+✅ **Holds.** After one tap on Back the receipt is closed and Home shows "Awake" with "1m · 6:52 PM". The log is kept: Today reads "20m sleep" and the sleep button reads "Start sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the receipt closes and Home reads "Awake"
 
 **Test data**
 
-- a sleep started 20 minutes before now (Wed 23 Dec 16:17), still running, then ended with Woke up at 4:38 PM
+- a sleep started 20 minutes ago (6:32 PM), logged as still running with "sleep 20m to now", then ended with Woke up at 6:52 PM
 
 **Steps** (2)
 
