@@ -65,14 +65,15 @@
       ]
     },
     "AddPastEntry": {
-      "key": "79e505aa80c37a4e5d0eb527ac3ab5705c1a456911e7d676444cd519f2e46e2b",
+      "key": "71766e0a819e68a37b50492e342467e34576377c74066807cbd225f1fa29e0cc",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
         "adding a past sleep",
         "a past sleep can't overlap another",
         "a time that hasn't happened yet offers yesterday",
-        "every kind of past entry is listed by its kind"
+        "every kind of past feed is listed by its kind",
+        "every kind of past diaper is listed by its kind"
       ]
     },
     "Appearance": {
@@ -574,7 +575,7 @@
       ]
     },
     "Sleep": {
-      "key": "0c446ec27778c4c0695d5c34e5ea872d164bff1de61a28c0969a6ea0042a2d46",
+      "key": "aaa0173dafef993508e25dee72e013d019f2c9117d04196f271e1352725ad5d6",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]

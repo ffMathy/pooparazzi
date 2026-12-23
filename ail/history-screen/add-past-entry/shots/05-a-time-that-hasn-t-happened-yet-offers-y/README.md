@@ -1,6 +1,6 @@
 # AddPastEntry · a time that hasn't happened yet offers yesterday
 
-✅ **Holds.** With the feed's time set to 11:31 PM today (phone time about 1:46 PM), the sheet read "11:31 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping it moved the day chip to "Yesterday" and enabled Save. After Save, History on "Yesterday · Tue 22 Dec" shows 1 feed and lists "Breast" at 11:31 PM.
+✅ **Holds.** With the past feed's time set to 11:09 PM today, the sheet read "11:09 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday", and Save was disabled. Tapping Use yesterday moved the day chip to "Yesterday" and enabled Save. After Save, History on "Yesterday · Tue 22 Dec" shows 1 feed and lists "Breast" at 11:09 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the 
 
 **Test data**
 
-- a new US install with nothing logged
-- a past Breast feed set to 11:31 PM today, moved to yesterday (Tue 22 Dec) with Use yesterday and saved
+- a new install (New: US), onboarding skipped, with nothing logged
+- a past Breast feed set to 11:09 PM today, moved to yesterday with Use yesterday and saved
 
 **Steps** (12)
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 146,306<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 146,306">
+7. after: click at 146,305<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 146,305">
 
 8. after: click at 118,162<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 118,162">
