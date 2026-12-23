@@ -1,6 +1,6 @@
 # ForgotToLog · a late Start sleep is offered its expected start
 
-✅ **Holds.** The receipt offered "Expected 7:05 PM". The last sleep ended 25 minutes before 7:14 PM, at 6:49 PM, and 15 minutes after that is 7:04, which rounds to 7:05. After tapping it, the time line reads "7:05 PM · was 7:14 PM" and the chip shows a check, so it is picked. The Lamp reads "Asleep", "9 m", since 7:05 PM.
+✅ **Holds.** After Start sleep, the receipt offered "Expected 1:10 PM", which is 15 minutes after the 12:54 PM wake-up, to the nearest 5 minutes. After one tap on it, the time line reads "1:10 PM · was 1:19 PM", the chip is picked with a check, and the Lamp reads "Asleep", 9 m, since 1:10 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,46 +16,62 @@ And a tap on it moves the sleep's start there: the time line reads it followed b
 
 **Test data**
 
-- typed “sleep 3d 18:45 to 3d 19:00; sleep 3d 19…”
-- typed “sleep 3d 19:00 to 3d 19:15; sleep 3d 19…”
-- typed “sleep 3d 18:30 to 3d 18:45; sleep 3d 19…”
-- 15-minute sleeps with 15 minutes awake between them, around 18:30–19:15: two 3 days ago, three 2 days ago, three yesterday
-- a sleep today from 40 minutes ago to 25 minutes ago (woke 6:49 PM, the time now being 7:14 PM)
+- typed “sleep 3d 12:45 to 3d 13:00; sleep 3d 13…”
+- sleeps 3 days ago: 12:45 to 13:00 and 13:15 to 13:30
+- sleeps 2 days ago: 12:30 to 12:45, 13:00 to 13:15 and 13:30 to 13:45
+- sleeps yesterday: 12:30 to 12:45, 13:00 to 13:15 and 13:30 to 13:45
+- a sleep today from 40 to 25 minutes ago, ending at 12:54 PM
+- a sleep started at 1:19 PM with Start sleep, then moved to 1:10 PM with Expected
 
-**Steps** (10)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 3d 18:45 to 3d 19:00; sleep 3d 19…” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 3d 18:45 to 3d 19:00; sleep 3d 19…” at 640,526">
+2. after: type “sleep 3d 12:45 to 3d 13:00; sleep 3d 13…” at 620,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 3d 12:45 to 3d 13:00; sleep 3d 13…” at 620,496">
 
-3. after: click at 363,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 363,712">
+3. 👁 watched, 3.7 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.7 s after click at 359,712">
 
-4. after: click at 159,641<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,641">
+4. 👁 watched, click at 956,497<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 956,497">
 
-5. after: type “sleep 3d 19:00 to 3d 19:15; sleep 3d 19…” at 640,526<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 3d 19:00 to 3d 19:15; sleep 3d 19…” at 640,526">
+5. after: click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-6. after: click at 363,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 363,712">
+6. after: type “sleep 3d 12:45 to 3d 13:00; sleep 3d 13…” at 620,496<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “sleep 3d 12:45 to 3d 13:00; sleep 3d 13…” at 620,496">
 
-7. after: click at 956,527<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 956,527">
+7. 👁 watched, click at 159,641<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 159,641">
 
-8. after: type “sleep 3d 18:30 to 3d 18:45; sleep 3d 19…” at 640,526<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “sleep 3d 18:30 to 3d 18:45; sleep 3d 19…” at 640,526">
+8. 👁 watched, 1.1 s after click at 159,641<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 159,641">
 
-9. after: click at 363,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 363,712">
+9. 👁 watched, 2.1 s after click at 159,641<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 159,641">
 
-10. after: click at 159,641<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 159,641">
+10. 👁 watched, click at 159,378<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 159,378">
 
-**The screen it ended on**, after: click at 97,591
+11. 👁 watched, 0.6 s after click at 159,378<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 159,378">
+
+12. 👁 watched, click at 97,592<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 97,592">
+
+13. 👁 watched, 0.6 s after click at 97,592<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 97,592">
+
+14. 👁 watched, 1.1 s after click at 97,592<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 97,592">
+
+15. 👁 watched, 1.6 s after click at 97,592<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click at 97,592">
+
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="a late Start sleep is offered its expected start: the final screen">

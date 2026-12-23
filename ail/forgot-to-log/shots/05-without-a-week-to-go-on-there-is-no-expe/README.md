@@ -1,6 +1,6 @@
 # ForgotToLog · without a week to go on there is no Expected
 
-✅ **Holds.** On a fresh install with Food logged an hour ago (Lamp: "Last fed 1h 00m, 6:12 PM · Food"), the Feed sheet shows only the −15m/−10m/−5m/+5m nudges, then Breast, Bottle, Food and Just the time. There is no "Expected" chip, and TalkBack reads Breast straight after "5 minutes later".
+✅ **Holds.** On a fresh install with only Food logged an hour ago (12:18 PM, now 1:18 PM), tapping Feed opened the Feed sheet at 1:18 PM. Under the nudges −15m, −10m, −5m and +5m come Breast, Bottle, Food and Just the time directly, with no "Expected" chip anywhere on the sheet.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the sheet offers no Expected
 **Test data**
 
 - typed “food 1h”
-- a fresh US install with one Food logged an hour before now (Mon 21 Dec 18:12)
+- a fresh US install with one log: Food at 12:18 PM, an hour before the phone's time of 1:18 PM
 
 **Steps** (5)
 
@@ -25,17 +25,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “food 1h” at 640,526<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “food 1h” at 640,526">
+2. after: type “food 1h” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 1h” at 630,496">
 
-3. after: click at 956,527<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,527">
+3. after: click at 957,498<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 957,498">
 
-4. after: type “food 1h” at 640,526<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “food 1h” at 640,526">
+4. after: type “food 1h” at 630,496<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “food 1h” at 630,496">
 
-5. after: click at 363,711<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 363,711">
+5. after: click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
 **The screen it ended on**, after: click at 85,553
 

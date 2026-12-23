@@ -180,7 +180,7 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "a80b0433b8cf8a5f96e4440b5d038001c14a2358bd8a8ef43575ce1ecc2a7979",
+      "key": "230ff692921efd533c573646164648de2589dcd0297e4c669cb1512b09be2b40",
       "tests": [
         "the Diaper sheet says the sleep will end",
         "saving the diaper ends the sleep",
@@ -298,7 +298,7 @@
       ]
     },
     "ForgotToLog": {
-      "key": "1633c38cb903e1a9284ab1d912b7709d0237ab95b61efb3e9f31a689cf865459",
+      "key": "8a82f9fe1ee7edb665ff23c99d8db778c165593df329282009700755cec64aa1",
       "tests": [
         "a forgotten feed is offered its expected time",
         "picking the expected time moves the feed there",
@@ -486,7 +486,7 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "21814986b7433d461c7114cddc8838b6f0a0d07df06808966188da3b3ed97c91",
+      "key": "4afed4f5ab631a96b940646cad430165bcac20175cc517a942260c8838d4c866",
       "tests": [
         "the same diaper again within five seconds"
       ]
