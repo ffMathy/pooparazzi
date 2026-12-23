@@ -370,7 +370,7 @@ public class Viewer {
                 "it stays for the next New; × clears). Split by ; each is food, breast, bottle, feed (just the time), pee, poop,",
                 "pee+poop or sleep, then when: 4d 08:00 (4 days ago at 8:00; 0d: today), 2h58m or 15m (that long ago), or now.",
                 "Sleeps: sleep 1d 13:00 to 1d 14:00, sleep 20m to now (running). Clock (real time, 0.85 s, 0.3 s a step): stepped, the",
-                "phone's time stands still between actions. No Play services or watch: \"Couldn't save\" is the phone's.",
+                "phone's time stands still between actions; back on real time it catches up. No Play services or watch: \"Couldn't save\" is the phone's.",
             };
             for (int i = 0; i < notes.length; i++) g2.drawString(notes[i], width + 16, ny + 15 * i);
             if (logsH > 0) {

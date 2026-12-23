@@ -82,6 +82,9 @@ abstract class LiveDevice {
         commands().clear()
     }
 
+    /** When the step clock began to hold the device's time: real time and the device's uptime, both in ms. */
+    private var heldAt: Pair<Long, Long>? = null
+
     /** Runs the device until the window asks for a fresh install (`reset`) or live.dir/stop appears. */
     protected fun loop() {
         // Real time, which Robolectric leaves alone (it moves the device's own clocks only as the looper idles).
@@ -99,11 +102,24 @@ abstract class LiveDevice {
                     // A new install starts on real time: on a stepped clock its first calls to the other device would
                     // take long to time out, and what the app saves waits for them.
                     System.clearProperty("live.clock")
+                    heldAt = null
                     println("live: a fresh install after $frames frames")
                     return
                 }
                 if (words[0] == "clock") {
+                    val held = stepMillis() != null
                     System.setProperty("live.clock", words.getOrNull(1)?.toLongOrNull()?.toString() ?: "real")
+                    if (!held && stepMillis() != null) {
+                        heldAt = System.nanoTime() / 1_000_000 to SystemClock.uptimeMillis()
+                    } else if (held && stepMillis() == null) {
+                        // Back on real time, the device catches up the time the step clock held still, so that its
+                        // clock and the time the system shows (the watch's time, the status bar) agree again.
+                        heldAt?.let { (real, uptime) ->
+                            val lag = (System.nanoTime() / 1_000_000 - real) - (SystemClock.uptimeMillis() - uptime)
+                            if (lag > 0) idle(lag)
+                        }
+                        heldAt = null
+                    }
                     writeStatus()
                     continue
                 }
