@@ -1,6 +1,6 @@
 # WatchSide · the side screen
 
-✅ **Holds.** Tapping Breast on Feed type opened Side with "Which side?" over "Breast · 10:45 PM" (the time of the Feed tap), read by TalkBack as "Breast, 10:45 PM". Left and Right are both unticked ("not checked") and Save is shown. At rest the order line was hidden behind Save; once the list is scrolled it reads "No side" under Right.
+✅ **Holds.** After tapping Breast, Side showed "Which side?" over "Breast · 1:19 AM", the time of the Feed tap, spoken "Breast, 1:19 AM". Left and Right are unticked ("not checked") with Save below. At rest the order line was hidden behind Save; after scrolling the list, "No side" shows under Right.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Left and Right are unticked, with Save; the order line under them reads "No 
 
 **Test data**
 
-- a breast feed started from Main's Feed at 10:45 PM on the watch, not saved
+- a feed started by tapping Feed on the watch's Main at 1:19 AM, with Breast chosen and nothing saved
 
 **Steps** (4)
 
