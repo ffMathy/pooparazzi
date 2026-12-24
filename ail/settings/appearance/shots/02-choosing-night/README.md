@@ -1,6 +1,6 @@
 # Appearance · choosing night
 
-✅ **Holds.** After one tap on Night with Auto chosen, Night became the chosen segment (filled, with a check) and Auto and Day were not. After going back to Home and opening Settings again, Appearance still shows "✓ Night" filled, with Auto and Day unfilled and without a check.
+✅ **Holds.** Starting from Settings with Auto chosen, tapping Night made Night the chosen segment (filled, with a check), and Auto and Day were not chosen. After going back to Home and opening Settings again, Night is still filled with its check, and Auto and Day have no fill or check.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -31,9 +31,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 26,27<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 26,27">
 
-4. after: click at 289,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 289,27">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 289,27
 
 <img src="final.png" width="512" alt="choosing night: the final screen">
