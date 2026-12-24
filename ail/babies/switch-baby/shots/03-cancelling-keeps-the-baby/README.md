@@ -1,6 +1,6 @@
 # SwitchBaby · cancelling keeps the baby
 
-✅ **Holds.** With the Switch baby sheet open and Noa chosen, tapping Cancel closed the sheet: Home is shown with no sheet or scrim, the top bar shows "Noa", and the screen reader list reads "Noa. Switch baby · button".
+✅ **Holds.** After tapping Cancel on the Switch baby sheet with Noa chosen, the sheet is gone, Home is shown, and the screen reader list still reads "Noa. Switch baby · button" for the top bar, which shows "Noa".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sheet closes and the top bar is still spoken "Noa. Switch baby"
 
 **Test data**
 
-- two babies, Noa and Ida, already in the app from an earlier scenario, with Noa chosen as the current baby through the Switch baby sheet
+- two babies, Noa and Ida, already in the app from an earlier scenario, with Noa chosen as the current baby in the Switch baby sheet
 
 **Steps** (4)
 

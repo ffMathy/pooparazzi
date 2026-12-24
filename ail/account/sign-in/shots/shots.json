@@ -7,9 +7,9 @@
       "file": "01-the-account-screen-signed-out/final.png",
       "doc": "01-the-account-screen-signed-out/README.md",
       "ok": true,
-      "why": "After tapping the Settings › Account row (which read \"Not signed in\" and \"Your log is only on this phone. Sign in to back it up.\"), the Account screen shows both paragraphs exactly as specified, then \"Continue with Google\", \"or use email\", an Email field, \"Email me a sign-in link\" and \"By continuing you agree to the privacy policy.\" Neither the screen nor the screen reader list has a password field, \"Forgot password?\" or \"Create account\".",
+      "why": "After a fresh install with backup and Welcome answered with \"Continue without an account\", the Settings Account row read \"Not signed in\" and \"Your log is only on this phone. Sign in to back it up.\" The Account screen now shows both paragraphs exactly as specified, then \"Continue with Google\", \"or use email\", an Email field, \"Email me a sign-in link\" and \"By continuing you agree to the privacy policy.\" Neither the screen nor the full TalkBack list has a password field, \"Forgot password?\" or \"Create account\".",
       "data": [
-        "a fresh US install of the build with a backup, nobody signed in, the Welcome answered with \"Continue without an account\", the baby step and intro tour skipped"
+        "a fresh US install of the build with a backup, nobody signed in, Welcome answered with \"Continue without an account\", baby details and intro tour skipped"
       ],
       "steps": [
         {
@@ -21,74 +21,36 @@
           "file": "01-the-account-screen-signed-out/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-the-account-screen-signed-out/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-the-account-screen-signed-out/step-04.png",
-          "watched": true
+          "action": "wait 10 s",
+          "file": "01-the-account-screen-signed-out/step-03.png"
         },
         {
           "action": "click at 159,337",
-          "file": "01-the-account-screen-signed-out/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,337",
-          "file": "01-the-account-screen-signed-out/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,337",
-          "file": "01-the-account-screen-signed-out/step-07.png",
-          "watched": true
+          "file": "01-the-account-screen-signed-out/step-04.png"
         },
         {
           "action": "click at 159,429",
-          "file": "01-the-account-screen-signed-out/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,429",
-          "file": "01-the-account-screen-signed-out/step-09.png",
-          "watched": true
+          "file": "01-the-account-screen-signed-out/step-05.png"
         },
         {
           "action": "click at 288,23",
-          "file": "01-the-account-screen-signed-out/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-the-account-screen-signed-out/step-11.png",
-          "watched": true
+          "file": "01-the-account-screen-signed-out/step-06.png"
         },
         {
           "action": "click at 289,27",
-          "file": "01-the-account-screen-signed-out/step-12.png",
-          "watched": true
+          "file": "01-the-account-screen-signed-out/step-07.png"
         },
         {
-          "action": "1.1 s after click at 289,27",
-          "file": "01-the-account-screen-signed-out/step-13.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-the-account-screen-signed-out/step-08.png"
         },
         {
           "action": "click at 159,124",
-          "file": "01-the-account-screen-signed-out/step-14.png",
-          "watched": true
+          "file": "01-the-account-screen-signed-out/step-09.png"
         },
         {
-          "action": "1.1 s after click at 159,124",
-          "file": "01-the-account-screen-signed-out/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,124",
-          "file": "01-the-account-screen-signed-out/step-16.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-the-account-screen-signed-out/step-10.png"
         }
       ]
     },
@@ -98,10 +60,10 @@
       "file": "02-asking-for-a-sign-in-link/final.png",
       "doc": "02-asking-for-a-sign-in-link/README.md",
       "ok": true,
-      "why": "Tapping \"Email me a sign-in link\" sent one email to parent@example.com (seen in Mail), and the screen read \"Check your email\" and \"We sent a sign-in link to parent@example.com. Tap the link in it on this phone.\", with \"Send again\" and \"Use another email\". After \"Send again\", Mail showed 2 emails and the screen still read \"Check your email\". After \"Use another email\", the Email field and the \"Email me a sign-in link\" button are back on the Account screen.",
+      "why": "After tapping \"Email me a sign-in link\", Mail showed 1 email with a sign-in link to parent@example.com, and the screen read \"Check your email\" and \"We sent a sign-in link to parent@example.com. Tap the link in it on this phone.\", with \"Send again\" and \"Use another email\". After \"Send again\", Mail showed 2 emails and the screen still read \"Check your email\". After \"Use another email\", the Email field and the \"Email me a sign-in link\" button are back on the Account screen.",
       "data": [
         "typed “parent@example.com”",
-        "two sign-in link emails sent to parent@example.com on the local emulators, nobody signed in"
+        "two sign-in link emails sent to parent@example.com on the local emulators, from the signed-out Account screen of a build with a backup"
       ],
       "steps": [
         {
@@ -117,7 +79,7 @@
           "file": "02-asking-for-a-sign-in-link/step-03.png"
         },
         {
-          "action": "click at 166,389",
+          "action": "click at 166,390",
           "file": "02-asking-for-a-sign-in-link/step-04.png"
         },
         {
@@ -125,28 +87,32 @@
           "file": "02-asking-for-a-sign-in-link/step-05.png"
         },
         {
-          "action": "click at 102,389",
+          "action": "click at 102,390",
           "file": "02-asking-for-a-sign-in-link/step-06.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 159,389",
           "file": "02-asking-for-a-sign-in-link/step-07.png"
         },
         {
-          "action": "click at 166,389",
+          "action": "click at 160,712",
           "file": "02-asking-for-a-sign-in-link/step-08.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 166,390",
           "file": "02-asking-for-a-sign-in-link/step-09.png"
         },
         {
-          "action": "click at 102,389",
+          "action": "click at 160,712",
           "file": "02-asking-for-a-sign-in-link/step-10.png"
         },
         {
-          "action": "click at 84,441",
+          "action": "click at 102,390",
           "file": "02-asking-for-a-sign-in-link/step-11.png"
+        },
+        {
+          "action": "click at 84,441",
+          "file": "02-asking-for-a-sign-in-link/step-12.png"
         }
       ]
     },
@@ -156,11 +122,11 @@
       "file": "03-an-address-that-doesn-t-look-right/final.png",
       "doc": "03-an-address-that-doesn-t-look-right/README.md",
       "ok": true,
-      "why": "After typing \"parent\" and tapping \"Email me a sign-in link\", the Account screen says \"Enter a valid email address\" under the Email field and stays on the form, with no \"Check your email\". Mail, opened after the tap, showed no email to \"parent\": only two to parent@example.com, which match the two sends of the earlier sign-in link scenario.",
+      "why": "After typing \"parent\" and tapping \"Email me a sign-in link\" once, the Account screen says \"Enter a valid email address\" under the Email field and stays on the form, with no \"Check your email\". The phone's Mail, opened after the tap, showed no email to \"parent\": it held only two emails to parent@example.com, an address not typed in this run and apparently left from the earlier sign-in link scenario.",
       "data": [
         "typed “parent”",
-        "a fresh US install with backup on, Welcome answered with \"Continue without an account\", baby step and intro tour skipped",
-        "the address \"parent\" typed in the Email field"
+        "a fresh US install with a backup, Welcome answered with \"Continue without an account\", nobody signed in",
+        "the invalid address \"parent\" typed in the Email field"
       ],
       "steps": [
         {
@@ -168,74 +134,48 @@
           "file": "03-an-address-that-doesn-t-look-right/step-01.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-02.png",
-          "watched": true
-        },
-        {
           "action": "click at 159,337",
-          "file": "03-an-address-that-doesn-t-look-right/step-03.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-02.png"
         },
         {
           "action": "click at 159,429",
-          "file": "03-an-address-that-doesn-t-look-right/step-04.png"
+          "file": "03-an-address-that-doesn-t-look-right/step-03.png"
         },
         {
           "action": "click at 288,23",
+          "file": "03-an-address-that-doesn-t-look-right/step-04.png"
+        },
+        {
+          "action": "click at 289,27",
           "file": "03-an-address-that-doesn-t-look-right/step-05.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 150,124",
           "file": "03-an-address-that-doesn-t-look-right/step-06.png"
         },
         {
-          "action": "click at 159,124",
+          "action": "type “parent” at 159,331",
           "file": "03-an-address-that-doesn-t-look-right/step-07.png"
         },
         {
-          "action": "type “parent” at 159,331",
+          "action": "click at 159,386",
           "file": "03-an-address-that-doesn-t-look-right/step-08.png"
         },
         {
-          "action": "click at 159,386",
+          "action": "click at 160,712",
           "file": "03-an-address-that-doesn-t-look-right/step-09.png"
         },
         {
-          "action": "0.6 s after click at 159,386",
-          "file": "03-an-address-that-doesn-t-look-right/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,386",
-          "file": "03-an-address-that-doesn-t-look-right/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 159,386",
-          "file": "03-an-address-that-doesn-t-look-right/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,386",
-          "file": "03-an-address-that-doesn-t-look-right/step-13.png",
-          "watched": true
+          "action": "click at 166,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-10.png"
         },
         {
           "action": "click at 160,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-14.png"
-        },
-        {
-          "action": "click at 165,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-15.png"
-        },
-        {
-          "action": "click at 160,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-16.png"
+          "file": "03-an-address-that-doesn-t-look-right/step-11.png"
         },
         {
           "action": "click at 102,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-17.png"
+          "file": "03-an-address-that-doesn-t-look-right/step-12.png"
         }
       ]
     }

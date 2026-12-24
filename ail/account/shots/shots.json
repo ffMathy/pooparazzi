@@ -7,78 +7,42 @@
       "file": "01-a-build-without-a-backup/final.png",
       "doc": "01-a-build-without-a-backup/README.md",
       "ok": true,
-      "why": "On a new install without backup, Your baby came first, with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run, Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\"; tapping it did nothing and the screen reader lists it as plain text, not a button. Scrolled to the end, Settings has only Account, Baby, Appearance, Language, Watch, Notifications and About: no Family section.",
+      "why": "On a new install without a backup, Your baby came first with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run, Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\"; it is not announced as a button and tapping it did nothing. Scrolling Settings to the end showed only Account, Baby, Appearance, Language, Watch, Notifications and About: no Family section.",
+      "data": [
+        "a new install (New: US) of the build without a backup, with the first run and the intro tour skipped"
+      ],
       "steps": [
         {
           "action": "click at 359,712",
           "file": "01-a-build-without-a-backup/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "01-a-build-without-a-backup/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "01-a-build-without-a-backup/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-a-build-without-a-backup/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "01-a-build-without-a-backup/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "01-a-build-without-a-backup/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "01-a-build-without-a-backup/step-07.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-02.png"
         },
         {
           "action": "click at 288,23",
-          "file": "01-a-build-without-a-backup/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-a-build-without-a-backup/step-09.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-03.png"
         },
         {
           "action": "click at 289,27",
-          "file": "01-a-build-without-a-backup/step-10.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-04.png"
         },
         {
-          "action": "click at 160,123",
-          "file": "01-a-build-without-a-backup/step-11.png"
-        },
-        {
-          "action": "1.1 s after click at 160,123",
-          "file": "01-a-build-without-a-backup/step-12.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-a-build-without-a-backup/step-05.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "01-a-build-without-a-backup/step-13.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-06.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "01-a-build-without-a-backup/step-14.png"
+          "file": "01-a-build-without-a-backup/step-07.png"
         },
         {
-          "action": "scroll up at 160,300",
-          "file": "01-a-build-without-a-backup/step-15.png"
+          "action": "scroll up at 160,400",
+          "file": "01-a-build-without-a-backup/step-08.png"
         }
       ]
     }

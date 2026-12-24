@@ -1,6 +1,6 @@
 # SignIn · the account screen signed out
 
-✅ **Holds.** After tapping the Settings › Account row (which read "Not signed in" and "Your log is only on this phone. Sign in to back it up."), the Account screen shows both paragraphs exactly as specified, then "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy." Neither the screen nor the screen reader list has a password field, "Forgot password?" or "Create account".
+✅ **Holds.** After a fresh install with backup and Welcome answered with "Continue without an account", the Settings Account row read "Not signed in" and "Your log is only on this phone. Sign in to back it up." The Account screen now shows both paragraphs exactly as specified, then "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy." Neither the screen nor the full TalkBack list has a password field, "Forgot password?" or "Create account".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And there is no password field, no "Forgot password?" and no "Create account"
 
 **Test data**
 
-- a fresh US install of the build with a backup, nobody signed in, the Welcome answered with "Continue without an account", the baby step and intro tour skipped
+- a fresh US install of the build with a backup, nobody signed in, Welcome answered with "Continue without an account", baby details and intro tour skipped
 
-**Steps** (16)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,48 +29,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 604,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 604,712">
 
-3. 👁 watched, 3.1 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
+3. after: click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
-4. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
+4. after: wait 10 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 10 s">
 
-5. 👁 watched, click at 159,337<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 159,337">
+5. after: click at 159,337<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,337">
 
-6. 👁 watched, 1.1 s after click at 159,337<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 159,337">
+6. after: click at 159,429<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,429">
 
-7. 👁 watched, 2.1 s after click at 159,337<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 159,337">
+7. after: click at 288,23<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 288,23">
 
-8. 👁 watched, click at 159,429<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 159,429">
+8. after: click at 289,27<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 289,27">
 
-9. 👁 watched, 1.1 s after click at 159,429<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 159,429">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. 👁 watched, click at 288,23<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 288,23">
+10. after: click at 159,124<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 159,124">
 
-11. 👁 watched, 1.1 s after click at 288,23<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 288,23">
-
-12. 👁 watched, click at 289,27<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 289,27">
-
-13. 👁 watched, 1.1 s after click at 289,27<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 289,27">
-
-14. 👁 watched, click at 159,124<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, click at 159,124">
-
-15. 👁 watched, 1.1 s after click at 159,124<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click at 159,124">
-
-16. 👁 watched, 2.1 s after click at 159,124<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.1 s after click at 159,124">
-
-**The screen it ended on**, after: click at 359,712
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="the account screen signed out: the final screen">

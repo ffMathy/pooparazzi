@@ -1,6 +1,6 @@
 # SwitchBaby · history names the current baby
 
-✅ **Holds.** With Noa and Ida both present and Ida the current baby (confirmed in the Switch baby sheet), opening History shows the title "History" with "Ida" directly under it; the screen reader list also reads "Ida".
+✅ **Holds.** With Noa and Ida in the app and Ida chosen in the Switch baby sheet, opening History shows the title "History" with "Ida" directly under it; the screen reader list also reads "Ida".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then "Ida" shows under the title "History"
 **Test data**
 
 - two babies, Noa and Ida, with Ida the current baby
-- a running sleep for Ida since 4:18 AM, already in the app and not needed by this scenario
+- a running sleep for Ida since 9:11 AM, already in the app from an earlier scenario
 
 **Steps** (3)
 
