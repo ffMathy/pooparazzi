@@ -134,7 +134,7 @@
       ]
     },
     "ClockMinutes": {
-      "key": "d41373081372b21a8de2aece303ab7bf9267c6d2aa2faaf8544bdc68465618f7"
+      "key": "0669a68ee53487e713fe333db9e419b5f81554df412dd5c3743b9c4a3aa2e7e9"
     },
     "CoverWidget": {
       "key": "c6952693db583896f05a318ed158c06b206734d7d39523498270700508a31c7c",
@@ -320,7 +320,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "040b5e496b9b409a05249b775e0811f93f36b87eb8fc1881c8def9daf621a160",
+      "key": "2553dab61e4b7872dfb70096bd689f97393199ae9222cae097fa265104d4b4c4",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -550,7 +550,7 @@
       ]
     },
     "SinceRows": {
-      "key": "d25f79c348ed5964dd45b78b1e143424a09a5998a91dfb86e55c0fd87cb2b2b9",
+      "key": "e7dde195d8c5d396fd9edeb1dd7ab0a5f75ab07d2f06714b8e1c0395157e9b6c",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",
