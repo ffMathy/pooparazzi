@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a nudge to before the sleep began hides the note
 
-✅ **Holds.** With a sleep running since 5:04 and the Feed sheet opened at 5:24, tapping −15m then −10m made the sheet read "4:59 AM · was 5:24 AM" (25 minutes ago, before the sleep began) and "Woke up will be logged too" was gone. One tap on +5m brought the time to 5:04 AM and the note is shown again under the nudges.
+✅ **Holds.** With the sleep running since 9:55 AM and the Feed sheet opened at 10:15 AM, tapping −15m then −10m made the sheet read "9:50 AM · was 10:15 AM" (25 minutes ago, before the sleep began) and the note was gone. After +5m the sheet reads "9:55 AM · was 10:15 AM" and "Woke up will be logged too" shows again under the nudges.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And a tap on +5m brings it back
 
 **Test data**
 
-- a running sleep started 20 minutes ago (Thu 24 Dec 05:04, logged with "sleep 20m to now" at 05:24)
+- a running sleep started 20 minutes ago (Thu 24 Dec 09:55, phone time 10:15), logged with "sleep 20m to now"
 
 **Steps** (3)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 52,348<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 52,348">
+2. after: click at 66,348<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 66,348">
 
 3. after: click at 124,348<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 124,348">
