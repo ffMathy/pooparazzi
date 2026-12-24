@@ -813,7 +813,7 @@
       ]
     },
     "Welcome": {
-      "key": "83fc6b5ff5c2f17e97a1426d8ee92796869d5e540ac1a6795462e8db27c6824a",
+      "key": "977f73216696af5ca4429cd2702d84a9c70e85b80a1f7cad70a40825295d796f",
       "tests": [
         "the welcome on a first run with backup",
         "continuing without an account",

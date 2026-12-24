@@ -1,6 +1,6 @@
 # Welcome · signing in on the welcome
 
-✅ **Holds.** After "Email me a sign-in link" the second card read "Check your email"; opening the link from Mail brought the consent "Back up to Google Firebase?"; after "I agree" the screen shows "Your baby" with the hint "Names and birth dates are shared with your family and kept in your backup."
+✅ **Holds.** After typing parent@example.com and tapping "Email me a sign-in link", the second card read "Check your email" until the link was opened from Mail; then the consent asked "Back up to Google Firebase?". After "I agree", the screen now shows "Your baby" with the hint "Names and birth dates are shared with your family and kept in your backup."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And after "I agree", Your baby follows, its hint reading "Names and birth dates 
 **Test data**
 
 - typed “parent@example.com”
-- a fresh US install of the build with a backup, nobody signed in
-- an account for parent@example.com on the Firebase emulators, signed in through the emailed link
+- a fresh US install of the build with backup, nobody signed in
+- an account for parent@example.com, signed in through the emailed link on the Firebase emulators, with backup consent given
 
-**Steps** (24)
+**Steps** (23)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -57,8 +57,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 159,643<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 159,643">
 
-12. 👁 watched, 1.1 s after click at 165,390<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 165,390">
+12. 👁 watched, 1.1 s after click at 166,390<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 166,390">
 
 13. 👁 watched, click at 159,118<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 159,118">
@@ -75,27 +75,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 17. 👁 watched, 4.1 s after click at 159,118<br>
    <img src="step-17.png" width="512" alt="step 17: 👁 watched, 4.1 s after click at 159,118">
 
-18. 👁 watched, 5.1 s after click at 159,118<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 5.1 s after click at 159,118">
+18. 👁 watched, click at 160,554<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, click at 160,554">
 
-19. 👁 watched, click at 159,554<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, click at 159,554">
+19. 👁 watched, 1.1 s after click at 160,554<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.1 s after click at 160,554">
 
-20. 👁 watched, 1.1 s after click at 159,554<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.1 s after click at 159,554">
+20. 👁 watched, 2.1 s after click at 160,554<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2.1 s after click at 160,554">
 
-21. 👁 watched, 2.1 s after click at 159,554<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.1 s after click at 159,554">
+21. 👁 watched, 3.1 s after click at 160,554<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 3.1 s after click at 160,554">
 
-22. 👁 watched, 3.1 s after click at 159,554<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 3.1 s after click at 159,554">
+22. 👁 watched, 4.1 s after click at 160,554<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 4.1 s after click at 160,554">
 
-23. 👁 watched, 4.1 s after click at 159,554<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 4.1 s after click at 159,554">
+23. 👁 watched, 5.1 s after click at 160,554<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 5.1 s after click at 160,554">
 
-24. 👁 watched, 5.1 s after click at 159,554<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 5.1 s after click at 159,554">
-
-**The screen it ended on**, after: click at 165,390
+**The screen it ended on**, after: click at 166,390
 
 <img src="final.png" width="512" alt="signing in on the welcome: the final screen">
