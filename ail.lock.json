@@ -648,7 +648,7 @@
       ]
     },
     "TimeShift": {
-      "key": "3318fbf4c56ba4a5a66501511bd4225bc67e774359e7dc4fb642a7525e6ed300"
+      "key": "1df8af3825e6adec146fcd7c98586bcd0d2aa50bd4670d65eb6b94504186f869"
     },
     "Timing": {
       "key": "2012a326be98113b65369e37a1eee0663f8c436699f116596b8cdfe5ba45c416"
@@ -669,7 +669,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "fe3f1c04852e2b23389d7afeec38b2bcb74f46fd551c5c8de08c71f389661681",
+      "key": "ad0e57b2465e5e00576f8143e124026a1ba37e54310afc9c72e3b347d9c90eb2",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"
@@ -686,7 +686,7 @@
       ]
     },
     "Watch": {
-      "key": "bf1f17e468982334924b634d5d30bfb6000440a7159b649c0ad4720ce20fd94d",
+      "key": "573710617ff5b7ff41d97c241afd8b3b24329d3dfd4207102479ed29bb7ded3c",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",
