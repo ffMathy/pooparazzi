@@ -648,7 +648,7 @@
       ]
     },
     "TimeShift": {
-      "key": "7fa250087de684c11c2bacf74a036f4ce15e8545ea5f8533ff347199b0f6d0e2"
+      "key": "3318fbf4c56ba4a5a66501511bd4225bc67e774359e7dc4fb642a7525e6ed300"
     },
     "Timing": {
       "key": "2012a326be98113b65369e37a1eee0663f8c436699f116596b8cdfe5ba45c416"
@@ -686,7 +686,7 @@
       ]
     },
     "Watch": {
-      "key": "5dbeea5e8a690d3605d08a85c18ca3d5cb2142be6d7d93ac52eb204ecb8c94db",
+      "key": "bf1f17e468982334924b634d5d30bfb6000440a7159b649c0ad4720ce20fd94d",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",

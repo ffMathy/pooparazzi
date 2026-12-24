@@ -1,6 +1,6 @@
 # WatchLogged · logged ignores taps for its first second
 
-✅ **Holds.** With the clock stepped, I tapped the background (first run) and Undo (second run) as the first tap on a just-opened Logged. Both times Logged stayed on "Food at 9:54 PM" with Dismiss, the time and Undo all read as disabled. One clock step later, past the first second, all three read as enabled. The feed was kept: after closing Logged, Main's Feed row reads "just now" ("Last feed, food, just now, at 9:54 PM"), not "No feeds yet". The two early taps were made in separate runs because each tap moves the stepped clock on by 0.85 s.
+✅ **Holds.** With the clock stepped at 0.3 s, tapping the background and then Undo right after Logged appeared changed nothing: Logged stayed, with Dismiss, the time and Undo all read as disabled, and no Undone appeared. About a second after Logged appeared, it still reads "Food at 12:03 AM" ("Synced with phone · 12:03 AM"), so the feed is kept, and "Food at 12:03 AM" and "Undo" now read as enabled buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And a second after Logged appeared, Undo and the time can be tapped
 
 **Test data**
 
-- a food feed logged on a freshly reset watch at 9:54 PM, for the early background tap
-- a food feed logged on a freshly reset watch at 9:54 PM, for the early Undo tap
+- a newly reset watch with no feeds, its clock set to 0.3 s a step
+- a food feed logged on the watch at 12:03 AM
 
-**Steps** (11)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,33 +29,42 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 572,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
-3. after: click at 695,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 695,712">
+3. after: click at 840,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 840,712">
 
-4. after: click at 227,271<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 227,271">
+4. after: click at 950,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 950,712">
 
-5. after: click at 227,484<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,484">
+5. after: click at 950,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 950,712">
 
-6. after: click at 100,270<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 100,270">
+6. after: click at 840,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 840,712">
 
 7. after: click at 572,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 572,712">
 
-8. after: click at 695,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 695,712">
+8. after: click at 840,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 840,712">
 
-9. after: wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
+9. after: click at 840,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 840,712">
 
-10. after: wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+10. after: click at 227,271<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 227,271">
 
-11. after: click at 825,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 825,712">
+11. after: click at 950,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 950,712">
 
-**The screen it ended on**, after: click at 100,270
+12. after: click at 227,483<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 227,483">
+
+13. after: click at 90,270<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 90,270">
+
+14. after: click at 227,508<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 227,508">
+
+**The screen it ended on**, after: click at 950,712
 
 <img src="final.png" width="512" alt="logged ignores taps for its first second: the final screen">
