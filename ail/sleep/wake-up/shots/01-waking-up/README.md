@@ -1,6 +1,6 @@
 # WakeUp · waking up
 
-✅ **Holds.** After one tap on Woke up at 3:02 PM, the receipt reads "Woke up" over "3:02 PM · Slept 20m" (sleep started 2:42 PM), with Undo. It offers −15m, −10m, −5m and +5m; +5m is greyed and announced as "5 minutes later · button, disabled". The sleep button behind the receipt is announced as "Start sleep · Awake since 3:02 PM · button", and Home reads "Awake" with "&lt;1m · 3:02 PM".
+✅ **Holds.** After one tap on Woke up, the receipt read "Woke up" over "8:09 PM · Slept 21m" (7:48 PM to 8:09 PM in clock minutes; the minute turned over during setup), with Undo and the nudges −15m, −10m, −5m and a greyed-out +5m. With the receipt closed by Done, the sleep button reads "Start sleep" and Home reads "Awake", "&lt;1m · 8:09 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And Home reads "Awake" since the time now
 **Test data**
 
 - typed “sleep 20m to now”
-- a running sleep that started 20 minutes ago (Thu 24 Dec 14:42, with the time now 15:02), logged on a fresh US install
+- a running sleep started 20 minutes before setup, at 7:48 PM (logged as "sleep 20m to now" on a new US phone), ended with Woke up at 8:09 PM
 
 **Steps** (10)
 
@@ -28,33 +28,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 20m to now” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 630,496">
+2. after: type “sleep 20m to now” at 630,489<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 630,489">
 
-3. 👁 watched, 3.2 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.2 s after click at 359,712">
+3. 👁 watched, 3.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
 
 4. 👁 watched, 6.2 s after click at 359,712<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.2 s after click at 359,712">
 
-5. 👁 watched, click at 160,641<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 160,641">
+5. 👁 watched, click at 159,641<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 159,641">
 
-6. 👁 watched, 1.1 s after click at 160,641<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 160,641">
+6. 👁 watched, 1.1 s after click at 159,641<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 159,641">
 
-7. 👁 watched, 2.1 s after click at 160,641<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 160,641">
+7. 👁 watched, 2.1 s after click at 159,641<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 159,641">
 
-8. 👁 watched, scroll down at 600,130<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, scroll down at 600,130">
+8. 👁 watched, click at 234,648<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 234,648">
 
-9. after: click at 359,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 359,712">
+9. 👁 watched, 1.1 s after click at 234,648<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 234,648">
 
-10. after: scroll up at 600,130<br>
-   <img src="step-10.png" width="512" alt="step 10: after: scroll up at 600,130">
+10. 👁 watched, 2.1 s after click at 234,648<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 234,648">
 
-**The screen it ended on**, after: scroll down at 600,130
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="waking up: the final screen">
