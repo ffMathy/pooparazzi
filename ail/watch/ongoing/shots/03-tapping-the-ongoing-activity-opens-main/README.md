@@ -1,6 +1,6 @@
 # WatchOngoing · tapping the ongoing activity opens main
 
-✅ **Holds.** With a sleep running and the app left on Diaper, tapping the Ongoing Activity on the watch face opened the app on Main (title "Asleep 1m", "No feeds yet" and "No diapers yet" rows), and its sleep edge button reads "Woke up" with 1m below it.
+✅ **Holds.** The app was left on Diaper with a sleep running since 8:33. Tapping the Ongoing Activity on the watch face opened Main, not Diaper: it shows "Asleep 1m", the "No feeds yet" and "No diapers yet" rows, and the sleep edge button reading "Woke up" (1m).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the app opens on Main, its sleep edge button reading "Woke up"
 
 **Test data**
 
-- a sleep started on the watch at 12:30 AM, still running, with no feeds or diapers logged
+- a sleep started on the watch at 8:33 AM, still running, with no feeds or diapers logged
 
-**Steps** (7)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -27,20 +27,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 226,430<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 226,430">
 
-3. after: click at 226,494<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 226,494">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: click at 226,250<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 226,250">
+4. after: click at 227,376<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,376">
 
-5. after: click at 76,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 76,712">
-
-6. after: click at 226,376<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 226,376">
-
-7. after: click at 226,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 226,712">
+5. after: click at 226,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 226,712">
 
 **The screen it ended on**, after: click at 227,456
 

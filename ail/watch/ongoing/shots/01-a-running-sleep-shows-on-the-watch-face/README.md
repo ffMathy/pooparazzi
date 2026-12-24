@@ -1,6 +1,6 @@
 # WatchOngoing · a running sleep shows on the watch face
 
-✅ **Holds.** With a sleep started on the watch at 12:29 AM, the watch face's Ongoing Activity read "Asleep 1m" at 12:30, which is the time asleep in clock minutes. After Woke up was tapped, the face shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry, so the Ongoing Activity is gone.
+✅ **Holds.** With the sleep started on the watch at 8:32, the watch face's Ongoing Activity read "Asleep 1m" at 8:33, the right count in clock minutes. After Woke up was tapped, the face shows only the time, its four complications and the Pooparazzi button: no "Asleep" Ongoing Activity is on the face or in the screen reader's list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,7 @@ And once the parent taps Woke up, the Ongoing Activity is gone
 
 **Test data**
 
-- a new watch with no logs, so there was nothing to predict from
-- a sleep started on the watch at 12:29 AM and ended with Woke up about a minute later ("Sleep cancelled · Slept 1m")
+- a sleep started on the watch at 8:32 AM with no earlier logs, ended with Woke up about a minute later (the app said "Sleep cancelled, Slept 1m")
 
 **Steps** (6)
 
@@ -26,20 +25,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 572,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
+2. after: click at 912,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 912,712">
 
-3. after: click at 227,494<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
 4. after: click at 226,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 226,712">
 
-5. after: click at 227,517<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,517">
+5. after: click at 227,516<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,516">
 
-6. after: click at 227,490<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 227,490">
+6. after: click at 227,480<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 227,480">
 
 **The screen it ended on**, after: click at 226,712
 
