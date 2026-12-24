@@ -7,9 +7,9 @@
       "file": "01-a-phone-with-its-watch/final.png",
       "doc": "01-a-phone-with-its-watch/README.md",
       "ok": true,
-      "why": "On a new install with its first run skipped and a watch paired, Settings' Watch section reads \"Synced with watch · 8:54 AM\" with a \"Sync now\" button, and \"No watch yet\" does not appear in the section.",
+      "why": "On a new US install with the first run skipped and the watch joined, Settings' Watch section reads \"Synced with watch · 1:46 PM\" with a \"Sync now\" button under it, and \"No watch yet\" does not appear in the section.",
       "data": [
-        "a fresh US install with the first run skipped, on a phone with its watch paired and in reach"
+        "a new US install with its first run skipped (baby step and welcome tour), on a phone with its watch joined and in reach"
       ],
       "steps": [
         {
@@ -25,45 +25,60 @@
           "file": "01-a-phone-with-its-watch/step-03.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
+          "action": "2.1 s after click at 359,712",
           "file": "01-a-phone-with-its-watch/step-04.png",
           "watched": true
         },
         {
-          "action": "click at 160,429",
+          "action": "4.1 s after click at 359,712",
           "file": "01-a-phone-with-its-watch/step-05.png",
           "watched": true
         },
         {
-          "action": "wait 2 s",
-          "file": "01-a-phone-with-its-watch/step-06.png"
+          "action": "6.1 s after click at 359,712",
+          "file": "01-a-phone-with-its-watch/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 289,26",
-          "file": "01-a-phone-with-its-watch/step-07.png"
+          "action": "8.1 s after click at 359,712",
+          "file": "01-a-phone-with-its-watch/step-07.png",
+          "watched": true
         },
         {
-          "action": "1.1 s after click at 289,26",
+          "action": "click at 160,429",
           "file": "01-a-phone-with-its-watch/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 289,26",
-          "file": "01-a-phone-with-its-watch/step-09.png",
+          "action": "click at 288,23",
+          "file": "01-a-phone-with-its-watch/step-09.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-a-phone-with-its-watch/step-10.png"
+        },
+        {
+          "action": "1.1 s after click at 289,27",
+          "file": "01-a-phone-with-its-watch/step-11.png",
           "watched": true
         },
         {
-          "action": "scroll down at 160,520",
-          "file": "01-a-phone-with-its-watch/step-10.png",
+          "action": "2.1 s after click at 289,27",
+          "file": "01-a-phone-with-its-watch/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,550",
+          "file": "01-a-phone-with-its-watch/step-13.png",
           "watched": true
         },
         {
           "action": "scroll up at 160,400",
-          "file": "01-a-phone-with-its-watch/step-11.png"
+          "file": "01-a-phone-with-its-watch/step-14.png"
         },
         {
           "action": "scroll up at 160,400",
-          "file": "01-a-phone-with-its-watch/step-12.png"
+          "file": "01-a-phone-with-its-watch/step-15.png"
         }
       ]
     },
@@ -73,9 +88,9 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "On a new install, Settings showed \"On the watch face\" with \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" all ticked, and under them \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After one tap on \"Next poop\", its box is empty while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "On a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\", its checkbox is empty and the other two are still ticked.",
       "data": [
-        "a new install (New: US) with its first run skipped, nothing logged"
+        "a new US install with the first run skipped, no baby details or logs"
       ],
       "steps": [
         {
@@ -91,19 +106,19 @@
           "file": "02-what-the-watch-face-shows/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 289,26",
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "scroll down at 160,500",
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "scroll up at 160,450",
+          "action": "scroll up at 160,400",
           "file": "02-what-the-watch-face-shows/step-06.png"
         },
         {
-          "action": "click at 150,217",
+          "action": "click at 160,201",
           "file": "02-what-the-watch-face-shows/step-07.png"
         }
       ]

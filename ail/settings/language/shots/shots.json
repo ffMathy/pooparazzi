@@ -7,30 +7,26 @@
       "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
       "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
       "ok": true,
-      "why": "On a fresh install on the US (English) phone, with the first run skipped, Settings shows a Language section with three radio rows: \"System default\", \"English\" and \"Dansk\". The \"System default\" radio is filled and the other two are empty.",
+      "why": "On a new US (English) install with the first run skipped, Settings shows Language with three rows: \"System default\", \"English\" and \"Dansk\". The \"System default\" radio is filled, and the other two are empty.",
       "data": [
-        "a fresh \"New: US\" install (phone set to English), with the baby setup and welcome tour skipped"
+        "a new install on a US phone set to English, with the first run skipped"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 160,429",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 288,23",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 289,27",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "scroll down at 160,450",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
-        },
-        {
-          "action": "scroll down at 160,500",
-          "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
         }
       ]
     },
@@ -40,10 +36,10 @@
       "file": "02-choosing-dansk/final.png",
       "doc": "02-choosing-dansk/README.md",
       "ok": true,
-      "why": "Settings had \"System default\" chosen; after one tap on Dansk, the Dansk row's radio is filled and the radios for \"System default\" and \"English\" are empty, so Dansk is chosen.",
+      "why": "Settings had \"System default\" chosen; after one tap on Dansk, the Dansk row's radio button is filled and \"System default\" and \"English\" are both empty, so Dansk is chosen.",
       "steps": [
         {
-          "action": "click at 160,412",
+          "action": "wait 2 s",
           "file": "02-choosing-dansk/step-01.png"
         }
       ]
