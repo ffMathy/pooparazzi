@@ -1,6 +1,6 @@
 # WatchSleep · starting a sleep on the watch
 
-✅ **Holds.** After tapping Start sleep, Logged read "Asleep at 12:31 AM" with an Undo button, matching the watch's clock (12:31). Once Logged closed by itself, Main's title reads "Asleep &lt;1m" and the sleep edge button reads "Woke up", with the state "Asleep since 12:31 AM" in the screen reader list.
+✅ **Holds.** After one tap on Start sleep, Logged read "Asleep at 6:54 AM" with Undo. Once it closed, Main (clock 6:54) shows the title "Asleep &lt;1m" and the sleep edge button "Woke up", spoken with the state "Asleep since 6:54 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And once Logged has closed, Main's title reads "Asleep" and how long in clock mi
 
 **Test data**
 
-- a sleep started on the watch at 12:31 AM, still running
+- a sleep started on the watch at 6:54 AM, still running
 
 **Steps** (10)
 

@@ -736,7 +736,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "1343ec41c0cbe61962c2f5428c0256fd62209ae1bffbd868a2ee4a30b29c5260",
+      "key": "a4d14a36f945baef326901d1eb63fa3719a2aeb796de37be20509120cc30a7df",
       "tests": [
         "logged closes after five seconds",
         "logged ignores taps for its first second",
@@ -745,16 +745,8 @@
         "undoing a wake-up resumes the sleep",
         "a feed during a sleep wakes the baby too",
         "undoing a feed during a sleep leaves the sleep running",
-        "a log within a minute of falling asleep cancels the sleep"
-      ],
-      "elsewhere": [
-        {
-          "test": "logged says the log is kept on the watch",
-          "needs": "A Wear OS watch or emulator running the app, with no phone in reach (unpaired, or Bluetooth and Wi-Fi off)"
-        }
-      ],
-      "on": [
-        "linux"
+        "a log within a minute of falling asleep cancels the sleep",
+        "logged says the log is kept on the watch"
       ]
     },
     "WatchOngoing": {
@@ -783,7 +775,7 @@
       ]
     },
     "WatchSleep": {
-      "key": "53fc013f50e8bb969e8fa5e401c1fc34e468eab736962adab7e5ab4d3f97879f",
+      "key": "e9ea31f5f26b6d4327fd88fb7c5ada2b0efbacfc73a032690e89fac0328a63bf",
       "tests": [
         "starting a sleep on the watch",
         "a second tap within two seconds changes nothing on the watch",
@@ -803,7 +795,7 @@
       ]
     },
     "WatchTime": {
-      "key": "a3971aa6fa2df3323bcc9be2e3da0fbeac863af9b7f5ab33e9449442ec6b6906",
+      "key": "cee716a732dfe405896887a151a3e5dc6be61f64209d9aae6a62128f8248c130",
       "tests": [
         "moving a feed's time",
         "moving a feed's time back ten minutes",
