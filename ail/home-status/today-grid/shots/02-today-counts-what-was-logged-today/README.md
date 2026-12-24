@@ -1,6 +1,6 @@
 # TodayGrid · Today counts what was logged today
 
-✅ **Holds.** Today reads "1 feed", "1 pee", "1 poop" and "20m sleep", matching the running sleep's 20m on the Lamp (asleep since 7:21 PM, now 7:41 PM). The screen reader list reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
+✅ **Holds.** Today reads "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", matching the running sleep's clock ("Asleep 20m", since 2:16 AM), and the screen reader line is "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And it is spoken "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep"
 **Test data**
 
 - typed “feed now; pee+poop now; sleep 20m to now”
-- a feed logged now (Wed 23 Dec 19:41) with just the time
-- a diaper with pee and poop logged now (19:41)
-- a sleep started 20 minutes ago (19:21), still running
+- a feed with just the time, logged now (Thu 24 Dec 02:36)
+- a diaper with pee and poop, logged now (02:36)
+- a sleep started 20 minutes ago (02:16), still running
 
 **Steps** (7)
 
@@ -33,11 +33,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. 👁 watched, 2.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
 
-4. 👁 watched, 4.2 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.2 s after click at 359,712">
+4. 👁 watched, 4.1 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.1 s after click at 359,712">
 
-5. 👁 watched, 6.2 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.2 s after click at 359,712">
+5. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.1 s after click at 359,712">
 
 6. 👁 watched, 8.1 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.1 s after click at 359,712">
