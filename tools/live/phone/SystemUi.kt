@@ -248,7 +248,26 @@ internal class SystemUi(
     }
 
     private fun stopApp() {
-        if (activity() != null) runCatching { scenario.moveToState(Lifecycle.State.CREATED) }.onFailure { problem("stopping the app", it) }
+        if (activity() != null) runCatching { moveApp(Lifecycle.State.CREATED) }.onFailure { problem("stopping the app", it) }
+    }
+
+    /**
+     * The app's activity to [state], as the system moves it. ActivityScenario follows the activity only while its intent
+     * is the one it was launched with, and the app takes each new one as its own (`setIntent` in `onNewIntent`, after a
+     * widget, a notification or a link): then the scenario would wait for ever for a move it no longer hears of (its
+     * wait goes by the main looper's clock, which stands still while it waits on the main thread). So for the move the
+     * activity has the scenario's intent again, and its own back after.
+     */
+    private fun moveApp(state: Lifecycle.State) {
+        val launched = ActivityScenario::class.java.getDeclaredField("startActivityIntent").apply { isAccessible = true }.get(scenario) as Intent
+        val activity = activity()
+        val own = activity?.intent
+        if (activity != null && own != null && !own.filterEquals(launched)) activity.intent = launched
+        try {
+            scenario.moveToState(state)
+        } finally {
+            if (activity != null && own != null) activity.intent = own
+        }
     }
 
     /** The app in front again (its icon, a widget, a notification, a link), given [intent] as a new one when there is one. */
@@ -261,7 +280,7 @@ internal class SystemUi(
             scenario = ActivityScenario.launch(intent ?: Intent(app, MainActivity::class.java).setAction(Intent.ACTION_MAIN))
             return
         }
-        runCatching { scenario.moveToState(Lifecycle.State.RESUMED) }.onFailure { problem("resuming the app", it) }
+        runCatching { moveApp(Lifecycle.State.RESUMED) }.onFailure { problem("resuming the app", it) }
         if (intent != null) {
             scenario.onActivity { InstrumentationRegistry.getInstrumentation().callActivityOnNewIntent(it, intent) }
         }
