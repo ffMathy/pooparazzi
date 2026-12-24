@@ -1,6 +1,6 @@
 # Settings · the sections of settings
 
-✅ **Holds.** After tapping Settings on Home, the screen reads "Settings" with a Back arrow, and scrolling through it showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows "Made with ❤️ by a father in Aarhus, Denmark" and "Pooparazzi is open source", then the GitHub and LinkedIn logos, which the screen reader list reads as "Source code on GitHub · button" and "The maker on LinkedIn · button".
+✅ **Holds.** After one tap on Settings from Home on a fresh install, the screen reads "Settings" with a Back arrow. Scrolling showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom are "Made with ❤️ by a father in Aarhus, Denmark" and "Pooparazzi is open source", then the two logo buttons, which the TalkBack list reads as "Source code on GitHub · button" and "The maker on LinkedIn · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And at the very bottom "Made with ❤️ by a father in Aarhus, Denmark", "Poopa
 
 **Test data**
 
-- a new US install with nothing logged, its first run and welcome tour skipped
+- a fresh install (New: US) with the first run and the welcome tour skipped, nothing logged
 
 **Steps** (8)
 
@@ -31,11 +31,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 289,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 289,23">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+5. after: click at 289,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
 
 6. after: wait 1.5 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
@@ -46,6 +46,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: scroll down at 160,500<br>
    <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,500">
 
-**The screen it ended on**, after: scroll down at 640,120
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="the sections of settings: the final screen">

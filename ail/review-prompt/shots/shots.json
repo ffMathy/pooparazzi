@@ -7,9 +7,9 @@
       "file": "01-a-new-install-is-not-asked/final.png",
       "doc": "01-a-new-install-is-not-asked/README.md",
       "ok": true,
-      "why": "After skipping the first run and starting and ending a sleep, Home was idle (\"Start sleep\" is back, no sheet open, nothing running). Over 6 s of watching, well past the 1.5 s delay, no \"Enjoying Pooparazzi?\" dialog showed on the screen or in the screen reader list.",
+      "why": "On a new install with the first run skipped and a sleep started and ended (Today shows \"<1m sleep\", the button is back to \"Start sleep\"), Home stayed idle for 5 watched seconds with no sheet open. No \"Enjoying Pooparazzi?\" dialog showed on any watched screen or on the screen now, and the screen reader list has only Home's own items.",
       "data": [
-        "a sleep started at 1:38 PM and ended within a minute (Today shows <1m sleep)"
+        "a sleep started at 6:44 PM and ended within a minute (<1m)"
       ],
       "steps": [
         {
@@ -21,96 +21,48 @@
           "file": "01-a-new-install-is-not-asked/step-02.png"
         },
         {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-a-new-install-is-not-asked/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 288,23",
-          "file": "01-a-new-install-is-not-asked/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "click at 26,27",
-          "file": "01-a-new-install-is-not-asked/step-05.png",
-          "watched": true
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "01-a-new-install-is-not-asked/step-06.png"
+          "file": "01-a-new-install-is-not-asked/step-03.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "01-a-new-install-is-not-asked/step-04.png"
+        },
+        {
+          "action": "click at 234,647",
+          "file": "01-a-new-install-is-not-asked/step-05.png"
         },
         {
           "action": "click at 160,641",
+          "file": "01-a-new-install-is-not-asked/step-06.png"
+        },
+        {
+          "action": "click at 234,647",
           "file": "01-a-new-install-is-not-asked/step-07.png"
         },
         {
-          "action": "1.1 s after click at 160,641",
+          "action": "1.1 s after click at 234,647",
           "file": "01-a-new-install-is-not-asked/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 159,378",
+          "action": "2.1 s after click at 234,647",
           "file": "01-a-new-install-is-not-asked/step-09.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,378",
+          "action": "3.1 s after click at 234,647",
           "file": "01-a-new-install-is-not-asked/step-10.png",
           "watched": true
         },
         {
-          "action": "click at 234,647",
+          "action": "4.1 s after click at 234,647",
           "file": "01-a-new-install-is-not-asked/step-11.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,641",
-          "file": "01-a-new-install-is-not-asked/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,641",
-          "file": "01-a-new-install-is-not-asked/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-19.png",
-          "watched": true
-        },
-        {
           "action": "5.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 234,647",
-          "file": "01-a-new-install-is-not-asked/step-21.png",
+          "file": "01-a-new-install-is-not-asked/step-12.png",
           "watched": true
         }
       ]
