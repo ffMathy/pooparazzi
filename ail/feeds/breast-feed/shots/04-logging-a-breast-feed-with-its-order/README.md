@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with its order
 
-✅ **Holds.** After tapping Log feed the sheet closed, and no receipt appeared on any of the screens watched for 5 seconds or on the screen now. The Lamp reads "Last fed", "20 m" and "9:46 AM · Left → Right", matching the sheet's time of 9:46 AM (20 minutes before 10:06 AM).
+✅ **Holds.** After one tap on Log feed the sheet closed, and none of the 10 screens watched over about 5 s showed a receipt. The Lamp reads "Last fed", "20 m", "2:51 PM · Left → Right", and the screen reader says "Last feed, breast, left then right, 20 minutes ago, at 2:51 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And the Lamp reads "Last fed" 20 minutes ago, with the feed's time and "Left →
 **Test data**
 
 - a new US install with no feeds, onboarding skipped
-- a breast feed at 9:46 AM, nudged back 20 minutes from 10:06 AM (-15m, -5m), with Left and then Right ticked
+- a breast feed at 2:51 PM, nudged back 20 minutes from 3:11 PM (-15m, -5m), with Left and then Right ticked
 
 **Steps** (20)
 
@@ -47,8 +47,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 160,431<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 160,431">
 
-9. after: click at 87,566<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 87,566">
+9. after: click at 86,566<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 86,566">
 
 10. after: click at 231,566<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 231,566">

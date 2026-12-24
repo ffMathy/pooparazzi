@@ -1,6 +1,6 @@
 # BottleFeed · picking the contents and the amount
 
-✅ **Holds.** On the UK phone's Bottle step, Formula is picked (filled, with a check). Sliding the amount to 12 steps made it read "120 ml" (seen on the screen before the last drag), and with the thumb at the slider's end it now reads "300 ml".
+✅ **Holds.** On a UK phone in the Bottle step, Formula was picked (filled, with a check) and with the slider at 12 steps the amount read "120 ml". With the slider now at its end the amount reads "300 ml", and Formula is still picked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And at the slider's end the amount reads "300 ml"
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,12 +28,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 216,473<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 216,473">
 
-3. after: drag from 22,592 to 129,592<br>
-   <img src="step-03.png" width="512" alt="step 3: after: drag from 22,592 to 129,592">
+3. after: drag from 22,592 to 130,592<br>
+   <img src="step-03.png" width="512" alt="step 3: after: drag from 22,592 to 130,592">
 
-4. after: drag from 115,592 to 146,592<br>
-   <img src="step-04.png" width="512" alt="step 4: after: drag from 115,592 to 146,592">
+4. after: click at 133,592<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 133,592">
 
-**The screen it ended on**, after: drag from 133,592 to 312,592
+5. after: drag from 133,592 to 300,592<br>
+   <img src="step-05.png" width="512" alt="step 5: after: drag from 133,592 to 300,592">
+
+**The screen it ended on**, after: drag from 282,592 to 316,592
 
 <img src="final.png" width="512" alt="picking the contents and the amount: the final screen">
