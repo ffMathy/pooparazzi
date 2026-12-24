@@ -258,13 +258,18 @@ internal class SystemUi(
      * wait goes by the main looper's clock, which stands still while it waits on the main thread). So for the move the
      * activity has the scenario's intent again, and its own back after.
      */
-    private fun moveApp(state: Lifecycle.State) {
+    private fun moveApp(state: Lifecycle.State) = asLaunched { scenario.moveToState(state) }
+
+    /** The app closed for good, at the end of an install: the same wait, for its activity to be destroyed. */
+    fun closeApp() = asLaunched { scenario.close() }
+
+    private fun asLaunched(move: () -> Unit) {
         val launched = ActivityScenario::class.java.getDeclaredField("startActivityIntent").apply { isAccessible = true }.get(scenario) as Intent
         val activity = activity()
         val own = activity?.intent
         if (activity != null && own != null && !own.filterEquals(launched)) activity.intent = launched
         try {
-            scenario.moveToState(state)
+            move()
         } finally {
             if (activity != null && own != null) activity.intent = own
         }

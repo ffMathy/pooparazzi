@@ -152,7 +152,7 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
                     throw e
                 }
             } finally {
-                runCatching { system.scenario.close() }
+                runCatching { system.closeApp() }
             }
         } finally {
             // As the app's tests do between installs.
