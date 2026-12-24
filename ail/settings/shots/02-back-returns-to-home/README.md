@@ -1,6 +1,6 @@
 # Settings · back returns to home
 
-✅ **Holds.** Settings was opened from Home with the settings icon. After one tap on its Back arrow, Settings faded out and Home shows again: the title "Baby" with the History, Statistics and Settings icons, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings is left on the screen or in the screen reader's list.
+✅ **Holds.** After tapping the Back arrow once in Settings (opened from Home), Home shows again: "Baby" with the History, Statistics and Settings icons, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. The screen reader list also reads only Home's items, and Settings is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then Home shows again
 
 **Test data**
 
-- a fresh US install with its first run and welcome tour skipped, and nothing logged
+- a new US install with its first run and welcome tour skipped, nothing logged
 
-**Steps** (10)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,21 +36,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 289,27<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: wait 2 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
 
-7. 👁 watched, 0.6 s after click at 26,27<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 26,27">
+7. after: click at 26,27<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 26,27">
 
-8. 👁 watched, 1.2 s after click at 26,27<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.2 s after click at 26,27">
-
-9. 👁 watched, 1.7 s after click at 26,27<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.7 s after click at 26,27">
-
-10. 👁 watched, 2.2 s after click at 26,27<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.2 s after click at 26,27">
-
-**The screen it ended on**, after: click at 26,27
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="back returns to home: the final screen">

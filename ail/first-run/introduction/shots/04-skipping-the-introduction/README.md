@@ -1,6 +1,6 @@
 # Introduction · skipping the introduction
 
-✅ **Holds.** On a fresh install, tapping Skip on the first run's introduction at "Page 3 of 6" (Feeds and diapers) opened Home: it shows "Baby", "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** After tapping Skip once on the third page ("Feeds and diapers") of the first run's introduction, Home shows: the "Baby" header with History, Statistics and Settings, "Last fed – No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then Home shows
 
 **Test data**
 
-- a fresh install (New: US) with no logs, with Your baby passed by "Skip for now"
+- a fresh US install with no logs, with "Your baby" skipped using "Skip for now"
+- the first run's introduction stepped to its third page with two taps on Next
 
 **Steps** (8)
 

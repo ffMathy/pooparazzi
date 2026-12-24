@@ -7,14 +7,17 @@
       "file": "01-the-sections-of-settings/final.png",
       "doc": "01-the-sections-of-settings/README.md",
       "ok": true,
-      "why": "Tapping Settings on Home opened a screen titled \"Settings\" with a Back arrow. Scrolling down it showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows \"Made with ❤️ by a father in Aarhus, Denmark\", \"Pooparazzi is open source\", and the GitHub and LinkedIn icons, which the TalkBack list reads as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
+      "why": "After one tap on Settings from Home, the screen read \"Settings\" with a Back arrow. Scrolling down showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows \"Made with ❤️ by a father in Aarhus, Denmark\" and \"Pooparazzi is open source\", then the GitHub and LinkedIn logos, which the TalkBack list reads as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
+      "data": [
+        "a new install (New: US) with no logs, its first run skipped, on Home"
+      ],
       "steps": [
         {
           "action": "click at 289,27",
           "file": "01-the-sections-of-settings/step-01.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "wait 1.5 s",
           "file": "01-the-sections-of-settings/step-02.png"
         },
         {
@@ -22,8 +25,12 @@
           "file": "01-the-sections-of-settings/step-03.png"
         },
         {
-          "action": "scroll down at 500,120",
+          "action": "scroll down at 160,500",
           "file": "01-the-sections-of-settings/step-04.png"
+        },
+        {
+          "action": "scroll down at 640,120",
+          "file": "01-the-sections-of-settings/step-05.png"
         }
       ]
     },
@@ -33,9 +40,9 @@
       "file": "02-back-returns-to-home/final.png",
       "doc": "02-back-returns-to-home/README.md",
       "ok": true,
-      "why": "Settings was opened from Home with the settings icon. After one tap on its Back arrow, Settings faded out and Home shows again: the title \"Baby\" with the History, Statistics and Settings icons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings is left on the screen or in the screen reader's list.",
+      "why": "After tapping the Back arrow once in Settings (opened from Home), Home shows again: \"Baby\" with the History, Statistics and Settings icons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. The screen reader list also reads only Home's items, and Settings is gone.",
       "data": [
-        "a fresh US install with its first run and welcome tour skipped, and nothing logged"
+        "a new US install with its first run and welcome tour skipped, nothing logged"
       ],
       "steps": [
         {
@@ -55,7 +62,7 @@
           "file": "02-back-returns-to-home/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 2 s",
           "file": "02-back-returns-to-home/step-05.png"
         },
         {
@@ -63,24 +70,8 @@
           "file": "02-back-returns-to-home/step-06.png"
         },
         {
-          "action": "0.6 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-10.png",
-          "watched": true
+          "action": "wait 2 s",
+          "file": "02-back-returns-to-home/step-07.png"
         }
       ]
     }

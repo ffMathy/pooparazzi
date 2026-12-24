@@ -1,6 +1,6 @@
 # Introduction · the six pages
 
-✅ **Holds.** Tapping Next five times from the first page showed, in order, "Welcome to Pooparazzi", "Sleep", "Feeds and diapers", "Fix anything", "What comes next" and "Always at hand", each with its paragraph, and the dots read "Page 1 of 6" through "Page 6 of 6". The last page shows "Get started" where Next was, with Back under it, and no Skip on the screen or in the screen reader's list.
+✅ **Holds.** Tapping Next five times showed, in order, "Welcome to Pooparazzi", "Sleep", "Feeds and diapers", "Fix anything", "What comes next" and "Always at hand", each with its paragraph, and the dots read "Page 1 of 6" to "Page 6 of 6". The last page shows "Get started" in place of Next, and no Skip on the screen or in the screen reader's list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

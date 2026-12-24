@@ -1,6 +1,6 @@
 # Introduction · back turns to the page before
 
-✅ **Holds.** From the second page, "Sleep" (Page 2 of 6), one tap on Back turned to the first page: the heading reads "Welcome to Pooparazzi" with its paragraph, the screen reader reads "Page 1 of 6", and the first dot is the wide one.
+✅ **Holds.** From the second page, "Sleep", tapping Back once turned to the first page: the heading reads "Welcome to Pooparazzi" with its paragraph, the first dot is the current one, and the screen reader reads "Page 1 of 6" with Back disabled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the first page, "Welcome to Pooparazzi", shows again
 
 **Test data**
 
-- the introduction opened from Settings &gt; About &gt; Introduction, then Next tapped once to reach "Sleep"
+- nothing typed or made beyond what the steps below show
 
 **Steps** (6)
 
@@ -27,14 +27,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: scroll down at 159,450<br>
-   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 159,450">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: click at 159,312<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,312">
+4. after: scroll down at 160,500<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 160,500">
 
-5. after: wait 1 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
+5. after: click at 150,312<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 150,312">
 
 6. after: click at 159,605<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,605">
