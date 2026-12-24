@@ -1,6 +1,6 @@
 # AddPastEntry · a time that hasn't happened yet offers yesterday
 
-✅ **Holds.** With the past feed's time set to 11:43 PM today, the sheet read "11:43 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping it moved the day chip to "Yesterday" and enabled Save. After Save, History on "Yesterday · Tue 22 Dec" lists "Breast" at 11:43 PM, with 1 feed counted.
+✅ **Holds.** With the past feed's time set to 2:40 PM (later today, the phone's time being about 2:55 AM), the sheet read "2:40 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping it moved the day chip to "Yesterday" and enabled Save. After Save, History's "Yesterday · Wed 23 Dec" shows 1 feed and lists "Breast" at 2:40 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the 
 
 **Test data**
 
-- a new US install with onboarding skipped and nothing logged
-- a past Breast feed set to 11:43 PM today (later than the phone's time, about 7:57 PM), then moved to yesterday with Use yesterday and saved
+- a new US install with nothing logged, onboarding skipped
+- a past Breast feed set to 2:40 PM today, then moved to yesterday (Wed 23 Dec) with Use yesterday and saved
 
-**Steps** (12)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,23 +41,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 146,305<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 146,305">
+7. after: click at 148,305<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 148,305">
 
-8. after: click at 118,162<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 118,162">
+8. after: click at 252,83<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 252,83">
 
 9. after: click at 250,377<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 250,377">
 
-10. after: scroll down at 160,480<br>
-   <img src="step-10.png" width="512" alt="step 10: after: scroll down at 160,480">
+10. after: click at 244,575<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 244,575">
 
-11. after: click at 244,552<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 244,552">
-
-12. after: click at 234,615<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 234,615">
+11. after: click at 233,615<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 233,615">
 
 **The screen it ended on**, after: click at 36,78
 

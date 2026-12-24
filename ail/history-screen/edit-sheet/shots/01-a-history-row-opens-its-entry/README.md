@@ -1,6 +1,6 @@
 # EditSheet · a History row opens its entry
 
-✅ **Holds.** Tapping the sleep row on yesterday opened "Edit sleep" with Delete, on "Yesterday · Tue 22 Dec" (the app's now is Wed 23 Dec). Fell asleep reads "Yesterday" and 1:00 PM, Woke up reads "Yesterday" and 2:00 PM, each with −5m, −1m, +1m and +5m. Below is "Duration 1h 00m", then Cancel and Save.
+✅ **Holds.** Tapping the sleep row on yesterday opened "Edit sleep" with Delete, on "Yesterday · Wed 23 Dec" (the phone's date is Thu 24 Dec). Fell asleep reads "Yesterday" and 1:00 PM, Woke up reads "Yesterday" and 2:00 PM, each with −5m, −1m, +1m and +5m. Below them it reads "Duration 1h 00m", then Cancel and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And it reads "Duration 1h 00m", then Cancel and Save
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a sleep yesterday (Tue 22 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install
+- a sleep yesterday (Wed 23 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install
 
 **Steps** (7)
 
@@ -42,8 +42,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. after: click at 36,78<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
+7. after: click at 36,79<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 36,79">
 
 **The screen it ended on**, after: click at 159,298
 
