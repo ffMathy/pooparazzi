@@ -7,9 +7,9 @@
       "file": "01-what-about-offers/final.png",
       "doc": "01-what-about-offers/README.md",
       "ok": true,
-      "why": "On a fresh install, Settings › About shows \"Pooparazzi\" over \"Version 0.1.0\", then the rows in order: \"Introduction\" (\"How to use Pooparazzi, step by step\"), \"Privacy policy\" (\"What is stored, where, and your rights\"), \"Download my data\" (\"The whole log and the babies' names as a ZIP file\"), \"Import data\" (\"Merge a downloaded ZIP file into the log\") and \"Font licences\" (\"Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1\").",
+      "why": "On a new install, Settings › About reads \"Pooparazzi\" and \"Version 0.1.0\", followed in order by \"Introduction\" (\"How to use Pooparazzi, step by step\"), \"Privacy policy\" (\"What is stored, where, and your rights\"), \"Download my data\" (\"The whole log and the babies' names as a ZIP file\"), \"Import data\" (\"Merge a downloaded ZIP file into the log\") and \"Font licences\" (\"Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1\").",
       "data": [
-        "a new install of the app (New: US), with the introduction skipped and nothing logged"
+        "a fresh US install with the introduction skipped and no baby or entries added"
       ],
       "steps": [
         {
@@ -29,7 +29,7 @@
           "file": "01-what-about-offers/step-04.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,400",
           "file": "01-what-about-offers/step-05.png"
         }
       ]
@@ -40,14 +40,14 @@
       "file": "02-the-font-licences/final.png",
       "doc": "02-the-font-licences/README.md",
       "ok": true,
-      "why": "Tapping \"Font licences\" opened a screen titled \"Font licences\" showing \"Google Sans Flex\" with its licence starting \"Copyright 2015 The Google Sans Flex Authors\", and further down \"Atkinson Hyperlegible Next\" with its own licence. After tapping Back, the screen titled \"Settings\" shows again, at the About section.",
+      "why": "Tapping \"Font licences\" opened a screen titled \"Font licences\" showing \"Google Sans Flex\" with its licence, starting \"Copyright 2015 The Google Sans Flex Authors\". Further down was \"Atkinson Hyperlegible Next\" with its own copyright line and licence. After one tap on Back, the screen is titled \"Settings\" again, with the About rows including \"Font licences\".",
       "steps": [
         {
-          "action": "click at 150,531",
+          "action": "wait 1.5 s",
           "file": "02-the-font-licences/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "scroll down at 160,450",
           "file": "02-the-font-licences/step-02.png"
         },
         {
@@ -55,24 +55,12 @@
           "file": "02-the-font-licences/step-03.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "click at 26,27",
           "file": "02-the-font-licences/step-04.png"
         },
         {
-          "action": "scroll up at 160,450",
-          "file": "02-the-font-licences/step-05.png"
-        },
-        {
-          "action": "scroll up at 160,450",
-          "file": "02-the-font-licences/step-06.png"
-        },
-        {
-          "action": "click at 26,27",
-          "file": "02-the-font-licences/step-07.png"
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "02-the-font-licences/step-08.png"
+          "file": "02-the-font-licences/step-05.png"
         }
       ]
     }

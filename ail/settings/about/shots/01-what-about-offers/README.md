@@ -1,6 +1,6 @@
 # About · what about offers
 
-✅ **Holds.** On a fresh install, Settings › About shows "Pooparazzi" over "Version 0.1.0", then the rows in order: "Introduction" ("How to use Pooparazzi, step by step"), "Privacy policy" ("What is stored, where, and your rights"), "Download my data" ("The whole log and the babies' names as a ZIP file"), "Import data" ("Merge a downloaded ZIP file into the log") and "Font licences" ("Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1").
+✅ **Holds.** On a new install, Settings › About reads "Pooparazzi" and "Version 0.1.0", followed in order by "Introduction" ("How to use Pooparazzi, step by step"), "Privacy policy" ("What is stored, where, and your rights"), "Download my data" ("The whole log and the babies' names as a ZIP file"), "Import data" ("Merge a downloaded ZIP file into the log") and "Font licences" ("Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And its rows read "Introduction" ("How to use Pooparazzi, step by step"), "Priva
 
 **Test data**
 
-- a new install of the app (New: US), with the introduction skipped and nothing logged
+- a fresh US install with the introduction skipped and no baby or entries added
 
 **Steps** (5)
 
@@ -36,6 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 289,27<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-**The screen it ended on**, after: scroll down at 160,500
+**The screen it ended on**, after: scroll down at 160,400
 
 <img src="final.png" width="512" alt="what about offers: the final screen">
