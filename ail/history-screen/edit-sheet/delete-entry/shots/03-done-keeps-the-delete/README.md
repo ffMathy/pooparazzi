@@ -1,6 +1,6 @@
 # DeleteEntry · Done keeps the delete
 
-✅ **Holds.** After tapping Done on the "Feed deleted" receipt, the receipt sheet is closed (only Home shows, and the screen reader lists no receipt items) and the Lamp still reads "No feeds yet", with 0 feeds today; this held on every watched screen.
+✅ **Holds.** After tapping Done on the "Feed deleted" receipt, the receipt is closed (Home shows with no sheet over it) and the Lamp still reads "No feeds yet"; Today shows 0 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,32 +15,20 @@ Then the receipt closes and the Lamp still reads "No feeds yet"
 
 **Test data**
 
-- a feed logged 15 minutes ago (Thu 24 Dec 02:58) with Just the time, deleted from the Lamp's edit sheet
+- a feed (Just the time) logged 15 minutes ago, at 06:17 on Thu 24 Dec, then deleted from the Lamp's edit sheet
 
-**Steps** (7)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 161,182<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 161,182">
+2. after: click at 162,182<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 162,182">
 
 3. after: click at 263,59<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 263,59">
-
-4. 👁 watched, 0.6 s after click at 234,648<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click at 234,648">
-
-5. 👁 watched, 1.1 s after click at 234,648<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 234,648">
-
-6. 👁 watched, 1.6 s after click at 234,648<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.6 s after click at 234,648">
-
-7. 👁 watched, 2.1 s after click at 234,648<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 234,648">
 
 **The screen it ended on**, after: click at 234,648
 
