@@ -1,6 +1,6 @@
 # DanishPhone · settings on a danish phone
 
-✅ **Holds.** After skipping the introduction and the baby screen, Indstillinger opened. Scrolling through it showed the sections "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" and "Om". The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." The footer now reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er open source".
+✅ **Holds.** On a fresh Danish install with the first run skipped, Indstillinger shows the sections "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" and "Om" (seen while scrolling from top to bottom). The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." The footer reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er open source".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,30 +17,54 @@ And the footer reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er op
 
 **Test data**
 
-- a fresh install on a Danish phone, with the introduction and the baby screen skipped
+- a fresh install on a phone set to Danish, with the Dit barn screen and the introduction skipped
 
-**Steps** (6)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 528,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 528,712">
+2. 👁 watched, 3.1 s after click at 464,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.1 s after click at 464,712">
 
-3. after: click at 159,431<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,431">
+3. 👁 watched, 6.1 s after click at 464,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 6.1 s after click at 464,712">
 
-4. after: click at 266,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 266,22">
+4. 👁 watched, click at 159,431<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 159,431">
 
-5. after: click at 289,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
+5. 👁 watched, 1.1 s after click at 159,431<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 159,431">
 
-6. after: scroll down at 160,500<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 160,500">
+6. 👁 watched, click at 266,23<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 266,23">
 
-**The screen it ended on**, after: scroll down at 160,500
+7. 👁 watched, 1.1 s after click at 266,23<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 266,23">
+
+8. 👁 watched, click at 289,26<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 289,26">
+
+9. 👁 watched, 1.1 s after click at 289,26<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 289,26">
+
+10. 👁 watched, scroll down at 159,500<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, scroll down at 159,500">
+
+11. 👁 watched, 0.6 s after scroll down at 159,500<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after scroll down at 159,500">
+
+12. 👁 watched, scroll down at 159,500<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, scroll down at 159,500">
+
+13. 👁 watched, 0.6 s after scroll down at 159,500<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after scroll down at 159,500">
+
+14. 👁 watched, 1.1 s after scroll down at 159,500<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after scroll down at 159,500">
+
+**The screen it ended on**, after: click at 464,712
 
 <img src="final.png" width="512" alt="settings on a danish phone: the final screen">

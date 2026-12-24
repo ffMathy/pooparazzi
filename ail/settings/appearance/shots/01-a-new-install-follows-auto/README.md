@@ -1,6 +1,6 @@
 # Appearance · a new install follows auto
 
-✅ **Holds.** After a new install (New: US), with the first run skipped, Settings shows Appearance as three segments: "Auto", "Night" and "Day". Auto is chosen: it is filled and has a check before its label. Under the group it reads "Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme."
+✅ **Holds.** On a new install with the first run skipped, Settings shows Appearance with Auto, Night and Day; Auto is the filled segment with a check, the other two are not. Under it: "Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,15 +25,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 363,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 363,712">
+2. after: click at 160,429<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 288,23<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 288,22<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,22">
+4. after: click at 289,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 289,27">
 
-**The screen it ended on**, after: click at 289,27
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a new install follows auto: the final screen">
