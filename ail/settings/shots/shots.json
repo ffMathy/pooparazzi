@@ -7,47 +7,23 @@
       "file": "01-the-sections-of-settings/final.png",
       "doc": "01-the-sections-of-settings/README.md",
       "ok": true,
-      "why": "I opened Settings from Home after a new install with the first run skipped. The screen-reader list reads, top to bottom: Back, \"Settings\", then the section headings Account, Baby, Appearance, Language, Watch, Notifications and About, in that order. At the very bottom it reads \"Made with ❤ by a father in Aarhus, Denmark\", \"Pooparazzi is open source\", \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\". The screen shows the \"Settings\" title with the back arrow.",
+      "why": "Tapping Settings on Home opened a screen titled \"Settings\" with a Back arrow. Scrolling down it showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows \"Made with ❤️ by a father in Aarhus, Denmark\", \"Pooparazzi is open source\", and the GitHub and LinkedIn icons, which the TalkBack list reads as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 289,27",
           "file": "01-the-sections-of-settings/step-01.png"
         },
         {
-          "action": "click at 159,429",
+          "action": "scroll down at 160,500",
           "file": "01-the-sections-of-settings/step-02.png"
         },
         {
-          "action": "click at 288,22",
+          "action": "scroll down at 160,500",
           "file": "01-the-sections-of-settings/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "scroll down at 500,120",
           "file": "01-the-sections-of-settings/step-04.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-the-sections-of-settings/step-05.png"
-        },
-        {
-          "action": "scroll down at 640,140",
-          "file": "01-the-sections-of-settings/step-06.png"
-        },
-        {
-          "action": "scroll down at 640,140",
-          "file": "01-the-sections-of-settings/step-07.png"
-        },
-        {
-          "action": "scroll down at 640,140",
-          "file": "01-the-sections-of-settings/step-08.png"
-        },
-        {
-          "action": "scroll up at 640,140",
-          "file": "01-the-sections-of-settings/step-09.png"
-        },
-        {
-          "action": "scroll up at 640,140",
-          "file": "01-the-sections-of-settings/step-10.png"
         }
       ]
     },
@@ -57,19 +33,54 @@
       "file": "02-back-returns-to-home/final.png",
       "doc": "02-back-returns-to-home/README.md",
       "ok": true,
-      "why": "After Settings was opened from Home's Settings button and Back was tapped once, Home shows again: the \"Baby\" title with the History, Statistics and Settings buttons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons.",
+      "why": "Settings was opened from Home with the settings icon. After one tap on its Back arrow, Settings faded out and Home shows again: the title \"Baby\" with the History, Statistics and Settings icons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings is left on the screen or in the screen reader's list.",
+      "data": [
+        "a fresh US install with its first run and welcome tour skipped, and nothing logged"
+      ],
       "steps": [
         {
-          "action": "click at 26,26",
+          "action": "click at 359,712",
           "file": "02-back-returns-to-home/step-01.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 160,429",
           "file": "02-back-returns-to-home/step-02.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 288,23",
           "file": "02-back-returns-to-home/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-back-returns-to-home/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-back-returns-to-home/step-05.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "02-back-returns-to-home/step-06.png"
+        },
+        {
+          "action": "0.6 s after click at 26,27",
+          "file": "02-back-returns-to-home/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 26,27",
+          "file": "02-back-returns-to-home/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 26,27",
+          "file": "02-back-returns-to-home/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 26,27",
+          "file": "02-back-returns-to-home/step-10.png",
+          "watched": true
         }
       ]
     }

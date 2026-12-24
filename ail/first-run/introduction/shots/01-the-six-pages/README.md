@@ -1,6 +1,6 @@
 # Introduction · the six pages
 
-✅ **Holds.** Opened from Settings › About › Introduction on "Welcome to Pooparazzi" (Page 1 of 6). Five Next taps stepped through "Sleep", "Feeds and diapers", "Fix anything" and "What comes next" to "Always at hand", each with its paragraph and the dots reading Page n of 6. The last page reads "Always at hand" with its paragraph "Add a widget to your home screen, … Settings › About." and TalkBack reads "Page 6 of 6". It offers a "Get started" button in place of Next, with Back under it, and shows no Skip at the top.
+✅ **Holds.** Tapping Next five times from the first page showed, in order, "Welcome to Pooparazzi", "Sleep", "Feeds and diapers", "Fix anything", "What comes next" and "Always at hand", each with its paragraph, and the dots read "Page 1 of 6" through "Page 6 of 6". The last page shows "Get started" where Next was, with Back under it, and no Skip on the screen or in the screen reader's list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,36 +19,27 @@ And the last page offers "Get started" in place of Next, and no Skip
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (9)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 289,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 289,26">
+2. after: click at 160,429<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: scroll down at 159,500<br>
-   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 159,500">
+3. after: click at 159,605<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,605">
 
-4. after: click at 159,587<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,587">
+4. after: click at 159,605<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,605">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: click at 159,605<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,605">
 
 6. after: click at 159,605<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,605">
-
-7. after: click at 159,605<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,605">
-
-8. after: click at 159,605<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,605">
-
-9. after: click at 159,605<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 159,605">
 
 **The screen it ended on**, after: click at 159,605
 
