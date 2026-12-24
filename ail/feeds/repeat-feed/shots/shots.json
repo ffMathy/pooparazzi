@@ -7,10 +7,10 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": true,
-      "why": "Feed was tapped again about 3.4 s after the first tap on Feed, and Food was chosen. The notice then showed \"Food\" over \"Already logged at 7:07 PM\", the first feed's time, in place of Today (seen on the two screens before this one). About two seconds later the notice is gone, and Today is back showing 1 feed, with the last feed still Food at 7:07 PM.",
+      "why": "After Feed was tapped again within 5 s of the first Feed tap and Food was tapped, the notice read \"Food\" over \"Already logged at 2:00 AM\", the first feed's time, in place of Today. After stepping the clock about 2 s, the notice is gone and Today shows again with \"1 feed\" (the screen reader says \"Today: 1 feed, 0 pee, 0 poop\").",
       "data": [
-        "one Food feed logged from the Feed sheet at 7:07 PM on a freshly installed app with no earlier feeds",
-        "a second Food tap from a Feed sheet opened about 3.4 s after the first, which was refused as a repeat"
+        "a Food feed logged from the Feed sheet at 2:00 AM on a new US phone",
+        "a second Food feed tried from the Feed sheet within 5 s of the first, refused as a repeat"
       ],
       "steps": [
         {
@@ -18,7 +18,7 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "wait 2 s",
           "file": "01-the-same-feed-again-within-five-seconds/step-02.png"
         },
         {
@@ -53,11 +53,11 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After Food, Feed was tapped again about 3.4-4.25 s after the first tap on Feed (clock stepped at 0.85 s a step), then Just the time. No notice shows: Today is in its usual place, with no \"Already logged at\" on the screen or in the screen reader's list. Today reads \"2 feeds\", up from 1 before the second feed.",
+      "why": "After Food was logged, Feed was tapped again about 3.4 s after the first tap (stepped clock) and Just the time was chosen. No \"Already logged at\" notice showed on any watched screen or shows now: Today stays in its place and reads \"2 feeds\", and the screen reader list says \"Today: 2 feeds\".",
       "data": [
-        "a fresh install (New: US), onboarding skipped, with 0 feeds",
-        "a Food feed logged from the Feed sheet at about 7:08 PM",
-        "a Just the time feed logged from a Feed sheet opened about 3.4-4.25 s after the first tap on Feed"
+        "a fresh US install with baby setup and welcome tour skipped",
+        "a Food feed logged from the Feed sheet at 2:01 AM",
+        "a Just the time feed logged from the Feed sheet at 2:01 AM, its sheet opened about 3.4 s after the first"
       ],
       "steps": [
         {
@@ -65,32 +65,73 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-01.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 160,429",
-          "file": "02-another-type-within-five-seconds-is-a-fe/step-02.png"
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png"
-        },
-        {
-          "action": "click at 710,712",
-          "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png"
-        },
-        {
-          "action": "click at 830,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-05.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "click at 710,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-06.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-07.png"
         },
         {
           "action": "click at 830,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-08.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-09.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-10.png"
+        },
+        {
+          "action": "0.6 s after click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,641",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-16.png",
+          "watched": true
         }
       ]
     }

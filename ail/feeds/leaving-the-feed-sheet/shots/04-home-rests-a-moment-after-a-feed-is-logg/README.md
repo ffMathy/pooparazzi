@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · Home rests a moment after a feed is logged
 
-✅ **Holds.** With Food just logged (Home reads "Last fed just now, 7:13 PM · Food"), tapping Feed at once after the sheet closed opened nothing, and nothing opened in the three 0.3 s steps that followed. Tapping Feed again about a second later opened the Feed sheet, which now shows "Feed 7:13 PM" with Breast, Bottle, Food and Just the time.
+✅ **Holds.** After Food was logged and the sheet closed, tapping Feed at once opened nothing: Home stayed as it was, and no sheet appeared during four further 0.3 s steps. Tapping Feed again about a second later opened the Feed sheet, which now shows "Feed 2:07 AM" with Breast, Bottle, Food and Just the time, over a Lamp reading "just now", "2:07 AM · Food".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And a second later Feed opens the sheet
 
 **Test data**
 
-- a feed logged with Food at 7:13 PM, just before the early Feed tap
+- a feed logged with Food at 2:07 AM, with the phone's clock stepped at 0.3 s a step
 
 **Steps** (6)
 
