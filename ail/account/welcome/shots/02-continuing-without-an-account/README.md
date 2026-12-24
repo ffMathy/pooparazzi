@@ -1,6 +1,6 @@
 # Welcome · continuing without an account
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After tapping "Continue without an account" on the Welcome, Your baby followed with the hint "Names and birth dates stay on this phone and your watch." After the rest of the first run (Skip for now, then Skip on the intro) Home opened, and Settings › Account now reads "Not signed in" ("Your log is only on this phone. Sign in to back it up.").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,24 @@ And after the first run, Home, with Settings › Account reading "Not signed in"
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (4)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="continuing without an account: the final screen">
+2. after: click at 159,298<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,298">
+
+3. after: click at 159,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,429">
+
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+
+**The screen it ended on**, after: click at 289,27
+
+<img src="final.png" width="512" alt="continuing without an account: the final screen">

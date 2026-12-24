@@ -821,11 +821,11 @@
       ]
     },
     "Welcome": {
-      "key": "056fbd0cad20a596cf44e1fcf877b5667d974f83765b605bd3f2c1d9d51f6356",
-      "e2e": [
-        "signing in on the welcome",
+      "key": "83fc6b5ff5c2f17e97a1426d8ee92796869d5e540ac1a6795462e8db27c6824a",
+      "tests": [
         "the welcome on a first run with backup",
-        "continuing without an account"
+        "continuing without an account",
+        "signing in on the welcome"
       ]
     },
     "WidgetReceipt": {
