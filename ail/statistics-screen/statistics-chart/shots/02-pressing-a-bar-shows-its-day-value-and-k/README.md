@@ -16,7 +16,7 @@ Then the dates make way for yesterday's short date and "· 2", the legend reads 
 **Test data**
 
 - poop diapers at 9:00 AM on 20, 21, 22 and 23 December (the last four days)
-- one more poop diaper at 1:00 PM yesterday, 23 December
+- one more poop diaper at 1:00 PM on 23 December (yesterday)
 
 **Steps** (2)
 

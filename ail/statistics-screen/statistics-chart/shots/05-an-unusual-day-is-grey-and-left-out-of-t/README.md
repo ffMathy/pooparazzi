@@ -1,6 +1,6 @@
 # StatisticsChart · an unusual day is grey and left out of the average
 
-✅ **Holds.** Sleep reads "1h 30m". The chart shows the "Unusual day" legend and the full note "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average." Yesterday's bar is grey. The spoken summary, read earlier in the TalkBack list, includes "1 day unlike the others is left out of the average." Pressing yesterday's bar reads "Wed 23 Dec · 5h 30m · Unusual".
+✅ **Holds.** Sleep read "1h 30m" with yesterday's bar whole in grey. The chart shows "Unusual day" and "Grey bars are days unlike the others, such as a half-logged day. They are left out of the average." The TalkBack list reads "1 day unlike the others is left out of the average." Pressing yesterday's bar reads "Wed 23 Dec · 5h 30m · Unusual".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,10 @@ And pressing yesterday's bar reads yesterday's short date, "· 5h 30m · Unusual
 **Test data**
 
 - typed “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”
-- sleeps from 12:00 PM to 1:30 PM on each of the last five days (19 to 23 December)
-- one more sleep from 3:00 PM to 7:00 PM yesterday (Wed 23 December)
+- sleeps from 12:00 PM to 1:30 PM on each of the last five days (Sat 19 to Wed 23 Dec)
+- another sleep from 3:00 PM to 7:00 PM yesterday (Wed 23 Dec)
 
-**Steps** (11)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,30 +35,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 956,497<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
 
-4. after: type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”">
+4. after: type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…” at 630,496<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…” at 630,496">
 
-5. 👁 watched, 3.7 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.7 s after click at 359,712">
+5. after: click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-6. 👁 watched, click at 247,27<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 247,27">
+6. after: click at 247,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 247,27">
 
-7. after: click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 359,712">
+7. after: wait 1.5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
 
 8. after: click at 160,471<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 160,471">
 
-9. after: scroll down at 640,130<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 640,130">
+9. after: scroll down at 160,560<br>
+   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,560">
 
-10. after: scroll up at 640,130<br>
-   <img src="step-10.png" width="512" alt="step 10: after: scroll up at 640,130">
+10. after: scroll down at 640,150<br>
+   <img src="step-10.png" width="512" alt="step 10: after: scroll down at 640,150">
 
-11. after: scroll down at 160,560<br>
-   <img src="step-11.png" width="512" alt="step 11: after: scroll down at 160,560">
-
-**The screen it ended on**, after: click at 285,370
+**The screen it ended on**, after: click at 285,85
 
 <img src="final.png" width="512" alt="an unusual day is grey and left out of the average: the final screen">

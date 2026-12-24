@@ -1,6 +1,6 @@
 # StatisticsScreen · Statistics before anything is logged
 
-✅ **Holds.** On a fresh install with nothing logged, tapping Statistics on Home opened a screen titled "Statistics" with a Back button and a History button (both listed as buttons by the screen reader), and it reads "Statistics start as soon as something is logged."
+✅ **Holds.** On a new install with nothing logged, tapping Statistics on Home opened a screen titled "Statistics" with a Back button and a History button (both listed as buttons by the screen reader), and it reads "Statistics start as soon as something is logged."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # TypicalDay · the usual time between feeds and the usual sleep
 
-✅ **Holds.** The Typical day card reads "Last 30 days", "By day" and "By night". Between feeds shows "3h 00m" over "3h 00m–3h 00m" by day and "–" by night. Sleep shows "1h 30m" over "1h 30m–1h 30m" by day and "–" by night. Between diapers and Awake show "–". The TalkBack list reads "Between feeds. By day: about 3 hours, usually 3 hours to 3 hours. By night: not logged."
+✅ **Holds.** The Typical day card reads "Last 30 days", "By day" and "By night". "Between feeds" shows "3h 00m" over "3h 00m–3h 00m" by day and "–" by night. "Sleep" shows "1h 30m" over "1h 30m–1h 30m" by day and "–" by night. "Between diapers" and "Awake" show "–" in both columns. The TalkBack list reads "Between feeds. By day: about 3 hours, usually 3 hours to 3 hours. By night: not logged."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,10 @@ And "Between feeds" is spoken "Between feeds. By day: about 3 hours, usually 3 h
 
 **Test data**
 
-- typed “feed 4d 08:00; feed 4d 11:00; sleep 4d …”
-- a feed at 8:00 AM and at 11:00 AM on each of the last four days (Sun 20 to Wed 23 Dec)
-- a sleep from 12:00 PM to 1:30 PM on each of the same four days
+- typed “feed 1d 08:00; feed 1d 11:00; sleep 1d …”
+- a feed at 8:00 AM on each of the last four days (1 to 4 days ago)
+- a feed at 11:00 AM on each of the last four days
+- a sleep from 12:00 PM to 1:30 PM on each of the last four days
 
 **Steps** (10)
 
@@ -29,20 +30,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 620,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 620,490">
+2. after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,489<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,489">
 
 3. 👁 watched, 3.7 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.7 s after click at 359,712">
 
-4. 👁 watched, click at 956,497<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 956,497">
+4. 👁 watched, click at 957,498<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 957,498">
 
 5. after: click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-6. after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 620,490<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “feed 4d 08:00; feed 4d 11:00; sleep 4d …” at 620,490">
+6. after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,497<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “feed 1d 08:00; feed 1d 11:00; sleep 1d …” at 630,497">
 
 7. 👁 watched, click at 247,27<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 247,27">
@@ -56,6 +57,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 359,712<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 359,712">
 
-**The screen it ended on**, after: scroll down at 620,150
+**The screen it ended on**, after: scroll down at 640,130
 
 <img src="final.png" width="512" alt="the usual time between feeds and the usual sleep: the final screen">
