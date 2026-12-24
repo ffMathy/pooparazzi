@@ -1,6 +1,6 @@
 # WatchDiaper · a plain change
 
-✅ **Holds.** After Save with nothing ticked, Logged read "Diaper at 1:09 PM", the time of the Diaper tap. Once Logged closed, with the watch's clock at 1:10, the Diaper row reads "1m" and is spoken "Diaper. Last diaper, diaper, 1 minute ago, at 1:09 PM", which is the change's age in clock minutes.
+✅ **Holds.** After Save with nothing ticked, Logged read "Diaper at 6:18 PM", the time of the Diaper tap (watched screens 1 to 10). Once Logged closed, the Diaper row reads "just now" with the clock still at 6:18, and is spoken "Diaper. Last diaper, diaper, just now, at 6:18 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And once Logged has closed, the Diaper row reads how long since the change in cl
 
 **Test data**
 
-- a plain diaper logged on the watch at 1:09 PM, with neither Pee nor Poop ticked
+- a plain diaper change logged on the watch at 6:18 PM, with neither Pee nor Poop ticked
 
-**Steps** (18)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -63,18 +63,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 14. 👁 watched, 6.1 s after click at 227,496<br>
    <img src="step-14.png" width="512" alt="step 14: 👁 watched, 6.1 s after click at 227,496">
-
-15. 👁 watched, 6.6 s after click at 227,496<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 6.6 s after click at 227,496">
-
-16. 👁 watched, 7.1 s after click at 227,496<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 7.1 s after click at 227,496">
-
-17. 👁 watched, 7.6 s after click at 227,496<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 7.6 s after click at 227,496">
-
-18. 👁 watched, 8.1 s after click at 227,496<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 8.1 s after click at 227,496">
 
 **The screen it ended on**, after: click at 227,496
 

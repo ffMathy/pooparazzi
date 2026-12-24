@@ -1,6 +1,6 @@
 # WatchDiaper · unticking poop keeps its choices hidden
 
-✅ **Holds.** After unticking and re-ticking Poop, the colours were back with Yellow still chosen. Unticked again, the colours were hidden, and Save showed Logged reading "Diaper at 1:09 PM" (the time of the Diaper tap), with no mention of poop or a colour; Main then reads "Diaper just now".
+✅ **Holds.** After unticking Poop and ticking it again, the colours were back with Yellow still chosen. Unticked again, Save showed Logged "Diaper at 6:17 PM", the time of the Diaper tap, with no mention of poop or a colour; Main then reads "Diaper 1m ago", spoken "Last diaper, diaper".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And unticked again, Save shows Logged "Diaper at" the time of the Diaper tap: a 
 
 **Test data**
 
-- a plain diaper change logged on the watch at 1:09 PM, after Poop with Yellow was chosen and Poop unticked
+- a plain diaper logged on the watch at 6:17 PM, after Poop was ticked with Yellow chosen and then unticked
 
 **Steps** (11)
 
@@ -31,8 +31,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 320,254<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 320,254">
 
-4. after: click at 102,412<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 102,412">
+4. after: click at 103,412<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 103,412">
 
 5. after: click at 320,254<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 320,254">

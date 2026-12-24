@@ -1,6 +1,6 @@
 # WatchSide · the side screen
 
-✅ **Holds.** After tapping Feed at 12:54 PM and then Breast, Side showed "Which side?" over "Breast · 12:54 PM", read by the screen reader as "Breast, 12:54 PM". Left and Right are both "not checked" checkboxes, and Save is a button. At rest the order line was not visible behind Save; after scrolling the list it reads "No side" under Right.
+✅ **Holds.** After one tap on Breast from Feed type ("Feed · 6:03 PM"), Side showed "Which side?" over "Breast · 6:03 PM", the time of the Feed tap, and the screen reader panel reads "Breast, 6:03 PM". Left and Right are both unticked ("not checked · checkbox") and Save is shown. At rest "No side" was hidden behind Save; once the list was scrolled, it shows under Right.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Left and Right are unticked, with Save; the order line under them reads "No 
 
 **Test data**
 
-- a Feed tap on the watch at 12:54 PM, then Breast, with nothing saved
+- a feed started from the watch's Main at 6:03 PM, taken as far as Side with Breast chosen, not saved
 
 **Steps** (4)
 
