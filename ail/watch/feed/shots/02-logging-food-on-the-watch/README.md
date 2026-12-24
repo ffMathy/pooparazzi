@@ -1,6 +1,6 @@
 # WatchFeed · logging food on the watch
 
-✅ **Holds.** After tapping Food on Feed type titled "Feed · 7:52 AM", Logged read "Food at 7:52 AM" with an Undo button. Once Logged closed, Main at 7:54 shows the Feed row as "2m", spoken "Feed. Last feed, food, 2 minutes ago, at 7:52 AM", which matches the clock minutes since the feed.
+✅ **Holds.** After tapping Food, Logged read "Food at 12:08 PM", the time of the Feed tap, with an Undo button. Once Logged closed by itself, the clock read 12:09 and Main's Feed row read "1m", the clock minutes since 12:08. It is spoken "Feed. Last feed, food, 1 minute ago, at 12:08 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And once Logged has closed, the Feed row reads how long since the feed in clock 
 
 **Test data**
 
-- a food feed logged on the watch at 7:52 AM, the time of the Feed tap
+- a new watch with no logs, then one food feed logged on the watch at 12:08 PM
 
 **Steps** (20)
 
@@ -25,14 +25,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 76,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
-3. after: click at 227,271<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
+3. 👁 watched, 0.6 s after click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.6 s after click at 227,271">
 
-4. after: click at 840,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 840,712">
+4. 👁 watched, click at 227,484<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 227,484">
 
 5. 👁 watched, 0.6 s after click at 227,484<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click at 227,484">
@@ -82,6 +82,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 20. 👁 watched, 8.1 s after click at 227,484<br>
    <img src="step-20.png" width="512" alt="step 20: 👁 watched, 8.1 s after click at 227,484">
 
-**The screen it ended on**, after: click at 227,484
+**The screen it ended on**, after: click at 227,271
 
 <img src="final.png" width="512" alt="logging food on the watch: the final screen">
