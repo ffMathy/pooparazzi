@@ -248,7 +248,7 @@
       ]
     },
     "FirstRun": {
-      "key": "1d1296189066716a973eceed930e690f651d4d293c2da8ccaf82a26d07923c92",
+      "key": "f1131f006f1879cb122e37b5f81ff73ab53effa38e5e1b0300dbedef4cb9bedd",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",

@@ -1,6 +1,6 @@
 # WatchLogged · tapping the background closes logged
 
-✅ **Holds.** With Logged up for a food feed and past its first second (Undo and the time enabled), one tap on the background brought Main back: the Feed row reads "just now" (spoken "Feed. Last feed, food, just now, at 12:04 AM") at 12:04, within the feed's minute. The clock was stepped, so the five-second timeout did not close it.
+✅ **Holds.** With Logged open for a food feed at 3:27 AM and its arc about a third drained (past its first second), one tap on the background closed it. Main was back on the first watched screen, well before the five-second window could run out. The Feed row reads "just now" with the watch at 3:27, and the screen reader reads "Last feed, food, just now, at 3:27 AM", so the feed was kept.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,51 +15,33 @@ Then Main is back, the Feed row reading how long since the feed in clock minutes
 
 **Test data**
 
-- a fresh watch (New watch) with one food feed logged on the watch at 12:04 AM
+- a food feed logged on the watch at 3:27 AM
 
-**Steps** (13)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 572,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
+2. 👁 watched, 0.3 s after wait 0.1 s<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 0.3 s after wait 0.1 s">
 
-3. after: click at 227,271<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
+3. 👁 watched, 0.6 s after wait 0.1 s<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.6 s after wait 0.1 s">
 
-4. 👁 watched, 0.6 s after click at 227,484<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click at 227,484">
+4. 👁 watched, 0.8 s after wait 0.1 s<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.8 s after wait 0.1 s">
 
-5. 👁 watched, 1.1 s after click at 227,484<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 227,484">
+5. 👁 watched, 1.1 s after wait 0.1 s<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after wait 0.1 s">
 
-6. 👁 watched, 1.6 s after click at 227,484<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.6 s after click at 227,484">
+6. 👁 watched, 1.3 s after wait 0.1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.3 s after wait 0.1 s">
 
-7. after: click at 227,484<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 227,484">
+7. 👁 watched, 1.5 s after wait 0.1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after wait 0.1 s">
 
-8. after: click at 841,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 841,712">
-
-9. after: click at 572,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 572,712">
-
-10. after: click at 841,712<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 841,712">
-
-11. after: click at 227,271<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 227,271">
-
-12. after: click at 227,484<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 227,484">
-
-13. after: click at 953,712<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 953,712">
-
-**The screen it ended on**, after: click at 90,250
+**The screen it ended on**, after: wait 0.1 s
 
 <img src="final.png" width="512" alt="tapping the background closes logged: the final screen">
