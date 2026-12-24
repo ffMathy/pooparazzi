@@ -1,6 +1,6 @@
 # RepeatDiaper · the same diaper again within five seconds
 
-✅ **Holds.** After the second pee was saved within five seconds of the first Diaper tap, the notice read "Pee" over "Already logged at 7:25 PM" (the first change's time) in place of Today. About two seconds later, on the stepped clock, the notice was gone and Today was back in its place, still counting 1 pee.
+✅ **Holds.** The second Diaper tap came about 4.25 s after the first, and a pee was saved again. The notice then showed "Pee" over "Already logged at 2:19 AM" in Today's place, the first change's time. It was still there one 0.85 s step later and gone by the step after that, about two seconds in all. Today is now back in its place, still counting 1 pee, and the last diaper is still Pee at 2:19 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And two seconds later the notice is gone, and Today is back in its place, still 
 
 **Test data**
 
-- a pee saved from the Diaper sheet at 7:25 PM
-- a second pee saved from the Diaper sheet within five seconds, refused as a repeat
+- a pee saved from the Diaper sheet at 2:19 AM on a newly installed app (US)
+- a second pee saved from the Diaper sheet, opened about 4.25 s after the first Diaper tap, which the app refused as a repeat
 
-**Steps** (16)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,41 +35,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 710,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
 
-5. after: wait 1 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
+5. after: click at 830,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 830,712">
 
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+6. after: click at 233,647<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 233,647">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+7. after: click at 830,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
 
-8. after: wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
+8. after: click at 830,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 830,712">
 
-9. after: wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
+9. after: click at 233,647<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 233,647">
 
-10. after: wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
-
-11. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 830,712">
-
-12. 👁 watched, 1.1 s after click at 830,712<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 830,712">
-
-13. 👁 watched, click at 830,712<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 830,712">
-
-14. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.6 s after click at 830,712">
-
-15. 👁 watched, 1.1 s after click at 830,712<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click at 830,712">
-
-16. 👁 watched, 1.6 s after click at 830,712<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.6 s after click at 830,712">
+10. after: click at 830,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
 
 **The screen it ended on**, after: click at 830,712
 
