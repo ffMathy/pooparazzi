@@ -1,6 +1,6 @@
 # Introduction · back on the first page can't be tapped
 
-✅ **Holds.** On the introduction's first page ("Welcome to Pooparazzi", "Page 1 of 6"), the screen reader lists "Skip · button" and "Next · button", both enabled, and "Back · button, disabled". Back is in the tree but invisible, and tapping its place under Next left the first page showing. I judged Skip and Next tappable from their enabled state and did not tap them.
+✅ **Holds.** On the introduction's first page ("Welcome to Pooparazzi", "Page 1 of 6"), the screen reader lists "Skip · button" and "Next · button" as enabled, and "Back · button, disabled". Tapping Back's place under Next left the app on page 1, and tapping Next turned to page 2, from which Back returned here. Skip is shown and enabled, but I did not tap it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then Skip and Next can be tapped, and Back is there but can't be tapped
 
 - a fresh US install, with Your baby skipped to reach the introduction's first page
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,6 +29,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-**The screen it ended on**, after: click at 160,658
+4. after: click at 160,605<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,605">
+
+**The screen it ended on**, after: click at 160,651
 
 <img src="final.png" width="512" alt="back on the first page can't be tapped: the final screen">

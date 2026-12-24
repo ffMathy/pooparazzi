@@ -1,6 +1,6 @@
 # FirstRun · a new install starts with your baby
 
-✅ **Holds.** After a fresh install with nothing logged, the app opened on "Your baby" (Name, Add birth date, Continue, Skip for now), not Home. All ten watched screens from 1.1 s on show the same page, with no question about an account or a backup before it.
+✅ **Holds.** After a fresh install (New: US, no logs), the app opened on "Your baby" (Name, Add birth date, Continue, Skip for now), not Home. None of the watched screens, from 1.1 s after the install to now, showed a question about an account or a backup.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And nothing about an account or a backup is asked first
 
 **Test data**
 
-- a fresh install on a US phone with nothing logged (New: US, with no logs, sample week or backup build)
+- a fresh install on a US phone with nothing logged
 
 **Steps** (11)
 

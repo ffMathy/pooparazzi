@@ -7,7 +7,10 @@
       "file": "01-what-your-baby-asks/final.png",
       "doc": "01-what-your-baby-asks/README.md",
       "ok": true,
-      "why": "After a new install the app opened on a screen reading \"Your baby\" over \"Both are optional. You can skip them now and add them later in Settings › Baby.\" It offers a Name field, \"Add birth date\", Continue and \"Skip for now\". It says \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
+      "why": "On a new install the app opens on \"Your baby\" over \"Both are optional. You can skip them now and add them later in Settings › Baby.\" It offers a Name field, \"Add birth date\", Continue and \"Skip for now\". It says \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
+      "data": [
+        "a new install on a US phone, with nothing logged"
+      ],
       "steps": [
         {
           "action": "click at 359,712",
@@ -46,14 +49,14 @@
       "file": "02-naming-the-baby-and-giving-a-birth-date/final.png",
       "doc": "02-naming-the-baby-and-giving-a-birth-date/README.md",
       "ok": true,
-      "why": "After typing Noa, picking today and tapping OK, the pill on Your baby read \"Born Dec 24, 2026\" (today). After Continue and skipping the introduction, Home's top bar read \"Noa\". Settings now shows the Name field with \"Noa\" and the same \"Born Dec 24, 2026\" pill.",
+      "why": "After picking today and tapping OK, the pill on Your baby read \"Born Dec 24, 2026\". After Continue and skipping the introduction, Home's top bar read \"Noa\". Settings now shows the Name field with \"Noa\" and the same \"Born Dec 24, 2026\" pill.",
       "data": [
         "typed “Noa”",
         "a baby named Noa, born today (Dec 24, 2026), entered on Your baby in a new install"
       ],
       "steps": [
         {
-          "action": "type “Noa” at 160,151",
+          "action": "type “Noa” at 159,151",
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-01.png"
         },
         {
@@ -69,7 +72,7 @@
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-04.png"
         },
         {
-          "action": "click at 160,376",
+          "action": "click at 159,376",
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-05.png"
         },
         {
@@ -79,10 +82,6 @@
         {
           "action": "click at 289,27",
           "file": "02-naming-the-baby-and-giving-a-birth-date/step-07.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-naming-the-baby-and-giving-a-birth-date/step-08.png"
         }
       ]
     },
@@ -92,7 +91,10 @@
       "file": "03-a-birth-date-can-t-be-in-the-future/final.png",
       "doc": "03-a-birth-date-can-t-be-in-the-future/README.md",
       "ok": true,
-      "why": "The open picker was titled \"Birth date\" and showed December 2026, the current month. Tapping tomorrow (Dec 25) selected nothing. After Cancel the picker closed and the pill on Your baby still reads \"Add birth date\".",
+      "why": "The picker opened from Your baby was titled \"Birth date\" and showed the current month, December 2026, with today (24) ringed. Tomorrow (25) was greyed out, and tapping it selected nothing. After tapping Cancel the picker closed and the pill still reads \"Add birth date\".",
+      "data": [
+        "a new install (US) on Your baby, with no name typed and no birth date picked"
+      ],
       "steps": [
         {
           "action": "click at 359,712",
@@ -104,12 +106,12 @@
           "watched": true
         },
         {
-          "action": "click at 83,204",
+          "action": "click at 84,204",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-03.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 83,204",
+          "action": "1.1 s after click at 84,204",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-04.png",
           "watched": true
         },
@@ -124,28 +126,18 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click at 238,321",
+          "action": "click at 216,438",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-07.png",
           "watched": true
         },
         {
-          "action": "click at 216,438",
+          "action": "0.6 s after click at 216,438",
           "file": "03-a-birth-date-can-t-be-in-the-future/step-08.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 216,438",
-          "file": "03-a-birth-date-can-t-be-in-the-future/step-09.png",
-          "watched": true
-        },
-        {
           "action": "1.1 s after click at 216,438",
-          "file": "03-a-birth-date-can-t-be-in-the-future/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 216,438",
-          "file": "03-a-birth-date-can-t-be-in-the-future/step-11.png",
+          "file": "03-a-birth-date-can-t-be-in-the-future/step-09.png",
           "watched": true
         }
       ]
@@ -156,13 +148,10 @@
       "file": "04-continuing-with-nothing-given/final.png",
       "doc": "04-continuing-with-nothing-given/README.md",
       "ok": true,
-      "why": "After tapping Continue on Your baby with no name or date given, the introduction appeared (Welcome to Pooparazzi, page 1 of 6). After skipping it, Home shows and its top bar reads \"Baby\", which the screen reader list confirms.",
-      "data": [
-        "a new US install with no baby name and no birth date given"
-      ],
+      "why": "On a new install, tapping Continue on Your baby with no name or birth date led to the introduction (\"Welcome to Pooparazzi\", page 1 of 6). After skipping it, Home shows and its top bar reads \"Baby\".",
       "steps": [
         {
-          "action": "click at 358,712",
+          "action": "click at 359,712",
           "file": "04-continuing-with-nothing-given/step-01.png"
         },
         {
@@ -181,10 +170,10 @@
       "file": "05-going-back-skips-your-baby/final.png",
       "doc": "05-going-back-skips-your-baby/README.md",
       "ok": true,
-      "why": "With \"Noa\" typed on Your baby, one tap on Back led to the introduction (page 1 of 6). After skipping it, Home opened with its top bar reading \"Baby\", not \"Noa\".",
+      "why": "With \"Noa\" typed on Your baby, Back led to the introduction (Welcome, page 1 of 6). After skipping it, Home's top bar reads \"Baby\", not \"Noa\".",
       "data": [
         "typed “Noa”",
-        "a new US install with the name \"Noa\" typed on Your baby but not saved"
+        "a new US install with \"Noa\" typed in the Name field on Your baby, not saved"
       ],
       "steps": [
         {
@@ -192,16 +181,73 @@
           "file": "05-going-back-skips-your-baby/step-01.png"
         },
         {
-          "action": "type “Noa” at 159,151",
-          "file": "05-going-back-skips-your-baby/step-02.png"
+          "action": "2.1 s after click at 359,712",
+          "file": "05-going-back-skips-your-baby/step-02.png",
+          "watched": true
         },
         {
-          "action": "click at 53,712",
-          "file": "05-going-back-skips-your-baby/step-03.png"
+          "action": "4.1 s after click at 359,712",
+          "file": "05-going-back-skips-your-baby/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "05-going-back-skips-your-baby/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "05-going-back-skips-your-baby/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "type “Noa” at 159,151",
+          "file": "05-going-back-skips-your-baby/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 52,712",
+          "file": "05-going-back-skips-your-baby/step-07.png"
+        },
+        {
+          "action": "0.6 s after click at 52,712",
+          "file": "05-going-back-skips-your-baby/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 52,712",
+          "file": "05-going-back-skips-your-baby/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 52,712",
+          "file": "05-going-back-skips-your-baby/step-10.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "05-going-back-skips-your-baby/step-04.png"
+          "file": "05-going-back-skips-your-baby/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 288,23",
+          "file": "05-going-back-skips-your-baby/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 288,23",
+          "file": "05-going-back-skips-your-baby/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 288,23",
+          "file": "05-going-back-skips-your-baby/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 288,23",
+          "file": "05-going-back-skips-your-baby/step-15.png",
+          "watched": true
         }
       ]
     }

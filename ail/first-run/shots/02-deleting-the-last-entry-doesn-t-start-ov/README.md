@@ -1,6 +1,6 @@
 # FirstRun · deleting the last entry doesn't start over
 
-✅ **Holds.** After deleting the only sleep, History stays on "Yesterday · Wed 23 Dec" with "Nothing logged on this day.", and the message "Sleep deleted" with Undo shows. Neither "Your baby" nor the introduction appeared in the 4 s watched or on the screen now.
+✅ **Holds.** After deleting the only sleep, History stays open on "Yesterday · Wed 23 Dec" with "Nothing logged on this day.", and "Sleep deleted" with Undo shows at the bottom. Neither "Your baby" nor the introduction showed during the 4 seconds watched or on the screen now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -53,11 +53,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 36,78<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 36,78">
 
-11. 👁 watched, 0.6 s after click at 160,298<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 160,298">
+11. 👁 watched, 0.6 s after click at 159,298<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 159,298">
 
-12. 👁 watched, 1.1 s after click at 160,298<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 160,298">
+12. 👁 watched, 1.1 s after click at 159,298<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 159,298">
 
 13. 👁 watched, click at 263,59<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 263,59">
@@ -86,6 +86,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 21. 👁 watched, 4.1 s after click at 263,59<br>
    <img src="step-21.png" width="512" alt="step 21: 👁 watched, 4.1 s after click at 263,59">
 
-**The screen it ended on**, after: click at 160,298
+**The screen it ended on**, after: click at 159,298
 
 <img src="final.png" width="512" alt="deleting the last entry doesn't start over: the final screen">

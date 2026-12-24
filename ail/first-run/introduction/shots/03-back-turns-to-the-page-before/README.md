@@ -1,6 +1,6 @@
 # Introduction · back turns to the page before
 
-✅ **Holds.** After tapping Back under Next on the second page, the introduction shows its first page again: the heading "Welcome to Pooparazzi" with its paragraph, the first dot is the wide one, and the screen reader list reads "Page 1 of 6" with Back disabled.
+✅ **Holds.** After tapping Back on the second page, "Sleep", the app shows the first page again: the heading reads "Welcome to Pooparazzi" with its paragraph, the first dot is the wide one, and the screen reader list reads "Page 1 of 6".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

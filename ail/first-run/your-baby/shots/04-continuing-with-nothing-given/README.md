@@ -1,6 +1,6 @@
 # YourBaby · continuing with nothing given
 
-✅ **Holds.** After tapping Continue on Your baby with no name or date given, the introduction appeared (Welcome to Pooparazzi, page 1 of 6). After skipping it, Home shows and its top bar reads "Baby", which the screen reader list confirms.
+✅ **Holds.** On a new install, tapping Continue on Your baby with no name or birth date led to the introduction ("Welcome to Pooparazzi", page 1 of 6). After skipping it, Home shows and its top bar reads "Baby".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the introduction follows, and afterwards Home's top bar reads "Baby"
 
 **Test data**
 
-- a new US install with no baby name and no birth date given
+- nothing typed or made beyond what the steps below show
 
 **Steps** (3)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 358,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 358,712">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
 3. after: click at 160,377<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,377">

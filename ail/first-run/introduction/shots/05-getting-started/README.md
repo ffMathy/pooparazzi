@@ -1,6 +1,6 @@
 # Introduction · getting started
 
-✅ **Holds.** After tapping "Get started" once on the last page of the first run's introduction, Home shows: the title "Baby", "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. The introduction is no longer shown.
+✅ **Holds.** After tapping "Get started" on the first run introduction's sixth and last page, Home shows: the "Baby" title with History, Statistics and Settings, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of the introduction remains.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Home shows
 
 **Test data**
 
-- a fresh US install with no logs, Your baby skipped, and the introduction stepped with Next to its sixth page
+- a fresh US install with no logs, with Your baby skipped and the introduction stepped with Next to its last page
 
 **Steps** (8)
 
@@ -30,21 +30,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 160,605<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 160,605">
+4. after: click at 159,605<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,605">
 
-5. after: click at 160,605<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 160,605">
+5. after: click at 159,605<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,605">
 
-6. after: click at 160,605<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 160,605">
+6. after: click at 159,605<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,605">
 
-7. after: click at 160,605<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 160,605">
+7. after: click at 159,605<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,605">
 
-8. after: click at 160,605<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,605">
+8. after: click at 159,605<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,605">
 
-**The screen it ended on**, after: click at 160,605
+**The screen it ended on**, after: click at 159,605
 
 <img src="final.png" width="512" alt="getting started: the final screen">

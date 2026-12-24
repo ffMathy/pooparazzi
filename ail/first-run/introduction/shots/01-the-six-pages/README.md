@@ -1,6 +1,6 @@
 # Introduction · the six pages
 
-✅ **Holds.** Tapping Next five times from the first page showed, in order, "Welcome to Pooparazzi", "Sleep", "Feeds and diapers", "Fix anything", "What comes next" and "Always at hand", each with its paragraph, and the dots read "Page 1 of 6" to "Page 6 of 6". The last page now shows "Get started" in place of Next, with Back under it and no Skip on the screen or in the screen reader list.
+✅ **Holds.** Tapping Next five times from page 1 showed, in order, "Welcome to Pooparazzi", "Sleep", "Feeds and diapers", "Fix anything", "What comes next" and "Always at hand", each with its paragraph, and the dots read "Page 1 of 6" to "Page 6 of 6". The last page now shows "Get started" in place of Next, with only Back under it and no Skip on the screen or in the screen reader's list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: scroll down at 160,500<br>
-   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,500">
+3. after: scroll down at 160,450<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,450">
 
 4. after: click at 158,312<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 158,312">
