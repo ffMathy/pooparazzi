@@ -1,6 +1,6 @@
 # WakeUp · undoing a cancelled sleep
 
-✅ **Holds.** After tapping Undo on the "Sleep cancelled" receipt, the Lamp reads "Asleep · just now · 9:59 AM", the same start time the sleep had before it was cancelled. The sleep button reads "Woke up" (screen reader: "Woke up, end sleep · Asleep since 9:59 AM"), and the notice "Undone" shows.
+✅ **Holds.** After tapping Undo on the "Sleep cancelled" receipt, the sleep runs again from its start: the Lamp reads "Asleep", "just now", since 3:04 PM (the start time of the cancelled sleep), and the sleep button reads "Woke up" (screen reader: "Woke up, end sleep · Asleep since 3:04 PM"). The notice "Undone" is shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sleep runs again from its start, and the sleep button reads "Woke up"
 
 **Test data**
 
-- a sleep started at 9:59 AM, its receipt closed with Done, then ended with Woke up within a minute so that it was cancelled
+- a sleep started at 3:04 PM, its receipt closed with Done, then ended with Woke up within a minute so that it was cancelled
 
 **Steps** (5)
 
