@@ -1,6 +1,6 @@
 # SinceRows · a diaper shows in the second row
 
-✅ **Holds.** Right after saving a pee diaper at 10:42 AM, the second row (under Awake) read "Pee" over "just now · 10:42 AM", and the screen reader list read "Last diaper, pee, just now, at 10:42 AM". Once the minute turned it moved on to "1m · 10:42 AM".
+✅ **Holds.** After logging a pee diaper now, the second row (under Awake) reads "Pee" over "just now · 3:50 PM", and the screen reader list says "Last diaper, pee, just now, at 3:50 PM", matching the diaper's time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ And it is spoken "Last diaper, pee, just now, at" the diaper's time
 
 **Test data**
 
-- typed “sleep 3h to 2h”
-- a sleep from 7:42 AM to 8:42 AM, logged through the Logs box so the Awake row is first
-- a pee diaper logged now (10:42 AM) through the Diaper button, Pee and Save
+- typed “sleep 2h to 1h”
+- a sleep from 2 hours ago to 1 hour ago (1:50 PM to 2:50 PM), so the first row shows Awake
+- a pee diaper logged now (3:50 PM) through Home's Diaper button
 
 **Steps** (12)
 
@@ -26,14 +26,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 3h to 2h” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 3h to 2h” at 630,490">
+2. after: type “sleep 2h to 1h” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 2h to 1h” at 630,490">
 
 3. after: click at 956,498<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
 
-4. after: type “sleep 3h to 2h” at 630,490<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 3h to 2h” at 630,490">
+4. after: type “sleep 2h to 1h”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 2h to 1h”">
 
 5. 👁 watched, 3.2 s after click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.2 s after click at 359,712">

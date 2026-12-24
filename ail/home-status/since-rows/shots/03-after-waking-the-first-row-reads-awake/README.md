@@ -1,6 +1,6 @@
 # SinceRows · after waking the first row reads Awake
 
-✅ **Holds.** After Woke up and Done, the first row reads "Awake" over "&lt;1m · 10:44 AM", within the wake-up's minute, and the screen reader list reads "Awake less than a minute, since 10:44 AM", matching the wake-up's time.
+✅ **Holds.** After Woke up and Done on a sleep started 20 minutes ago, the first row reads "Awake" over "&lt;1m · 3:51 PM" (the wake-up's time), and the screen reader list reads "Awake less than a minute, since 3:51 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And it is spoken "Awake less than a minute, since" the wake-up's time
 **Test data**
 
 - typed “sleep 20m to now”
-- a sleep started 20 minutes ago (Thu 24 Dec 10:23 AM), ended at 10:44 AM with Woke up and Done
+- a sleep started 20 minutes ago (3:31 PM), ended at 3:51 PM with Woke up and Done
 
 **Steps** (11)
 
@@ -28,14 +28,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “sleep 20m to now” at 600,490<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 600,490">
 
-3. after: click at 956,497<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
+3. after: click at 956,498<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
 
 4. after: type “sleep 20m to now” at 600,497<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “sleep 20m to now” at 600,497">
 
-5. 👁 watched, 3.2 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.2 s after click at 359,712">
+5. 👁 watched, 3.1 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.1 s after click at 359,712">
 
 6. 👁 watched, 6.1 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.1 s after click at 359,712">

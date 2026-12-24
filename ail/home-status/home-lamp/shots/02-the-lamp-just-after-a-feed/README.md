@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp just after a feed
 
-✅ **Holds.** After logging a feed with Just the time at 10:39 AM, the Lamp reads "Last fed" over "just now" and "10:39 AM", and the screen reader speaks "Last feed, just now, at 10:39 AM".
+✅ **Holds.** After logging a feed with "Just the time" at 3:46 PM, the Lamp reads "Last fed" over "just now" and "3:46 PM", and the screen reader reads it as "Last feed, just now, at 3:46 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And it is spoken "Last feed, just now, at" the feed's time
 
 **Test data**
 
-- a feed logged now (10:39 AM) with Just the time
+- a feed logged now (3:46 PM) with Just the time
 
 **Steps** (6)
 
