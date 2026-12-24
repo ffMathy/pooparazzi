@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** After tapping −15m and then −5m on a Feed sheet opened at 1:48 AM, the time line reads "1:28 AM · was 1:48 AM": 20 minutes earlier, followed by "was" and the time it was opened. +5m, dimmed when the sheet opened, is now as bright as the other nudges, and the screen reader lists "5 minutes later · button" with no disabled mark.
+✅ **Holds.** The sheet opened at 5:07 AM with +5m dimmed. After tapping −15m and then −5m, the time line reads "4:47 AM · was 5:07 AM", which is 20 minutes earlier followed by "was" and the time now. +5m is now as bright as the other nudges, and the screen reader lists it as "5 minutes later · button", not disabled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

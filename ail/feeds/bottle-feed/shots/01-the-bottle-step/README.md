@@ -1,6 +1,6 @@
 # BottleFeed · the Bottle step
 
-✅ **Holds.** After tapping Bottle, the sheet's title reads "Bottle" over "01:55", and the nudges −15m, −10m, −5m and +5m (dimmed) are still there. "Contents · Optional" is over Milk and Formula, both only outlined with no fill or check, so neither is picked. "Amount · Optional" is over "No amount" and the slider with its thumb at the start, followed by Log feed.
+✅ **Holds.** After tapping Bottle, the sheet's title reads "Bottle" over 05:17, and the nudges -15m, -10m, -5m and +5m (dimmed, as before) stay. "Contents · Optional" is over Milk and Formula, both only outlined with no fill or check, so neither is picked. "Amount · Optional" is over "No amount" and the slider at its start, then the Log feed button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -35,9 +35,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 86,553<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 86,553">
+5. after: click at 85,553<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-**The screen it ended on**, after: click at 159,503
+**The screen it ended on**, after: click at 160,503
 
 <img src="final.png" width="512" alt="the Bottle step: the final screen">

@@ -1,6 +1,6 @@
 # BreastFeed · logging a breast feed with no side
 
-✅ **Holds.** With nothing ticked on the Breast step ("No side"), tapping Log feed closed the sheet, and the Lamp reads "Last fed" over "just now" with "1:53 AM · Breast". The feed was logged at 1:53 AM, within its minute.
+✅ **Holds.** After tapping Log feed once with nothing ticked, the sheet closed and the Lamp reads "Last fed" over "20 m" with "4:56 AM · Breast". That matches the clock minutes from the 4:56 AM feed to 5:16 AM now, and no side order is shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,37 +15,15 @@ Then the Lamp reads "Last fed" over the clock minutes since the feed ("just now"
 
 **Test data**
 
-- an earlier breast feed at 1:33 AM, Left → Right, already in the app from a previous scenario
-- a breast feed logged at 1:53 AM with no side ticked
+- a breast feed with no side ticked, logged at 4:56 AM (nudged back 20 minutes from 5:16 AM)
 
-**Steps** (8)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1.5 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
-
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
-
-4. 👁 watched, 0.7 s after click at 234,648<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.7 s after click at 234,648">
-
-5. 👁 watched, 1.3 s after click at 234,648<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.3 s after click at 234,648">
-
-6. 👁 watched, 1.9 s after click at 234,648<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.9 s after click at 234,648">
-
-7. 👁 watched, 2.5 s after click at 234,648<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.5 s after click at 234,648">
-
-8. 👁 watched, 3.1 s after click at 234,648<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after click at 234,648">
-
-**The screen it ended on**, after: click at 234,648
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="logging a breast feed with no side: the final screen">
