@@ -1,6 +1,6 @@
 # StatisticsScreen · today so far until a whole day is logged
 
-✅ **Holds.** After one feed logged now with Just the time on a fresh install, Statistics shows Feeds "1.0" (spoken "Feeds. Last 30 days: 1.0 a day.") and the footnote reads "No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday."
+✅ **Holds.** After a fresh install with one feed logged now via Just the time, Statistics shows Feeds "1.0" (spoken "Feeds. Last 30 days: 1.0 a day.") and the footnote reads "No whole day has been logged yet, so these averages count today so far. From the first whole day on, they count whole days up to yesterday."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then Feeds reads "1.0" and the footnote reads "No whole day has been logged yet,
 
 **Test data**
 
-- a fresh US install with onboarding and the welcome tour skipped
-- one feed logged now (8:17 PM) with Just the time, and nothing before it
+- a fresh US install with nothing logged before
+- one feed logged now (3:16 AM) with Just the time
 
 **Steps** (9)
 
@@ -40,14 +40,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 85,553<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: scroll down at 160,640<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,640">
 
-8. after: click at 159,641<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,641">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-9. after: click at 247,27<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 247,27">
+9. after: click at 247,26<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 247,26">
 
 **The screen it ended on**, after: wait 1.5 s
 
