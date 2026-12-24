@@ -1,6 +1,6 @@
 # Feeds · logging just the time
 
-✅ **Holds.** After tapping Just the time, the Feed sheet closed and Home shows the Lamp reading "Last fed" over "just now" with "6:57 PM", the time stamped on the sheet, and no type (the screen reader reads "Last feed, just now, at 6:57 PM").
+✅ **Holds.** After tapping Just the time the sheet closed and Home shows the Lamp reading "Last fed" over "1 m" with "1:49 AM" and no type; the screen reader says "Last feed, 1 minute ago, at 1:49 AM". The sheet was opened at 1:49 AM and the clock had moved on to 1:50 AM ("Synced with watch · 1:50 AM"), so 1 clock minute is right.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the sheet closes, and the Lamp reads "Last fed" over the clock minutes sinc
 
 **Test data**
 
-- a fresh US install with onboarding and the welcome tour skipped, nothing logged
-- one feed with no type, logged at 6:57 PM with Just the time
+- a fresh US app with the baby step and the welcome tour skipped, nothing logged
+- one feed with no type, logged at 1:49 AM with Just the time
 
-**Steps** (5)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,6 +37,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-**The screen it ended on**, after: wait 1.5 s
+6. 👁 watched, 1.1 s after click at 160,641<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 160,641">
+
+7. 👁 watched, 2.1 s after click at 160,641<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 160,641">
+
+8. 👁 watched, 3.1 s after click at 160,641<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after click at 160,641">
+
+**The screen it ended on**, after: click at 160,641
 
 <img src="final.png" width="512" alt="logging just the time: the final screen">

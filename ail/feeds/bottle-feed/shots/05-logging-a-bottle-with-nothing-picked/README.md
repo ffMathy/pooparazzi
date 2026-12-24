@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with nothing picked
 
-✅ **Holds.** After tapping Log feed on the Bottle step with neither Milk nor Formula picked and "No amount", the Lamp reads "Last fed", "just now", "19:05 · Bottle", and it is spoken "Last feed, bottle, just now, at 19:05", without any contents.
+✅ **Holds.** After Log feed was tapped with nothing picked, the sheet closed and the Lamp reads "Last fed", "just now", "01:58 · Bottle", where 01:58 is the feed's time. TalkBack reads it as "Last feed, bottle, just now, at 01:58", without Milk or Formula.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the Lamp reads "Last fed" with the feed's time and "Bottle", spoken without
 
 **Test data**
 
-- a fresh UK phone with no earlier feeds
-- one bottle feed logged at 19:05 with no contents and no amount
+- a fresh install on a phone in the United Kingdom, with onboarding and the welcome tour skipped
+- one bottle feed logged at 01:58 with no contents and no amount
 
 **Steps** (6)
 
@@ -40,6 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 160,503<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 160,503">
 
-**The screen it ended on**, after: click at 233,648
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="logging a bottle with nothing picked: the final screen">
