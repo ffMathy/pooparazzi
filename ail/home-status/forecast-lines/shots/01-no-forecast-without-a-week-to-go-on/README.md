@@ -1,6 +1,6 @@
 # ForecastLines · no forecast without a week to go on
 
-✅ **Holds.** On a new install with one feed logged now via Just the time ("Last fed just now, 5:58 AM", Today: 1 feed), the Feed, Diaper and Start sleep buttons show only their labels with no second line, and the screen reader reads just "Feed", "Diaper" and "Start sleep" with no forecast.
+✅ **Holds.** After a new install and one feed logged now with Just the time ("Last fed just now, 10:50 AM", Today: 1 feed), the Feed, Diaper and Start sleep buttons show only their labels with no second line, and the screen reader list reads just "Feed", "Diaper" and "Start sleep" with no forecast.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,10 +14,10 @@ Then Feed, Diaper and Start sleep have no second line
 
 **Test data**
 
-- a new install (US) with no earlier logs
-- a feed logged now (5:58 AM) with Just the time
+- a new US install with onboarding skipped
+- one feed logged now (10:50 AM) with Just the time
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,9 +35,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
-
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
 **The screen it ended on**, after: click at 160,641
 

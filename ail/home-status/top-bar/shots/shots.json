@@ -7,13 +7,13 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "On Home after a new install with the first run skipped and no name given, the top bar reads \"Baby\" with the icon buttons spoken \"History · button\", \"Statistics · button\" and \"Settings · button\". The watch icon under the name is spoken \"Synced with watch · 6:02 AM\".",
+      "why": "On a new install with the first run skipped without a name, Home's top bar reads \"Baby\" with the icon buttons spoken \"History · button\", \"Statistics · button\" and \"Settings · button\". The watch icon under the name is spoken \"Synced with watch · 10:54 AM\", so the watch has answered and a time is given.",
       "data": [
-        "a new US install with nothing logged, its first run skipped without a name and the tour skipped"
+        "a new US install with no logs, first run skipped without a name (\"Skip for now\"), welcome tour skipped"
       ],
       "steps": [
         {
-          "action": "click at 957,497",
+          "action": "click at 956,497",
           "file": "01-the-top-bar-of-a-new-install/step-01.png"
         },
         {
@@ -76,7 +76,7 @@
           "watched": true
         },
         {
-          "action": "3.1 s after click at 288,23",
+          "action": "3.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-14.png",
           "watched": true
         },
@@ -93,9 +93,9 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\", and tapping Settings opened \"Settings\". Back returned to Home after each one, and Home is on the screen now with the top bar \"Baby\", History, Statistics and Settings.",
+      "why": "On a new install, tapping History, Statistics and Settings in the top bar opened the screens titled \"History\", \"Statistics\" and \"Settings\", and Back returned to Home each time. The screen now shows Home after Back from Settings: \"Baby\" with the three top bar buttons, Last fed, Today, Feed, Diaper and Start sleep.",
       "data": [
-        "a new install (New: US) with the first run skipped, no baby name and no logs"
+        "a new install (New: US), first run skipped without a name, intro tour skipped, nothing logged"
       ],
       "steps": [
         {
@@ -115,19 +115,19 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
-          "action": "click at 52,712",
+          "action": "click at 247,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
         },
         {
-          "action": "click at 246,26",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
         },
         {
-          "action": "click at 52,712",
+          "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
         },
         {
@@ -135,12 +135,32 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
         },
         {
-          "action": "click at 52,712",
+          "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-10.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-11.png"
+        },
+        {
+          "action": "0.6 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-15.png",
+          "watched": true
         }
       ]
     }
