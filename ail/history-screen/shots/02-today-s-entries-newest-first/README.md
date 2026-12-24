@@ -1,6 +1,6 @@
 # HistoryScreen · today's entries, newest first
 
-✅ **Holds.** History on "Today · Thu 24 Dec" lists "Pee" 2:45 AM directly over "Feed" 2:45 AM; TalkBack reads "Pee, 2:45 AM" and "Feed, 2:45 AM"; the counts read "1" "feed" and "1" "pee".
+✅ **Holds.** History lists "Pee" 6:05 AM over "Feed" 6:05 AM, the screen reader list reads "Pee, 6:05 AM" and "Feed, 6:05 AM", and the counts read "1" "feed" and "1" "pee".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And the counts read "1" "feed" and "1" "pee"
 
 **Test data**
 
-- a feed logged now (2:45 AM) from Home with Just the time
-- a pee diaper logged now (2:45 AM) from Home, after the feed
+- a feed logged now (6:05 AM) with Just the time
+- a pee diaper logged now (6:05 AM) from Home, after the feed
 
-**Steps** (10)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -47,12 +47,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 233,647<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 233,647">
 
-9. after: click at 204,27<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 204,27">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. after: wait 1.5 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1.5 s">
-
-**The screen it ended on**, after: scroll down at 500,120
+**The screen it ended on**, after: scroll down at 600,130
 
 <img src="final.png" width="512" alt="today's entries, newest first: the final screen">
