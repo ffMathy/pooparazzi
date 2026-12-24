@@ -513,7 +513,7 @@
       ]
     },
     "SignedIn": {
-      "key": "eea7c389d94d03370e9bc73931b69108677440982cc9d96f3de79afdec9882e5",
+      "key": "373c44df6a7967f4f211cfccd5ef32f3b3830105f66d8fa7ada11b28764a2cf1",
       "tests": [
         "the account screen signed in",
         "signing out",

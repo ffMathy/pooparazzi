@@ -1,6 +1,6 @@
 # SignedIn · deleting the account with the emailed link
 
-✅ **Holds.** After "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account.", with Cancel and "Send again". Opening the emailed link in Mail on this phone completed the deletion with no further tap: the Account screen is now signed out, with "Continue with Google", the empty Email field and "Email me a sign-in link". The backend can't be viewed directly in the app; its deletion is inferred from the flow ending signed out with neither of the spec's failure messages ("Couldn't delete your backup, so your account was kept. Try again." or "Your backup was deleted, but your account wasn't. Try again.").
+✅ **Holds.** After "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account.", with Cancel and "Send again". Opening the emailed link in Mail on this phone led to the Account screen signed out: "Continue with Google", the Email field and "Email me a sign-in link", with no "Signed in as". The backend deletion is judged from the app's own screens, not by inspecting the backend: the deletion link completed and neither "Couldn't delete your backup…" nor "…your account wasn't. Try again." appeared, which the spec says a failed deletion shows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the account is deleted from the backend, and the Account screen is signed o
 
 **Test data**
 
-- an account signed in by email as parent@example.com on the Firebase emulators, deleted through the emailed link
+- an account signed in by email as parent@example.com on the local Firebase emulators, deleted through the emailed link
 
 **Steps** (11)
 
