@@ -513,27 +513,12 @@
       ]
     },
     "SignedIn": {
-      "key": "abf5ebdb8b3a9909784ee1c335ce13b572dce296ebd8d2c2fe1075079e17c90b",
-      "elsewhere": [
-        {
-          "test": "the account screen signed in",
-          "needs": "A build of the app connected to the backend (the local Firebase emulators), where you can sign in by email"
-        },
-        {
-          "test": "signing out",
-          "needs": "A build of the app with backup set up, connected to the local Firebase emulators, so the parent can sign in by email"
-        },
-        {
-          "test": "deleting the account asks first",
-          "needs": "the app built with backup set up, against the local Firebase emulators (email sign-in)"
-        },
-        {
-          "test": "deleting the account with the emailed link",
-          "needs": "a build of the app with the backup set up against the Firebase emulators (Auth with email links), and the emailed sign-in/deletion link openable on the phone"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "eea7c389d94d03370e9bc73931b69108677440982cc9d96f3de79afdec9882e5",
+      "tests": [
+        "the account screen signed in",
+        "signing out",
+        "deleting the account asks first",
+        "deleting the account with the emailed link"
       ]
     },
     "SignIn": {
