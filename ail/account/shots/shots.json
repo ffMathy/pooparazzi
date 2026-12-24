@@ -7,38 +7,78 @@
       "file": "01-a-build-without-a-backup/final.png",
       "doc": "01-a-build-without-a-backup/README.md",
       "ok": true,
-      "why": "After the new install, Your baby came first with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\" and tapping it left the app on Settings. The Baby section follows Account directly, and the screen-reader list read to its end (About, Source code on GitHub, The maker on LinkedIn) has no Family section.",
-      "data": [
-        "a new US install, with the first-run tour skipped"
-      ],
+      "why": "On a new install without backup, Your baby came first, with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run, Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\"; tapping it did nothing and the screen reader lists it as plain text, not a button. Scrolled to the end, Settings has only Account, Baby, Appearance, Language, Watch, Notifications and About: no Family section.",
       "steps": [
         {
-          "action": "click at 363,712",
+          "action": "click at 359,712",
           "file": "01-a-build-without-a-backup/step-01.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "01-a-build-without-a-backup/step-02.png"
+          "action": "2.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-02.png",
+          "watched": true
         },
         {
-          "action": "click at 288,22",
-          "file": "01-a-build-without-a-backup/step-03.png"
+          "action": "4.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-build-without-a-backup/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "01-a-build-without-a-backup/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-build-without-a-backup/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 288,23",
+          "file": "01-a-build-without-a-backup/step-09.png",
+          "watched": true
         },
         {
           "action": "click at 289,27",
-          "file": "01-a-build-without-a-backup/step-04.png"
+          "file": "01-a-build-without-a-backup/step-10.png",
+          "watched": true
         },
         {
-          "action": "scroll down at 640,150",
-          "file": "01-a-build-without-a-backup/step-05.png"
+          "action": "click at 160,123",
+          "file": "01-a-build-without-a-backup/step-11.png"
         },
         {
-          "action": "scroll down at 640,150",
-          "file": "01-a-build-without-a-backup/step-06.png"
+          "action": "1.1 s after click at 160,123",
+          "file": "01-a-build-without-a-backup/step-12.png",
+          "watched": true
         },
         {
-          "action": "scroll down at 640,150",
-          "file": "01-a-build-without-a-backup/step-07.png"
+          "action": "scroll down at 160,500",
+          "file": "01-a-build-without-a-backup/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-build-without-a-backup/step-14.png"
+        },
+        {
+          "action": "scroll up at 160,300",
+          "file": "01-a-build-without-a-backup/step-15.png"
         }
       ]
     }

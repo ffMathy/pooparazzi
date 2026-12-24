@@ -1,6 +1,6 @@
 # SignIn · asking for a sign-in link
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Tapping "Email me a sign-in link" sent one email to parent@example.com (seen in Mail), and the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone.", with "Send again" and "Use another email". After "Send again", Mail showed 2 emails and the screen still read "Check your email". After "Use another email", the Email field and the "Email me a sign-in link" button are back on the Account screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,12 +20,46 @@ Then the Email field and "Email me a sign-in link" are back
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- typed “parent@example.com”
+- two sign-in link emails sent to parent@example.com on the local emulators, nobody signed in
 
-**Steps** (0)
+**Steps** (11)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="asking for a sign-in link: the final screen">
+2. after: type “parent@example.com” at 159,331<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “parent@example.com” at 159,331">
+
+3. after: click at 159,386<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,386">
+
+4. after: click at 160,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,712">
+
+5. after: click at 166,389<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 166,389">
+
+6. after: click at 160,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 160,712">
+
+7. after: click at 102,389<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 102,389">
+
+8. after: click at 160,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 160,712">
+
+9. after: click at 166,389<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 166,389">
+
+10. after: click at 160,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 160,712">
+
+11. after: click at 102,389<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 102,389">
+
+**The screen it ended on**, after: click at 84,441
+
+<img src="final.png" width="512" alt="asking for a sign-in link: the final screen">

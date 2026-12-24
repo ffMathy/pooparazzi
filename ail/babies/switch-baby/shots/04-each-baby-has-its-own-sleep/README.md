@@ -1,6 +1,6 @@
 # SwitchBaby · each baby has its own sleep
 
-✅ **Holds.** After switching back to Ida, the top bar is spoken "Ida. Switch baby" and Home's sleep button reads "Woke up" (spoken "Woke up, end sleep · Asleep since 6:13 PM"), so Ida's sleep is still running. Earlier, for Noa, the same button read "Start sleep".
+✅ **Holds.** After starting a sleep for Ida and switching to Noa, the top bar said Noa and the sleep button read "Start sleep". After switching back, the top bar says "Ida", the sleep button reads "Woke up", and the dial shows "Asleep", 1 m, since 4:18 AM, so Ida's sleep is still running.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,33 +17,41 @@ Then the sleep button reads "Woke up": Ida's sleep is still running
 
 **Test data**
 
-- a sleep started for Ida at 6:13 PM, left running while switching to Noa and back
+- two babies, Noa and Ida, with Ida chosen as the current baby
+- a running sleep for Ida, started at 4:18 AM
+- no sleep started for Noa
 
-**Steps** (7)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 40,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 40,26">
+2. after: click at 40,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 40,27">
 
-3. after: click at 60,647<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 60,647">
+3. after: click at 160,648<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,648">
 
-4. after: click at 233,647<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 233,647">
+4. after: wait 2 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 2 s">
 
-5. after: click at 40,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 40,26">
+5. after: click at 159,378<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,378">
 
-6. after: click at 159,600<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,600">
+6. after: click at 234,648<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 234,648">
 
-7. after: click at 40,26<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 40,26">
+7. after: click at 37,27<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 37,27">
 
-**The screen it ended on**, after: click at 159,647
+8. after: wait 2 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 2 s">
+
+9. after: click at 40,27<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 40,27">
+
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="each baby has its own sleep: the final screen">

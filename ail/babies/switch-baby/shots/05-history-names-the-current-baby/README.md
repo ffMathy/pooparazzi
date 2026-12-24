@@ -1,6 +1,6 @@
 # SwitchBaby · history names the current baby
 
-✅ **Holds.** History is open with the title "History" and "Ida" directly under it (TalkBack reads "History" then "Ida"). Ida was the current baby: the Switch baby sheet showed Noa and Ida with Ida chosen, and it was cancelled first.
+✅ **Holds.** With Noa and Ida both present and Ida the current baby (confirmed in the Switch baby sheet), opening History shows the title "History" with "Ida" directly under it; the screen reader list also reads "Ida".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then "Ida" shows under the title "History"
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- two babies, Noa and Ida, with Ida the current baby
+- a running sleep for Ida since 4:18 AM, already in the app and not needed by this scenario
 
 **Steps** (3)
 
@@ -24,12 +25,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 36,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 36,26">
+2. after: click at 37,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 37,27">
 
-3. after: click at 264,547<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 264,547">
+3. after: click at 265,548<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 265,548">
 
-**The screen it ended on**, after: click at 204,26
+**The screen it ended on**, after: click at 204,27
 
 <img src="final.png" width="512" alt="history names the current baby: the final screen">
