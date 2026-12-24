@@ -1,6 +1,6 @@
 # ForgotToLog · picking the expected time moves the feed there
 
-✅ **Holds.** After tapping Expected, the Feed sheet's time line read "1:50 AM · was 2:22 AM" and the Expected 1:50 AM chip was picked (filled, with a check). After tapping Food, the Lamp reads "Last fed", 32 m, "1:50 AM · Food", which is the expected time (30 minutes after the 1:21 AM feed, to the nearest 5 minutes).
+✅ **Holds.** With the same week and Food logged an hour ago (4:42 AM, now 5:42 AM), the Feed sheet offered Expected 5:10 AM. After tapping it, the sheet's time read "5:10 AM · was 5:42 AM" and the Expected chip was filled with a check (picked). After tapping Food, the Lamp reads "Last fed", 32 m, "5:10 AM · Food".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And the Lamp reads "Last fed" at the expected time, with "Food"
 
 **Test data**
 
-- Food feeds at 1:00, 1:30 and 2:00 AM on each of the two days before today (22 and 23 Dec)
-- Food feeds at 1:00 and 1:30 AM on the day before those (21 Dec)
-- Food logged an hour ago, at 1:21 AM today (24 Dec)
-- Food logged through the Feed sheet at the expected time, 1:50 AM
+- Food at 4:30 and 5:00 three days ago
+- Food at 4:30, 5:00 and 5:30 on each of the two days before today
+- Food logged 60 minutes ago (4:42 AM, with the time now 5:42 AM)
+- Food logged through the Feed sheet at the expected time, 5:10 AM
 
 **Steps** (4)
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 265,441<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 265,441">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">

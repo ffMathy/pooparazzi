@@ -7,16 +7,17 @@
       "file": "01-a-forgotten-feed-is-offered-its-expected/final.png",
       "doc": "01-a-forgotten-feed-is-offered-its-expected/README.md",
       "ok": true,
-      "why": "With Food logged at 1:21 AM and the time now 2:21 AM, tapping Feed showed \"Expected 1:50 AM\" under the nudges, outlined and not picked (1:21 + 30 min = 1:51, to the nearest 5 minutes 1:50). The Diaper sheet now open shows only the nudges -15m, -10m, -5m, +5m, then Pee, Poop and Save, with no Expected.",
+      "why": "With Food logged at 4:41 AM (an hour ago), tapping Feed showed \"Expected 5:10 AM\" under the nudges, outlined and not picked (4:41 + 30 min = 5:11, to the nearest 5 minutes 5:10). The Diaper sheet now open at 5:42 AM shows only the nudges −15m, −10m, −5m, +5m, then Pee, Poop and Save, with no Expected.",
       "data": [
-        "typed “food 1d 01:00; food 1d 01:30; food 1d 0…”",
-        "feeds (food) at 01:00, 01:30 and 02:00 on each of the two days before today (Wed 23 and Tue 22 Dec)",
-        "feeds (food) at 01:00 and 01:30 three days before today (Mon 21 Dec)",
-        "Food logged an hour ago, at 1:21 AM (now Thu 24 Dec 2:21 AM)"
+        "typed “food 3d 04:30; food 3d 05:00; food 2d 0…”",
+        "Food 3 days ago at 04:30 and 05:00",
+        "Food 2 days ago at 04:30, 05:00 and 05:30",
+        "Food 1 day ago at 04:30, 05:00 and 05:30",
+        "Food today 60 minutes before the start, at 4:41 AM"
       ],
       "steps": [
         {
-          "action": "type “food 1d 01:00; food 1d 01:30; food 1d 0…” at 630,490",
+          "action": "type “food 3d 04:30; food 3d 05:00; food 2d 0…” at 630,496",
           "file": "01-a-forgotten-feed-is-offered-its-expected/step-01.png"
         },
         {
@@ -24,37 +25,16 @@
           "file": "01-a-forgotten-feed-is-offered-its-expected/step-02.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-03.png",
-          "watched": true
+          "action": "click at 85,553",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-03.png"
         },
         {
-          "action": "4.2 s after click at 359,712",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "6.2 s after click at 359,712",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "click at 86,553",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "click at 265,284",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-08.png"
+          "action": "click at 265,283",
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-04.png"
         },
         {
           "action": "click at 233,553",
-          "file": "01-a-forgotten-feed-is-offered-its-expected/step-09.png"
+          "file": "01-a-forgotten-feed-is-offered-its-expected/step-05.png"
         }
       ]
     },
@@ -64,16 +44,16 @@
       "file": "02-picking-the-expected-time-moves-the-feed/final.png",
       "doc": "02-picking-the-expected-time-moves-the-feed/README.md",
       "ok": true,
-      "why": "After tapping Expected, the Feed sheet's time line read \"1:50 AM · was 2:22 AM\" and the Expected 1:50 AM chip was picked (filled, with a check). After tapping Food, the Lamp reads \"Last fed\", 32 m, \"1:50 AM · Food\", which is the expected time (30 minutes after the 1:21 AM feed, to the nearest 5 minutes).",
+      "why": "With the same week and Food logged an hour ago (4:42 AM, now 5:42 AM), the Feed sheet offered Expected 5:10 AM. After tapping it, the sheet's time read \"5:10 AM · was 5:42 AM\" and the Expected chip was filled with a check (picked). After tapping Food, the Lamp reads \"Last fed\", 32 m, \"5:10 AM · Food\".",
       "data": [
-        "Food feeds at 1:00, 1:30 and 2:00 AM on each of the two days before today (22 and 23 Dec)",
-        "Food feeds at 1:00 and 1:30 AM on the day before those (21 Dec)",
-        "Food logged an hour ago, at 1:21 AM today (24 Dec)",
-        "Food logged through the Feed sheet at the expected time, 1:50 AM"
+        "Food at 4:30 and 5:00 three days ago",
+        "Food at 4:30, 5:00 and 5:30 on each of the two days before today",
+        "Food logged 60 minutes ago (4:42 AM, with the time now 5:42 AM)",
+        "Food logged through the Feed sheet at the expected time, 5:10 AM"
       ],
       "steps": [
         {
-          "action": "click at 265,441",
+          "action": "click at 359,712",
           "file": "02-picking-the-expected-time-moves-the-feed/step-01.png"
         },
         {
@@ -96,11 +76,10 @@
       "file": "03-a-second-tap-goes-back/final.png",
       "doc": "03-a-second-tap-goes-back/README.md",
       "ok": true,
-      "why": "After the first tap on Expected the sheet read \"1:55 AM · was 2:23 AM\" with the chip picked. After the second tap the sheet's time reads \"2:23 AM\" again, the time now, with no \"was\", and the \"Expected 1:55 AM\" chip is back to an unfilled outline with the upcoming icon and no check, so it is not picked.",
+      "why": "After tapping Expected twice, the Feed sheet's time reads \"5:42 AM\" (the time now) with no \"was\", and the \"Expected 5:15 AM\" chip is outlined with its upcoming icon, no fill and no check, so it is not picked.",
       "data": [
-        "feeds (Food) at 1:00, 1:30 and 2:00 AM on each of the two days before today",
-        "feeds (Food) at 1:00 and 1:30 AM three days ago",
-        "Food logged an hour ago, at 1:22 AM today"
+        "Feeds (Food) at 4:30 and 5:00 three days ago, and at 4:30, 5:00 and 5:30 on each of the two days before today",
+        "Food logged an hour ago, at 4:42 AM, with the phone's time at 5:42 AM"
       ],
       "steps": [
         {
@@ -127,24 +106,23 @@
       "file": "04-an-expected-time-close-to-now-is-not-off/final.png",
       "doc": "04-an-expected-time-close-to-now-is-not-off/README.md",
       "ok": true,
-      "why": "With the same week logged and Food logged 30 minutes ago (Lamp: \"30m\", \"1:53 AM · Food\"), tapping Feed opened the Feed sheet at 2:23 AM. Under the nudges −15m, −10m, −5m and +5m come Breast, Bottle, Food and Just the time directly, with no \"Expected\" chip.",
+      "why": "With the same week logged and Food logged 30 minutes ago (Lamp: \"Last fed 30m, 5:13 AM · Food\"), tapping Feed at 5:43 AM opened the Feed sheet. Under the nudges −15m, −10m, −5m and +5m come Breast, Bottle, Food and Just the time directly, with no \"Expected\" chip anywhere on the sheet.",
       "data": [
-        "typed “food 1d 01:00; food 1d 01:30; food 1d 0…”",
-        "Food at 1:00, 1:30 and 2:00 AM on Wed 23 Dec and on Tue 22 Dec",
-        "Food at 1:00 and 1:30 AM on Mon 21 Dec",
-        "Food 30 minutes ago, at 1:53 AM on Thu 24 Dec (time now 2:23 AM)"
+        "typed “food 3d 04:30; food 3d 05:00; food 2d 0…”",
+        "Food feeds 30 minutes apart: 3 days ago at 04:30 and 05:00; 2 days ago at 04:30, 05:00 and 05:30; 1 day ago at 04:30, 05:00 and 05:30",
+        "Food logged 30 minutes ago (5:13 AM, with the phone's time at 5:43 AM)"
       ],
       "steps": [
         {
-          "action": "type “food 1d 01:00; food 1d 01:30; food 1d 0…” at 620,496",
+          "action": "type “food 3d 04:30; food 3d 05:00; food 2d 0…” at 630,496",
           "file": "04-an-expected-time-close-to-now-is-not-off/step-01.png"
         },
         {
-          "action": "click at 956,497",
+          "action": "click at 957,498",
           "file": "04-an-expected-time-close-to-now-is-not-off/step-02.png"
         },
         {
-          "action": "type “food 1d 01:00; food 1d 01:30; food 1d 0…”",
+          "action": "type “food 3d 04:30; food 3d 05:00; food 2d 0…” at 630,496",
           "file": "04-an-expected-time-close-to-now-is-not-off/step-03.png"
         },
         {
@@ -163,10 +141,10 @@
       "file": "05-without-a-week-to-go-on-there-is-no-expe/final.png",
       "doc": "05-without-a-week-to-go-on-there-is-no-expe/README.md",
       "ok": true,
-      "why": "On a fresh install with only Food logged an hour ago (1:24 AM, now 2:24 AM), tapping Feed opened the Feed sheet at 2:24 AM. It shows the nudges −15m, −10m, −5m and +5m, followed directly by Breast, Bottle, Food and Just the time. No \"Expected\" chip is shown under the nudges or anywhere else on the sheet, and none appeared in the 3 seconds watched.",
+      "why": "On a fresh install with only Food logged an hour ago (4:44 AM, now 5:44 AM), tapping Feed opened the Feed sheet. It shows the nudges −15m, −10m, −5m and +5m, followed directly by Breast, Bottle, Food and Just the time. There is no \"Expected\" chip anywhere on the sheet.",
       "data": [
         "typed “food 1h”",
-        "a fresh US install with one log only: Food an hour ago (Thu 24 Dec 01:24, now 02:24)"
+        "a fresh US install with one entry: Food logged an hour ago, at 4:44 AM (now 5:44 AM)"
       ],
       "steps": [
         {
@@ -186,34 +164,8 @@
           "file": "05-without-a-week-to-go-on-there-is-no-expe/step-04.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
-          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "6.2 s after click at 359,712",
-          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-06.png",
-          "watched": true
-        },
-        {
           "action": "click at 85,553",
-          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 85,553",
-          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 85,553",
-          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 85,553",
-          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-10.png",
-          "watched": true
+          "file": "05-without-a-week-to-go-on-there-is-no-expe/step-05.png"
         }
       ]
     },
@@ -223,18 +175,18 @@
       "file": "06-a-late-start-sleep-is-offered-its-expect/final.png",
       "doc": "06-a-late-start-sleep-is-offered-its-expect/README.md",
       "ok": true,
-      "why": "After Start sleep at 2:25 AM, with the last wake-up at 2:00 AM, the receipt offered \"Expected 2:15 AM\", 15 minutes after the wake-up. One tap on it picked it (check shown), the time line reads \"2:15 AM · was 2:25 AM\", and the Lamp reads \"Asleep\", 11 m, since 2:15 AM.",
+      "why": "After Start sleep at 5:45 AM, the receipt offered \"Expected 5:35 AM\", 15 minutes after the 5:20 wake-up. One tap on it moved the start there: the time line reads \"5:35 AM · was 5:45 AM\", Expected shows a check, and the Lamp reads \"Asleep\", 10m, since 5:35 AM.",
       "data": [
-        "typed “sleep 1d 01:30 to 1d 01:45; sleep 1d 02…”",
-        "sleeps of 15 minutes with 15 minutes awake between them: 1 day ago at 01:30, 02:00 and 02:30",
-        "the same 2 days ago at 01:30, 02:00 and 02:30",
-        "two sleeps 3 days ago at 01:45 and 02:15, 15 minutes each",
-        "a sleep today from 40 to 25 minutes ago, ending at 2:00 AM",
-        "a running sleep started with Start sleep at 2:25 AM, moved to 2:15 AM with Expected"
+        "typed “sleep 3d 05:00 to 3d 05:15; sleep 3d 05…”",
+        "phone clock at Thu 24 Dec 05:45, US region, fresh install",
+        "two 15-minute sleeps three days ago: 05:00 to 05:15 and 05:30 to 05:45",
+        "three 15-minute sleeps on each of the two days before today: 05:00 to 05:15, 05:30 to 05:45 and 06:00 to 06:15",
+        "a sleep today from 40 to 25 minutes ago (05:05 to 05:20)",
+        "a sleep started at 05:45 with Start sleep, then moved to 05:35 with Expected"
       ],
       "steps": [
         {
-          "action": "type “sleep 1d 01:30 to 1d 01:45; sleep 1d 02…” at 630,496",
+          "action": "type “sleep 3d 05:00 to 3d 05:15; sleep 3d 05…” at 620,490",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-01.png"
         },
         {
@@ -246,7 +198,7 @@
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-03.png"
         },
         {
-          "action": "type “sleep 1d 01:30 to 1d 01:45; sleep 1d 02…” at 630,496",
+          "action": "type “sleep 3d 05:00 to 3d 05:15; sleep 3d 05…” at 620,490",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-04.png"
         },
         {
@@ -254,48 +206,61 @@
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-05.png"
         },
         {
-          "action": "3.7 s after click at 359,712",
-          "file": "06-a-late-start-sleep-is-offered-its-expect/step-06.png",
-          "watched": true
+          "action": "click at 159,641",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-06.png"
         },
         {
-          "action": "click at 160,641",
+          "action": "0.6 s after click at 159,641",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,641",
+          "action": "1.1 s after click at 159,641",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,641",
+          "action": "1.6 s after click at 159,641",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-09.png",
           "watched": true
         },
         {
-          "action": "click at 159,378",
+          "action": "2.1 s after click at 159,641",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-10.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,378",
+          "action": "2.6 s after click at 159,641",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 98,592",
+          "action": "click at 159,378",
           "file": "06-a-late-start-sleep-is-offered-its-expect/step-12.png",
           "watched": true
         },
         {
+          "action": "click at 98,592",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-13.png"
+        },
+        {
+          "action": "0.6 s after click at 98,592",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-14.png",
+          "watched": true
+        },
+        {
           "action": "1.1 s after click at 98,592",
-          "file": "06-a-late-start-sleep-is-offered-its-expect/step-13.png",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 98,592",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-16.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 98,592",
-          "file": "06-a-late-start-sleep-is-offered-its-expect/step-14.png",
+          "file": "06-a-late-start-sleep-is-offered-its-expect/step-17.png",
           "watched": true
         }
       ]
