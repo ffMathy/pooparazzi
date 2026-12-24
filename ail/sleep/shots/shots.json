@@ -7,10 +7,10 @@
       "file": "01-a-second-tap-within-two-seconds-changes/final.png",
       "doc": "01-a-second-tap-within-two-seconds-changes/README.md",
       "ok": true,
-      "why": "After one tap on Woke up about a second into the sleep, the notice read \"Asleep\" over \"Already asleep since 2:55 PM\" (the sleep's start) in place of Today, and the button still read \"Woke up\". It was still shown after two clock steps (about 1.7 s) and gone after the third (about 2.55 s): Today is back, the ring still says \"Asleep\" since 2:55 PM, and the button still reads \"Woke up\".",
+      "why": "After Woke up was tapped within two seconds of the sleep's start, the notice read \"Asleep\" over \"Already asleep since 8:03 PM\", the sleep's start, and the button still read \"Woke up\". After three clock steps of 0.85 s (about 2.5 s), the notice is gone and Today is back in its place, while Home still shows Asleep since 8:03 PM and the button still reads \"Woke up\".",
       "data": [
-        "an earlier sleep started at 2:55 PM and ended at once (receipt \"Sleep cancelled\"), to clear the way for the Given",
-        "a running sleep started at 2:55 PM, its receipt closed with Done"
+        "a first sleep started at 8:02 PM, closed with Done, then undone while answering the notification prompt",
+        "a running sleep started at 8:03 PM, its receipt closed with Done"
       ],
       "steps": [
         {
@@ -26,59 +26,40 @@
           "file": "01-a-second-tap-within-two-seconds-changes/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-07.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 830,712",
           "file": "01-a-second-tap-within-two-seconds-changes/step-08.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-09.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-10.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-11.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-12.png"
-        },
-        {
           "action": "click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-13.png"
-        },
-        {
-          "action": "0.6 s after click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-16.png",
-          "watched": true
+          "file": "01-a-second-tap-within-two-seconds-changes/step-12.png"
         }
       ]
     }

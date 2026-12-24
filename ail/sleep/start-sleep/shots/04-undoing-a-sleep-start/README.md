@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** After tapping Undo on the "Sleep started" receipt, the receipt closed and a notice reading "Undone" showed in place of Today, with the sleep button reading "Start sleep" again. The notice was still shown at 2.1 s and gone by 2.5 s, with the Today summary back in its place.
+✅ **Holds.** After tapping Undo the receipt closed and the notice read "Undone" (watched screens from 0.5 s to 2.1 s), with the sleep button reading "Start sleep" again; by 2.5 s the notice was gone and the Today summary was back in its place, about two seconds later.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a fresh install (New: US) with onboarding skipped and no logs
-- a sleep started now (3:00 PM) with Start sleep, then undone
+- a fresh US install with onboarding skipped and no logs
+- a sleep started now with Start sleep, then undone from its receipt
 
 **Steps** (16)
 

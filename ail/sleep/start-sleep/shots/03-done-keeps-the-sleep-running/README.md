@@ -1,6 +1,6 @@
 # StartSleep · done keeps the sleep running
 
-✅ **Holds.** After one tap on Done, the "Sleep started" receipt is gone and Home shows with no sheet or scrim. The sleep button still reads "Woke up", and the Lamp reads "Asleep", "just now", since 3:00 PM.
+✅ **Holds.** After one tap on Done, the "Sleep started" receipt is gone and Home shows in full. The sleep button still reads "Woke up", and the Lamp reads "Asleep" 1m since 8:06 PM, so the sleep keeps running.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,7 @@ And the sleep button still reads "Woke up"
 
 **Test data**
 
-- a fresh US install with onboarding skipped and no logs
-- a sleep started now (3:00 PM) by tapping Start sleep, still running
+- a sleep started now (8:06 PM) by tapping Start sleep on a freshly installed app (New: US), with onboarding skipped and the notification permission allowed
 
 **Steps** (6)
 
@@ -35,12 +34,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 160,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 160,641">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
 6. after: click at 159,378<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,378">
 
-**The screen it ended on**, after: click at 234,647
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="done keeps the sleep running: the final screen">
