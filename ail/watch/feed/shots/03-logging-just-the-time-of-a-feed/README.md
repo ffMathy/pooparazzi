@@ -1,6 +1,6 @@
 # WatchFeed · logging just the time of a feed
 
-✅ **Holds.** After tapping Just the time, Logged read "Feed at 12:09 PM", the time of the Feed tap shown in Feed type's title, with an enabled "Undo" button below it. It then closed to Main, whose Feed row reads "just now" (spoken "Last feed, just now, at 12:09 PM").
+✅ **Holds.** After tapping Just the time once, Logged read "Feed at 5:23 PM", the same time Feed type's title showed for the Feed tap, with an "Undo" button below it. It has since closed by itself to Main.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Logged reads "Feed at" the time of the Feed tap, with Undo
 
 **Test data**
 
-- a feed with no type, logged on the watch at 12:09 PM through Just the time
+- a feed with no type, logged on the watch at 5:23 PM with Just the time
 
 **Steps** (9)
 

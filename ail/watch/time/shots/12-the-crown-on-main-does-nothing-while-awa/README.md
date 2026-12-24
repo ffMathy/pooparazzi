@@ -1,6 +1,6 @@
 # WatchTime · the crown on main does nothing while awake
 
-✅ **Holds.** With the baby awake (Main's edge button reads "Start sleep", "Awake since 12:48 PM"), turning the crown on Main changed nothing: every screen watched over about 2 seconds, and the one now, still shows 12:48, "No feeds yet", "No diapers yet" and "Start sleep / just now", and Time did not open.
+✅ **Holds.** With the baby awake on Main ("Start sleep", "Awake since 5:57 PM"), turning the crown changed nothing: every watched screen and the final one still show the title 5:57, "No feeds yet", "No diapers yet" and "Start sleep / just now". Time did not open and nothing scrolled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Main stays as it was
 
 **Test data**
 
-- a running sleep left by an earlier scenario, ended with Woke up at 12:48 PM so that the baby is awake
+- a running sleep ended with Woke up at 5:57 PM, so the baby is awake on Main
 
 **Steps** (8)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 76,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
+2. after: wait 1 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 1 s">
 
 3. after: click at 227,480<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,480">

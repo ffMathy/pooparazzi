@@ -1,6 +1,6 @@
 # WatchFeed · logging food on the watch
 
-✅ **Holds.** After tapping Food, Logged read "Food at 12:08 PM", the time of the Feed tap, with an Undo button. Once Logged closed by itself, the clock read 12:09 and Main's Feed row read "1m", the clock minutes since 12:08. It is spoken "Feed. Last feed, food, 1 minute ago, at 12:08 PM".
+✅ **Holds.** Feed type was opened at 5:22 PM; tapping Food showed Logged reading "Food at 5:22 PM" with an Undo button. Once Logged closed, Main at 5:23 shows the Feed row as "1m" (one clock minute since 5:22), spoken "Feed. Last feed, food, 1 minute ago, at 5:22 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,8 @@ And once Logged has closed, the Feed row reads how long since the feed in clock 
 
 **Test data**
 
-- a new watch with no logs, then one food feed logged on the watch at 12:08 PM
+- a new watch with no logs, reset with New watch
+- a food feed logged on the watch at 5:22 PM
 
 **Steps** (20)
 
