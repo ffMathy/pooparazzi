@@ -1,6 +1,6 @@
 # Sleep · a second tap within two seconds changes nothing
 
-✅ **Holds.** With a sleep started at 4:56 AM and its receipt closed with Done, one tap on Woke up within two seconds of the start left the sleep running: the ring still says Asleep, 4:56 AM, and the button still reads "Woke up". In place of Today, the notice read "Asleep" over "Already asleep since 4:56 AM". It was still shown after about 1.7 s of phone time and was gone at the next step, about 2.55 s, with Today back.
+✅ **Holds.** After one tap on Woke up within two seconds of the start, the notice in place of Today read "Asleep" over "Already asleep since 9:51 AM", the sleep's start. After stepping the clock on by about two seconds the notice is gone and Today is back. Home still shows Asleep since 9:51 AM, and the sleep button still reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,12 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a first sleep, started to get past the notification permission dialog and then undone from its receipt
-- a running sleep started at 4:56 AM, its receipt closed with Done
+- a running sleep started at 9:51 AM, its receipt closed with Done
+- an earlier sleep started at 9:50 AM and ended within the minute ("Sleep cancelled"), setup only
+- a first sleep removed with Undo on its receipt, setup only
+- phone clock stepped at 0.3 s a step so the tap fell within two seconds of the start
 
-**Steps** (12)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -48,18 +50,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 830,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 830,712">
 
-9. after: click at 830,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 830,712">
+9. after: click at 160,641<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 160,641">
 
-10. after: wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+10. after: click at 830,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
 
-11. after: wait 1 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
+11. after: click at 234,647<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 234,647">
 
-12. after: wait 1 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 1 s">
+12. after: click at 710,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 710,712">
 
-**The screen it ended on**, after: click at 830,712
+13. after: click at 830,712<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 830,712">
+
+14. after: click at 830,712<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 830,712">
+
+15. after: click at 830,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 830,712">
+
+16. after: click at 830,712<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 830,712">
+
+17. after: click at 830,712<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 830,712">
+
+**The screen it ended on**, after: double-click at 830,712
 
 <img src="final.png" width="512" alt="a second tap within two seconds changes nothing: the final screen">
