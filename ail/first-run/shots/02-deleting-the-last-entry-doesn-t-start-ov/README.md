@@ -1,6 +1,6 @@
 # FirstRun · deleting the last entry doesn't start over
 
-✅ **Holds.** After deleting the only entry (yesterday's 1:00 PM – 2:00 PM sleep), History stays on "Yesterday · Wed 23 Dec" reading "Nothing logged on this day.", with "Sleep deleted" and "Undo" at the bottom. Neither "Your baby" nor the introduction showed on any screen watched for about 4 s after the delete, nor on the screen now.
+✅ **Holds.** After deleting the only sleep, History stays on "Yesterday · Wed 23 Dec" with "Nothing logged on this day.", and the message "Sleep deleted" with Undo shows. Neither "Your baby" nor the introduction appeared in the 4 s watched or on the screen now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then History stays, with "Sleep deleted" and Undo, and neither "Your baby" nor t
 
 - typed “sleep 1d 13:00 to 1d 14:00”
 - a new US install with an unnamed baby, never asked about the baby
-- one sleep logged yesterday, Wed 23 Dec 13:00 to 14:00, the only entry, then deleted from History
+- one sleep logged yesterday, Wed 23 Dec 13:00 to 14:00, then deleted from History
 
 **Steps** (21)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 1d 13:00 to 1d 14:00” at 640,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 640,496">
+2. after: type “sleep 1d 13:00 to 1d 14:00” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 630,496">
 
 3. 👁 watched, 2.2 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.2 s after click at 359,712">
@@ -41,23 +41,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 8.2 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.2 s after click at 359,712">
 
-7. 👁 watched, wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, wait 1.5 s">
+7. 👁 watched, click at 204,27<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 204,27">
 
 8. after: click at 359,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
 
-9. after: click at 36,78<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 36,78">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. 👁 watched, 0.6 s after click at 160,298<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click at 160,298">
+10. after: click at 36,78<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 36,78">
 
-11. 👁 watched, 1.1 s after click at 160,298<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 160,298">
+11. 👁 watched, 0.6 s after click at 160,298<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 160,298">
 
-12. 👁 watched, 1.6 s after click at 160,298<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click at 160,298">
+12. 👁 watched, 1.1 s after click at 160,298<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 160,298">
 
 13. 👁 watched, click at 263,59<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 263,59">

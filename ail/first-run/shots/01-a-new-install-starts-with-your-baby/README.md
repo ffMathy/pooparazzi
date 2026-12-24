@@ -1,6 +1,6 @@
 # FirstRun · a new install starts with your baby
 
-✅ **Holds.** After a fresh install with nothing logged (New: US, logs box empty), the app opened on "Your baby" with Name, "Add birth date", "Continue" and "Skip for now", not Home. It was the first screen seen at 2.1 s and stayed through 10.1 s; nothing about an account or a backup was asked before it or on it.
+✅ **Holds.** After a fresh install with nothing logged, the app opened on "Your baby" (Name, Add birth date, Continue, Skip for now), not Home. All ten watched screens from 1.1 s on show the same page, with no question about an account or a backup before it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,32 +16,44 @@ And nothing about an account or a backup is asked first
 
 **Test data**
 
-- a fresh install on a US phone with nothing logged
+- a fresh install on a US phone with nothing logged (New: US, with no logs, sample week or backup build)
 
-**Steps** (7)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 494,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 494,712">
+2. 👁 watched, 1.1 s after click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 1.1 s after click at 359,712">
 
 3. 👁 watched, 2.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
 
-4. 👁 watched, 4.1 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.1 s after click at 359,712">
+4. 👁 watched, 3.1 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 3.1 s after click at 359,712">
 
-5. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.1 s after click at 359,712">
+5. 👁 watched, 4.1 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 4.1 s after click at 359,712">
 
-6. 👁 watched, 8.1 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.1 s after click at 359,712">
+6. 👁 watched, 5.1 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 5.1 s after click at 359,712">
 
-7. 👁 watched, 10.1 s after click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 10.1 s after click at 359,712">
+7. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 6.1 s after click at 359,712">
+
+8. 👁 watched, 7.1 s after click at 359,712<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 7.1 s after click at 359,712">
+
+9. 👁 watched, 8.1 s after click at 359,712<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 8.1 s after click at 359,712">
+
+10. 👁 watched, 9.1 s after click at 359,712<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 9.1 s after click at 359,712">
+
+11. 👁 watched, 10.1 s after click at 359,712<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 10.1 s after click at 359,712">
 
 **The screen it ended on**, after: click at 359,712
 

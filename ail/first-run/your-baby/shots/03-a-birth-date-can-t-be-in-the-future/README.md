@@ -1,6 +1,6 @@
 # YourBaby · a birth date can't be in the future
 
-✅ **Holds.** The picker was titled "Birth date" and showed the current month, December 2026, with today (24) circled. Tapping tomorrow (25) selected nothing: the screen reader still said "Current selection: None". After Cancel, the pill still reads "Add birth date".
+✅ **Holds.** The open picker was titled "Birth date" and showed December 2026, the current month. Tapping tomorrow (Dec 25) selected nothing. After Cancel the picker closed and the pill on Your baby still reads "Add birth date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,19 +18,43 @@ Then the pill still reads "Add birth date"
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. 👁 watched, click at 84,204<br>
-   <img src="step-02.png" width="512" alt="step 2: 👁 watched, click at 84,204">
+2. 👁 watched, 3.6 s after click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.6 s after click at 359,712">
 
-3. after: click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
+3. 👁 watched, click at 83,204<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, click at 83,204">
 
-**The screen it ended on**, after: click at 216,438
+4. 👁 watched, 1.1 s after click at 83,204<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after click at 83,204">
+
+5. 👁 watched, click at 238,321<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 238,321">
+
+6. 👁 watched, 0.6 s after click at 238,321<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 238,321">
+
+7. 👁 watched, 1.1 s after click at 238,321<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 238,321">
+
+8. 👁 watched, click at 216,438<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 216,438">
+
+9. 👁 watched, 0.6 s after click at 216,438<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 216,438">
+
+10. 👁 watched, 1.1 s after click at 216,438<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 216,438">
+
+11. 👁 watched, 1.6 s after click at 216,438<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click at 216,438">
+
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="a birth date can't be in the future: the final screen">
