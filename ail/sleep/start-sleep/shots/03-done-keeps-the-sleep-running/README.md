@@ -1,6 +1,6 @@
 # StartSleep · done keeps the sleep running
 
-✅ **Holds.** After one tap on Done, the "Sleep started" receipt closed: Home shows with no sheet or scrim, and the screen reader lists only Home's items. The sleep button still reads "Woke up" (spoken "Woke up, end sleep · Asleep since 9:55 AM"), and the Lamp reads "Asleep", "just now", 9:55 AM.
+✅ **Holds.** After one tap on Done, the "Sleep started" receipt is gone and Home shows with no sheet or scrim. The sleep button still reads "Woke up", and the Lamp reads "Asleep", "just now", since 3:00 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And the sleep button still reads "Woke up"
 
 **Test data**
 
-- a freshly installed app (New: US) with onboarding skipped and no earlier logs
-- a sleep started at 9:55 AM by tapping Start sleep on Home, still running
+- a fresh US install with onboarding skipped and no logs
+- a sleep started now (3:00 PM) by tapping Start sleep, still running
 
 **Steps** (6)
 
