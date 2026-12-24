@@ -236,7 +236,7 @@
       ]
     },
     "FirstRun": {
-      "key": "20e2b12372172c8ec602feef83efda96ef0e9ed7b860ce393612103e61c70494",
+      "key": "27d26cedc5110bcf3437e14a0628248c30351810bbac4b94933f3e15e6551b13",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -709,7 +709,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "abe880bfb96466459fab9b71e5164c3e5b2a9203ecda494fc145f7d7f9c37a83",
+      "key": "a8ff8ed84b126542521d59ce6d739c902c76cfeb7ef0f7f4ef3c834cddf3c81b",
       "tests": [
         "logged closes after five seconds",
         "logged ignores taps for its first second",
@@ -891,7 +891,7 @@
       ]
     },
     "YourBaby": {
-      "key": "e3cb990b7036934ffefec960d5b7636657667f3f1b210ec6ca1deb3470a65c0a",
+      "key": "0054d7a0ad3781409b2801793b5abd1a31d63287071ed7adce4e1c2ef2ad0339",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",

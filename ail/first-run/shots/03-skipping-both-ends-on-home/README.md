@@ -1,6 +1,6 @@
 # FirstRun · skipping both ends on Home
 
-✅ **Holds.** After tapping "Skip for now" on Your baby and Skip on the introduction, Home shows with its top bar reading "Baby" (unnamed). Last fed shows "–" with "No feeds yet", and Today reads 0 feeds, 0 pee, 0 poop and &lt;1m sleep, with "Start sleep" still offered, so nothing is logged.
+✅ **Holds.** From a new install on Your baby, tapping "Skip for now" and then Skip on the introduction led to Home. Its top bar reads "Baby" (unnamed), and Last fed shows "–" with "No feeds yet". Today shows 0 feeds, 0 pee and 0 poop, and the button says "Start sleep", so no sleep is running. Today's sleep reads "&lt;1m" rather than 0, which the scenario doesn't mention.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And nothing is logged: Last fed reads "No feeds yet"
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a new US install with an empty Logs box: nothing logged, baby unnamed
 
 **Steps** (9)
 
