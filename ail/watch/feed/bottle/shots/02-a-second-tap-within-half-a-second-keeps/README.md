@@ -1,6 +1,6 @@
 # WatchBottle · a second tap within half a second keeps a choice
 
-✅ **Holds.** After two quick taps on Milk, it stayed chosen (seen on the screen after the double tap). A single tap on Milk more than a second later cleared it: Milk's radio circle is now empty, its container is back to the unchosen colour, the same as Formula's, and the screen reader list reads "Milk · radiobutton" with no chosen state.
+✅ **Holds.** After two taps on Milk within half a second, Milk stayed chosen (seen on the screen after the double tap). A single tap on Milk over a second later cleared it: Milk now shows an empty radio circle, and neither Milk nor Formula is chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And a tap on Milk a second later clears it
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,20 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: scroll up at 227,300<br>
    <img src="step-02.png" width="512" alt="step 2: after: scroll up at 227,300">
 
-3. 👁 watched, 0.6 s after double-click at 200,244<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.6 s after double-click at 200,244">
-
-4. 👁 watched, 1.1 s after double-click at 200,244<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after double-click at 200,244">
-
-5. after: double-click at 200,244<br>
-   <img src="step-05.png" width="512" alt="step 5: after: double-click at 200,244">
-
-6. 👁 watched, 0.6 s after click at 200,244<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 200,244">
-
-7. 👁 watched, 1.1 s after click at 200,244<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 200,244">
+3. after: double-click at 200,244<br>
+   <img src="step-03.png" width="512" alt="step 3: after: double-click at 200,244">
 
 **The screen it ended on**, after: click at 200,244
 

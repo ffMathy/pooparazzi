@@ -1,6 +1,6 @@
 # WatchBottle · the chips follow the last bottle
 
-✅ **Holds.** Bottle, reopened a minute after a 4.5 fl oz bottle was logged, shows the chips 3.5, 4.5 and 5.5 fl oz. The screen reader list gives the middle one as "4.5 fl oz, as last time". No chip has a chosen border or check, and the amount reads "No amount".
+✅ **Holds.** After a 4.5 fl oz bottle logged a minute ago, the reopened Bottle shows chips 3.5, 4.5 and 5.5 fl oz; the screen reader reads the middle one as "4.5 fl oz, as last time"; no chip is highlighted or checked and the amount reads "No amount".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the chips read 3.5, 4.5 and 5.5 fl oz, the middle one spoken "4.5 fl oz, as
 
 **Test data**
 
-- a bottle of 4.5 fl oz with no contents chosen, logged on the watch at 1:27 AM, about a minute before Bottle was opened again at 1:28 AM
+- a bottle of 4.5 fl oz with no contents chosen, logged at 8:08 AM, about a minute before Bottle was reopened
 
-**Steps** (13)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,29 +36,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: scroll down at 227,300<br>
    <img src="step-05.png" width="512" alt="step 5: after: scroll down at 227,300">
 
-6. after: click at 227,378<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 227,378">
+6. after: click at 352,378<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 352,378">
 
-7. after: click at 227,500<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 227,500">
+7. after: click at 361,286<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 361,286">
 
-8. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">
+8. after: click at 227,497<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 227,497">
 
-9. after: click at 227,271<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 227,271">
+9. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">
 
-10. after: click at 227,376<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 227,376">
+10. after: click at 227,271<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 227,271">
 
-11. after: scroll down at 227,300<br>
-   <img src="step-11.png" width="512" alt="step 11: after: scroll down at 227,300">
-
-12. after: scroll down at 227,300<br>
-   <img src="step-12.png" width="512" alt="step 12: after: scroll down at 227,300">
-
-13. after: scroll down at 227,300<br>
-   <img src="step-13.png" width="512" alt="step 13: after: scroll down at 227,300">
+11. after: click at 227,376<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 227,376">
 
 **The screen it ended on**, after: scroll down at 227,300
 
