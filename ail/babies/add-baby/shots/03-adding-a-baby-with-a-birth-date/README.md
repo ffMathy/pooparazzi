@@ -1,6 +1,6 @@
 # AddBaby · adding a baby with a birth date
 
-✅ **Holds.** After picking today (Dec 24, 2026, circled as today in the date picker), tapping OK and then Add, Settings shows a new third baby (empty Name field) whose pill reads "Born Dec 24, 2026", today's date; Noa and Ida still show "Add birth date".
+✅ **Holds.** After tapping Add birth date, picking today (Dec 24, 2026), OK and then Add, Settings shows a new third baby whose pill reads "Born Dec 24, 2026", which is today's date; Noa and Ida still show "Add birth date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then the new baby's pill in Settings reads "Born" and today's date
 
 **Test data**
 
-- a third, unnamed baby with birth date Dec 24, 2026 (today), added next to the existing Noa and Ida
+- two babies already in the app from earlier scenarios: Noa and Ida, neither with a birth date
+- a third, unnamed baby added with the birth date Dec 24, 2026 (today)
 
 **Steps** (6)
 

@@ -1,6 +1,6 @@
 # AddBaby · cancelling adds nothing
 
-✅ **Holds.** After tapping Cancel in the dialog with "Ida" typed, the dialog closed and Settings still calls the section "Baby", with one Name field ("Noa"), only the "Add birth date" and "Add a baby" buttons, and no remove button; the screen reader list shows the same.
+✅ **Holds.** After typing "Ida" in the Add a baby dialog and tapping Cancel, the dialog closed and the section is still called "Baby", with one Name field ("Noa"), then "Add birth date" and "Add a baby", and no remove button on the screen or in the TalkBack list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the section is still called "Baby", with one Name field and no remove butto
 
 - typed “Noa”
 - typed “Ida”
-- a fresh install with one baby named "Noa"
+- a freshly installed app (New: US) with one baby named "Noa"
 - "Ida" typed in the Add a baby dialog, then cancelled
 
 **Steps** (8)

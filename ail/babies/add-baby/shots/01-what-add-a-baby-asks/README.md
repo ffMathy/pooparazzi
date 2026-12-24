@@ -15,14 +15,24 @@ Then a dialog reads "Add a baby" with a Name field, "Add birth date", why a birt
 
 **Test data**
 
-- one baby named "Noa" in Settings
+- typed “Noa”
+- one baby named "Noa", without a birth date, added in onboarding
 
-**Steps** (1)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
+
+2. after: type “Noa” at 159,151<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Noa” at 159,151">
+
+3. after: click at 159,376<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,376">
+
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
 **The screen it ended on**, after: click at 73,317
 

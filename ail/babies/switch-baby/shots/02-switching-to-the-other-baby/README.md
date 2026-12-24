@@ -1,6 +1,6 @@
 # SwitchBaby · switching to the other baby
 
-✅ **Holds.** After tapping Ida in the Switch baby sheet (Noa was chosen), the sheet is closed, Home shows "Ida" in the top bar, and the screen reader list reads "Ida. Switch baby · button".
+✅ **Holds.** After tapping Ida in the Switch baby sheet (where Noa was chosen), the sheet closed and Home shows. The top bar reads "Ida" and the screen reader list says "Ida. Switch baby · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
