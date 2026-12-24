@@ -1,6 +1,6 @@
 # Settings · the sections of settings
 
-✅ **Holds.** After one tap on Settings from Home, the screen read "Settings" with a Back arrow. Scrolling down showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows "Made with ❤️ by a father in Aarhus, Denmark" and "Pooparazzi is open source", then the GitHub and LinkedIn logos, which the TalkBack list reads as "Source code on GitHub · button" and "The maker on LinkedIn · button".
+✅ **Holds.** After tapping Settings on Home, the screen reads "Settings" with a Back arrow, and scrolling through it showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows "Made with ❤️ by a father in Aarhus, Denmark" and "Pooparazzi is open source", then the GitHub and LinkedIn logos, which the screen reader list reads as "Source code on GitHub · button" and "The maker on LinkedIn · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,26 +16,35 @@ And at the very bottom "Made with ❤️ by a father in Aarhus, Denmark", "Poopa
 
 **Test data**
 
-- a new install (New: US) with no logs, its first run skipped, on Home
+- a new US install with nothing logged, its first run and welcome tour skipped
 
-**Steps** (5)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 289,27<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: scroll down at 160,500<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 160,500">
+4. after: click at 289,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 289,23">
 
-5. after: scroll down at 160,500<br>
-   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 160,500">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+
+7. after: scroll down at 160,500<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,500">
+
+8. after: scroll down at 160,500<br>
+   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,500">
 
 **The screen it ended on**, after: scroll down at 640,120
 
