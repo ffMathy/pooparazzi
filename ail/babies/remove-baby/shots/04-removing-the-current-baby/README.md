@@ -1,6 +1,6 @@
 # RemoveBaby · removing the current baby
 
-✅ **Holds.** After removing Ida (the current baby) in Settings, Home's top bar reads "Noa" and Home shows Noa's figures (Last fed 7h 10m, Awake 4h 40m). The screen reader also lists "Noa" after the top-bar buttons.
+✅ **Holds.** With Ida the current baby on Home, Ida was removed in Settings through the "Remove Ida?" dialog. Home now shows Noa: its top bar reads "Noa", and the screen reader list also reads "Noa".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ Then Home shows Noa, its top bar reading "Noa"
 **Test data**
 
 - typed “Ida”
-- a second baby "Ida" added in Settings next to Noa
-- Ida made the current baby on Home through the top-bar switcher, then removed in Settings with Remove Ida → Remove
+- a second baby, "Ida", added in Settings next to "Noa"
+- Ida chosen as the current baby in Home's top bar switcher, then removed in Settings
 
-**Steps** (11)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,33 +29,39 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: wait 1 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
+3. after: click at 73,317<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 73,317">
 
-4. after: click at 73,317<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 73,317">
+4. after: type “Ida” at 159,89<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Ida” at 159,89">
 
-5. after: type “Ida” at 159,89<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Ida” at 159,89">
+5. after: click at 275,288<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 275,288">
 
-6. after: click at 275,287<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 275,287">
+6. after: click at 26,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 26,27">
 
-7. after: click at 26,26<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 26,26">
+7. after: wait 1.5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
 
-8. after: click at 159,647<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,647">
+8. after: click at 40,27<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 40,27">
 
-9. after: click at 289,27<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 289,27">
+9. after: click at 159,648<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 159,648">
 
-10. after: click at 283,332<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 283,332">
+10. after: click at 289,27<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 289,27">
 
-11. after: click at 263,134<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 263,134">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
-**The screen it ended on**, after: click at 26,26
+12. after: click at 283,332<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 283,332">
+
+13. after: click at 264,134<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 264,134">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="removing the current baby: the final screen">

@@ -1,6 +1,6 @@
 # RemoveBaby · removing a baby
 
-✅ **Holds.** After tapping Remove, Settings showed the section called "Baby" with Noa's name field and no remove button. Back on Home, the top bar reads "Noa" with no switcher: there is no chevron, and TalkBack reads "Noa" as plain text, not a button.
+✅ **Holds.** After tapping Remove in the "Remove Ida?" dialog, Settings showed the section called "Baby" with only Noa's Name field and no remove button. Home's top bar now reads "Noa" as plain text (the screen reader reads "Noa", not a button), with no switcher.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,21 +16,24 @@ And Home's top bar reads "Noa", without a switcher
 
 **Test data**
 
-- two babies, "Noa" and "Ida", with Ida then removed
+- two babies in Settings, "Noa" and "Ida"; Ida was then removed
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 282,332<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 282,332">
+2. after: click at 283,332<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 283,332">
 
 3. after: click at 264,134<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 264,134">
 
-**The screen it ended on**, after: click at 26,26
+4. after: click at 26,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 26,27">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="removing a baby: the final screen">
