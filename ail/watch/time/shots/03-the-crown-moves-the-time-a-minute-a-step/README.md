@@ -1,6 +1,6 @@
 # WatchTime · the crown moves the time a minute a step
 
-✅ **Holds.** Time opened reading "Feed" over 10:24 PM, the feed's logged time. After three crown steps anticlockwise it read "Feed · −3m" over 10:21 PM, and after one step clockwise it reads "Feed · −2m" over 10:22 PM, 2 minutes before the feed was logged. The watch clock turned to 10:25 during the steps; the offset is counted from the time Time opened with.
+✅ **Holds.** With Time open on a food feed logged at 12:53 AM, three crown steps anticlockwise made it read "Feed · −3m" over 12:50 AM. One step clockwise then made it read "Feed · −2m" over 12:51 AM, 2 minutes before the watch's clock of 12:53.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,11 +15,10 @@ Then Time reads "Feed · −3m", then "Feed · −2m", over the time 2 minutes a
 
 **Test data**
 
-- a first food feed logged on the watch, whose Logged closed before its time could be tapped
-- a second food feed logged on the watch at 10:24 PM, its time opened from Logged and moved with the crown to 10:22 PM (Done not tapped)
-- the watch's clock set to step mode (0.85 s a step)
+- a food feed logged on the watch at 12:53 AM, with Time opened from its Logged screen
+- an earlier food feed logged on the watch during setup, whose Logged screen closed before its time could be tapped
 
-**Steps** (17)
+**Steps** (29)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,48 +31,84 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. 👁 watched, 1.1 s after click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 1.1 s after click at 227,271">
 
-4. 👁 watched, click at 227,484<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 227,484">
+4. 👁 watched, 1.6 s after click at 227,271<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.6 s after click at 227,271">
 
-5. 👁 watched, 0.6 s after click at 227,484<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click at 227,484">
+5. after: click at 227,271<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,271">
 
-6. 👁 watched, 1.1 s after click at 227,484<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 227,484">
+6. 👁 watched, 0.6 s after click at 227,484<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 227,484">
 
-7. 👁 watched, 1.6 s after click at 227,484<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click at 227,484">
+7. 👁 watched, 1.1 s after click at 227,484<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 227,484">
 
-8. after: click at 227,271<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 227,271">
+8. 👁 watched, 1.6 s after click at 227,484<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.6 s after click at 227,484">
 
-9. after: click at 695,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 695,712">
+9. after: click at 227,484<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 227,484">
 
-10. after: click at 825,712<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 825,712">
+10. after: click at 841,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 841,712">
 
-11. after: click at 825,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 825,712">
+11. after: wait 1 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
 
-12. after: click at 825,712<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 825,712">
+12. 👁 watched, 0.6 s after click at 227,484<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click at 227,484">
 
-13. after: click at 227,382<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 227,382">
+13. 👁 watched, 1.1 s after click at 227,484<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 227,484">
 
-14. after: click at 825,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 825,712">
+14. 👁 watched, click at 950,712<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, click at 950,712">
 
-15. 👁 watched, 0.6 s after scroll down at 227,400<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.6 s after scroll down at 227,400">
+15. 👁 watched, 0.6 s after click at 950,712<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.6 s after click at 950,712">
 
-16. 👁 watched, 1.1 s after scroll down at 227,400<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after scroll down at 227,400">
+16. 👁 watched, 1.1 s after click at 950,712<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 950,712">
 
-17. 👁 watched, 1.6 s after scroll down at 227,400<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after scroll down at 227,400">
+17. after: click at 227,484<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 227,484">
 
-**The screen it ended on**, after: scroll down at 227,400
+18. 👁 watched, 0.6 s after click at 950,712<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.6 s after click at 950,712">
+
+19. 👁 watched, 1.1 s after click at 950,712<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.1 s after click at 950,712">
+
+20. after: click at 950,712<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click at 950,712">
+
+21. 👁 watched, 0.6 s after scroll up at 227,400<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 0.6 s after scroll up at 227,400">
+
+22. 👁 watched, 1.1 s after scroll up at 227,400<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.1 s after scroll up at 227,400">
+
+23. 👁 watched, click at 950,712<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, click at 950,712">
+
+24. 👁 watched, 0.6 s after click at 950,712<br>
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 0.6 s after click at 950,712">
+
+25. 👁 watched, 1.1 s after click at 950,712<br>
+   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.1 s after click at 950,712">
+
+26. 👁 watched, scroll down at 227,400<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, scroll down at 227,400">
+
+27. 👁 watched, 0.6 s after scroll down at 227,400<br>
+   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 0.6 s after scroll down at 227,400">
+
+28. 👁 watched, 1.1 s after scroll down at 227,400<br>
+   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 1.1 s after scroll down at 227,400">
+
+29. 👁 watched, 1.6 s after scroll down at 227,400<br>
+   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 1.6 s after scroll down at 227,400">
+
+**The screen it ended on**, after: scroll up at 227,400
 
 <img src="final.png" width="512" alt="the crown moves the time a minute a step: the final screen">

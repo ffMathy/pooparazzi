@@ -1,6 +1,6 @@
 # WatchFeed · the feed type screen
 
-✅ **Holds.** Tapping the Feed row on Main at 10:12 opened Feed type, titled "Feed · 10:12 PM", over Breast, Bottle, Food and Just the time (the last partly below the fold, and listed in full by the screen reader). Right after the tap all four were read as disabled, and a tap on Breast in that state was ignored: the app stayed on Feed type and did not open Side. Now that the clock has moved on, all four are read as plain buttons, no longer disabled.
+✅ **Holds.** Tapping the Feed row on Main at 12:40 AM opened Feed type, titled "Feed · 12:40 AM", over Breast, Bottle, Food and Just the time (all four visible now after scrolling). Just after opening, all four read as "button, disabled" and a tap on Breast was ignored, staying on Feed type; they then became enabled buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,19 +18,22 @@ And for half a second none of them can be tapped
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 695,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 695,712">
+2. after: click at 840,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 840,712">
 
-3. after: click at 227,271<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
+3. after: click at 227,270<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,270">
 
-**The screen it ended on**, after: click at 227,264
+4. after: click at 227,264<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,264">
+
+**The screen it ended on**, after: scroll down at 227,376
 
 <img src="final.png" width="512" alt="the feed type screen: the final screen">
