@@ -7,14 +7,14 @@
       "file": "01-a-running-sleep-shows-on-the-watch-face/final.png",
       "doc": "01-a-running-sleep-shows-on-the-watch-face/README.md",
       "ok": true,
-      "why": "After starting a sleep on the watch at 1:26 PM, the watch face's Ongoing Activity read \"Asleep <1m\" within the start's minute. After tapping Woke up, the face at 1:27 PM shows no Ongoing Activity: only the time, the four complications and the Pooparazzi button, and the screen reader list has no \"Asleep\" entry.",
+      "why": "After starting a sleep on the watch at 6:31 PM, the watch face's Ongoing Activity read \"Asleep <1m\" within the start's minute. After tapping Woke up on Main, the face shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry: the Ongoing Activity is gone.",
       "data": [
-        "a fresh watch (New watch) with nothing logged, so no week of logs to predict from",
-        "a sleep started on the watch at 1:26 PM and ended with Woke up at 1:27 PM (the app showed \"Sleep cancelled / Slept 1m\")"
+        "a new watch with nothing logged, so no week of logs to predict from",
+        "a sleep started on the watch at 6:31 PM and ended with Woke up within the same minute (the app said \"Sleep cancelled\")"
       ],
       "steps": [
         {
-          "action": "click at 571,712",
+          "action": "click at 572,712",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-01.png"
         },
         {
@@ -45,10 +45,10 @@
       "file": "02-no-ongoing-activity-while-awake-with-not/final.png",
       "doc": "02-no-ongoing-activity-while-awake-with-not/README.md",
       "ok": true,
-      "why": "On a new watch with nothing logged, the face shows only the time, four empty complications (\"--\", \"--\", \"--\", \"No sleep yet\") and the Pooparazzi launcher. No Ongoing Activity appears on the face, and the screen reader list has no entry for one.",
+      "why": "On a newly installed watch with nothing logged, the watch face shows only the time (6:31 PM), four empty complications (Last diaper \"--\", Since last feed \"--\", Asleep or awake \"--\", Sleep and last feed \"No sleep yet\") and the Pooparazzi launcher. No Ongoing Activity is shown, and the screen reader list names none either.",
       "steps": [
         {
-          "action": "click at 572,712",
+          "action": "click at 571,712",
           "file": "02-no-ongoing-activity-while-awake-with-not/step-01.png"
         },
         {
@@ -63,10 +63,10 @@
       "file": "03-tapping-the-ongoing-activity-opens-main/final.png",
       "doc": "03-tapping-the-ongoing-activity-opens-main/README.md",
       "ok": true,
-      "why": "With a sleep running and the app left on Diaper, tapping the Ongoing Activity on the watch face opened the app on Main (title \"Asleep 1m\", the Feed row \"No feeds yet\", the Diaper row \"No diapers yet\"), not Diaper, and its sleep edge button reads \"Woke up\".",
+      "why": "After tapping the Ongoing Activity on the watch face, with the app left on Diaper, the app opened on Main: the title \"Asleep <1m\", the rows \"No feeds yet\" and \"No diapers yet\", and the sleep edge button reading \"Woke up\" (just now).",
       "data": [
-        "a sleep started on the watch at 1:27 PM, still running",
-        "the app left on the Diaper screen with nothing logged there, before going to the watch face"
+        "a sleep started on the watch at 6:32 PM, still running",
+        "the app left on the Diaper screen with no diaper logged"
       ],
       "steps": [
         {
@@ -90,11 +90,11 @@
           "file": "03-tapping-the-ongoing-activity-opens-main/step-05.png"
         },
         {
-          "action": "click at 226,712",
+          "action": "click at 225,712",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-06.png"
         },
         {
-          "action": "click at 227,456",
+          "action": "click at 226,456",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-07.png"
         }
       ]

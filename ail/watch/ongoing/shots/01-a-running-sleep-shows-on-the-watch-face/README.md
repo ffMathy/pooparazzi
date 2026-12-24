@@ -1,6 +1,6 @@
 # WatchOngoing · a running sleep shows on the watch face
 
-✅ **Holds.** After starting a sleep on the watch at 1:26 PM, the watch face's Ongoing Activity read "Asleep &lt;1m" within the start's minute. After tapping Woke up, the face at 1:27 PM shows no Ongoing Activity: only the time, the four complications and the Pooparazzi button, and the screen reader list has no "Asleep" entry.
+✅ **Holds.** After starting a sleep on the watch at 6:31 PM, the watch face's Ongoing Activity read "Asleep &lt;1m" within the start's minute. After tapping Woke up on Main, the face shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry: the Ongoing Activity is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And once the parent taps Woke up, the Ongoing Activity is gone
 
 **Test data**
 
-- a fresh watch (New watch) with nothing logged, so no week of logs to predict from
-- a sleep started on the watch at 1:26 PM and ended with Woke up at 1:27 PM (the app showed "Sleep cancelled / Slept 1m")
+- a new watch with nothing logged, so no week of logs to predict from
+- a sleep started on the watch at 6:31 PM and ended with Woke up within the same minute (the app said "Sleep cancelled")
 
 **Steps** (6)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 571,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 571,712">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
 3. after: click at 227,494<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
