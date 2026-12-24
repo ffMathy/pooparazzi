@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp just after a feed
 
-✅ **Holds.** After logging a feed with "Just the time" at 3:46 PM, the Lamp reads "Last fed" over "just now" and "3:46 PM", and the screen reader reads it as "Last feed, just now, at 3:46 PM".
+✅ **Holds.** After logging a feed with Just the time at 8:50 PM, the Lamp reads "Last fed" over "just now" and "8:50 PM", and the screen reader list reads "Last feed, just now, at 8:50 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ And it is spoken "Last feed, just now, at" the feed's time
 
 **Test data**
 
-- a feed logged now (3:46 PM) with Just the time
+- a feed logged now (8:50 PM) with Just the time, on an otherwise empty US install
 
-**Steps** (6)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,6 +38,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 6. 👁 watched, 3.1 s after click at 159,641<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3.1 s after click at 159,641">
+
+7. 👁 watched, 4.1 s after click at 159,641<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4.1 s after click at 159,641">
 
 **The screen it ended on**, after: click at 159,641
 
