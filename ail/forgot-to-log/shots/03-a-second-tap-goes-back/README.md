@@ -1,6 +1,6 @@
 # ForgotToLog · a second tap goes back
 
-✅ **Holds.** After tapping Expected twice, the Feed sheet's time reads "5:42 AM" (the time now) with no "was", and the "Expected 5:15 AM" chip is outlined with its upcoming icon, no fill and no check, so it is not picked.
+✅ **Holds.** After tapping Expected twice, the Feed sheet's time reads "10:34 AM" (the time now) with no "was", and the "Expected 10:05 AM" chip is back to an unfilled outline with the upcoming icon and no check, so it is not picked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sheet's time is the time now again, with no "was", and Expected is not 
 
 **Test data**
 
-- Feeds (Food) at 4:30 and 5:00 three days ago, and at 4:30, 5:00 and 5:30 on each of the two days before today
-- Food logged an hour ago, at 4:42 AM, with the phone's time at 5:42 AM
+- Feeds logged as Food at 9:00, 9:30 and 10:00 on each of the two days before today, and at 9:00 and 9:30 the day before those
+- Food logged an hour ago today (9:34 AM, with the time now 10:34 AM)
 
 **Steps** (4)
 
@@ -31,9 +31,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 98,372<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 98,372">
+4. after: click at 102,372<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 102,372">
 
-**The screen it ended on**, after: click at 98,372
+**The screen it ended on**, after: click at 102,372
 
 <img src="final.png" width="512" alt="a second tap goes back: the final screen">

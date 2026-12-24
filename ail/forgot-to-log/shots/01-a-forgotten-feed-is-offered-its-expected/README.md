@@ -1,6 +1,6 @@
 # ForgotToLog · a forgotten feed is offered its expected time
 
-✅ **Holds.** With Food logged at 4:41 AM (an hour ago), tapping Feed showed "Expected 5:10 AM" under the nudges, outlined and not picked (4:41 + 30 min = 5:11, to the nearest 5 minutes 5:10). The Diaper sheet now open at 5:42 AM shows only the nudges −15m, −10m, −5m, +5m, then Pee, Poop and Save, with no Expected.
+✅ **Holds.** With the last feed at 9:33 AM and the time now 10:33 AM, the Feed sheet showed an outlined, unpicked chip "Expected 10:05 AM" under the nudges (9:33 + 30 min = 10:03, to the nearest 5 minutes 10:05). The Diaper sheet, open now, shows only the nudges, Pee, Poop and Save, with no Expected.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,11 +16,10 @@ And the Diaper sheet offers no Expected
 
 **Test data**
 
-- typed “food 3d 04:30; food 3d 05:00; food 2d 0…”
-- Food 3 days ago at 04:30 and 05:00
-- Food 2 days ago at 04:30, 05:00 and 05:30
-- Food 1 day ago at 04:30, 05:00 and 05:30
-- Food today 60 minutes before the start, at 4:41 AM
+- typed “food 1d 09:00; food 1d 09:30; food 1d 1…”
+- Food logged at 9:00, 9:30 and 10:00 AM on each of the two days before today (23 and 22 Dec)
+- Food logged at 9:00 and 9:30 AM three days ago (21 Dec)
+- Food logged an hour ago, at 9:33 AM today (24 Dec, now 10:33 AM)
 
 **Steps** (5)
 
@@ -29,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “food 3d 04:30; food 3d 05:00; food 2d 0…” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 04:30; food 3d 05:00; food 2d 0…” at 630,496">
+2. after: type “food 1d 09:00; food 1d 09:30; food 1d 1…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 1d 09:00; food 1d 09:30; food 1d 1…” at 630,496">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
@@ -38,8 +37,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 85,553<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
 
-5. after: click at 265,283<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 265,283">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
 **The screen it ended on**, after: click at 233,553
 
