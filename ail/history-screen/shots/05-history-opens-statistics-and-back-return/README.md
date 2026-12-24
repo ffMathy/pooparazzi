@@ -1,6 +1,6 @@
 # HistoryScreen · History opens Statistics, and Back returns
 
-✅ **Holds.** On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows "Last fed", "No feeds yet", Feed, Diaper and Start sleep.
+✅ **Holds.** On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows "Last fed", "No feeds yet", Today's counts and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Statistics opens, Back returns to History, and Back again to Home
 
 **Test data**
 
-- a new US install with nothing logged, onboarding and welcome tour skipped
+- a new install (New: US) with nothing logged, onboarding and intro tour skipped
 
 **Steps** (19)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 956,497<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 956,497">
+2. after: click at 956,498<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 956,498">
 
 3. 👁 watched, 3.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">

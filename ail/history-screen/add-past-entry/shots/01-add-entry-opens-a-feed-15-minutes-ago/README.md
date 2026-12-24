@@ -1,6 +1,6 @@
 # AddPastEntry · Add entry opens a feed 15 minutes ago
 
-✅ **Holds.** Tapping Add entry on the empty History opened "Add past entry" on "Today · Thu 24 Dec" with Sleep, Feed and Diaper, Feed picked; "Type · Optional" offers Breast (picked), Bottle and Food; "Side · Optional" shows Left, Right and "No side"; the Time block reads "Today" and 10:46 AM with −5m, −1m, +1m, +5m, then Cancel and Save. The phone's clock read 11:02 AM shortly after the tap, consistent with a tap at 11:01 minus 15 minutes.
+✅ **Holds.** Tapping Add entry on a new install's empty History opened "Add past entry" on "Today · Thu 24 Dec", with Sleep, Feed and Diaper and Feed picked. "Type · Optional" offers Breast (picked), Bottle and Food; "Side · Optional" shows Left, Right and "No side". The Time block reads "Today" and 3:54 PM, 15 minutes before the phone's clock (4:09 PM in the shade), with −5m, −1m, +1m and +5m, then Cancel and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And the Time block reads "Today" and the time 15 minutes ago, with −5m, −1m,
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,14 +29,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 204,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 204,27">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 243,654<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 243,654">
 
-4. after: click at 243,654<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 243,654">
-
-5. after: click at 258,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 258,712">
+4. after: click at 258,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 258,712">
 
 **The screen it ended on**, after: click at 53,712
 

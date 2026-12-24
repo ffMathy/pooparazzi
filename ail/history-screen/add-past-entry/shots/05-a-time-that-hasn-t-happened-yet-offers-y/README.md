@@ -1,6 +1,6 @@
 # AddPastEntry · a time that hasn't happened yet offers yesterday
 
-✅ **Holds.** With the feed's time set to 10:53 PM today, the sheet read "10:53 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday", and Save was disabled. Tapping Use yesterday moved the day chip to "Yesterday" and cleared the error. After Save, History's "Yesterday · Wed 23 Dec" shows 1 feed and lists "Breast" at 10:53 PM.
+✅ **Holds.** With the past feed's time set to 11:59 PM today (phone time about 4:13 PM), the sheet read "11:59 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping it moved the day chip to "Yesterday" and cleared the message. After Save, History's "Yesterday · Wed 23 Dec" lists "Breast, 11:59 PM" and counts 1 feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the 
 
 **Test data**
 
-- a new US install with onboarding skipped and nothing logged
-- a past Breast feed set to 10:53 PM today (later than the phone's time, about 11:08 AM), then saved for yesterday, Wed 23 Dec
+- a new US install with nothing logged, onboarding skipped
+- a past Breast feed set to 11:59 PM today, then moved to yesterday (Wed 23 Dec) with Use yesterday and saved
 
 **Steps** (12)
 
@@ -41,17 +41,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 243,654<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 160,305<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 160,305">
+7. after: click at 146,306<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 146,306">
 
-8. after: click at 252,83<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 252,83">
+8. after: click at 118,162<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 118,162">
 
 9. after: click at 250,377<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 250,377">
 
-10. after: scroll down at 160,480<br>
-   <img src="step-10.png" width="512" alt="step 10: after: scroll down at 160,480">
+10. after: scroll down at 160,400<br>
+   <img src="step-10.png" width="512" alt="step 10: after: scroll down at 160,400">
 
 11. after: click at 244,552<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 244,552">
