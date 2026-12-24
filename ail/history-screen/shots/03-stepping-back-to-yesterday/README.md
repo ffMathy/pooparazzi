@@ -1,6 +1,6 @@
 # HistoryScreen · stepping back to yesterday
 
-✅ **Holds.** After Previous day, the day read "Yesterday · Wed 23 Dec" with "1h 00m" sleep. The row read "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After Next day, it reads "Today · Thu 24 Dec" again with "Nothing logged on this day.", and Previous day is enabled (bright, read as "Previous day · button" without "disabled").
+✅ **Holds.** After Previous day, the day read "Yesterday · Wed 23 Dec" with "1h 00m" sleep, the row "Sleep · 1h 00m" over "1:00 PM – 2:00 PM" with its spoken text as specified, and Previous day disabled. After Next day, it reads "Today · Thu 24 Dec" with "Nothing logged on this day.", and Previous day is enabled (bright chevron, read as "Previous day · button" without "disabled").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,15 +22,15 @@ Then the day reads "Today ·" and today's short date again, its list "Nothing lo
 - typed “sleep 1d 13:00 to 1d 14:00”
 - a new US install with one sleep logged yesterday, Wed 23 Dec, 1:00 PM to 2:00 PM, and nothing before it
 
-**Steps** (9)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 1d 13:00 to 1d 14:00” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 630,490">
+2. after: type “sleep 1d 13:00 to 1d 14:00” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 630,496">
 
 3. 👁 watched, 3.2 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.2 s after click at 359,712">
@@ -44,14 +44,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 36,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
-8. after: click at 36,78<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 36,78">
-
-9. after: scroll down at 600,130<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 600,130">
+8. after: scroll down at 600,130<br>
+   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 600,130">
 
 **The screen it ended on**, after: click at 283,78
 

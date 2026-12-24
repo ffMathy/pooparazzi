@@ -1,6 +1,6 @@
 # EditSheet · Cancel keeps the entry as it was
 
-✅ **Holds.** After Cancel was tapped with Fell asleep nudged to 12:55 PM (was 1:00 PM), the sheet is closed and History shows yesterday's row still reading "Sleep · 1h 00m" over "1:00 PM – 2:00 PM"; the day's sleep total is also still 1h 00m.
+✅ **Holds.** After one tap on Cancel with Fell asleep nudged −5m, the edit sheet closed and History on "Yesterday · Wed 23 Dec" shows the row still reading "Sleep · 1h 00m" over "1:00 PM – 2:00 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the sheet closes and the row still reads "Sleep · 1h 00m" over "1:00 PM �
 
 **Test data**
 
-- a sleep yesterday (Wed 23 Dec) from 1:00 PM to 2:00 PM, on a freshly reset US phone
-- Fell asleep nudged −5m to 12:55 PM in the edit sheet, not saved
+- a sleep yesterday (Wed 23 Dec) from 1:00 PM to 2:00 PM, logged with New: US
+- Fell asleep nudged −5m in its edit sheet, not saved
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,18 +31,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 204,27<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 204,27">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
+4. after: click at 36,78<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
 
-5. after: click at 36,78<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 36,78">
+5. after: click at 160,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 160,298">
 
-6. after: click at 159,298<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,298">
+6. after: click at 52,235<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 52,235">
 
-7. after: click at 52,234<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 52,234">
-
-**The screen it ended on**, after: click at 60,615
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="Cancel keeps the entry as it was: the final screen">

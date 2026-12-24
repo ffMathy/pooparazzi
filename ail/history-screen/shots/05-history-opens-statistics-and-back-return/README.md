@@ -1,6 +1,6 @@
 # HistoryScreen · History opens Statistics, and Back returns
 
-✅ **Holds.** On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows "Last fed", "No feeds yet", Today's counts and the Feed, Diaper and Start sleep buttons.
+✅ **Holds.** On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows "Baby", "Last fed", "No feeds yet", the Today counts, and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Statistics opens, Back returns to History, and Back again to Home
 
 **Test data**
 
-- a new install (New: US) with nothing logged, onboarding and intro tour skipped
+- a fresh US install with nothing logged, baby onboarding and welcome tour skipped
 
 **Steps** (19)
 
