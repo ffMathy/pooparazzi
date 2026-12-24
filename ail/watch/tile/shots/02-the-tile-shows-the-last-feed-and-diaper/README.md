@@ -1,6 +1,6 @@
 # WatchTile · the tile shows the last feed and diaper
 
-✅ **Holds.** The Tile's title reads "Pee just now", spoken "Last diaper, pee, just now". The Feed row reads "1m", spoken "Feed. Last feed 1 minute ago", and the Diaper row reads "just now", spoken "Diaper. Last diaper just now". These match the food feed logged at 11:18 PM and the pee logged at 11:19 PM.
+✅ **Holds.** After logging a food feed and then a pee, the Tile's title reads "Pee 1m ago", spoken "Last diaper, pee, 1 minute ago". The Feed and Diaper rows both read "1m", spoken "Feed. Last feed 1 minute ago" and "Diaper. Last diaper 1 minute ago".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And the rows read the same time since, spoken "Feed. Last feed" and "Diaper. Las
 
 **Test data**
 
-- a food feed logged on the watch at 11:18 PM
-- a pee diaper logged on the watch at 11:19 PM
+- a food feed logged on the watch at 12:21 AM
+- a pee diaper logged on the watch right after it, at 12:21 AM
 
-**Steps** (9)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,27 +29,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 227,239<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 227,239">
 
-3. after: click at 227,483<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,483">
+3. after: click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
-4. after: click at 227,250<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 227,250">
+4. after: click at 76,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 76,712">
 
-5. after: click at 75,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 75,712">
+5. after: click at 227,483<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,483">
 
-6. after: click at 227,376<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 227,376">
+6. after: click at 227,250<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 227,250">
 
-7. after: click at 133,254<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 133,254">
+7. after: click at 76,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 76,712">
 
-8. after: click at 227,495<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 227,495">
+8. after: click at 227,376<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 227,376">
 
-9. after: click at 225,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 225,712">
+9. after: click at 132,254<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 132,254">
 
-**The screen it ended on**, after: click at 363,712
+10. after: wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+
+**The screen it ended on**, after: click at 364,712
 
 <img src="final.png" width="512" alt="the tile shows the last feed and diaper: the final screen">

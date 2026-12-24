@@ -1,6 +1,6 @@
 # WatchOngoing · a running sleep shows on the watch face
 
-✅ **Holds.** After starting a sleep on the watch at 11:27 PM, the watch face's Ongoing Activity read "Asleep &lt;1m" within the start's minute. After tapping Woke up on Main, the watch face shows only the time, the complications and the Pooparazzi button, with no Ongoing Activity on the face or in the screen reader list.
+✅ **Holds.** With a sleep started on the watch at 12:29 AM, the watch face's Ongoing Activity read "Asleep 1m" at 12:30, which is the time asleep in clock minutes. After Woke up was tapped, the face shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry, so the Ongoing Activity is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And once the parent taps Woke up, the Ongoing Activity is gone
 
 **Test data**
 
-- a new watch with nothing logged, so no week of logs to predict from
-- a sleep started on the watch at 11:27 PM and ended with Woke up within the same minute (the app said "Sleep cancelled, Slept &lt;1m")
+- a new watch with no logs, so there was nothing to predict from
+- a sleep started on the watch at 12:29 AM and ended with Woke up about a minute later ("Sleep cancelled · Slept 1m")
 
 **Steps** (6)
 
@@ -35,11 +35,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 226,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 226,712">
 
-5. after: click at 227,456<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,456">
+5. after: click at 227,517<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,517">
 
-6. after: click at 227,480<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 227,480">
+6. after: click at 227,490<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 227,490">
 
 **The screen it ended on**, after: click at 226,712
 

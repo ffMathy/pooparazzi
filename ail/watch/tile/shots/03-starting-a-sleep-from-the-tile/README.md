@@ -1,6 +1,6 @@
 # WatchTile · starting a sleep from the tile
 
-✅ **Holds.** After one tap on Start sleep at 11:19 PM, the Tile's title read "Asleep · Undo" (the time left out, as the spec allows where a two-digit 12-hour time does not fit), spoken "Asleep at 11:19 PM. Tap the tile to undo". The sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 11:19 PM". The confirmation stayed through the watched screen at 10.1 s, and on the screen now the title is "Asleep &lt;1m" with the confirmation gone.
+✅ **Holds.** After one tap on Start sleep, the Tile's title read "Asleep · Undo". The time, 12:22 AM, was left out because it is too wide for the title on the 12-hour clock. It was spoken "Asleep at 12:22 AM. Tap the tile to undo". The sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 12:22 AM". The confirmation was still there on the watched screen at 10.1 s, and on the next screen the title is "Asleep &lt;1m" with the confirmation gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,8 +18,7 @@ And ten seconds later the title is "Asleep" and how long in clock minutes ("Asle
 
 **Test data**
 
-- a sleep started from the Tile at 11:19 PM, still running
-- a feed and a diaper already logged before this scenario, shown as 1m and just now
+- a sleep started from the watch Tile at 12:22 AM, still running
 
 **Steps** (11)
 
