@@ -1,6 +1,6 @@
 # WakeUp · a sleep ended within a minute is cancelled
 
-✅ **Holds.** After one tap on Woke up, less than a minute after the sleep started, the receipt reads "Sleep cancelled" over "Slept &lt;1m", with Undo and Done. It has no nudges and no Edit. The sleep button behind it is listed by the screen reader as "Start sleep · button".
+✅ **Holds.** After tapping Woke up within a minute of the start, the receipt reads "Sleep cancelled" over "Slept &lt;1m" with Undo and Done; it shows no nudges (−15m, −10m, −5m, +5m) and no Edit; the sleep button behind it is listed by the screen reader as "Start sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And the sleep button reads "Start sleep"
 
 **Test data**
 
-- a fresh US app with no logs, onboarding skipped
-- a sleep started at 5:04 AM, its receipt closed with Done, ended with Woke up within a minute
+- a fresh US install with no logs, baby page and intro skipped, notifications not allowed
+- a sleep started at 9:59 AM, its receipt closed with Done, ended with Woke up a few seconds later
 
 **Steps** (11)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 956,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 956,498">
+2. after: click at 957,498<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 957,498">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 830,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
 
-8. after: click at 234,647<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 234,647">
+8. after: click at 830,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 830,712">
 
 9. after: click at 830,712<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 830,712">
