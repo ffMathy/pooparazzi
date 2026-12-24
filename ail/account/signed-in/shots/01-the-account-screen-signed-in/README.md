@@ -1,6 +1,6 @@
 # SignedIn · the account screen signed in
 
-✅ **Holds.** Opened from Settings › Account, the screen reads "Signed in as", "parent@example.com" and "Backed up · 2:21 PM" (the backup's time in the US phone's 12-hour format), with "Back up now", "Sign out" and "Delete account…", and "Signing out keeps the log on this phone." under Sign out.
+✅ **Holds.** Settings › Account shows "Signed in as", "parent@example.com", "Backed up · 7:27 PM" (the backup's time, in the US phone's 12-hour format), the buttons "Back up now", "Sign out" and "Delete account…", and the hint "Signing out keeps the log on this phone."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,9 @@ And "Signing out keeps the log on this phone."
 **Test data**
 
 - typed “parent@example.com”
-- a fresh US phone with the backup build, on the emptied Firebase emulators
-- an email account parent@example.com, signed in with the link from Mail, backup consent agreed to, baby details skipped, backed up at 2:21 PM
+- an account signed in by the emailed link as parent@example.com, on a US phone with the backup build
+- the backup agreed to with "I agree", and backed up at 7:27 PM
+- no baby added: the baby step and the welcome tour were skipped
 
 **Steps** (11)
 
@@ -27,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 72,308<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 72,308">
 
 3. after: type “parent@example.com” at 159,588<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “parent@example.com” at 159,588">
@@ -39,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 160,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 160,712">
 
-6. after: click at 166,390<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 166,390">
+6. after: click at 136,390<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 136,390">
 
 7. after: click at 159,118<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,118">

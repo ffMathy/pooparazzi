@@ -93,23 +93,11 @@
       ]
     },
     "BackupConsent": {
-      "key": "57dc91d8ae55b19b8a3b517a72cc6e3c6ed23c3a299ddf63f49841c77839f29d",
-      "elsewhere": [
-        {
-          "test": "the consent after signing in",
-          "needs": "An Android phone or emulator with Google Play services, running a build with Firebase backup set up (Google sign-in plus the Firestore emulator as its backend)"
-        },
-        {
-          "test": "not now signs out",
-          "needs": "An Android phone with Google Play services and a Google account (parent@example.com), plus the Firestore emulator"
-        },
-        {
-          "test": "agreeing starts the backup",
-          "needs": "An Android phone or emulator with Google Play services, running a build with Firebase backup set up (against the Firestore emulator) and signed in as parent@example.com"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "c7f2bf66b3da61d19dcb4437329cf8d987526f6ec6235f0d8e521c25dece6bbf",
+      "tests": [
+        "the consent after signing in",
+        "not now signs out",
+        "agreeing starts the backup"
       ]
     },
     "BottleFeed": {
@@ -513,7 +501,7 @@
       ]
     },
     "SignedIn": {
-      "key": "373c44df6a7967f4f211cfccd5ef32f3b3830105f66d8fa7ada11b28764a2cf1",
+      "key": "6f81a6e02be3104ce697821936165b36c6b29a491050df7e3c0b5d06a39ff484",
       "tests": [
         "the account screen signed in",
         "signing out",
