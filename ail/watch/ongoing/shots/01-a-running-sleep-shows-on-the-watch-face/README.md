@@ -1,6 +1,6 @@
 # WatchOngoing · a running sleep shows on the watch face
 
-✅ **Holds.** After starting a sleep on the watch at 6:31 PM, the watch face's Ongoing Activity read "Asleep &lt;1m" within the start's minute. After tapping Woke up on Main, the face shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry: the Ongoing Activity is gone.
+✅ **Holds.** After starting a sleep on the watch at 11:29 PM, the watch face's Ongoing Activity read "Asleep &lt;1m" within the start's minute. After tapping Woke up, the face at 11:30 PM shows only the time, the empty complications and the Pooparazzi button, and the screen reader list has no Ongoing Activity either: it is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And once the parent taps Woke up, the Ongoing Activity is gone
 **Test data**
 
 - a new watch with nothing logged, so no week of logs to predict from
-- a sleep started on the watch at 6:31 PM and ended with Woke up within the same minute (the app said "Sleep cancelled")
+- a sleep started on the watch at 11:29 PM and ended with Woke up about a minute later
 
 **Steps** (6)
 

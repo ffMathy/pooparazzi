@@ -1,6 +1,6 @@
 # WatchComplications · complications while asleep
 
-✅ **Holds.** The face at 6:30 PM shows "Asleep or awake" reading "&lt;1m" with the title "Asleep", spoken "Asleep less than a minute, since 6:30 PM". "Sleep and last feed" reads "Asleep &lt;1m" (title "Fed 1m ago").
+✅ **Holds.** On the face at 11:29 PM, with the sleep started at 11:29 PM, "Asleep or awake" reads "&lt;1m" with the title "Asleep" and is spoken "Asleep less than a minute, since 11:29 PM"; "Sleep and last feed" reads "Asleep &lt;1m".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And "Sleep and last feed" reads "Asleep" and that duration ("Asleep <1m")
 
 **Test data**
 
-- a sleep started on the watch at 6:30 PM, still running
+- a sleep started on the watch at 11:29 PM from Main's sleep edge button
 
 **Steps** (3)
 
@@ -31,6 +31,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,494<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
 
-**The screen it ended on**, after: click at 225,712
+**The screen it ended on**, after: click at 226,712
 
 <img src="final.png" width="512" alt="complications while asleep: the final screen">

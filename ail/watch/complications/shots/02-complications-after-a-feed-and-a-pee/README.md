@@ -1,6 +1,6 @@
 # WatchComplications · complications after a feed and a pee
 
-✅ **Holds.** At 6:30 PM, after a food feed and a pee logged at 6:29 PM, "Since last feed" reads "1m" and is spoken "Last feed 1 minute ago". "Last diaper" reads "1m" with the title "Pee" and is spoken "Last diaper, pee, 1 minute ago".
+✅ **Holds.** On the face, "Since last feed" reads "&lt;1m" and is spoken "Last feed just now"; "Last diaper" reads "&lt;1m" with the title "Pee" and is spoken "Last diaper, pee, just now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And "Last diaper" reads the time since the pee with the title "Pee", spoken "Las
 
 **Test data**
 
-- a food feed logged on the watch at 6:29 PM
-- a pee diaper logged on the watch at 6:29 PM, after the feed
+- a food feed logged on the watch at 11:28 PM
+- a pee diaper logged on the watch just after it, at 11:28 PM
 
 **Steps** (9)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 226,430<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 226,430">
+2. after: click at 227,430<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 227,430">
 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">

@@ -1,6 +1,6 @@
 # WatchComplications · tapping a complication opens the app
 
-✅ **Holds.** The app was left on Feed type with a sleep running. After tapping "Asleep or awake" on the face, it opened on Main: title "Asleep 1m", the Feed and Diaper rows (2m each) and the "Woke up 1m" edge button. The screen reader reads "Asleep, 1 minute, since 6:30 PM", so the sleep is still running.
+✅ **Holds.** The app was left on Feed type with a sleep running. Tapping "Asleep or awake" on the face opened Main: the title reads "Asleep &lt;1m", with the Feed row (1m), the Diaper row (1m) and the edge button "Woke up, just now". The screen reader panel says "Asleep, less than a minute, since 11:29 PM", so the sleep is still running.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the app opens on Main, with the sleep running
 
 **Test data**
 
-- a sleep started on the watch at 6:30 PM, still running (left by an earlier scenario)
-- a food feed and a pee diaper logged at 6:29 PM (left by an earlier scenario)
+- a sleep started on the watch at 11:29 PM, still running
+- a food feed and a pee diaper logged at 11:28 PM, already there from earlier
 
 **Steps** (4)
 
@@ -25,15 +25,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 226,528<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 226,528">
+2. after: click at 226,527<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 226,527">
 
-3. after: click at 226,271<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 226,271">
+3. after: click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
 4. after: click at 226,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 226,712">
 
-**The screen it ended on**, after: click at 141,394
+**The screen it ended on**, after: click at 142,394
 
 <img src="final.png" width="512" alt="tapping a complication opens the app: the final screen">

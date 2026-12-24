@@ -7,10 +7,10 @@
       "file": "01-a-running-sleep-shows-on-the-watch-face/final.png",
       "doc": "01-a-running-sleep-shows-on-the-watch-face/README.md",
       "ok": true,
-      "why": "After starting a sleep on the watch at 6:31 PM, the watch face's Ongoing Activity read \"Asleep <1m\" within the start's minute. After tapping Woke up on Main, the face shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry: the Ongoing Activity is gone.",
+      "why": "After starting a sleep on the watch at 11:29 PM, the watch face's Ongoing Activity read \"Asleep <1m\" within the start's minute. After tapping Woke up, the face at 11:30 PM shows only the time, the empty complications and the Pooparazzi button, and the screen reader list has no Ongoing Activity either: it is gone.",
       "data": [
         "a new watch with nothing logged, so no week of logs to predict from",
-        "a sleep started on the watch at 6:31 PM and ended with Woke up within the same minute (the app said \"Sleep cancelled\")"
+        "a sleep started on the watch at 11:29 PM and ended with Woke up about a minute later"
       ],
       "steps": [
         {
@@ -45,10 +45,10 @@
       "file": "02-no-ongoing-activity-while-awake-with-not/final.png",
       "doc": "02-no-ongoing-activity-while-awake-with-not/README.md",
       "ok": true,
-      "why": "On a newly installed watch with nothing logged, the watch face shows only the time (6:31 PM), four empty complications (Last diaper \"--\", Since last feed \"--\", Asleep or awake \"--\", Sleep and last feed \"No sleep yet\") and the Pooparazzi launcher. No Ongoing Activity is shown, and the screen reader list names none either.",
+      "why": "After New watch, with nothing logged (\"No diapers yet\", \"No feeds yet\", \"No sleep yet\"), the watch face shows only the time 11:30 PM, the four empty complications and the Pooparazzi launcher. No Ongoing Activity appears on the face, and the TalkBack list has none either.",
       "steps": [
         {
-          "action": "click at 571,712",
+          "action": "click at 572,712",
           "file": "02-no-ongoing-activity-while-awake-with-not/step-01.png"
         },
         {
@@ -63,10 +63,9 @@
       "file": "03-tapping-the-ongoing-activity-opens-main/final.png",
       "doc": "03-tapping-the-ongoing-activity-opens-main/README.md",
       "ok": true,
-      "why": "After tapping the Ongoing Activity on the watch face, with the app left on Diaper, the app opened on Main: the title \"Asleep <1m\", the rows \"No feeds yet\" and \"No diapers yet\", and the sleep edge button reading \"Woke up\" (just now).",
+      "why": "After tapping the Ongoing Activity on the watch face, with the app left on Diaper, the app opened on Main: title \"Asleep 1m\", the rows \"No feeds yet\" and \"No diapers yet\", and the sleep edge button reading \"Woke up\" (1m).",
       "data": [
-        "a sleep started on the watch at 6:32 PM, still running",
-        "the app left on the Diaper screen with no diaper logged"
+        "a sleep started on the watch at 11:30 PM, still running"
       ],
       "steps": [
         {
@@ -74,28 +73,24 @@
           "file": "03-tapping-the-ongoing-activity-opens-main/step-01.png"
         },
         {
-          "action": "click at 227,494",
+          "action": "click at 226,494",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-02.png"
         },
         {
-          "action": "click at 227,250",
+          "action": "wait 3 s",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-03.png"
         },
         {
-          "action": "click at 76,712",
+          "action": "click at 240,376",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-04.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "click at 226,712",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-05.png"
         },
         {
-          "action": "click at 225,712",
+          "action": "click at 227,456",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-06.png"
-        },
-        {
-          "action": "click at 226,456",
-          "file": "03-tapping-the-ongoing-activity-opens-main/step-07.png"
         }
       ]
     }
