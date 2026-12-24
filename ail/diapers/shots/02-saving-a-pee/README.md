@@ -1,6 +1,6 @@
 # Diapers · saving a pee
 
-✅ **Holds.** After ticking Pee and tapping Save, the Diaper sheet closed and no receipt appeared in any watched screen from 0.6 s to 4.1 s. Home's diaper row reads "Pee" over "just now · 5:31 AM", the time the sheet was opened at, and Today shows 1 pee and 0 poop.
+✅ **Holds.** After ticking Pee and tapping Save, the sheet closed and Home showed no receipt in any of the 8 screens watched from 0.6 s to 4.1 s. The diaper row reads "Pee" over "just now · 10:22 AM", the time the sheet was opened. Today counts 1 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 pee and 0 poop
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged
-- one pee diaper logged at 5:31 AM through the Diaper sheet
+- a fresh US install with the baby onboarding and welcome tour skipped, nothing logged
+- one pee diaper logged at 10:22 AM through the Diaper sheet
 
 **Steps** (14)
 
