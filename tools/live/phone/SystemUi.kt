@@ -85,7 +85,7 @@ internal class SystemUi(
     private var permissionAsked: ShadowActivity.PermissionsRequest? = null
     private val expanded = mutableSetOf<String>()
 
-    private enum class Screen { HOME, SHADE, MAIL, NOTIFICATION_SETTINGS, CHANNEL_SETTINGS, PERMISSION, SHARE, ELSEWHERE }
+    private enum class Screen { HOME, SHADE, MAIL, BACKEND, NOTIFICATION_SETTINGS, CHANNEL_SETTINGS, PERMISSION, SHARE, ELSEWHERE }
 
     private var channelShown: String? = null
     private var shared: String = ""
@@ -209,6 +209,7 @@ internal class SystemUi(
                 Screen.HOME -> homeScreen()
                 Screen.SHADE -> shade()
                 Screen.MAIL -> mail()
+                Screen.BACKEND -> backend()
                 Screen.NOTIFICATION_SETTINGS -> notificationSettings()
                 Screen.CHANNEL_SETTINGS -> channelSettings()
                 Screen.PERMISSION -> permissionPrompt()
@@ -435,9 +436,9 @@ internal class SystemUi(
      * hands it (a redraw when a receipt goes) once it is due ([runDue]).
      */
     private fun placeWidgets() {
-        if (WorkManagerTestInitHelper.getTestDriver(app) == null) {
-            WorkManagerTestInitHelper.initializeTestWorkManager(app, Configuration.Builder().setExecutor(Executors.newCachedThreadPool()).build())
-        }
+        // Fresh for each install: WorkManager is one per process, and the last install's would run this one's work (the
+        // widgets' drawing, Glance's sessions) for an app that is gone.
+        WorkManagerTestInitHelper.initializeTestWorkManager(app, Configuration.Builder().setExecutor(Executors.newCachedThreadPool()).build())
         val picker = app.packageManager.queryBroadcastReceivers(Intent(AppWidgetManager.ACTION_APPWIDGET_UPDATE).setPackage(app.packageName), 0)
             .associate { it.loadLabel(app.packageManager).toString() to ComponentName(it.activityInfo.packageName, it.activityInfo.name) }
         fun place(receiver: Class<*>, size: DpSize, sizes: List<DpSize>) {
@@ -557,6 +558,7 @@ internal class SystemUi(
         val icons = LinearLayout(app).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER }
         icons.addView(icon("💩", "Pooparazzi") { openApp(Intent(app, MainActivity::class.java).setAction(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER)) })
         icons.addView(icon("✉️", "Mail") { show(Screen.MAIL) })
+        if (System.getProperty("live.backup") == "on") icons.addView(icon("🗄️", "Backend") { show(Screen.BACKEND) })
         icons.addView(icon("⚙️", "Settings") { show(Screen.NOTIFICATION_SETTINGS) })
         list.addView(icons, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(24) })
         placed.firstOrNull { it.receiver.className == CoverWidgetReceiver::class.java.name }?.let { p ->
@@ -612,19 +614,78 @@ internal class SystemUi(
         return ScrollView(app).apply { setBackgroundColor(BACKGROUND); addView(list) }
     }
 
+    /**
+     * The backup's backend as its owner sees it in the Firebase console: the accounts in Authentication and every
+     * document in Firestore (docs/BACKEND.md › The model), read from the emulators past their rules.
+     */
+    private fun backend(): View {
+        val list = column(BACKGROUND, padding = 16)
+        list.addView(text("Backend", 28f, top = 24))
+        runCatching {
+            list.addView(text("Authentication › Users", 18f, top = 16))
+            val accounts = JSONObject(http("POST", "http://$AUTH/identitytoolkit.googleapis.com/v1/projects/$PROJECT/accounts:query", body = "{}").second)
+                .optJSONArray("userInfo")
+            if (accounts == null || accounts.length() == 0) list.addView(text("No users.", 14f, dim = true, top = 4))
+            else for (i in 0 until accounts.length()) accounts.getJSONObject(i).let {
+                list.addView(text("${it.optString("email")} · ${it.optString("localId")}", 14f, top = 4))
+            }
+            list.addView(text("Firestore", 18f, top = 16))
+            val shown = documents("users") + documents("families")
+            if (shown.isEmpty()) list.addView(text("No documents.", 14f, dim = true, top = 4))
+            for ((path, fields) in shown) {
+                list.addView(text(path, 14f, top = 8))
+                list.addView(text(fields.ifEmpty { "(no fields)" }, 12f, dim = true, top = 2))
+            }
+        }.onFailure { problem("the backend", it); list.addView(text("The emulators don't answer.", 14f, dim = true, top = 8)) }
+        list.addView(text("The backup's backend on the Firebase emulators: what its owner would see in the console. It shows what is there when it opens; open it again to see it now.", 12f, dim = true, top = 16))
+        return ScrollView(app).apply { setBackgroundColor(BACKGROUND); addView(list) }
+    }
+
+    /** Every document under [collection] and under its documents' collections, as path and fields. */
+    private fun documents(collection: String): List<Pair<String, String>> {
+        val base = "http://$FIRESTORE/v1/projects/$PROJECT/databases/(default)/documents"
+        val docs = JSONObject(http("GET", "$base/$collection?pageSize=300").second).optJSONArray("documents") ?: return emptyList()
+        return (0 until docs.length()).flatMap { i ->
+            val doc = docs.getJSONObject(i)
+            val path = doc.getString("name").substringAfter("/documents/")
+            val fields = doc.optJSONObject("fields")?.let { f -> f.keys().asSequence().joinToString("\n") { "$it: ${value(f.getJSONObject(it))}" } }.orEmpty()
+            val subs = JSONObject(http("POST", "$base/$path:listCollectionIds", body = "{}").second).optJSONArray("collectionIds")
+            listOf(path to fields) + (0 until (subs?.length() ?: 0)).flatMap { documents("$path/${subs!!.getString(it)}") }
+        }
+    }
+
+    private fun value(v: JSONObject): String = when {
+        v.has("stringValue") -> "\"${v.getString("stringValue").let { if (it.length > 120) it.take(120) + "…" else it }}\""
+        v.has("timestampValue") -> v.getString("timestampValue")
+        v.has("integerValue") -> v.getString("integerValue")
+        v.has("doubleValue") -> v.get("doubleValue").toString()
+        v.has("booleanValue") -> v.get("booleanValue").toString()
+        v.has("nullValue") -> "null"
+        v.has("mapValue") -> v.getJSONObject("mapValue").optJSONObject("fields")?.let { f -> f.keys().asSequence().joinToString(", ", "{", "}") { "$it: ${value(f.getJSONObject(it))}" } } ?: "{}"
+        else -> v.toString()
+    }
+
     private class Email(val to: String, val subject: String, val link: String)
+
+    /**
+     * Every email this install's Mail has had, oldest first. The emulator forgets a sign-in email once its link is
+     * used; a mailbox keeps it, so its link can be opened again (and the app shown a used one).
+     */
+    private val inbox = LinkedHashMap<String, Email>()
 
     private fun emails(): List<Email> {
         if (System.getProperty("live.backup") != "on") return emptyList()
         val body = http("GET", "http://$AUTH/emulator/v1/projects/$PROJECT/oobCodes").second
         val codes = JSONObject(body).getJSONArray("oobCodes")
-        return (0 until codes.length()).map { codes.getJSONObject(it) }.map {
-            val subject = when (it.optString("requestType")) {
+        for (code in (0 until codes.length()).map { codes.getJSONObject(it) }) {
+            val subject = when (code.optString("requestType")) {
                 "EMAIL_SIGNIN" -> "Sign in to Pooparazzi"
-                else -> it.optString("requestType").lowercase().replace('_', ' ')
+                else -> code.optString("requestType").lowercase().replace('_', ' ')
             }
-            Email(it.optString("email"), subject, it.getString("oobLink"))
+            val link = code.getString("oobLink")
+            inbox.getOrPut(link) { Email(code.optString("email"), subject, link) }
         }
+        return inbox.values.toList()
     }
 
     private fun followRedirect(link: String): String {
@@ -788,11 +849,16 @@ internal class SystemUi(
         private val ACCENT_TEXT = Color.rgb(0x38, 0x1E, 0x72)
 
         /** A request to the Firebase emulators: its status, its body and where it redirects. */
-        fun http(method: String, url: String, follow: Boolean = true): Triple<Int, String, String?> {
+        fun http(method: String, url: String, follow: Boolean = true, body: String? = null): Triple<Int, String, String?> {
             val connection = URL(url).openConnection(java.net.Proxy.NO_PROXY) as HttpURLConnection
             connection.requestMethod = method
             connection.instanceFollowRedirects = follow
             connection.setRequestProperty("Authorization", "Bearer owner")
+            if (body != null) {
+                connection.doOutput = true
+                connection.setRequestProperty("Content-Type", "application/json")
+                connection.outputStream.use { it.write(body.toByteArray()) }
+            }
             return try {
                 val status = connection.responseCode
                 val body = (if (status < 400) connection.inputStream else connection.errorStream)?.bufferedReader()?.readText().orEmpty()

@@ -10,7 +10,7 @@ node JoinFamily : flow   level: 2-experience
   what
     Scenario: an invite asks first
       Given a phone signed in as "partner@example.com", and an invite link from "parent@example.com" opened
-      Then a screen "Family invite" reads "Opening the invite…", then asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too."
+      Then a screen "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too."
       And "Your first baby and the family's first baby become one baby.", with Join and "Not now"
     Scenario: joining
       Given the join screen for parent@example.com's invite
@@ -40,7 +40,7 @@ node JoinFamily : flow   level: 2-experience
       When the partner opens the link https://demo-pooparazzi.web.app/join/short
       Then the join screen says "This invite link isn't valid.", with Done
   how
-    decide signed out, the app first asks to sign in (the Welcome or the Account screen, with "Sign in to join the family."), then for the consent if needed, then continues to the join screen; "Opening the invite…" while it is read
+    decide signed out, the app first asks to sign in (the Welcome or the Account screen, with "Sign in to join the family."), then for the consent if needed, then continues to the join screen; "Opening the invite…" while it is read (too short to watch against a backend that answers at once, so no scenario asks for it)
       because joining needs an account that agreed to the backup (BABIES_AND_BACKUP §3.5, §3.6)
     decide Join creates your membership with the invite, points your account at the family and deletes the invite in one step; then the phone leaves its old family as when deleting the account and syncs the new family from the beginning, merging it with the phone's log
       because nothing on the phone is lost when changing family (BABIES_AND_BACKUP §3.5, §4.5)
