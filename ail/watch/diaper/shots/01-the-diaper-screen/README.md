@@ -1,6 +1,6 @@
 # WatchDiaper · the diaper screen
 
-✅ **Holds.** Tapping the Diaper row at 6:14 opened Diaper reading "Diaper · 6:14 PM" over the Pee and Poop tiles, both "not checked", and Save, with no Colour or Texture. On the watched screens at 0.5 s and 0.7 s after the click, Pee, Poop and Save were all dimmed and read as "disabled"; by 0.9 s they were enabled, which fits a hold of about half a second from when the screen appeared (between 0.3 s and 0.5 s).
+✅ **Holds.** Tapping the Diaper row on Main opened Diaper, reading "Diaper · 11:13 PM" with the watch's clock at 11:13, over the Pee and Poop tiles, both "not checked", and Save. No Colour or Texture is shown. 0.3 s after the tap, Pee, Poop and Save were all dimmed and read as "disabled"; by 0.6 s all three were enabled, which fits the half-second hold. The hold is judged from that disabled state: the second tap of the double-click fell on empty space, not on a control.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,36 +16,54 @@ And there is no colour or texture yet, and for half a second nothing can be tapp
 
 **Test data**
 
-- a bottle feed at 6:12 PM was already on the watch's Main, with no diapers yet
+- nothing typed or made beyond what the steps below show
 
-**Steps** (8)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 75,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 75,712">
+2. after: click at 76,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
 
-3. after: click at 75,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 75,712">
+3. 👁 watched, 0.6 s after click at 76,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.6 s after click at 76,712">
 
-4. 👁 watched, 0.3 s after click at 240,376<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.3 s after click at 240,376">
+4. 👁 watched, 1.1 s after click at 76,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after click at 76,712">
 
-5. 👁 watched, 0.5 s after click at 240,376<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click at 240,376">
+5. 👁 watched, 1.6 s after click at 76,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.6 s after click at 76,712">
 
-6. 👁 watched, 0.7 s after click at 240,376<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.7 s after click at 240,376">
+6. 👁 watched, double-click at 140,376<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, double-click at 140,376">
 
-7. 👁 watched, 0.9 s after click at 240,376<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.9 s after click at 240,376">
+7. 👁 watched, 0.3 s after double-click at 140,376<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.3 s after double-click at 140,376">
 
-8. 👁 watched, 1.1 s after click at 240,376<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 240,376">
+8. 👁 watched, 0.6 s after double-click at 140,376<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after double-click at 140,376">
 
-**The screen it ended on**, after: click at 240,376
+9. 👁 watched, 0.8 s after double-click at 140,376<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.8 s after double-click at 140,376">
+
+10. 👁 watched, 1.1 s after double-click at 140,376<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after double-click at 140,376">
+
+11. 👁 watched, 1.3 s after double-click at 140,376<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.3 s after double-click at 140,376">
+
+12. 👁 watched, 1.6 s after double-click at 140,376<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after double-click at 140,376">
+
+13. 👁 watched, 1.8 s after double-click at 140,376<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.8 s after double-click at 140,376">
+
+14. 👁 watched, 2.1 s after double-click at 140,376<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after double-click at 140,376">
+
+**The screen it ended on**, after: click at 76,712
 
 <img src="final.png" width="512" alt="the diaper screen: the final screen">

@@ -1,6 +1,6 @@
 # WatchSide · unticking a side moves the other one first
 
-✅ **Holds.** After unticking Left, Left is unticked and Right is ticked with the badge "1", spoken "Right, first · checked". The order line under Right, seen once the list is scrolled clear of Save, reads "Right".
+✅ **Holds.** After unticking Left, Left is not checked and Right is ticked with place badge 1, read by the screen reader as "Right, first · checked". The order line under Right, revealed by scrolling the list from behind Save, reads "Right".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Right is ticked first, spoken "Right, first", and the order line behind Sav
 
 **Test data**
 
-- a breast feed being logged at 6:05 PM, not saved, with Left ticked first and Right second, then Left unticked
+- an unsaved breast feed at 11:04 PM with Left ticked first and Right second, then Left unticked
 
 **Steps** (6)
 
