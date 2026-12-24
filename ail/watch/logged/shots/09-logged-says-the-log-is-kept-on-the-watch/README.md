@@ -1,6 +1,6 @@
 # WatchLogged · logged says the log is kept on the watch
 
-✅ **Holds.** With the phone out of reach and a food feed logged over ten seconds before, logging a plain diaper change showed Logged reading "Diaper at 11:59 AM", and the screen reader panel read its sync icon as "Saved on watch · will sync" (image).
+✅ **Holds.** After the plain diaper was saved with the phone out of reach, Logged showed "Diaper at 5:12 PM" with the sync icon under the time pill, and the screen reader panel listed that icon as "Saved on watch · will sync" (image), as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,11 +15,11 @@ Then Logged's sync icon is spoken "Saved on watch · will sync"
 
 **Test data**
 
-- a new watch with the phone set out of reach
-- a food feed logged on the watch at 11:58 AM
-- a plain diaper change (neither pee nor poop) logged on the watch at 11:59 AM
+- a new watch with the phone set to out of reach
+- a food feed logged on the watch at 5:11 PM, about ten seconds or more before the diaper
+- a plain diaper change (nothing checked) logged on the watch at 5:12 PM
 
-**Steps** (15)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 572,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
-3. after: click at 690,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 690,712">
+3. after: click at 689,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 689,712">
 
 4. after: click at 227,271<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,271">
@@ -38,8 +38,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 227,484<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 227,484">
 
-6. after: wait 8 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 8 s">
+6. after: wait 9 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 9 s">
 
 7. after: click at 227,376<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 227,376">
@@ -61,12 +61,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 13. 👁 watched, 3.1 s after click at 227,496<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 227,496">
-
-14. 👁 watched, 3.6 s after click at 227,496<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.6 s after click at 227,496">
-
-15. 👁 watched, 4.1 s after click at 227,496<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.1 s after click at 227,496">
 
 **The screen it ended on**, after: click at 227,496
 
