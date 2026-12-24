@@ -73,7 +73,9 @@ node WatchLogged : flow   level: 2-experience
     decide a crown hint beside the crown shows that turning it moves the time; it is decorative, never spoken
       because Wear OS shows its scroll indicator only for content that scrolls, which this screen is not (DESIGN_SPEC §3.5.4, §3.5.6; wear/…/ui/CrownHint.kt; pull request #103)
   look
-    Logged: no time text; a 270° bezel arc in color.outline, open at the bottom, draining clockwise; the check circle in
+    Logged: no time text; a 270° bezel arc in color.outline, open at the bottom: it starts at
+      the lower left and runs clockwise over the top to the lower right, and drains as its lower-right tip retreats back
+      over the top (anticlockwise) while the lower-left end stays; the check circle in
       the event's container with the check in the event's own strong colour (feed.strong, sleep.strong, pee.strong for a
       pee and for pee + poop on its split circle, poop.strong), not diaper.strong; the title in wear.titleLarge color.text with the time
       in the event's colour (feed.strong, diaper.text, sleep.text) on a pill of watch.surface.container, radius.watch.pill,
