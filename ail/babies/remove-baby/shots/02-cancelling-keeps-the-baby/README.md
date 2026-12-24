@@ -1,6 +1,6 @@
 # RemoveBaby · cancelling keeps the baby
 
-✅ **Holds.** After tapping Cancel in the "Remove Ida?" dialog, the dialog closed and the Babies section in Settings still lists both babies: the name fields read "Noa" and "Ida", each with its remove button.
+✅ **Holds.** After tapping Cancel in the "Remove Ida?" dialog, the dialog is gone and the Babies section still lists both Noa and Ida, each in its Name field with a remove button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the section still lists Noa and Ida
 
 **Test data**
 
-- two babies in Settings, "Noa" and "Ida", with the "Remove Ida?" dialog open (left on screen by the earlier scenario)
+- two babies, Noa and Ida, in Settings
 
 **Steps** (1)
 

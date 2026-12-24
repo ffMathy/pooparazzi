@@ -7,7 +7,7 @@
       "file": "01-naming-the-baby-in-settings/final.png",
       "doc": "01-naming-the-baby-in-settings/README.md",
       "ok": true,
-      "why": "After typing \"Noa\" into Settings › Baby › Name and going back, Home's top bar reads \"Noa\" (it read \"Baby\" before), and the screen reader list also reads \"Noa\".",
+      "why": "After typing \"Noa\" into Settings › Baby › Name and tapping back, Home's top bar reads \"Noa\" (it read \"Baby\" before), and the screen reader list also reads \"Noa\".",
       "data": [
         "typed “Noa”",
         "a new install with its first run skipped and one unnamed baby, then named \"Noa\" in Settings"
@@ -26,20 +26,12 @@
           "file": "01-naming-the-baby-in-settings/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “Noa” at 159,227",
           "file": "01-naming-the-baby-in-settings/step-04.png"
         },
         {
-          "action": "type “Noa” at 160,226",
-          "file": "01-naming-the-baby-in-settings/step-05.png"
-        },
-        {
           "action": "click at 26,27",
-          "file": "01-naming-the-baby-in-settings/step-06.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-naming-the-baby-in-settings/step-07.png"
+          "file": "01-naming-the-baby-in-settings/step-05.png"
         }
       ]
     },
@@ -49,11 +41,15 @@
       "file": "02-one-baby-has-no-remove-button/final.png",
       "doc": "02-one-baby-has-no-remove-button/README.md",
       "ok": true,
-      "why": "Settings with one baby (Noa) shows the section heading \"Baby\", a single Name field, the \"Add birth date\" and \"Add a baby\" buttons, and no remove button on screen or in the screen reader list. Under them are \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
+      "why": "Settings with one baby (Noa) shows the section heading \"Baby\", one Name field, the pills \"Add birth date\" and \"Add a baby\", and no remove button on screen or in the screen reader list. Under them it reads \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
       "steps": [
         {
           "action": "click at 289,27",
           "file": "02-one-baby-has-no-remove-button/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-one-baby-has-no-remove-button/step-02.png"
         }
       ]
     },
@@ -63,7 +59,7 @@
       "file": "03-giving-and-removing-a-birth-date-in-sett/final.png",
       "doc": "03-giving-and-removing-a-birth-date-in-sett/README.md",
       "ok": true,
-      "why": "After picking today and tapping OK, the pill read \"Born Dec 24, 2026\" and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads \"Add birth date\" again, and the why line is back.",
+      "why": "After picking today and tapping OK, the pill read \"Born Dec 24, 2026\" and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads \"Add birth date\" again.",
       "data": [
         "one baby, Noa, given the birth date Dec 24, 2026 (today), which was then removed"
       ],
@@ -73,7 +69,7 @@
           "file": "03-giving-and-removing-a-birth-date-in-sett/step-01.png"
         },
         {
-          "action": "click at 198,320",
+          "action": "click at 198,321",
           "file": "03-giving-and-removing-a-birth-date-in-sett/step-02.png"
         },
         {

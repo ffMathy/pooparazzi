@@ -1,6 +1,6 @@
 # RemoveBaby · removing the current baby
 
-✅ **Holds.** With Ida the current baby on Home, Ida was removed in Settings through the "Remove Ida?" dialog. Home now shows Noa: its top bar reads "Noa", and the screen reader list also reads "Noa".
+✅ **Holds.** With Ida the current baby on Home, I removed her in Settings (Remove Ida, then Remove in the dialog). Back on Home, the top bar reads "Noa", the screen reader list also reads "Noa", and Ida is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -47,20 +47,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 40,27<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 40,27">
 
-9. after: click at 159,648<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 159,648">
+9. after: click at 159,647<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 159,647">
 
 10. after: click at 289,27<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 289,27">
 
-11. after: wait 1.5 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
+11. after: click at 283,332<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 283,332">
 
-12. after: click at 283,332<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 283,332">
+12. after: click at 264,134<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 264,134">
 
-13. after: click at 264,134<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 264,134">
+13. after: click at 26,27<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 26,27">
 
 **The screen it ended on**, after: wait 1.5 s
 

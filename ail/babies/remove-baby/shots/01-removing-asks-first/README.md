@@ -1,6 +1,6 @@
 # RemoveBaby · removing asks first
 
-✅ **Holds.** After tapping Ida's trash button in Settings (with Noa and Ida listed), a dialog shows "Remove Ida?" with "Their log is deleted from this phone and your watch. This can't be undone." and the buttons Cancel and Remove; the screen reader list reads the same.
+✅ **Holds.** With Noa and Ida listed in Settings, tapping Ida's remove (trash) button opened a dialog titled "Remove Ida?" with the body "Their log is deleted from this phone and your watch. This can't be undone." and the buttons Cancel and Remove; the screen reader list reads the same texts and both buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ Then a dialog asks "Remove Ida?" with "Their log is deleted from this phone and 
 
 - typed “Noa”
 - typed “Ida”
-- a baby named Noa, made in onboarding on a fresh US install
-- a second baby named Ida, added in Settings with Add a baby
+- a fresh US install with a first baby named Noa
+- a second baby named Ida, added in Settings
 
 **Steps** (9)
 
@@ -33,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “Noa” at 159,151<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “Noa” at 159,151">
 
-4. after: click at 159,376<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,376">
+4. after: click at 160,376<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,376">
 
 5. after: click at 288,23<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">

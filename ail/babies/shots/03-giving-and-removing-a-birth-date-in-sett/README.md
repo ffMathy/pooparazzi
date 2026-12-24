@@ -1,6 +1,6 @@
 # Babies · giving and removing a birth date in settings
 
-✅ **Holds.** After picking today and tapping OK, the pill read "Born Dec 24, 2026" and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads "Add birth date" again, and the why line is back.
+✅ **Holds.** After picking today and tapping OK, the pill read "Born Dec 24, 2026" and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads "Add birth date" again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 83,275<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 83,275">
 
-3. after: click at 198,320<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 198,320">
+3. after: click at 198,321<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 198,321">
 
 4. after: click at 278,438<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 278,438">
