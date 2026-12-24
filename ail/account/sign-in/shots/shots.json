@@ -7,9 +7,9 @@
       "file": "01-the-account-screen-signed-out/final.png",
       "doc": "01-the-account-screen-signed-out/README.md",
       "ok": true,
-      "why": "Settings › Account read \"Not signed in\" and \"Your log is only on this phone. Sign in to back it up.\" The Account screen it opened shows both paragraphs exactly as specified (\"Without an account, everything you log is saved only on this phone and your watch...\" and \"You can create an account at any time in Settings...\"), then \"Continue with Google\", \"or use email\", an Email field, \"Email me a sign-in link\" and \"By continuing you agree to the privacy policy.\" Neither the screen nor the screen reader list has a password field, \"Forgot password?\" or \"Create account\".",
+      "why": "Settings › Account's row read \"Not signed in\" and \"Your log is only on this phone. Sign in to back it up.\" The Account screen it opened shows both paragraphs exactly as the spec states (\"Without an account, everything you log is saved only on this phone and your watch…\" and \"You can create an account at any time in Settings…\"), then \"Continue with Google\", \"or use email\", an Email field, \"Email me a sign-in link\" and \"By continuing you agree to the privacy policy.\" Neither the screen nor the full TalkBack list has a password field, \"Forgot password?\" or \"Create account\".",
       "data": [
-        "a fresh US install of the build with a backup, nobody signed in, the Welcome answered with \"Continue without an account\", the baby step and the tour skipped"
+        "a fresh US install with + backup on, nobody signed in, the Welcome answered with \"Continue without an account\", the baby step and the tour skipped"
       ],
       "steps": [
         {
@@ -35,10 +35,6 @@
         {
           "action": "click at 159,124",
           "file": "01-the-account-screen-signed-out/step-06.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-the-account-screen-signed-out/step-07.png"
         }
       ]
     },
@@ -48,10 +44,10 @@
       "file": "02-asking-for-a-sign-in-link/final.png",
       "doc": "02-asking-for-a-sign-in-link/README.md",
       "ok": true,
-      "why": "Tapping \"Email me a sign-in link\" with parent@example.com showed \"Check your email\" with the sent text, \"Send again\" and \"Use another email\", and Mail held exactly 1 email with a sign-in link to parent@example.com. After one tap on \"Send again\" the screen still read \"Check your email\" and Mail held 2 emails. After \"Use another email\" the Email field (holding parent@example.com) and \"Email me a sign-in link\" are back on the Account screen.",
+      "why": "After typing parent@example.com and tapping \"Email me a sign-in link\", Mail showed 1 email to parent@example.com, and the screen read \"Check your email\" and \"We sent a sign-in link to parent@example.com. Tap the link in it on this phone.\", with \"Send again\" and \"Use another email\". After \"Send again\", Mail showed 2 emails and the screen still read \"Check your email\". After \"Use another email\", the Email field and the \"Email me a sign-in link\" button are back, as the screen shows now.",
       "data": [
         "typed “parent@example.com”",
-        "two sign-in link emails sent to parent@example.com (the first request and one \"Send again\"), neither link opened"
+        "two sign-in link emails sent to parent@example.com (the first send and Send again)"
       ],
       "steps": [
         {
@@ -67,15 +63,15 @@
           "file": "02-asking-for-a-sign-in-link/step-03.png"
         },
         {
-          "action": "click at 166,390",
+          "action": "click at 136,390",
           "file": "02-asking-for-a-sign-in-link/step-04.png"
         },
         {
-          "action": "click at 53,712",
+          "action": "click at 160,712",
           "file": "02-asking-for-a-sign-in-link/step-05.png"
         },
         {
-          "action": "click at 102,390",
+          "action": "click at 72,390",
           "file": "02-asking-for-a-sign-in-link/step-06.png"
         },
         {
@@ -87,15 +83,15 @@
           "file": "02-asking-for-a-sign-in-link/step-08.png"
         },
         {
-          "action": "click at 166,390",
+          "action": "click at 136,390",
           "file": "02-asking-for-a-sign-in-link/step-09.png"
         },
         {
-          "action": "click at 53,712",
+          "action": "click at 160,712",
           "file": "02-asking-for-a-sign-in-link/step-10.png"
         },
         {
-          "action": "click at 102,390",
+          "action": "click at 72,390",
           "file": "02-asking-for-a-sign-in-link/step-11.png"
         },
         {
@@ -110,11 +106,11 @@
       "file": "03-an-address-that-doesn-t-look-right/final.png",
       "doc": "03-an-address-that-doesn-t-look-right/README.md",
       "ok": true,
-      "why": "After typing \"parent\" and tapping \"Email me a sign-in link\", the screen says \"Enter a valid email address\" under the Email field and stays on the form, with no \"Check your email\". Mail, opened after the tap, showed no email to \"parent\": only two to parent@example.com, an address not typed in this run, which match the two sends of the earlier sign-in link scenario.",
+      "why": "With \"parent\" in the Email field, tapping \"Email me a sign-in link\" shows \"Enter a valid email address\" under the field, and the screen stays on the form. No email was sent: Mail listed exactly 2 emails both before and after a repeat tap, both to parent@example.com and none to \"parent\".",
       "data": [
         "typed “parent”",
-        "a fresh US install with a backup, signed out, with Welcome answered by \"Continue without an account\" and the baby step and tour skipped",
-        "the invalid address \"parent\" typed in the Email field"
+        "a fresh US install with a backup, Welcome answered with \"Continue without an account\", nobody signed in",
+        "the address \"parent\" typed in the Email field"
       ],
       "steps": [
         {
@@ -122,126 +118,76 @@
           "file": "03-an-address-that-doesn-t-look-right/step-01.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-02.png",
-          "watched": true
-        },
-        {
           "action": "click at 159,337",
-          "file": "03-an-address-that-doesn-t-look-right/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 159,337",
-          "file": "03-an-address-that-doesn-t-look-right/step-04.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-02.png"
         },
         {
           "action": "click at 159,429",
-          "file": "03-an-address-that-doesn-t-look-right/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 159,429",
-          "file": "03-an-address-that-doesn-t-look-right/step-06.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-03.png"
         },
         {
           "action": "click at 288,23",
-          "file": "03-an-address-that-doesn-t-look-right/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 288,23",
-          "file": "03-an-address-that-doesn-t-look-right/step-08.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-04.png"
         },
         {
           "action": "click at 289,27",
-          "file": "03-an-address-that-doesn-t-look-right/step-09.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-05.png"
         },
         {
-          "action": "1.1 s after click at 289,27",
-          "file": "03-an-address-that-doesn-t-look-right/step-10.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "03-an-address-that-doesn-t-look-right/step-06.png"
         },
         {
           "action": "click at 159,124",
-          "file": "03-an-address-that-doesn-t-look-right/step-11.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-07.png"
         },
         {
-          "action": "1.1 s after click at 159,124",
-          "file": "03-an-address-that-doesn-t-look-right/step-12.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "03-an-address-that-doesn-t-look-right/step-08.png"
         },
         {
           "action": "type “parent” at 159,331",
-          "file": "03-an-address-that-doesn-t-look-right/step-13.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-09.png"
         },
         {
           "action": "click at 159,386",
-          "file": "03-an-address-that-doesn-t-look-right/step-14.png"
-        },
-        {
-          "action": "1.1 s after click at 159,386",
-          "file": "03-an-address-that-doesn-t-look-right/step-15.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-10.png"
         },
         {
           "action": "click at 160,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-16.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-11.png"
         },
         {
-          "action": "1.1 s after click at 160,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "click at 166,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-19.png"
-        },
-        {
-          "action": "1.1 s after click at 166,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-20.png",
-          "watched": true
+          "action": "click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-12.png"
         },
         {
           "action": "click at 53,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-21.png",
-          "watched": true
+          "file": "03-an-address-that-doesn-t-look-right/step-13.png"
         },
         {
-          "action": "1.1 s after click at 53,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-22.png",
-          "watched": true
+          "action": "click at 72,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-14.png"
         },
         {
-          "action": "2.1 s after click at 53,712",
-          "file": "03-an-address-that-doesn-t-look-right/step-23.png",
-          "watched": true
+          "action": "click at 159,413",
+          "file": "03-an-address-that-doesn-t-look-right/step-15.png"
         },
         {
-          "action": "click at 101,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-24.png"
+          "action": "click at 160,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-16.png"
         },
         {
-          "action": "1.1 s after click at 101,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-25.png",
-          "watched": true
+          "action": "click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-17.png"
         },
         {
-          "action": "2.1 s after click at 101,390",
-          "file": "03-an-address-that-doesn-t-look-right/step-26.png",
-          "watched": true
+          "action": "click at 53,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-18.png"
+        },
+        {
+          "action": "click at 72,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-19.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # SignIn · the account screen signed out
 
-✅ **Holds.** Settings › Account read "Not signed in" and "Your log is only on this phone. Sign in to back it up." The Account screen it opened shows both paragraphs exactly as specified ("Without an account, everything you log is saved only on this phone and your watch..." and "You can create an account at any time in Settings..."), then "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy." Neither the screen nor the screen reader list has a password field, "Forgot password?" or "Create account".
+✅ **Holds.** Settings › Account's row read "Not signed in" and "Your log is only on this phone. Sign in to back it up." The Account screen it opened shows both paragraphs exactly as the spec states ("Without an account, everything you log is saved only on this phone and your watch…" and "You can create an account at any time in Settings…"), then "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy." Neither the screen nor the full TalkBack list has a password field, "Forgot password?" or "Create account".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And there is no password field, no "Forgot password?" and no "Create account"
 
 **Test data**
 
-- a fresh US install of the build with a backup, nobody signed in, the Welcome answered with "Continue without an account", the baby step and the tour skipped
+- a fresh US install with + backup on, nobody signed in, the Welcome answered with "Continue without an account", the baby step and the tour skipped
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,9 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 289,27<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 289,27">
 
-7. after: click at 159,124<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,124">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 159,124
 
 <img src="final.png" width="512" alt="the account screen signed out: the final screen">

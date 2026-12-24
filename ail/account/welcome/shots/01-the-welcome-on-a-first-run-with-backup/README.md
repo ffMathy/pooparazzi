@@ -1,6 +1,6 @@
 # Welcome · the welcome on a first run with backup
 
-✅ **Holds.** After a new install with backup (New: US with + backup on), the app opened on "No account needed" over "Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later." The first card "Only on this phone" says "If the phone is lost or reset, the log is lost with it." and "You can switch to cloud backup at any time in Settings › Account.", with "Continue without an account". The second card "Back up to the cloud" shows "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy."
+✅ **Holds.** After a new install with backup, the app opened on the Welcome: "No account needed" over "Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later." The first card "Only on this phone" says "If the phone is lost or reset, the log is lost with it." and "You can switch to cloud backup at any time in Settings › Account.", with "Continue without an account". The second card "Back up to the cloud" shows "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And a second card "Back up to the cloud" offers "Continue with Google", then "or
 
 **Test data**
 
-- a new install (US) of the build with a backup, on emptied Firebase emulators, nobody signed in
+- a new US install of the build with a backup, on emptied Firebase emulators, nobody signed in
 
 **Steps** (7)
 
