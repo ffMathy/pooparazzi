@@ -207,7 +207,7 @@
       ]
     },
     "Family": {
-      "key": "523a64e4795ef3a50bfcdfdda9fc936e44ada2bda744b89f672e51cdccbea7dc",
+      "key": "1efe08eae0fd86bc23c761e34e26f561d5026dce08357686bfdb2d587364c479",
       "tests": [
         "a family of one",
         "inviting someone",
@@ -838,27 +838,12 @@
       ]
     },
     "Widgets": {
-      "key": "6483eb0823e648b4040cb6a329e25f69b9e2179cb04afba169fe555003c9e739",
-      "elsewhere": [
-        {
-          "test": "Feed on a widget opens the Feed sheet",
-          "needs": "An Android phone (or emulator) with a launcher, with Pooparazzi's \"Log and status\" 4×2 widget added to the home screen"
-        },
-        {
-          "test": "Diaper on a widget opens the Diaper sheet",
-          "needs": "An Android phone (or emulator with a launcher) with Pooparazzi installed and its 4×2 \"Log and status\" widget placed on the home screen"
-        },
-        {
-          "test": "what the sheets log shows on the widget",
-          "needs": "an Android phone (or emulator) with a launcher home screen where the 4×2 \"Log and status\" widget can be added"
-        },
-        {
-          "test": "the widget's background opens Home",
-          "needs": "An Android phone (or a full Android emulator) with a launcher, where the Pooparazzi 4×2 \"Log and status\" widget can be added to the home screen"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "488ddb1a9c17b00cd251cd9f2cc843a87262fb577f9f80cc62418a4147ebce70",
+      "tests": [
+        "Feed on a widget opens the Feed sheet",
+        "Diaper on a widget opens the Diaper sheet",
+        "what the sheets log shows on the widget",
+        "the widget's background opens Home"
       ]
     },
     "WokenByLog": {
