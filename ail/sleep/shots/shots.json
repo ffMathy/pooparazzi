@@ -7,11 +7,10 @@
       "file": "01-a-second-tap-within-two-seconds-changes/final.png",
       "doc": "01-a-second-tap-within-two-seconds-changes/README.md",
       "ok": true,
-      "why": "With a sleep started at 1:36 AM and its receipt closed with Done, tapping Woke up within two seconds of the start left the sleep running and the button still reading \"Woke up\". The notice read \"Asleep\" over \"Already asleep since 1:36 AM\". About two seconds later (0.3 s clock steps) the notice is gone: Today is back in its place, and Home still shows Asleep since 1:36 AM with the \"Woke up\" button.",
+      "why": "With a sleep started at 4:56 AM and its receipt closed with Done, one tap on Woke up within two seconds of the start left the sleep running: the ring still says Asleep, 4:56 AM, and the button still reads \"Woke up\". In place of Today, the notice read \"Asleep\" over \"Already asleep since 4:56 AM\". It was still shown after about 1.7 s of phone time and was gone at the next step, about 2.55 s, with Today back.",
       "data": [
-        "a running sleep started at 1:36 AM with Start sleep, its receipt closed with Done",
-        "earlier practice sleeps at 1:36 AM, removed with Undo or cancelled by waking within the same minute",
-        "phone clock set to 0.3 s a step, so the second tap landed within two seconds of the first"
+        "a first sleep, started to get past the notification permission dialog and then undone from its receipt",
+        "a running sleep started at 4:56 AM, its receipt closed with Done"
       ],
       "steps": [
         {
@@ -27,11 +26,11 @@
           "file": "01-a-second-tap-within-two-seconds-changes/step-03.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-04.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "click at 830,712",
           "file": "01-a-second-tap-within-two-seconds-changes/step-05.png"
         },
         {
@@ -47,36 +46,20 @@
           "file": "01-a-second-tap-within-two-seconds-changes/step-08.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-09.png"
         },
         {
-          "action": "click at 710,712",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-10.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-11.png"
         },
         {
           "action": "click at 830,712",
           "file": "01-a-second-tap-within-two-seconds-changes/step-12.png"
-        },
-        {
-          "action": "click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-13.png"
-        },
-        {
-          "action": "click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-14.png"
-        },
-        {
-          "action": "click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-15.png"
-        },
-        {
-          "action": "click at 830,712",
-          "file": "01-a-second-tap-within-two-seconds-changes/step-16.png"
         }
       ]
     }

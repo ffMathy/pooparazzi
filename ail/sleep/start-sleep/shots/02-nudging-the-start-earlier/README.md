@@ -1,6 +1,6 @@
 # StartSleep · nudging the start earlier
 
-✅ **Holds.** After tapping −15m and then −5m on a fresh receipt started at 1:40 AM, the receipt's time line reads "1:20 AM · was 1:40 AM", and the Lamp reads "Asleep", "20m", since 1:20 AM.
+✅ **Holds.** After tapping −15m and then −5m on a receipt started at 4:59 AM, the receipt's time reads "4:39 AM · was 4:59 AM" (20 minutes earlier), and the Lamp reads "Asleep", "20m", since 4:39 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,7 @@ And the Lamp reads "Asleep" since 20 minutes ago, for how long in clock minutes 
 
 **Test data**
 
-- a sleep started now at 1:40 AM by tapping Start sleep, after undoing the older sleep left by an earlier scenario
-- the sleep's start nudged to 1:20 AM with −15m and −5m
+- a running sleep started at 4:59 AM from the Start sleep button, nudged back to 4:39 AM
 
 **Steps** (4)
 
