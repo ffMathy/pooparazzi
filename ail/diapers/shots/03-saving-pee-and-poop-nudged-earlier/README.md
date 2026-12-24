@@ -1,6 +1,6 @@
 # Diapers · saving pee and poop, nudged earlier
 
-✅ **Holds.** With Pee and Poop ticked and −5m tapped twice, the open sheet's time read "10:13 AM · was 10:23 AM", 10 minutes before the time now. After Save, Home's diaper row reads "Both" over "10m · 10:13 AM", and Today shows 1 pee and 1 poop.
+✅ **Holds.** With Pee and Poop ticked and −5m tapped twice, the open sheet read "3:18 PM · was 3:28 PM", 10 minutes earlier than now. After Save, Home's diaper row reads "Both" over "10m · 3:18 PM", and Today shows 1 pee and 1 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 pee and 1 poop
 
 **Test data**
 
-- a freshly installed app (New: US) with onboarding and the intro tour skipped, nothing logged
-- one diaper change with pee and poop, opened at 10:23 AM and nudged back to 10:13 AM
+- a fresh US install with onboarding and the welcome tour skipped, and nothing logged
+- one diaper change with pee and poop, opened at 3:28 PM and nudged back to 3:18 PM
 
 **Steps** (9)
 
@@ -51,6 +51,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 195,272<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 195,272">
 
-**The screen it ended on**, after: click at 234,647
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="saving pee and poop, nudged earlier: the final screen">

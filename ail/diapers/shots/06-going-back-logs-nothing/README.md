@@ -1,6 +1,6 @@
 # Diapers · going back logs nothing
 
-✅ **Holds.** After going back once from the Diaper sheet with Pee ticked, the sheet is closed and Home shows no diaper row: only "Last fed" with "No feeds yet", Today at 0 pee and 0 poop, and no "Last diaper" entry in the screen reader list.
+✅ **Holds.** With the Diaper sheet open at 3:30 PM and Pee ticked, pressing Back once closed the sheet. Home is shown with no diaper row, either on the screen or in the screen reader list (only "Last fed, No feeds yet", Today, Feed, Diaper, Start sleep), and Today still counts 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

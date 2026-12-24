@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · a diaper before the sleep began leaves it running
 
-✅ **Holds.** On the Diaper sheet, "Woke up will be logged too" showed at 10:29 AM and was gone after −15m and then −10m (10:04 AM, before the 10:09 AM sleep start). After Save, Home's Lamp still reads "Asleep", 21m, since 10:09 AM, the sleep button reads "Woke up", and the diaper row reads "Pee" at 10:04 AM.
+✅ **Holds.** On the Diaper sheet, after −15m and then −10m the time read 3:09 PM (before the sleep's 3:14 PM start) and "Woke up will be logged too" was gone. After Save, Home's Lamp still reads "Asleep", 21m, since 3:14 PM, the sleep button reads "Woke up", and the diaper row reads "Pee" at 3:09 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And after Save the sleep keeps running: the Lamp reads "Asleep" since its start,
 
 **Test data**
 
-- a running sleep started 20 minutes ago (10:09 AM), logged with 'sleep 20m to now' on a new US install
-- a pee diaper at 10:04 AM, saved from the Diaper sheet after −15m and −10m
+- a running sleep started 20 minutes ago (3:14 PM, with the phone at 3:34 PM), logged through New: US with "sleep 20m to now"
+- a Pee diaper saved at 3:09 PM, 5 minutes before the sleep began
 
 **Steps** (6)
 
@@ -32,11 +32,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 233,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 233,553">
 
-4. after: click at 52,466<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 52,466">
+4. after: click at 52,467<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 52,467">
 
-5. after: click at 124,466<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 124,466">
+5. after: click at 124,467<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 124,467">
 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">

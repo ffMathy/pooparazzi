@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** After one tap on Diaper from Home (awake, "No feeds yet"), the sheet "Diaper" is open over the time 10:21 AM, with Cancel. It shows −15m, −10m, −5m and a dimmed +5m, which the screen reader reads as "5 minutes later · button, disabled". Pee and Poop both have empty boxes and read "not checked", and Save is shown as a button.
+✅ **Holds.** After one tap on Diaper from Home (awake, "No feeds yet"), the sheet "Diaper" is open over 3:26 PM with no "was" time, and with Cancel. It offers −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader list reads "5 minutes later · button, disabled". Pee and Poop show empty boxes and read "not checked", and Save is shown as a button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And Pee and Poop, both unticked, and Save
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,18 +32,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 288,23<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 233,553<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 233,553">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: scroll down at 600,120<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 600,120">
 
-6. after: scroll down at 600,130<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 600,130">
+6. after: scroll up at 600,120<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll up at 600,120">
 
-7. after: scroll up at 600,130<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll up at 600,130">
-
-**The screen it ended on**, after: scroll down at 600,130
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="opening the Diaper sheet: the final screen">

@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row (Today still at 0 pee, 0 poop). Tapping Diaper then opened the sheet again at once (already open on the first watched screen, 0.5 s after the tap), titled "Diaper" 10:25 AM, with the Pee and Poop checkboxes both empty.
+✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row (Today 0 pee, 0 poop). Tapping Diaper again opened the sheet at once (read by the screen reader at 0.4 s, fully drawn at 0.7 s) at 3:30 PM, with the Pee and Poop boxes both empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sheet closes, Home shows no diaper row, and Diaper opens the sheet agai
 
 **Test data**
 
-- a freshly installed app (New: US), onboarding skipped, nothing logged
+- a fresh US install with nothing logged, baby setup and welcome tour skipped
 - a Diaper sheet opened now with Pee ticked, then cancelled
 
 **Steps** (12)
@@ -40,23 +40,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 265,441<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 265,441">
 
-8. 👁 watched, 0.5 s after click at 233,553<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click at 233,553">
+8. 👁 watched, 0.4 s after click at 233,553<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.4 s after click at 233,553">
 
-9. 👁 watched, 0.9 s after click at 233,553<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.9 s after click at 233,553">
+9. 👁 watched, 0.7 s after click at 233,553<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.7 s after click at 233,553">
 
-10. 👁 watched, 1.3 s after click at 233,553<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.3 s after click at 233,553">
+10. 👁 watched, 1 s after click at 233,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click at 233,553">
 
-11. 👁 watched, 1.7 s after click at 233,553<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.7 s after click at 233,553">
+11. 👁 watched, 1.3 s after click at 233,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.3 s after click at 233,553">
 
-12. 👁 watched, 2.1 s after click at 233,553<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 233,553">
+12. 👁 watched, 1.6 s after click at 233,553<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click at 233,553">
 
 **The screen it ended on**, after: click at 233,553
 
