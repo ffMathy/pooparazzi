@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · saving the diaper ends the sleep
 
-✅ **Holds.** After Save, Home reads "Awake" with "&lt;1m · 2:18 AM" (the change's time) and the sleep button reads "Start sleep". The diaper row reads "Pee", "just now · 2:18 AM", and Today shows 1 pee and "21m" sleep, which matches the clock minutes from the sleep's start at 1:57 AM to the change at 2:18 AM.
+✅ **Holds.** After Save, Home reads "Awake" 1m · 5:37 AM (the change's time) and the sleep button reads "Start sleep". The diaper row reads "Pee" 1m · 5:37 AM, and Today shows 1 pee and "20m" sleep, matching 5:17 AM to 5:37 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And Home's diaper row reads "Pee", and Today counts the sleep from its start to 
 
 **Test data**
 
-- a running sleep started 20 minutes before setup, at 1:57 AM (logged with "sleep 20m to now")
-- a Pee diaper saved from the Diaper sheet at 2:18 AM
+- a running sleep started 20 minutes ago, at 5:17 AM (logged with "sleep 20m to now")
+- a Pee diaper at 5:37 AM, saved from the Diaper sheet while the sleep was running
 
 **Steps** (2)
 
