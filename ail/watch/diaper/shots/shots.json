@@ -7,43 +7,49 @@
       "file": "01-the-diaper-screen/final.png",
       "doc": "01-the-diaper-screen/README.md",
       "ok": true,
-      "why": "Tapping the Diaper row on Main at 1:29 opened Diaper, which reads \"Diaper · 1:29 AM\" over the Pee and Poop tiles, both \"not checked\", and Save. No colour or texture is shown. On watched screens 2 and 3 (0.5 s and 0.7 s after the click, just after Diaper appeared) Pee, Poop and Save were all dimmed and read as \"disabled\"; by watched screen 4 (0.9 s) all three were enabled, which fits the half second in which nothing can be tapped.",
+      "why": "Tapping the Diaper row on Main at 8:11 opened Diaper, titled \"Diaper · 8:11 AM\", over the Pee and Poop tiles, both unticked (\"not checked\"), and Save. No Colour or Texture is shown. On the watched screens at 0.5 s and 0.7 s after the tap, Pee, Poop and Save were dimmed and read as \"disabled\"; at 0.9 s all three were enabled, which fits the half second in which nothing can be tapped.",
       "steps": [
         {
-          "action": "click at 76,712",
+          "action": "click at 912,712",
           "file": "01-the-diaper-screen/step-01.png"
         },
         {
-          "action": "click at 76,712",
+          "action": "click at 227,376",
           "file": "01-the-diaper-screen/step-02.png"
         },
         {
-          "action": "click at 240,376",
-          "file": "01-the-diaper-screen/step-03.png"
+          "action": "0.3 s after click at 227,376",
+          "file": "01-the-diaper-screen/step-03.png",
+          "watched": true
         },
         {
-          "action": "0.3 s after click at 240,376",
+          "action": "0.5 s after click at 227,376",
           "file": "01-the-diaper-screen/step-04.png",
           "watched": true
         },
         {
-          "action": "0.5 s after click at 240,376",
+          "action": "0.7 s after click at 227,376",
           "file": "01-the-diaper-screen/step-05.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 240,376",
+          "action": "0.9 s after click at 227,376",
           "file": "01-the-diaper-screen/step-06.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click at 240,376",
+          "action": "1.1 s after click at 227,376",
           "file": "01-the-diaper-screen/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 240,376",
+          "action": "1.3 s after click at 227,376",
           "file": "01-the-diaper-screen/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 227,376",
+          "file": "01-the-diaper-screen/step-09.png",
           "watched": true
         }
       ]
@@ -54,39 +60,42 @@
       "file": "02-poop-shows-its-colour-and-texture/final.png",
       "doc": "02-poop-shows-its-colour-and-texture/README.md",
       "ok": true,
-      "why": "After ticking Poop on a freshly opened Diaper, \"Colour\" appeared over Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" over Watery, Seedy, Mushy, Formed and Hard, none chosen (seen by scrolling through the list). Right after the tick, with the clock at 0.3 s a step, the screen reader panel listed the colours as disabled and a tap on Yellow was ignored: nothing was chosen. Well after the hold, a tap on Yellow chose it (\"Yellow · selected\", with a check), so the colours can be tapped once the hold is over.",
+      "why": "After Poop was ticked on a fresh Diaper, \"Colour\" appeared over Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" over Watery, Seedy, Mushy, Formed and Hard, with none chosen (the last screen shows the textures with empty rings, Hard fully visible above Save). With the clock at 0.3 s a step, Yellow tapped as the very next action after the tick stayed unchosen, also after another step, so the colours were held; in earlier tries, a tap on Yellow later after the tick did choose it.",
       "data": [
-        "a diaper opened from Main and not saved, with Poop ticked and, after the checks, Yellow chosen",
-        "the watch simulator's clock set to 0.3 s a step to test the half-second hold"
+        "a fresh Diaper opened from the watch's Main at 8:13 AM, with only Poop ticked, not saved",
+        "two earlier Diapers with Poop ticked and Yellow chosen, left with Back without saving",
+        "the simulator's clock set to 0.3 s a step for the tick and the tap on Yellow, then back to real time"
       ],
       "steps": [
         {
-          "action": "click at 76,712",
+          "action": "click at 840,712",
           "file": "02-poop-shows-its-colour-and-texture/step-01.png"
         },
         {
-          "action": "click at 840,712",
+          "action": "wait 1 s",
           "file": "02-poop-shows-its-colour-and-texture/step-02.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "click at 103,408",
           "file": "02-poop-shows-its-colour-and-texture/step-03.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "02-poop-shows-its-colour-and-texture/step-04.png"
+          "action": "0.4 s after click at 103,408",
+          "file": "02-poop-shows-its-colour-and-texture/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 103,408",
-          "file": "02-poop-shows-its-colour-and-texture/step-05.png"
+          "action": "0.7 s after click at 103,408",
+          "file": "02-poop-shows-its-colour-and-texture/step-05.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 103,408",
+          "action": "1 s after click at 103,408",
           "file": "02-poop-shows-its-colour-and-texture/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 103,408",
+          "action": "1.3 s after click at 103,408",
           "file": "02-poop-shows-its-colour-and-texture/step-07.png",
           "watched": true
         },
@@ -100,11 +109,11 @@
           "file": "02-poop-shows-its-colour-and-texture/step-09.png"
         },
         {
-          "action": "click at 76,712",
+          "action": "click at 950,712",
           "file": "02-poop-shows-its-colour-and-texture/step-10.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "click at 950,712",
           "file": "02-poop-shows-its-colour-and-texture/step-11.png"
         },
         {
@@ -112,206 +121,48 @@
           "file": "02-poop-shows-its-colour-and-texture/step-12.png"
         },
         {
-          "action": "click at 320,254",
+          "action": "click at 103,408",
           "file": "02-poop-shows-its-colour-and-texture/step-13.png"
         },
         {
-          "action": "0.4 s after click at 320,254",
-          "file": "02-poop-shows-its-colour-and-texture/step-14.png",
-          "watched": true
+          "action": "click at 840,712",
+          "file": "02-poop-shows-its-colour-and-texture/step-14.png"
         },
         {
-          "action": "0.7 s after click at 320,254",
-          "file": "02-poop-shows-its-colour-and-texture/step-15.png",
-          "watched": true
+          "action": "click at 76,712",
+          "file": "02-poop-shows-its-colour-and-texture/step-15.png"
         },
         {
-          "action": "1 s after click at 320,254",
-          "file": "02-poop-shows-its-colour-and-texture/step-16.png",
-          "watched": true
+          "action": "click at 227,376",
+          "file": "02-poop-shows-its-colour-and-texture/step-16.png"
         },
         {
-          "action": "click at 103,408",
+          "action": "click at 840,712",
           "file": "02-poop-shows-its-colour-and-texture/step-17.png"
         },
         {
-          "action": "0.4 s after click at 103,408",
-          "file": "02-poop-shows-its-colour-and-texture/step-18.png",
-          "watched": true
+          "action": "click at 840,712",
+          "file": "02-poop-shows-its-colour-and-texture/step-18.png"
         },
         {
-          "action": "0.7 s after click at 103,408",
-          "file": "02-poop-shows-its-colour-and-texture/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll down at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "scroll up at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll up at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll up at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll up at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after scroll up at 227,345",
-          "file": "02-poop-shows-its-colour-and-texture/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "click at 114,200",
-          "file": "02-poop-shows-its-colour-and-texture/step-41.png"
-        },
-        {
-          "action": "0.6 s after click at 114,200",
-          "file": "02-poop-shows-its-colour-and-texture/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 114,200",
-          "file": "02-poop-shows-its-colour-and-texture/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 114,200",
-          "file": "02-poop-shows-its-colour-and-texture/step-44.png",
-          "watched": true
+          "action": "click at 103,408",
+          "file": "02-poop-shows-its-colour-and-texture/step-19.png"
         },
         {
           "action": "click at 950,712",
-          "file": "02-poop-shows-its-colour-and-texture/step-45.png",
-          "watched": true
+          "file": "02-poop-shows-its-colour-and-texture/step-20.png"
         },
         {
-          "action": "0.6 s after click at 950,712",
-          "file": "02-poop-shows-its-colour-and-texture/step-46.png",
-          "watched": true
+          "action": "click at 840,712",
+          "file": "02-poop-shows-its-colour-and-texture/step-21.png"
         },
         {
-          "action": "1.1 s after click at 950,712",
-          "file": "02-poop-shows-its-colour-and-texture/step-47.png",
-          "watched": true
+          "action": "scroll down at 227,330",
+          "file": "02-poop-shows-its-colour-and-texture/step-22.png"
         },
         {
-          "action": "1.6 s after click at 950,712",
-          "file": "02-poop-shows-its-colour-and-texture/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "click at 107,225",
-          "file": "02-poop-shows-its-colour-and-texture/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 107,225",
-          "file": "02-poop-shows-its-colour-and-texture/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 107,225",
-          "file": "02-poop-shows-its-colour-and-texture/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 107,225",
-          "file": "02-poop-shows-its-colour-and-texture/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 107,225",
-          "file": "02-poop-shows-its-colour-and-texture/step-53.png",
-          "watched": true
+          "action": "scroll down at 227,330",
+          "file": "02-poop-shows-its-colour-and-texture/step-23.png"
         }
       ]
     },
@@ -321,13 +172,13 @@
       "file": "03-logging-pee-and-poop-with-a-colour-and-t/final.png",
       "doc": "03-logging-pee-and-poop-with-a-colour-and-t/README.md",
       "ok": true,
-      "why": "After choosing Yellow and Seedy and tapping Save, Logged reads \"Pee + poop at 1:29 AM\", the time of the Diaper tap. It is spoken \"Pee and poop at 1:29 AM\". No second line follows; only the synced-with-phone icon and Undo are below it.",
+      "why": "After choosing Yellow and Seedy and tapping Save, Logged read \"Pee + poop at 8:14 AM\", the time of the Diaper tap (the clock was at 8:15 by Save). The screen reader list gave \"Pee and poop at 8:14 AM\". No second line with colour or texture was shown, only the check, the phone sync icon and Undo.",
       "data": [
-        "a diaper opened at 1:29 AM with Pee and Poop ticked, colour Yellow and texture Seedy, saved from the watch"
+        "a diaper logged on the watch at 8:14 AM with Pee and Poop ticked, colour Yellow, texture Seedy"
       ],
       "steps": [
         {
-          "action": "click at 76,712",
+          "action": "click at 75,712",
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-01.png"
         },
         {
@@ -335,73 +186,79 @@
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-02.png"
         },
         {
-          "action": "click at 133,254",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-03.png"
-        },
-        {
-          "action": "click at 133,254",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-04.png"
-        },
-        {
-          "action": "click at 321,254",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-05.png"
-        },
-        {
-          "action": "click at 103,412",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-06.png"
-        },
-        {
-          "action": "click at 103,410",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-07.png"
-        },
-        {
-          "action": "scroll down at 227,345",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-08.png"
-        },
-        {
-          "action": "scroll down at 227,330",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-09.png"
-        },
-        {
-          "action": "click at 321,384",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-10.png"
-        },
-        {
-          "action": "click at 321,408",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-11.png"
-        },
-        {
-          "action": "click at 227,500",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-12.png"
-        },
-        {
-          "action": "0.6 s after click at 227,500",
-          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-13.png",
+          "action": "0.6 s after click at 227,376",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-03.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,500",
+          "action": "click at 132,254",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 320,254",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-05.png"
+        },
+        {
+          "action": "click at 102,410",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-06.png"
+        },
+        {
+          "action": "scroll down at 227,346",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-07.png"
+        },
+        {
+          "action": "scroll down at 227,346",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-08.png"
+        },
+        {
+          "action": "scroll down at 227,300",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-09.png"
+        },
+        {
+          "action": "scroll down at 227,300",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-10.png"
+        },
+        {
+          "action": "scroll down at 227,300",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-11.png"
+        },
+        {
+          "action": "click at 320,382",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-12.png"
+        },
+        {
+          "action": "click at 227,500",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-13.png"
+        },
+        {
+          "action": "0.6 s after click at 227,500",
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-14.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,500",
+          "action": "1.1 s after click at 227,500",
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-15.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,500",
+          "action": "1.6 s after click at 227,500",
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-16.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,500",
+          "action": "2.1 s after click at 227,500",
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-17.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,500",
+          "action": "2.6 s after click at 227,500",
           "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 227,500",
+          "file": "03-logging-pee-and-poop-with-a-colour-and-t/step-19.png",
           "watched": true
         }
       ]
@@ -412,72 +269,67 @@
       "file": "04-unticking-poop-keeps-its-choices-hidden/final.png",
       "doc": "04-unticking-poop-keeps-its-choices-hidden/README.md",
       "ok": true,
-      "why": "After unticking Poop and ticking it again, the colours were back with Yellow still chosen. Unticked again, Save showed Logged \"Diaper at 1:33 AM\", the time of the Diaper tap (1:33 AM), with no colour or poop mentioned; Main then reads \"Last diaper, diaper, 1 minute ago, at 1:33 AM\", a plain change.",
+      "why": "After unticking Poop and ticking it again, the colours were back with Yellow still chosen. Unticked again, the colours were hidden, and Save showed Logged \"Diaper at 8:16 AM\", the time of the Diaper tap, with no mention of poop or a colour. Main then read \"Diaper just now\".",
       "data": [
-        "a new watch with no logs",
-        "a diaper opened at 1:33 AM with Poop ticked and Yellow chosen, then Poop unticked, saved as a plain change"
+        "a plain diaper change logged at 8:16 AM on the watch, after Poop with Yellow was chosen and Poop was unticked"
       ],
       "steps": [
         {
-          "action": "click at 572,712",
+          "action": "click at 227,376",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-01.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "click at 320,254",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-02.png"
         },
         {
-          "action": "click at 321,254",
+          "action": "click at 103,412",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-03.png"
         },
         {
-          "action": "click at 102,412",
+          "action": "click at 320,254",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-04.png"
         },
         {
-          "action": "click at 321,254",
+          "action": "click at 320,254",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-05.png"
         },
         {
-          "action": "click at 321,254",
+          "action": "click at 320,254",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-06.png"
         },
         {
-          "action": "click at 321,254",
+          "action": "click at 227,496",
           "file": "04-unticking-poop-keeps-its-choices-hidden/step-07.png"
         },
         {
-          "action": "click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-08.png"
-        },
-        {
           "action": "0.6 s after click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-09.png",
+          "file": "04-unticking-poop-keeps-its-choices-hidden/step-08.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-10.png",
+          "file": "04-unticking-poop-keeps-its-choices-hidden/step-09.png",
           "watched": true
         },
         {
           "action": "1.6 s after click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-11.png",
+          "file": "04-unticking-poop-keeps-its-choices-hidden/step-10.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-12.png",
+          "file": "04-unticking-poop-keeps-its-choices-hidden/step-11.png",
           "watched": true
         },
         {
           "action": "2.6 s after click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-13.png",
+          "file": "04-unticking-poop-keeps-its-choices-hidden/step-12.png",
           "watched": true
         },
         {
           "action": "3.1 s after click at 227,496",
-          "file": "04-unticking-poop-keeps-its-choices-hidden/step-14.png",
+          "file": "04-unticking-poop-keeps-its-choices-hidden/step-13.png",
           "watched": true
         }
       ]
@@ -488,22 +340,22 @@
       "file": "05-a-plain-change/final.png",
       "doc": "05-a-plain-change/README.md",
       "ok": true,
-      "why": "After Save with nothing ticked, Logged read \"Diaper at 1:34 AM\", the time of the Diaper tap. Once Logged closed, the Diaper row reads \"just now\" with the clock still at 1:34, and it is spoken \"Diaper. Last diaper, diaper, just now, at 1:34 AM\".",
+      "why": "After Save with nothing ticked, Logged read \"Diaper at 8:17 AM\", the time in the Diaper title when the row was tapped. Once Logged closed, with the clock still at 8:17, the Diaper row reads \"just now\" and is spoken \"Diaper. Last diaper, diaper, just now, at 8:17 AM\".",
       "data": [
-        "a plain diaper change logged on the watch at 1:34 AM, with neither Pee nor Poop ticked"
+        "a plain diaper change logged on the watch at 8:17 AM, with neither Pee nor Poop ticked",
+        "an earlier diaper at 8:16 AM was already in the app"
       ],
       "steps": [
         {
-          "action": "click at 227,376",
+          "action": "wait 15 s, not the 45 s asked for: a wait is at most 15 s, so a longer one takes several",
           "file": "05-a-plain-change/step-01.png"
         },
         {
-          "action": "0.6 s after click at 227,376",
-          "file": "05-a-plain-change/step-02.png",
-          "watched": true
+          "action": "click at 227,376",
+          "file": "05-a-plain-change/step-02.png"
         },
         {
-          "action": "1.1 s after click at 227,376",
+          "action": "0.6 s after click at 227,376",
           "file": "05-a-plain-change/step-03.png",
           "watched": true
         },
@@ -513,83 +365,43 @@
           "watched": true
         },
         {
-          "action": "0.6 s after click at 227,496",
+          "action": "1.1 s after click at 227,496",
           "file": "05-a-plain-change/step-05.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,496",
+          "action": "2.1 s after click at 227,496",
           "file": "05-a-plain-change/step-06.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,496",
+          "action": "3.1 s after click at 227,496",
           "file": "05-a-plain-change/step-07.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,496",
+          "action": "4.1 s after click at 227,496",
           "file": "05-a-plain-change/step-08.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,496",
+          "action": "5.1 s after click at 227,496",
           "file": "05-a-plain-change/step-09.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,496",
+          "action": "6.1 s after click at 227,496",
           "file": "05-a-plain-change/step-10.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 227,496",
+          "action": "7.1 s after click at 227,496",
           "file": "05-a-plain-change/step-11.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 227,496",
-          "file": "05-a-plain-change/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 227,496",
-          "file": "05-a-plain-change/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 227,496",
-          "file": "05-a-plain-change/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "5.6 s after click at 227,496",
-          "file": "05-a-plain-change/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 227,496",
-          "file": "05-a-plain-change/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "6.6 s after click at 227,496",
-          "file": "05-a-plain-change/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "7.1 s after click at 227,496",
-          "file": "05-a-plain-change/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "7.6 s after click at 227,496",
-          "file": "05-a-plain-change/step-19.png",
-          "watched": true
-        },
-        {
           "action": "8.1 s after click at 227,496",
-          "file": "05-a-plain-change/step-20.png",
+          "file": "05-a-plain-change/step-12.png",
           "watched": true
         }
       ]
@@ -600,9 +412,9 @@
       "file": "06-pee-alone/final.png",
       "doc": "06-pee-alone/README.md",
       "ok": true,
-      "why": "After ticking only Pee and tapping Save, Logged read \"Pee at 1:35 AM\", the time of the Diaper tap (Diaper's title showed 1:35 AM). Logged then closed by itself, and Main reads \"Last diaper, pee, just now, at 1:35 AM\".",
+      "why": "Diaper was opened at 8:17 AM (its title's time). With only Pee ticked, tapping Save showed Logged reading \"Pee at 8:17 AM\", the time of the Diaper tap, although the clock was already at 8:18.",
       "data": [
-        "a pee-only diaper logged on the watch at 1:35 AM"
+        "a pee-only diaper logged on the watch at 8:17 AM"
       ],
       "steps": [
         {
@@ -610,41 +422,40 @@
           "file": "06-pee-alone/step-01.png"
         },
         {
-          "action": "0.6 s after click at 227,376",
-          "file": "06-pee-alone/step-02.png",
-          "watched": true
-        },
-        {
           "action": "click at 132,254",
-          "file": "06-pee-alone/step-03.png",
-          "watched": true
+          "file": "06-pee-alone/step-02.png"
         },
         {
           "action": "click at 227,496",
-          "file": "06-pee-alone/step-04.png"
+          "file": "06-pee-alone/step-03.png"
         },
         {
-          "action": "0.5 s after click at 227,496",
+          "action": "0.6 s after click at 227,496",
+          "file": "06-pee-alone/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,496",
           "file": "06-pee-alone/step-05.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click at 227,496",
+          "action": "1.6 s after click at 227,496",
           "file": "06-pee-alone/step-06.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 227,496",
+          "action": "2.1 s after click at 227,496",
           "file": "06-pee-alone/step-07.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 227,496",
+          "action": "2.6 s after click at 227,496",
           "file": "06-pee-alone/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,496",
+          "action": "3.1 s after click at 227,496",
           "file": "06-pee-alone/step-09.png",
           "watched": true
         }

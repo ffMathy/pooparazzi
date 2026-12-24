@@ -1,6 +1,6 @@
 # WatchComplications · complications after a feed and a pee
 
-✅ **Holds.** On the watch face, "Since last feed" reads "&lt;1m" and is spoken "Last feed just now"; "Last diaper" reads "&lt;1m" with the title "Pee" and is spoken "Last diaper, pee, just now".
+✅ **Holds.** On the face at 8:31 AM, "Since last feed" reads "1m" (feed logged 8:30 AM, the minute has turned), spoken "Last feed 1 minute ago". "Last diaper" reads "&lt;1m" with the title "Pee", spoken "Last diaper, pee, just now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And "Last diaper" reads the time since the pee with the title "Pee", spoken "Las
 
 **Test data**
 
-- a Food feed logged on the watch at 12:28 AM
-- a Pee diaper logged on the watch at 12:28 AM, after the feed
+- a food feed logged on the watch at 8:30 AM
+- a pee diaper logged on the watch at 8:31 AM
 
 **Steps** (9)
 
@@ -26,30 +26,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 226,430<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 226,430">
+2. after: click at 227,430<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 227,430">
 
-3. after: click at 226,271<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 226,271">
+3. after: click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
-4. after: click at 226,484<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 226,484">
+4. after: click at 227,484<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,484">
 
-5. after: click at 226,250<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 226,250">
+5. after: click at 227,250<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,250">
 
-6. after: click at 76,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 76,712">
+6. after: click at 75,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">
 
-7. after: click at 226,376<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 226,376">
+7. after: click at 227,376<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 227,376">
 
 8. after: click at 132,254<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 132,254">
 
-9. after: click at 226,496<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 226,496">
+9. after: click at 227,496<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 227,496">
 
-**The screen it ended on**, after: click at 226,712
+**The screen it ended on**, after: click at 225,712
 
 <img src="final.png" width="512" alt="complications after a feed and a pee: the final screen">
