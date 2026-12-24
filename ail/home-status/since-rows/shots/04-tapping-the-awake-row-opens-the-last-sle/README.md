@@ -1,6 +1,6 @@
 # SinceRows · tapping the Awake row opens the last sleep
 
-✅ **Holds.** Tapping the Awake row opened "Edit sleep" with Fell asleep Today 7:18 PM (the sleep's start, 20 minutes before 7:38 PM) and Woke up Today 7:38 PM (its end), Duration 20m.
+✅ **Holds.** Tapping the Awake row ("&lt;1m · 2:33 AM") opened "Edit sleep" with Fell asleep Today 2:13 AM, the sleep's start, and Woke up Today 2:33 AM, its end; Duration 20m.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then "Edit sleep" opens with Fell asleep at the sleep's start and Woke up at its
 
 **Test data**
 
-- a sleep started 20 minutes ago (Wed 23 Dec 7:18 PM), ended at 7:38 PM with Woke up and Done
+- a sleep started 20 minutes ago (Thu 24 Dec 2:13 AM), ended at 2:33 AM with Woke up and Done
 
 **Steps** (4)
 
