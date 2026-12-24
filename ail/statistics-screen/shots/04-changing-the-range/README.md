@@ -1,6 +1,6 @@
 # StatisticsScreen · changing the range
 
-✅ **Holds.** The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and "Choose dates…". After tapping Last 7 days the chip read "Last 7 days", spoken "Last 7 days, 17 December to 23 December, 3 of 7 days logged". With All days chosen, it is spoken "All days, 21 December to 23 December": the first counted day (the first logged day, 20 December, is left out) to yesterday, with no days-logged count.
+✅ **Holds.** The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and "Choose dates…". After tapping Last 7 days, the range read "Last 7 days", spoken with 17 December to 23 December and "3 of 7 days logged". With All days chosen, it is spoken "All days, 21 December to 23 December": the first counted day (20 December, the first logged day, is left out) to yesterday, with no days-logged count.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,12 @@ And All days is spoken with the first counted day and yesterday, and no days-log
 **Test data**
 
 - typed “feed 4d 08:00; pee+poop 4d 09:00; bottl…”
-- On each of the last four days (20 to 23 December, now Thu 24 Dec 06:40): a feed at 8:00 AM, a pee diaper at 9:00 AM (with poop four and two days ago), a bottle at 11:00 AM and a sleep from 12:00 PM to 1:30 PM
+- Four days ago (20 Dec): feed 8:00 AM, pee + poop diaper 9:00 AM, bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
+- Three days ago (21 Dec): feed 8:00 AM, pee diaper 9:00 AM, bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
+- Two days ago (22 Dec): feed 8:00 AM, pee + poop diaper 9:00 AM, bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
+- Yesterday (23 Dec): feed 8:00 AM, pee diaper 9:00 AM, bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
 
-**Steps** (10)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,29 +33,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “feed 4d 08:00; pee+poop 4d 09:00; bottl…” at 630,496<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; pee+poop 4d 09:00; bottl…” at 630,496">
 
-3. 👁 watched, 3.1 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
+3. 👁 watched, 3.7 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.7 s after click at 359,712">
 
-4. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
+4. 👁 watched, click at 247,27<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 247,27">
 
-5. 👁 watched, click at 247,27<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 247,27">
+5. after: click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-6. after: click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-7. after: wait 2 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 2 s">
+7. after: click at 87,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 87,78">
 
-8. after: click at 87,78<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 87,78">
+8. after: click at 105,125<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 105,125">
 
-9. after: click at 105,125<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 105,125">
-
-10. after: click at 87,78<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 87,78">
+9. after: click at 82,78<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 82,78">
 
 **The screen it ended on**, after: click at 93,242
 
