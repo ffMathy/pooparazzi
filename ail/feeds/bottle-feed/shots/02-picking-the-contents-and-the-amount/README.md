@@ -1,6 +1,6 @@
 # BottleFeed · picking the contents and the amount
 
-✅ **Holds.** On the UK phone's Bottle step, Formula is picked (filled, with a check, Milk not picked). With the slider at 12 steps the amount read "120 ml", and with the thumb now at the slider's end it reads "300 ml".
+✅ **Holds.** On the UK phone's Bottle step, Formula is picked (filled, with a check). Sliding the amount to 12 steps made it read "120 ml" (seen on the screen before the last drag), and with the thumb at the slider's end it now reads "300 ml".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And at the slider's end the amount reads "300 ml"
 
 **Test data**
 
-- a Bottle step on a UK phone at 05:17 with Formula picked and the amount slid to 120 ml, then to 300 ml (not logged)
+- nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,14 +28,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 216,473<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 216,473">
 
-3. after: drag from 22,592 to 130,592<br>
-   <img src="step-03.png" width="512" alt="step 3: after: drag from 22,592 to 130,592">
+3. after: drag from 22,592 to 129,592<br>
+   <img src="step-03.png" width="512" alt="step 3: after: drag from 22,592 to 129,592">
 
-4. after: drag from 115,592 to 134,592<br>
-   <img src="step-04.png" width="512" alt="step 4: after: drag from 115,592 to 134,592">
-
-5. after: click at 133,592<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 133,592">
+4. after: drag from 115,592 to 146,592<br>
+   <img src="step-04.png" width="512" alt="step 4: after: drag from 115,592 to 146,592">
 
 **The screen it ended on**, after: drag from 133,592 to 312,592
 

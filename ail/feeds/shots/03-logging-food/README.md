@@ -1,6 +1,6 @@
 # Feeds · logging food
 
-✅ **Holds.** After tapping Food (sheet at 4:53 AM · was 5:08 AM), the sheet closed and no receipt appeared in any watched screen or now. The Lamp reads "Last fed", "15 m", "4:53 AM · Food" (spoken "Last feed, food, 15 minutes ago, at 4:53 AM"), and Today shows "1 feed".
+✅ **Holds.** After one tap on Food the sheet closed and no receipt appeared on any watched screen or on the screen now. The Lamp reads "Last fed", 15 m, "9:48 AM · Food" (the sheet was stamped 10:03 AM and nudged back 15 minutes), and Today shows 1 feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 feed
 
 **Test data**
 
-- a fresh install (New: US) with nothing logged, onboarding skipped
-- a food feed logged at 4:53 AM, nudged back 15 minutes from 5:08 AM
+- a fresh US install with onboarding skipped and nothing logged
+- a food feed logged at 9:48 AM, nudged back 15 minutes from 10:03 AM
 
 **Steps** (12)
 
