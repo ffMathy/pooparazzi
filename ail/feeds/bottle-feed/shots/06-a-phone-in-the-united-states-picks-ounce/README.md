@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On a US phone in the Bottle step, the amount read "4 fl oz" with the slider 8 steps up, and with the thumb at the slider's end it now reads "10 fl oz".
+✅ **Holds.** On a phone set to the US, in the Bottle step, the amount read "4 fl oz" with the slider at step 8 (seen on the earlier screen), and with the slider dragged to its end it now reads "10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the amount reads "4 fl oz", and at the slider's end "10 fl oz"
 
 **Test data**
 
-- a freshly installed app on a US phone, onboarding skipped, no feeds logged
-- Bottle step opened from Feed at 3:15 PM, amount slid to 4 fl oz and then to 10 fl oz, not logged
+- a freshly installed app on a US phone, with onboarding skipped and no feeds logged
+- an open Bottle step with the amount slid to 4 fl oz, then to 10 fl oz (not logged)
 
-**Steps** (9)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,12 +43,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: drag from 22,592 to 130,592<br>
    <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 130,592">
 
-8. after: drag from 120,592 to 140,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: drag from 120,592 to 140,592">
+8. after: click at 133,592<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 133,592">
 
-9. after: drag from 133,592 to 300,592<br>
-   <img src="step-09.png" width="512" alt="step 9: after: drag from 133,592 to 300,592">
-
-**The screen it ended on**, after: drag from 278,592 to 312,592
+**The screen it ended on**, after: drag from 133,592 to 310,592
 
 <img src="final.png" width="512" alt="a phone in the United States picks ounces: the final screen">

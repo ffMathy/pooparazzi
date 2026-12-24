@@ -1,6 +1,6 @@
 # Feeds · opening the Feed sheet
 
-✅ **Holds.** After tapping Feed on Home ("No feeds yet"), the sheet "Feed" is open over the time 3:06 PM, with Cancel. It shows −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader list reads "5 minutes later · button, disabled". The rows are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food and Just the time.
+✅ **Holds.** Tapping Feed on Home ("No feeds yet") opened the sheet "Feed" over the time 8:13 PM, with Cancel. It shows −15m, −10m, −5m and a dimmed +5m, which TalkBack reads as "5 minutes later · button, disabled". It offers Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food and Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And it offers Breast "Then the sides, if you like", Bottle "Then milk or formula
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,6 +38,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: scroll down at 160,620<br>
    <img src="step-05.png" width="512" alt="step 5: after: scroll down at 160,620">
 
-**The screen it ended on**, after: scroll down at 600,120
+6. after: click at 85,553<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
+
+**The screen it ended on**, after: scroll down at 600,130
 
 <img src="final.png" width="512" alt="opening the Feed sheet: the final screen">

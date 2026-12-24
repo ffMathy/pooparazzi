@@ -1,6 +1,6 @@
 # BottleFeed · tapping the picked contents again clears it
 
-✅ **Holds.** With Formula picked in the Bottle step, tapping Formula again cleared it: Milk and Formula are now both plain outlined buttons, with no filled background and no check on either, in the sheet and in the close-up.
+✅ **Holds.** Formula was picked on the Bottle step; after tapping it once more, Milk and Formula are both plain outlined buttons with no fill and no check, so neither is picked. The sheet is still on the Bottle step.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then neither Milk nor Formula is picked
 
 **Test data**
 
-- the Bottle step at 15:12 on a UK phone with Formula picked and the amount at 300 ml, not logged
+- an unsaved Bottle step on a UK phone at 20:18 with Formula picked and 300 ml
 
 **Steps** (1)
 

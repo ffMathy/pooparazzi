@@ -1,6 +1,6 @@
 # Feeds · logging just the time
 
-✅ **Holds.** After one tap on Just the time, the Feed sheet is closed and Home shows. The Lamp reads "Last fed" over "1 m" with "3:08 PM", the time the sheet opened at, and no type beside it. The screen reader says "Last feed, 1 minute ago, at 3:08 PM", and the watch sync line shows 3:09 PM, so 1 clock minute is right.
+✅ **Holds.** After one tap on Just the time the sheet is closed and Home shows the Lamp reading "Last fed" over "1 m", with the feed's time "8:14 PM" and no type. The screen reader line says "Last feed, 1 minute ago, at 8:14 PM", also with no type. The sheet had opened at 8:14 PM, un-nudged, and Today now counts 1 feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sheet closes, and the Lamp reads "Last fed" over the clock minutes sinc
 
 **Test data**
 
-- a fresh US install with onboarding skipped and no feeds logged
-- one feed with no type at 3:08 PM, logged with Just the time from the Feed sheet without nudging
+- a fresh US install with onboarding skipped and nothing logged
+- one feed with no type, logged at 8:14 PM with Just the time
 
 **Steps** (5)
 

@@ -1,6 +1,6 @@
 # Feeds · logging food
 
-✅ **Holds.** After tapping Food once, the Feed sheet closed and Home showed with no receipt on any of the six screens watched over about 3 s, nor now. The Lamp reads "Last fed" 15 m with "2:53 PM · Food" (screen reader: "Last feed, food, 15 minutes ago, at 2:53 PM"), matching the sheet's nudged time (2:53 PM · was 3:08 PM). Today shows 1 feed.
+✅ **Holds.** After tapping Food the sheet closed to Home and no receipt appeared in the 3 seconds watched or on the screen now. The Lamp reads "Last fed", "15 m", "7:59 PM · Food" (8:14 PM nudged back 15 minutes), and Today shows "1 feed".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 feed
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged
-- a food feed at 2:53 PM, logged from the Feed sheet opened at 3:08 PM and nudged back once with −15m
+- a fresh US install with onboarding and the intro tour skipped, 0 feeds logged
+- a Feed sheet opened at 8:14 PM and nudged to 7:59 PM with −15m, then logged as Food
 
 **Steps** (12)
 
@@ -39,27 +39,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: click at 52,372<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 52,372">
+6. after: click at 52,371<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
 
-7. 👁 watched, 0.6 s after click at 98,576<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 98,576">
+7. 👁 watched, 0.6 s after click at 160,576<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 160,576">
 
-8. 👁 watched, 1.1 s after click at 98,576<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 98,576">
+8. 👁 watched, 1.1 s after click at 160,576<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 160,576">
 
-9. 👁 watched, 1.6 s after click at 98,576<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click at 98,576">
+9. 👁 watched, 1.6 s after click at 160,576<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click at 160,576">
 
-10. 👁 watched, 2.1 s after click at 98,576<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 98,576">
+10. 👁 watched, 2.1 s after click at 160,576<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 160,576">
 
-11. 👁 watched, 2.6 s after click at 98,576<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.6 s after click at 98,576">
+11. 👁 watched, 2.6 s after click at 160,576<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.6 s after click at 160,576">
 
-12. 👁 watched, 3.1 s after click at 98,576<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.1 s after click at 98,576">
+12. 👁 watched, 3.1 s after click at 160,576<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.1 s after click at 160,576">
 
-**The screen it ended on**, after: click at 98,576
+**The screen it ended on**, after: click at 160,576
 
 <img src="final.png" width="512" alt="logging food: the final screen">

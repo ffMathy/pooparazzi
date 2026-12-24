@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** After −15m and then −5m on a Feed sheet opened at 3:07 PM, the time line reads "2:47 PM · was 3:07 PM", which is 20 minutes earlier followed by "was" and the opening time. +5m, dimmed when the sheet opened, is now drawn as bright as the other nudges, and the screen reader lists "5 minutes later · button" with no disabled mark.
+✅ **Holds.** After tapping −15m and then −5m on a Feed sheet freshly opened at 8:13 PM, the time line reads "7:53 PM · was 8:13 PM": 20 minutes earlier, followed by "was" and the time the sheet was opened. The +5m chip, dimmed when the sheet opened, is now shown at full strength like the other nudges, so it can be tapped again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And +5m can be tapped again
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a Feed sheet opened from Home at 8:13 PM, nudged back 20 minutes to 7:53 PM and not logged
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,9 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 52,372<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 52,372">
 
-5. after: click at 195,372<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 195,372">
-
-**The screen it ended on**, after: scroll down at 600,120
+**The screen it ended on**, after: click at 195,372
 
 <img src="final.png" width="512" alt="nudging the feed earlier: the final screen">
