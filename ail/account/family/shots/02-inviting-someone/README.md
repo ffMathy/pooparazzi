@@ -1,6 +1,6 @@
 # Family · inviting someone
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After tapping "Invite someone" once, the share sheet opened with "Join my family on Pooparazzi to share our baby log: https://demo-pooparazzi.web.app/join/-WBxKbEPV1kpewHDW3CXsg (works once, for 6 days)". The link is on the project's website and its code is 22 characters long.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,15 @@ Then the share sheet opens with "Join my family on Pooparazzi to share our baby 
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- an open invite to parent@example.com's family, code -WBxKbEPV1kpewHDW3CXsg
 
-**Steps** (0)
+**Steps** (1)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="inviting someone: the final screen">
+**The screen it ended on**, after: click at 85,290
+
+<img src="final.png" width="512" alt="inviting someone: the final screen">

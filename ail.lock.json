@@ -219,13 +219,13 @@
       ]
     },
     "Family": {
-      "key": "b7572e8102259225d7951e46b37c35652fc8d474278435b225d626a68775bac6",
-      "e2e": [
-        "leaving the family",
-        "removing a member",
-        "inviting someone",
+      "key": "523a64e4795ef3a50bfcdfdda9fc936e44ada2bda744b89f672e51cdccbea7dc",
+      "tests": [
         "a family of one",
-        "a family of two"
+        "inviting someone",
+        "a family of two",
+        "leaving the family",
+        "removing a member"
       ]
     },
     "Feeds": {
