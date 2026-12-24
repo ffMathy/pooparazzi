@@ -16,9 +16,9 @@ Then a dialog reads "Add a baby" with a Name field, "Add birth date", why a birt
 **Test data**
 
 - typed “Noa”
-- one baby named "Noa", without a birth date, added in onboarding
+- one baby named "Noa", made in onboarding, with no birth date
 
-**Steps** (4)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,6 +33,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
 **The screen it ended on**, after: click at 73,317
 

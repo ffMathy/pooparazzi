@@ -1,6 +1,6 @@
 # AddBaby · cancelling adds nothing
 
-✅ **Holds.** After typing "Ida" in the Add a baby dialog and tapping Cancel, the dialog closed and the section is still called "Baby", with one Name field ("Noa"), then "Add birth date" and "Add a baby", and no remove button on the screen or in the TalkBack list.
+✅ **Holds.** After tapping Cancel with "Ida" typed, the dialog closed and Settings still shows the section called "Baby" (not "Babies"), with a single empty Name field, "Add birth date" and "Add a baby". There is no remove button on the screen, and the screen reader list reads only "Baby, Name · text field, Add birth date · button, Add a baby · button" for the section.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,11 @@ Then the section is still called "Baby", with one Name field and no remove butto
 
 **Test data**
 
-- typed “Noa”
 - typed “Ida”
-- a freshly installed app (New: US) with one baby named "Noa"
-- "Ida" typed in the Add a baby dialog, then cancelled
+- a freshly installed app (New: US) with one unnamed baby, onboarding skipped
+- "Ida" typed as the name in the Add a baby dialog, then cancelled
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,23 +29,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 359,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
-3. after: type “Noa” at 159,151<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Noa” at 159,151">
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
 
-4. after: click at 159,376<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,376">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 288,23<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-6. after: click at 289,27<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 289,27">
+6. after: click at 73,319<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 73,319">
 
-7. after: click at 73,317<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 73,317">
-
-8. after: type “Ida” at 159,89<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Ida” at 159,89">
+7. after: type “Ida” at 160,89<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Ida” at 160,89">
 
 **The screen it ended on**, after: click at 220,288
 

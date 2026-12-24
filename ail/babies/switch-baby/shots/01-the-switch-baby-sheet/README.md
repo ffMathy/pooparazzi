@@ -1,6 +1,6 @@
 # SwitchBaby · the switch baby sheet
 
-✅ **Holds.** After tapping the top bar's button spoken "Noa. Switch baby", a bottom sheet titled "Switch baby" shows Cancel and lists Noa and Ida; Noa's radio is filled (spoken "Noa · selected · radiobutton") and Ida's is empty.
+✅ **Holds.** After tapping the top bar's button spoken "Noa. Switch baby", a bottom sheet titled "Switch baby" shows Noa and Ida as radio rows, with Noa chosen (filled radio, read as "Noa · selected · radiobutton") and Ida not chosen, and a Cancel button beside the title.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then a sheet titled "Switch baby" lists Noa and Ida, with Noa chosen, and Cancel
 **Test data**
 
 - typed “Ida”
-- a second baby, "Ida", added in Settings next to the existing baby "Noa", with Noa the current baby
+- a second baby, "Ida", added in Settings with Add a baby, next to the existing baby "Noa", who stayed the current baby
 
 **Steps** (7)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 289,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 289,26">
+2. after: click at 289,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
 3. after: click at 73,317<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 73,317">
