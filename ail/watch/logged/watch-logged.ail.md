@@ -74,7 +74,8 @@ node WatchLogged : flow   level: 2-experience
       because Wear OS shows its scroll indicator only for content that scrolls, which this screen is not (DESIGN_SPEC §3.5.4, §3.5.6; wear/…/ui/CrownHint.kt; pull request #103)
   look
     Logged: no time text; a 270° bezel arc in color.outline, open at the bottom, draining clockwise; the check circle in
-      the event's container with the check in its strong colour; the title in wear.titleLarge color.text with the time
+      the event's container with the check in the event's own strong colour (feed.strong, sleep.strong, pee.strong for a
+      pee and for pee + poop on its split circle, poop.strong), not diaper.strong; the title in wear.titleLarge color.text with the time
       in the event's colour (feed.strong, diaper.text, sleep.text) on a pill of watch.surface.container, radius.watch.pill,
       after the clock icon; a second line in wear.bodyMedium color.text.dim; the sync icon in color.text.dim, centred under the
       pill, where the top edge of Undo covers its lower part, so only its top shows; Undo as a
