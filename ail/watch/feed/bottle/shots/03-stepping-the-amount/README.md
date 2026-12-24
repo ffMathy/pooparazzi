@@ -16,7 +16,7 @@ And at "10 fl oz" "0.5 fl oz more" can't be tapped
 
 **Test data**
 
-- an unsaved bottle with no contents chosen, its amount stepped from No amount to 10 fl oz
+- an unsaved bottle with no contents chosen, its amount stepped from No amount to 0.5 fl oz and on up to 10 fl oz
 
 **Steps** (13)
 
