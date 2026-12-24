@@ -23,6 +23,8 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.ViewGroup
 import android.view.WindowManager
+import android.widget.EditText
+import com.ffmathy.pooparazzi.phone.account.AppAccounts
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.ScrollView
@@ -611,6 +613,21 @@ internal class SystemUi(
             })
         }
         list.addView(text("The sign-in emails Firebase's Authentication emulator sent, and what was shared from this phone (an invite sent to someone). Tapping one opens its link on this phone.", 12f, dim = true, top = 16))
+        if (System.getProperty("live.backup") == "on") {
+            list.addView(text("Another phone", 18f, top = 24))
+            val address = field("parent@example.com")
+            list.addView(address)
+            list.addView(button("Ask for a sign-in link there", top = 8) {
+                runCatching { askFromAnotherPhone(address.text.toString().trim()) }.onFailure { problem("another phone's link", it) }
+                draw()
+            })
+            list.addView(text("Sends the sign-in email the app on another phone would ask for (the same request, to the emulator), without this phone knowing of it. Tap the address and type to change it.", 12f, dim = true, top = 8))
+        }
+        list.addView(text("A link", 18f, top = 24))
+        val url = field("https://")
+        list.addView(url)
+        list.addView(button("Open it on this phone", top = 8) { openLink(url.text.toString().trim()) })
+        list.addView(text("Opens any link typed here, as tapping it in a message would: tap the field and type it.", 12f, dim = true, top = 8))
         return ScrollView(app).apply { setBackgroundColor(BACKGROUND); addView(list) }
     }
 
@@ -686,6 +703,26 @@ internal class SystemUi(
             inbox.getOrPut(link) { Email(code.optString("email"), subject, link) }
         }
         return inbox.values.toList()
+    }
+
+    /** A one-line text field holding [initial], its cursor at the end. */
+    private fun field(initial: String) = EditText(app).apply {
+        setText(initial)
+        setSingleLine()
+        setTextColor(Color.WHITE)
+        setSelection(initial.length)
+        inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_URI
+    }
+
+    /** The sign-in email the app asks for on another phone: Identity Toolkit's sendOobCode, with the app's link settings. */
+    private fun askFromAnotherPhone(email: String) {
+        val domain = checkNotNull(AppAccounts.accounts.hostingDomain) { "the app has no hosting domain" }
+        val request = JSONObject()
+            .put("requestType", "EMAIL_SIGNIN").put("email", email)
+            .put("continueUrl", "https://$domain/signin").put("canHandleCodeInApp", true)
+            .put("androidPackageName", app.packageName).put("androidInstallApp", true).put("linkDomain", domain)
+        val (status, body) = http("POST", "http://$AUTH/identitytoolkit.googleapis.com/v1/accounts:sendOobCode?key=fake", body = request.toString())
+        check(status < 400) { "sendOobCode answered $status: $body" }
     }
 
     private fun followRedirect(link: String): String {
