@@ -1,6 +1,6 @@
 # EditFeed · tapping the picked type clears it
 
-✅ **Holds.** After tapping the picked Bottle (which cleared the type) and then Save, History on "Yesterday · Tue 22 Dec" lists one row reading "Feed" at "11:00 AM", as the scenario states.
+✅ **Holds.** After tapping the picked Bottle (which cleared the type) and then Save, the History page for "Yesterday · Wed 23 Dec" lists one row reading "Feed" at "11:00 AM", with no Bottle type left.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then yesterday lists "Feed" at 11:00 AM
 
 **Test data**
 
-- a Bottle feed logged yesterday (Tue 22 Dec) at 11:00 AM on a freshly installed US phone
+- a Bottle feed yesterday (Wed 23 Dec) at 11:00 AM, logged on a freshly installed app (US region)
 
 **Steps** (6)
 
