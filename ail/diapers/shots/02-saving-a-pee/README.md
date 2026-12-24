@@ -1,6 +1,6 @@
 # Diapers · saving a pee
 
-✅ **Holds.** After ticking Pee and tapping Save, the sheet closed and no receipt appeared on any of the screens watched from 0.6 s to 4.1 s. Home's diaper row reads "Pee" over "just now · 3:27 PM", the time the sheet was opened, and Today shows 1 pee and 0 poop.
+✅ **Holds.** After Save the Diaper sheet closed and Home showed no receipt on any of the 8 screens watched over 4.1 s. Home's diaper row read "Pee" over "just now · 8:32 PM", then "1m · 8:32 PM" once the clock minute turned, matching the sheet's time of 8:32 PM. Today counts 1 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 pee and 0 poop
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged
-- one pee diaper logged at 3:27 PM through the Diaper sheet
+- a fresh US install with the baby onboarding and welcome tour skipped, nothing logged
+- one pee diaper logged at 8:32 PM through the Diaper sheet
 
 **Steps** (14)
 
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-6. after: click at 87,566<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
+6. after: click at 87,565<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 87,565">
 
 7. 👁 watched, 0.6 s after click at 234,647<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 234,647">

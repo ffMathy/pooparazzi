@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · a diaper before the sleep began leaves it running
 
-✅ **Holds.** On the Diaper sheet, after −15m and then −10m the time read 3:09 PM (before the sleep's 3:14 PM start) and "Woke up will be logged too" was gone. After Save, Home's Lamp still reads "Asleep", 21m, since 3:14 PM, the sleep button reads "Woke up", and the diaper row reads "Pee" at 3:09 PM.
+✅ **Holds.** After −15m and then −10m the Diaper sheet stood at 8:16 PM and "Woke up will be logged too" was gone. After Save, Home's Lamp still reads "Asleep", 20m, since 8:21 PM (the sleep's start), the sleep button reads "Woke up", and the diaper row reads "Pee" at 8:16 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And after Save the sleep keeps running: the Lamp reads "Asleep" since its start,
 
 **Test data**
 
-- a running sleep started 20 minutes ago (3:14 PM, with the phone at 3:34 PM), logged through New: US with "sleep 20m to now"
-- a Pee diaper saved at 3:09 PM, 5 minutes before the sleep began
+- a running sleep started 20 minutes ago (8:21 PM, now 8:41 PM), logged with "sleep 20m to now" on a new US install
+- a pee diaper at 8:16 PM, 5 minutes before the sleep began, saved from the Diaper sheet
 
 **Steps** (6)
 

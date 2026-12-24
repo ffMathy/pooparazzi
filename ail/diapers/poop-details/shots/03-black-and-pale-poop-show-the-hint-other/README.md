@@ -1,6 +1,6 @@
 # PoopDetails · black and pale poop show the hint, other colours don't
 
-✅ **Holds.** With Poop ticked, picking Black and then Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." Picking Yellow, then Green, then Brown showed no hint; the screen now has Brown checked and Texture follows directly under the colour chips with no hint.
+✅ **Holds.** With Poop ticked, picking Black and then Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." Picking Yellow, then Green, then Brown showed no hint. On the final screen Brown is picked and Texture follows the colour chips directly, with no hint between them.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the hint shows for Black and for Pale, and not for Yellow, Green or Brown
 
 **Test data**
 
-- an unsaved Diaper sheet with Poop ticked, picking Black, Pale, Yellow, Green and Brown in turn
+- an unsaved diaper change on the Diaper sheet with Poop ticked, its colour picked as Black, Pale, Yellow, Green, then Brown
 
 **Steps** (5)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 56,483<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 56,483">
+2. after: click at 57,483<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 57,483">
 
 3. after: click at 202,441<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 202,441">
@@ -36,6 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 145,443<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 145,443">
 
-**The screen it ended on**, after: click at 229,443
+**The screen it ended on**, after: click at 230,443
 
 <img src="final.png" width="512" alt="black and pale poop show the hint, other colours don't: the final screen">
