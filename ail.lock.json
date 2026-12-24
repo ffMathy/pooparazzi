@@ -41,7 +41,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "b6f19611a0d8139e92b4dc5795b4d14c6e778dd27a27301f1a23d69c10d47d80",
+      "key": "21c6ff7fc0a7f6f2b72cfa71a34a4b22131aa3a7f2fbb90d7224c51e135fba43",
       "tests": [
         "what about offers",
         "the font licences"
@@ -85,7 +85,7 @@
       ]
     },
     "Babies": {
-      "key": "256e4bb5eedcd7c30cf66ece386b8527d9f45937ee56f96ef7a7b647c08c53e2",
+      "key": "7fc04cf61161b62974d3005c03520d1f5af983df0e9a703313d823c7e9df91c5",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",
@@ -431,7 +431,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "f1261aada984d21fc593a01c1182ec1d091690f1d1c7a0a41c45f1c2f797cd49",
+      "key": "ad8fc876f333e9706e350bbb632254f66c610d4f974c7318471ea564e64dbc18",
       "tests": [
         "notifications not allowed yet"
       ]
