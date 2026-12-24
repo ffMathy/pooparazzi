@@ -7,9 +7,9 @@
       "file": "01-the-welcome-on-a-first-run-with-backup/final.png",
       "doc": "01-the-welcome-on-a-first-run-with-backup/README.md",
       "ok": true,
-      "why": "After a fresh install with + backup on, the app opened on the Welcome: \"No account needed\" over \"Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later.\" The first card, \"Only on this phone\", says \"If the phone is lost or reset, the log is lost with it.\" and \"You can switch to cloud backup at any time in Settings › Account.\", and offers \"Continue without an account\". The second card, \"Back up to the cloud\", offers \"Continue with Google\", then \"or use email\" with an Email field and \"Email me a sign-in link\", and ends with \"By continuing you agree to the privacy policy.\"",
+      "why": "After a new install with backup (New: US with + backup on), the app opened on \"No account needed\" over \"Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later.\" The first card \"Only on this phone\" says \"If the phone is lost or reset, the log is lost with it.\" and \"You can switch to cloud backup at any time in Settings › Account.\", with \"Continue without an account\". The second card \"Back up to the cloud\" shows \"Continue with Google\", \"or use email\", an Email field, \"Email me a sign-in link\" and \"By continuing you agree to the privacy policy.\"",
       "data": [
-        "a new US install of the build with a backup, on emptied Firebase emulators, nobody signed in and nothing logged"
+        "a new install (US) of the build with a backup, on emptied Firebase emulators, nobody signed in"
       ],
       "steps": [
         {
@@ -41,7 +41,7 @@
           "watched": true
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "scroll down at 159,450",
           "file": "01-the-welcome-on-a-first-run-with-backup/step-07.png",
           "watched": true
         }
@@ -53,10 +53,7 @@
       "file": "02-continuing-without-an-account/final.png",
       "doc": "02-continuing-without-an-account/README.md",
       "ok": true,
-      "why": "After tapping \"Continue without an account\" on the Welcome, Your baby followed with the hint \"Names and birth dates stay on this phone and your watch.\" Finishing the first run led to Home, and Settings › Account now reads \"Not signed in\" (\"Your log is only on this phone. Sign in to back it up.\").",
-      "data": [
-        "a new US install with backup, nobody signed in, continued without an account; the baby step and the tour were skipped"
-      ],
+      "why": "After tapping \"Continue without an account\" on the Welcome, Your baby followed with the hint \"Names and birth dates stay on this phone and your watch.\" After skipping through the rest of the first run, Home appeared, and Settings › Account now reads \"Not signed in\" (\"Your log is only on this phone. Sign in to back it up.\").",
       "steps": [
         {
           "action": "click at 159,298",
@@ -86,11 +83,11 @@
       "file": "03-signing-in-on-the-welcome/final.png",
       "doc": "03-signing-in-on-the-welcome/README.md",
       "ok": true,
-      "why": "After typing parent@example.com and tapping \"Email me a sign-in link\", the second card read \"Check your email\" until the link was opened from Mail; then the consent asked \"Back up to Google Firebase?\". After \"I agree\", the screen now shows \"Your baby\" with the hint \"Names and birth dates are shared with your family and kept in your backup.\"",
+      "why": "After tapping \"Email me a sign-in link\" the second card read \"Check your email\"; opening the link in the email brought the consent \"Back up to Google Firebase?\"; after \"I agree\" the screen shows \"Your baby\" with the hint \"Names and birth dates are shared with your family and kept in your backup.\"",
       "data": [
         "typed “parent@example.com”",
-        "a fresh US install of the build with backup, nobody signed in",
-        "an account for parent@example.com, signed in through the emailed link on the Firebase emulators, with backup consent given"
+        "a new install (US) of the build with a backup, nobody signed in",
+        "an account for parent@example.com on the Firebase emulators, signed in by the emailed link"
       ],
       "steps": [
         {
@@ -98,111 +95,73 @@
           "file": "03-signing-in-on-the-welcome/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "03-signing-in-on-the-welcome/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "03-signing-in-on-the-welcome/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "03-signing-in-on-the-welcome/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "03-signing-in-on-the-welcome/step-05.png",
-          "watched": true
-        },
-        {
           "action": "type “parent@example.com” at 159,588",
-          "file": "03-signing-in-on-the-welcome/step-06.png",
-          "watched": true
+          "file": "03-signing-in-on-the-welcome/step-02.png"
         },
         {
           "action": "click at 159,643",
-          "file": "03-signing-in-on-the-welcome/step-07.png"
+          "file": "03-signing-in-on-the-welcome/step-03.png"
         },
         {
-          "action": "1.1 s after click at 159,643",
-          "file": "03-signing-in-on-the-welcome/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "03-signing-in-on-the-welcome/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "03-signing-in-on-the-welcome/step-10.png",
-          "watched": true
+          "action": "click at 161,712",
+          "file": "03-signing-in-on-the-welcome/step-04.png"
         },
         {
           "action": "click at 166,390",
-          "file": "03-signing-in-on-the-welcome/step-11.png"
-        },
-        {
-          "action": "1.1 s after click at 166,390",
-          "file": "03-signing-in-on-the-welcome/step-12.png",
-          "watched": true
+          "file": "03-signing-in-on-the-welcome/step-05.png"
         },
         {
           "action": "click at 159,118",
-          "file": "03-signing-in-on-the-welcome/step-13.png",
-          "watched": true
+          "file": "03-signing-in-on-the-welcome/step-06.png"
         },
         {
           "action": "1.1 s after click at 159,118",
-          "file": "03-signing-in-on-the-welcome/step-14.png",
+          "file": "03-signing-in-on-the-welcome/step-07.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 159,118",
-          "file": "03-signing-in-on-the-welcome/step-15.png",
+          "file": "03-signing-in-on-the-welcome/step-08.png",
           "watched": true
         },
         {
           "action": "3.1 s after click at 159,118",
-          "file": "03-signing-in-on-the-welcome/step-16.png",
+          "file": "03-signing-in-on-the-welcome/step-09.png",
           "watched": true
         },
         {
           "action": "4.1 s after click at 159,118",
-          "file": "03-signing-in-on-the-welcome/step-17.png",
+          "file": "03-signing-in-on-the-welcome/step-10.png",
           "watched": true
         },
         {
-          "action": "click at 160,554",
-          "file": "03-signing-in-on-the-welcome/step-18.png",
+          "action": "5.1 s after click at 159,118",
+          "file": "03-signing-in-on-the-welcome/step-11.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,554",
-          "file": "03-signing-in-on-the-welcome/step-19.png",
+          "action": "click at 159,554",
+          "file": "03-signing-in-on-the-welcome/step-12.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,554",
-          "file": "03-signing-in-on-the-welcome/step-20.png",
+          "action": "1.1 s after click at 159,554",
+          "file": "03-signing-in-on-the-welcome/step-13.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 160,554",
-          "file": "03-signing-in-on-the-welcome/step-21.png",
+          "action": "2.1 s after click at 159,554",
+          "file": "03-signing-in-on-the-welcome/step-14.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 160,554",
-          "file": "03-signing-in-on-the-welcome/step-22.png",
+          "action": "3.1 s after click at 159,554",
+          "file": "03-signing-in-on-the-welcome/step-15.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click at 160,554",
-          "file": "03-signing-in-on-the-welcome/step-23.png",
+          "action": "4.1 s after click at 159,554",
+          "file": "03-signing-in-on-the-welcome/step-16.png",
           "watched": true
         }
       ]

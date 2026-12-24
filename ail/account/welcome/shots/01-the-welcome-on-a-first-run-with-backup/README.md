@@ -1,6 +1,6 @@
 # Welcome · the welcome on a first run with backup
 
-✅ **Holds.** After a fresh install with + backup on, the app opened on the Welcome: "No account needed" over "Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later." The first card, "Only on this phone", says "If the phone is lost or reset, the log is lost with it." and "You can switch to cloud backup at any time in Settings › Account.", and offers "Continue without an account". The second card, "Back up to the cloud", offers "Continue with Google", then "or use email" with an Email field and "Email me a sign-in link", and ends with "By continuing you agree to the privacy policy."
+✅ **Holds.** After a new install with backup (New: US with + backup on), the app opened on "No account needed" over "Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later." The first card "Only on this phone" says "If the phone is lost or reset, the log is lost with it." and "You can switch to cloud backup at any time in Settings › Account.", with "Continue without an account". The second card "Back up to the cloud" shows "Continue with Google", "or use email", an Email field, "Email me a sign-in link" and "By continuing you agree to the privacy policy."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And a second card "Back up to the cloud" offers "Continue with Google", then "or
 
 **Test data**
 
-- a new US install of the build with a backup, on emptied Firebase emulators, nobody signed in and nothing logged
+- a new install (US) of the build with a backup, on emptied Firebase emulators, nobody signed in
 
 **Steps** (7)
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 8.1 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.1 s after click at 359,712">
 
-7. 👁 watched, scroll down at 160,450<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, scroll down at 160,450">
+7. 👁 watched, scroll down at 159,450<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, scroll down at 159,450">
 
 **The screen it ended on**, after: click at 359,712
 
