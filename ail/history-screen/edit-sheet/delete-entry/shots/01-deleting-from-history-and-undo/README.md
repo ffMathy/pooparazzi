@@ -1,6 +1,6 @@
 # DeleteEntry · deleting from History, and Undo
 
-✅ **Holds.** After tapping Delete once, the edit sheet closed, the sleep row was gone from yesterday's list and the note at the bottom read "Sleep deleted" with Undo. After tapping Undo, History lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM under Yesterday again.
+✅ **Holds.** After one tap on Delete the edit sheet closed, the sleep row was gone from Yesterday, and the note at the bottom read "Sleep deleted" with Undo. After tapping Undo, History lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM, under Yesterday again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And tapping Undo lists "Sleep · 1h 00m" again
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a fresh US install with one sleep logged yesterday (Wed 23 Dec) from 1:00 PM to 2:00 PM
+- a sleep yesterday (Wed 23 Dec) from 1:00 PM to 2:00 PM, on a freshly installed app in the US region
 
 **Steps** (19)
 

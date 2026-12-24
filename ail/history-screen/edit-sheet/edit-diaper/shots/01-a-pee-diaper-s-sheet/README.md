@@ -1,6 +1,6 @@
 # EditDiaper · a pee diaper's sheet
 
-✅ **Holds.** Tapping the Pee row on yesterday opened a sheet titled "Edit diaper" (Yesterday · Wed 23 Dec) with one Time block reading "Yesterday" and "9:00 AM", and the Pee (ticked) and Poop (unticked) tiles below it.
+✅ **Holds.** Tapping the Pee row on yesterday opened a sheet titled "Edit diaper" (Yesterday · Wed 23 Dec) with one Time block reading "Yesterday" and 9:00 AM, and the Pee (ticked) and Poop (unticked) tiles.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then "Edit diaper" opens with one Time block reading "Yesterday" and 9:00 AM, an
 **Test data**
 
 - typed “pee 1d 09:00”
-- a pee diaper logged yesterday, Wed 23 Dec, at 9:00 AM (phone's time now Thu 24 Dec 06:29, US region)
+- a pee diaper logged yesterday, Wed 23 Dec, at 9:00 AM (the phone's time is Thu 24 Dec 11:22)
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,24 +28,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “pee 1d 09:00” at 630,490<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “pee 1d 09:00” at 630,490">
 
-3. after: click at 956,497<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
+3. after: click at 956,498<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
 
-4. after: type “pee 1d 09:00” at 630,490<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “pee 1d 09:00” at 630,490">
+4. after: type “pee 1d 09:00”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “pee 1d 09:00”">
 
 5. after: click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-6. after: click at 204,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
+6. after: click at 204,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 36,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
-8. after: click at 36,78<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 36,78">
-
-**The screen it ended on**, after: click at 159,298
+**The screen it ended on**, after: click at 160,298
 
 <img src="final.png" width="512" alt="a pee diaper's sheet: the final screen">
