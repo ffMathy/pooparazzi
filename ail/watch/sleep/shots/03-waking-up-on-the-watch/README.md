@@ -1,6 +1,6 @@
 # WatchSleep · waking up on the watch
 
-✅ **Holds.** After one tap on Woke up, Logged read "Woke up at 5:18 PM" (the time now) over "Slept 10m", spoken "Slept 10 minutes", with an Undo button. Once Logged closed by itself, Main's sleep edge button reads "Start sleep", in the state "Awake since 5:18 PM", with the watch's clock at 5:18.
+✅ **Holds.** After tapping Woke up at 10:17, Logged read "Woke up at 10:17 PM" over "Slept 10m", spoken "Slept 10 minutes", with an Undo button. Once Logged closed by itself, Main's sleep edge button read "Start sleep", with the spoken state "Awake since 10:17 PM" (the clock showed 10:17, and has since turned to 10:18).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And once Logged has closed, the sleep edge button reads "Start sleep", in the st
 
 **Test data**
 
-- a sleep running on the watch, its start moved back from 5:13 PM to 5:08 PM through Time, so it was 10 minutes old at 5:18 PM
+- a sleep started on the watch at 10:12 PM, its start moved back 5 minutes to 10:07 PM in Time, so it was 10 minutes old at 10:17 PM
 
 **Steps** (21)
 
