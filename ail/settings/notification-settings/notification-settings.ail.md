@@ -25,7 +25,7 @@ node NotificationSettings : flow   level: 2-experience
   look
     The first row as a link row in color.surface.container with radius.row corners: its title in type.titleMedium color.text and its
       summary in type.bodySmall color.text.dim, a chevron at the end. "What comes next" in type.titleSmall color.text,
-      then three link rows of size.row, each with its label and "On" or "Off" in type.bodyMedium color.text.dim, the hint
+      then three link rows of size.row, each with its label in type.titleMedium and "On" or "Off" under it in type.bodySmall color.text.dim (as every link row in Settings), the hint
       under them in type.bodySmall color.text.dim
   copy
     off          "Notifications are off"                              ; da "Notifikationer er slået fra"
