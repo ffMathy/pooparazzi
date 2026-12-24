@@ -1,6 +1,6 @@
 # PoopDetails · black and pale poop show the hint, other colours don't
 
-✅ **Holds.** With Poop ticked, picking Black and then Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." Picking Yellow, then Green, then Brown showed no hint; on the screen now Brown is picked and Texture follows directly under the colour chips with no hint.
+✅ **Holds.** With Poop ticked, picking Black and then Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." Picking Yellow, then Green, then Brown showed no hint; on the final screen Brown is checked and nothing stands between the colour chips and "Texture".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the hint shows for Black and for Pale, and not for Yellow, Green or Brown
 
 **Test data**
 
-- an unsaved diaper change with Poop ticked, its colour picked as Black, Pale, Yellow, Green and then Brown
+- an unsaved diaper change at 2:15 AM with Poop ticked, its colour picked as Black, Pale, Yellow, Green, then Brown
 
 **Steps** (5)
 

@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · the Diaper sheet says the sleep will end
 
-✅ **Holds.** With a sleep running since 7:03 PM (Home reads "Asleep", 20m), tapping Diaper opened the Diaper sheet at 7:23 PM, and it reads "Woke up will be logged too" directly under the nudges −15m, −10m, −5m and +5m.
+✅ **Holds.** After tapping Diaper on Home while the Lamp read "Asleep" since 1:57 AM, the Diaper sheet (2:18 AM) opened and reads "Woke up will be logged too" directly under the −15m/−10m/−5m/+5m nudges, above Pee and Poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,17 +16,17 @@ Then the Diaper sheet reads "Woke up will be logged too" under the nudges
 **Test data**
 
 - typed “sleep 20m to now”
-- a running sleep that started 20 minutes ago (Wed 23 Dec 19:03, now 19:23), on a fresh US install
+- a running sleep started 20 minutes before the app was opened (Thu 24 Dec 01:57, still running), on a new US install
 
-**Steps** (8)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 20m to now” at 640,489<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 640,489">
+2. after: type “sleep 20m to now” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 20m to now” at 630,490">
 
 3. 👁 watched, 3.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
@@ -36,15 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 5. 👁 watched, click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 233,553">
-
-6. 👁 watched, 1.1 s after click at 233,553<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 233,553">
-
-7. 👁 watched, 2.1 s after click at 233,553<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 233,553">
-
-8. 👁 watched, 3.1 s after click at 233,553<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after click at 233,553">
 
 **The screen it ended on**, after: click at 359,712
 

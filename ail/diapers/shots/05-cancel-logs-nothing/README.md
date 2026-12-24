@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row (Today still 0 pee, 0 poop). Tapping Diaper right after opened the sheet "Diaper" 7:19 PM again at once (already open 0.6 s after the tap), with the Pee and Poop checkboxes both empty.
+✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row, with Today at 0 pee and 0 poop. Tapping Diaper right after opened the sheet "Diaper · 2:14 AM" again, already open 0.6 s after the tap, with the Pee and Poop boxes both empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the sheet closes, Home shows no diaper row, and Diaper opens the sheet agai
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged
-- a Diaper sheet opened at 7:19 PM with Pee ticked, then cancelled (nothing saved)
+- a fresh US install with nothing logged, onboarding skipped
+- a Diaper sheet with Pee ticked, then cancelled (nothing logged)
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -51,6 +51,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 10. 👁 watched, 1.6 s after click at 233,553<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 233,553">
+
+11. 👁 watched, 2.1 s after click at 233,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 233,553">
 
 **The screen it ended on**, after: click at 233,553
 

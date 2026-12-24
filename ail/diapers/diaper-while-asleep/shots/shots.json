@@ -7,14 +7,14 @@
       "file": "01-the-diaper-sheet-says-the-sleep-will-end/final.png",
       "doc": "01-the-diaper-sheet-says-the-sleep-will-end/README.md",
       "ok": true,
-      "why": "With a sleep running since 7:03 PM (Home reads \"Asleep\", 20m), tapping Diaper opened the Diaper sheet at 7:23 PM, and it reads \"Woke up will be logged too\" directly under the nudges −15m, −10m, −5m and +5m.",
+      "why": "After tapping Diaper on Home while the Lamp read \"Asleep\" since 1:57 AM, the Diaper sheet (2:18 AM) opened and reads \"Woke up will be logged too\" directly under the −15m/−10m/−5m/+5m nudges, above Pee and Poop.",
       "data": [
         "typed “sleep 20m to now”",
-        "a running sleep that started 20 minutes ago (Wed 23 Dec 19:03, now 19:23), on a fresh US install"
+        "a running sleep started 20 minutes before the app was opened (Thu 24 Dec 01:57, still running), on a new US install"
       ],
       "steps": [
         {
-          "action": "type “sleep 20m to now” at 640,489",
+          "action": "type “sleep 20m to now” at 630,490",
           "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-01.png"
         },
         {
@@ -35,21 +35,6 @@
           "action": "click at 233,553",
           "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-05.png",
           "watched": true
-        },
-        {
-          "action": "1.1 s after click at 233,553",
-          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 233,553",
-          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 233,553",
-          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-08.png",
-          "watched": true
         }
       ]
     },
@@ -59,10 +44,10 @@
       "file": "02-saving-the-diaper-ends-the-sleep/final.png",
       "doc": "02-saving-the-diaper-ends-the-sleep/README.md",
       "ok": true,
-      "why": "After Save, Home reads \"Awake\" with \"<1m · 7:23 PM\" (the change's time) and the sleep button reads \"Start sleep\". The diaper row reads \"Pee\", \"just now · 7:23 PM\", and Today shows \"20m\" sleep, matching the sleep's start at 7:03 PM to the change at 7:23 PM.",
+      "why": "After Save, Home reads \"Awake\" with \"<1m · 2:18 AM\" (the change's time) and the sleep button reads \"Start sleep\". The diaper row reads \"Pee\", \"just now · 2:18 AM\", and Today shows 1 pee and \"21m\" sleep, which matches the clock minutes from the sleep's start at 1:57 AM to the change at 2:18 AM.",
       "data": [
-        "a running sleep started 20 minutes ago (Wed 23 Dec 19:03, logged as \"sleep 20m to now\")",
-        "a pee diaper saved from the Diaper sheet at 7:23 PM"
+        "a running sleep started 20 minutes before setup, at 1:57 AM (logged with \"sleep 20m to now\")",
+        "a Pee diaper saved from the Diaper sheet at 2:18 AM"
       ],
       "steps": [
         {
@@ -70,7 +55,7 @@
           "file": "02-saving-the-diaper-ends-the-sleep/step-01.png"
         },
         {
-          "action": "click at 234,648",
+          "action": "click at 234,647",
           "file": "02-saving-the-diaper-ends-the-sleep/step-02.png"
         }
       ]
@@ -81,10 +66,10 @@
       "file": "03-a-diaper-before-the-sleep-began-leaves-i/final.png",
       "doc": "03-a-diaper-before-the-sleep-began-leaves-i/README.md",
       "ok": true,
-      "why": "After −15m and then −10m the Diaper sheet's time was 6:58 PM, before the 7:03 PM sleep start, and \"Woke up will be logged too\" was gone. After Save, Home's Lamp reads \"Asleep\", 21m, since 7:03 PM (the sleep's start), the sleep button reads \"Woke up\", and the diaper row reads \"Pee\" at 6:58 PM.",
+      "why": "On the Diaper sheet, \"Woke up will be logged too\" was shown at 2:18 AM and still at 2:03 AM after −15m, and was gone after −10m at 1:53 AM, before the sleep's start at 1:58 AM. After Save, Home's Lamp still reads \"Asleep\", 21m, since 1:58 AM, the sleep button reads \"Woke up\", and the diaper row reads Pee at 1:53 AM.",
       "data": [
-        "a running sleep started 20 minutes ago (7:03 PM, logged with \"sleep 20m to now\" on a new US install)",
-        "a Pee diaper at 6:58 PM, saved from the Diaper sheet after −15m and −10m"
+        "a running sleep that started 20 minutes ago (1:58 AM, now 2:18 AM), logged on a fresh US install",
+        "a pee diaper at 1:53 AM, 5 minutes before the sleep began, saved from the Diaper sheet"
       ],
       "steps": [
         {
@@ -96,11 +81,11 @@
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-02.png"
         },
         {
-          "action": "click at 52,467",
+          "action": "click at 52,466",
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-03.png"
         },
         {
-          "action": "click at 124,467",
+          "action": "click at 124,466",
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-04.png"
         },
         {
@@ -108,7 +93,7 @@
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-05.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 233,648",
           "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-06.png"
         }
       ]
