@@ -7,10 +7,10 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": true,
-      "why": "After Feed was tapped again within five seconds of the first tap and Food was tapped, a notice reading \"Food\" over \"Already logged at 10:12 AM\" (the first feed's time) showed in place of Today. About two seconds later on the stepped clock the notice is gone, and Today shows 1 feed, with the last feed still \"10:12 AM · Food\".",
+      "why": "After Feed and Food were tapped again within five seconds of the first Feed tap, the notice in place of Today read \"Food\" over \"Already logged at 3:16 PM\", the first feed's time. It still showed 0.85 s later and was gone by the step after that, about 2 s after it appeared. Today is back and still counts 1 feed (\"Today: 1 feed, 0 pee, 0 poop\"), with the last feed at 3:16 PM · Food.",
       "data": [
-        "a fresh US install with onboarding skipped and the clock stepped at 0.85 s a step",
-        "one Food feed logged from the Feed sheet at 10:12 AM, then Food tapped again as the repeat, which was not counted"
+        "a Food feed logged from the Feed sheet at 3:16 PM, on a freshly installed app with no earlier feeds",
+        "a second Food tapped from the Feed sheet, opened about 3.4 to 4.25 s after the first tap on Feed, with the phone's clock stepped at 0.85 s a step"
       ],
       "steps": [
         {
@@ -18,7 +18,7 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "wait 2 s",
           "file": "01-the-same-feed-again-within-five-seconds/step-02.png"
         },
         {
@@ -26,7 +26,7 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-03.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-04.png"
         },
         {
@@ -34,7 +34,7 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-06.png"
         },
         {
@@ -53,11 +53,11 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After logging Food, then tapping Feed again within five seconds of the first tap (stepped phone clock) and tapping Just the time, Today shows \"2 feeds\" and no \"Already logged at\" notice shows: the Today summary is in its place, and the screen reader list has no notice either.",
+      "why": "After Food was logged, Feed was tapped again about 3.4 s of phone time after the first tap on Feed, and Just the time was tapped. The screen shows no \"Already logged at\" notice: the Today section is in its place and reads \"2 feeds\". The screen reader list also says \"Today: 2 feeds\" and has no notice.",
       "data": [
-        "a fresh install (New: US) with onboarding skipped and 0 feeds",
-        "a Food feed logged from the Feed sheet at 10:13 AM",
-        "a Just the time feed logged from the Feed sheet at 10:13 AM, its sheet opened within 5 s of the first tap on Feed"
+        "a new US install with onboarding skipped and the phone clock stepped at 0.85 s per action",
+        "a Food feed logged from the Feed sheet at 3:18 PM",
+        "a Just the time feed logged from the Feed sheet opened about 3.4 s after the first tap on Feed"
       ],
       "steps": [
         {
@@ -73,7 +73,7 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png"
         },
         {
-          "action": "click at 711,712",
+          "action": "click at 710,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png"
         },
         {
@@ -81,7 +81,7 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-05.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-06.png"
         },
         {
@@ -89,8 +89,12 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-07.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-08.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-another-type-within-five-seconds-is-a-fe/step-09.png"
         }
       ]
     }
