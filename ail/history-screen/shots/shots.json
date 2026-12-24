@@ -7,21 +7,18 @@
       "file": "01-history-of-a-new-install/final.png",
       "doc": "01-history-of-a-new-install/README.md",
       "ok": true,
-      "why": "After tapping History on Home of a new install, \"History\" is open with Back and a Statistics button, on \"Today · Thu 24 Dec\". Previous day and Next day are dimmed and read as \"button, disabled\". The counts show 0 feeds, 0 pee, 0 poop and \"<1m\" sleep, spoken \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep\". The list reads \"Nothing logged on this day.\", with \"Add entry\" at the bottom end.",
-      "data": [
-        "a new install (New: US) with onboarding skipped and nothing logged"
-      ],
+      "why": "After tapping History on a new install's Home, \"History\" shows with Back and a Statistics button, on \"Today · Thu 24 Dec\". Previous day and Next day are dimmed and read as \"button, disabled\". The counts read 0 feeds, 0 pee, 0 poop, <1m sleep, spoken \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep\". The list reads \"Nothing logged on this day.\" and \"Add entry\" is at the bottom end.",
       "steps": [
         {
           "action": "click at 160,429",
           "file": "01-history-of-a-new-install/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 288,23",
           "file": "01-history-of-a-new-install/step-02.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "01-history-of-a-new-install/step-03.png"
         },
         {
@@ -36,10 +33,10 @@
       "file": "02-today-s-entries-newest-first/final.png",
       "doc": "02-today-s-entries-newest-first/README.md",
       "ok": true,
-      "why": "History lists \"Pee\" 6:05 AM over \"Feed\" 6:05 AM, the screen reader list reads \"Pee, 6:05 AM\" and \"Feed, 6:05 AM\", and the counts read \"1\" \"feed\" and \"1\" \"pee\".",
+      "why": "History on \"Today · Thu 24 Dec\" lists \"Pee\" 10:57 AM over \"Feed\" 10:57 AM; the screen reader reads \"Pee, 10:57 AM\" then \"Feed, 10:57 AM\"; the counts read \"1\" \"feed\" and \"1\" \"pee\".",
       "data": [
-        "a feed logged now (6:05 AM) with Just the time",
-        "a pee diaper logged now (6:05 AM) from Home, after the feed"
+        "a feed logged now with Just the time (10:57 AM)",
+        "a pee diaper logged now on Home after the feed (10:57 AM)"
       ],
       "steps": [
         {
@@ -55,28 +52,36 @@
           "file": "02-today-s-entries-newest-first/step-03.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "scroll down at 160,660",
           "file": "02-today-s-entries-newest-first/step-04.png"
         },
         {
-          "action": "click at 233,553",
+          "action": "wait 1.5 s",
           "file": "02-today-s-entries-newest-first/step-05.png"
         },
         {
-          "action": "click at 87,566",
+          "action": "click at 233,553",
           "file": "02-today-s-entries-newest-first/step-06.png"
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 87,566",
           "file": "02-today-s-entries-newest-first/step-07.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 233,647",
           "file": "02-today-s-entries-newest-first/step-08.png"
         },
         {
-          "action": "scroll down at 600,130",
+          "action": "click at 204,27",
           "file": "02-today-s-entries-newest-first/step-09.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-today-s-entries-newest-first/step-10.png"
+        },
+        {
+          "action": "scroll down at 640,120",
+          "file": "02-today-s-entries-newest-first/step-11.png"
         }
       ]
     },
@@ -86,14 +91,14 @@
       "file": "03-stepping-back-to-yesterday/final.png",
       "doc": "03-stepping-back-to-yesterday/README.md",
       "ok": true,
-      "why": "After Previous day, the screen showed \"Yesterday · Wed 23 Dec\", \"1h 00m\" sleep, and the row \"Sleep · 1h 00m\" over \"1:00 PM – 2:00 PM\", spoken \"Sleep, 1 hour, 1:00 PM to 2:00 PM\", with Previous day disabled. After Next day, it shows \"Today · Thu 24 Dec\" and \"Nothing logged on this day.\", and Previous day is enabled (TalkBack reads \"Previous day · button\", while Next day reads \"button, disabled\").",
+      "why": "After one tap on Previous day, the day read \"Yesterday · Wed 23 Dec\" with \"1h 00m\" sleep, the row \"Sleep · 1h 00m\" over \"1:00 PM – 2:00 PM\", spoken \"Sleep, 1 hour, 1:00 PM to 2:00 PM\", and Previous day was disabled. After one tap on Next day, the day reads \"Today · Thu 24 Dec\" again, the list reads \"Nothing logged on this day.\", and Previous day is enabled (bright, and read as \"Previous day · button\" without \"disabled\").",
       "data": [
         "typed “sleep 1d 13:00 to 1d 14:00”",
-        "a new US install with one sleep logged yesterday, Wed 23 Dec, 1:00 PM to 2:00 PM, and nothing before it"
+        "a new US install with one sleep logged yesterday (Wed 23 Dec) from 1:00 PM to 2:00 PM, and nothing before it"
       ],
       "steps": [
         {
-          "action": "type “sleep 1d 13:00 to 1d 14:00” at 630,489",
+          "action": "type “sleep 1d 13:00 to 1d 14:00” at 630,490",
           "file": "03-stepping-back-to-yesterday/step-01.png"
         },
         {
@@ -101,12 +106,12 @@
           "file": "03-stepping-back-to-yesterday/step-02.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "03-stepping-back-to-yesterday/step-03.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "03-stepping-back-to-yesterday/step-04.png",
           "watched": true
         },
@@ -116,16 +121,20 @@
           "watched": true
         },
         {
-          "action": "click at 36,78",
+          "action": "wait 1.5 s",
           "file": "03-stepping-back-to-yesterday/step-06.png"
         },
         {
-          "action": "scroll down at 600,130",
+          "action": "click at 35,78",
           "file": "03-stepping-back-to-yesterday/step-07.png"
         },
         {
-          "action": "click at 283,78",
+          "action": "scroll down at 600,130",
           "file": "03-stepping-back-to-yesterday/step-08.png"
+        },
+        {
+          "action": "click at 283,78",
+          "file": "03-stepping-back-to-yesterday/step-09.png"
         }
       ]
     },
@@ -135,22 +144,22 @@
       "file": "04-a-sleep-across-midnight-is-listed-on-bot/final.png",
       "doc": "04-a-sleep-across-midnight-is-listed-on-bot/README.md",
       "ok": true,
-      "why": "Yesterday (Wed 23 Dec) listed \"Sleep · 4h 00m\" over \"Tue 10:00 PM – 2:00 AM\" and counted \"2h 00m\" sleep. After tapping Previous day again, two days ago is headed by \"Tue 22 Dec\" alone, lists \"Sleep · 4h 00m\" over \"10:00 PM – 2:00 AM\" with no weekday, and counts \"2h 00m\" sleep.",
+      "why": "Yesterday (Wed 23 Dec) listed \"Sleep · 4h 00m\" over \"Tue 10:00 PM – 2:00 AM\" and counted \"2h 00m\" sleep. After Previous day, two days ago is headed \"Tue 22 Dec\" alone, lists \"Sleep · 4h 00m\" over \"10:00 PM – 2:00 AM\" with no weekday, and counts \"2h 00m\" sleep.",
       "data": [
         "typed “sleep 2d 22:00 to 1d 02:00”",
-        "a sleep from Tue 22 Dec 10:00 PM (two days ago) to Wed 23 Dec 2:00 AM (yesterday), on a new US install with today Thu 24 Dec"
+        "a sleep from Tue 22 Dec 10:00 PM to Wed 23 Dec 2:00 AM, on a new US install with today as Thu 24 Dec"
       ],
       "steps": [
         {
-          "action": "type “sleep 2d 22:00 to 1d 02:00” at 630,490",
+          "action": "type “sleep 2d 22:00 to 1d 02:00” at 630,489",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-01.png"
         },
         {
-          "action": "click at 956,498",
+          "action": "click at 956,497",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-02.png"
         },
         {
-          "action": "type “sleep 2d 22:00 to 1d 02:00” at 630,497",
+          "action": "type “sleep 2d 22:00 to 1d 02:00” at 630,489",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-03.png"
         },
         {
@@ -158,12 +167,12 @@
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-04.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-05.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "6.2 s after click at 359,712",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-06.png",
           "watched": true
         },
@@ -173,16 +182,15 @@
           "watched": true
         },
         {
-          "action": "click at 35,78",
+          "action": "wait 1.5 s",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-08.png"
         },
         {
-          "action": "1.1 s after click at 35,78",
-          "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-09.png",
-          "watched": true
+          "action": "click at 35,78",
+          "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-09.png"
         },
         {
-          "action": "click at 35,78",
+          "action": "0.6 s after click at 35,78",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-10.png",
           "watched": true
         },
@@ -192,8 +200,23 @@
           "watched": true
         },
         {
-          "action": "2.1 s after click at 35,78",
+          "action": "click at 35,78",
           "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 35,78",
+          "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 35,78",
+          "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 35,78",
+          "file": "04-a-sleep-across-midnight-is-listed-on-bot/step-15.png",
           "watched": true
         }
       ]
@@ -204,9 +227,9 @@
       "file": "05-history-opens-statistics-and-back-return/final.png",
       "doc": "05-history-opens-statistics-and-back-return/README.md",
       "ok": true,
-      "why": "On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows \"Last fed\", \"No feeds yet\", and the Feed, Diaper and Start sleep buttons.",
+      "why": "On a new install, tapping Statistics on History opened Statistics, the first Back returned to History, and the second Back returned to Home, which now shows \"Last fed\", \"No feeds yet\", Feed, Diaper and Start sleep.",
       "data": [
-        "a new US install with nothing logged, setup and intro tour skipped"
+        "a new US install with nothing logged, onboarding and welcome tour skipped"
       ],
       "steps": [
         {
@@ -258,47 +281,47 @@
           "watched": true
         },
         {
-          "action": "click at 204,27",
+          "action": "click at 204,26",
           "file": "05-history-opens-statistics-and-back-return/step-11.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 204,27",
+          "action": "1.1 s after click at 204,26",
           "file": "05-history-opens-statistics-and-back-return/step-12.png",
           "watched": true
         },
         {
-          "action": "click at 264,27",
+          "action": "click at 264,26",
           "file": "05-history-opens-statistics-and-back-return/step-13.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 264,27",
+          "action": "1.1 s after click at 264,26",
           "file": "05-history-opens-statistics-and-back-return/step-14.png",
           "watched": true
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 26,26",
           "file": "05-history-opens-statistics-and-back-return/step-15.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 26,27",
+          "action": "1.1 s after click at 26,26",
           "file": "05-history-opens-statistics-and-back-return/step-16.png",
           "watched": true
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 26,26",
           "file": "05-history-opens-statistics-and-back-return/step-17.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 26,27",
+          "action": "1.2 s after click at 26,26",
           "file": "05-history-opens-statistics-and-back-return/step-18.png",
           "watched": true
         },
         {
-          "action": "2.2 s after click at 26,27",
+          "action": "2.2 s after click at 26,26",
           "file": "05-history-opens-statistics-and-back-return/step-19.png",
           "watched": true
         }

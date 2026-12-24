@@ -1,6 +1,6 @@
 # EditSheet · waking up before falling asleep can't be saved
 
-✅ **Holds.** With Woke up set to 12:00 PM (Yesterday, "was 2:00 PM") and Fell asleep at 1:00 PM, the sheet reads "Waking up must come after falling asleep." and "Duration &lt;1m · was 1h 00m". Save is dimmed, and tapping it did nothing: the sheet stayed open and unchanged.
+✅ **Holds.** With Woke up set to 12:00 PM (was 2:00 PM) and Fell asleep at 1:00 PM, the sheet reads "Waking up must come after falling asleep." and "Duration &lt;1m · was 1h 00m". Save is dimmed, and tapping it did nothing: the sheet stayed open and unchanged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
