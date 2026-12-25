@@ -1,6 +1,6 @@
 # RemoveBaby · removing a baby
 
-✅ **Holds.** After tapping Remove in the "Remove Ida?" dialog, the Settings section was called "Baby" again, with only Noa's name field and no remove button. Home's top bar now reads "Noa" as plain text (the screen reader reads "Noa", not a button), with no switcher.
+✅ **Holds.** After tapping Remove in the "Remove Ida?" dialog, Settings showed the section called "Baby" with only Noa's field and no remove button. Home's top bar now reads "Noa" with no switcher: the screen reader lists "Noa" as plain text, not a button, and Ida appears nowhere.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And Home's top bar reads "Noa", without a switcher
 
 **Test data**
 
-- two babies, "Noa" and "Ida", in Settings; Ida was then removed
+- two babies, "Noa" and "Ida", in Settings, with Ida then removed
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,9 +31,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 264,134<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 264,134">
 
-4. after: click at 26,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 26,27">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 26,27
 
 <img src="final.png" width="512" alt="removing a baby: the final screen">

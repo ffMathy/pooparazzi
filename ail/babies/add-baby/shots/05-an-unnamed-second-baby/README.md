@@ -1,6 +1,6 @@
 # AddBaby · an unnamed second baby
 
-✅ **Holds.** After adding a baby with the name left empty, Settings' spoken list had "Remove Baby 1" and "Remove Baby 2"; back on Home the top bar is spoken "Baby 1. Switch baby · button".
+✅ **Holds.** After adding a baby without a name, Settings' screen reader list showed "Remove Baby 1 · button" and "Remove Baby 2 · button"; back on Home the top bar shows "Baby 1" and is spoken "Baby 1. Switch baby · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Home's top bar is spoken "Baby 1. Switch baby"
 
 **Test data**
 
-- a second baby added without a name, next to the one unnamed baby
+- a second baby added without a name or birth date, beside the one unnamed baby
 
 **Steps** (4)
 
