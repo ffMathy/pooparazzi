@@ -1,6 +1,6 @@
 # AddBaby · an unnamed second baby
 
-✅ **Holds.** After adding a baby with the Name left empty, the TalkBack list in Settings read "Remove Baby 1" and "Remove Baby 2" (seen on the earlier Settings screens), and back on Home the top bar is spoken "Baby 1. Switch baby · button".
+✅ **Holds.** After adding a baby with no name, the Settings spoken list had "Remove Baby 1 · button" and "Remove Baby 2 · button". Back on Home, the top bar shows "Baby 1" with a chevron and is spoken "Baby 1. Switch baby · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,40 +16,27 @@ And Home's top bar is spoken "Baby 1. Switch baby"
 
 **Test data**
 
-- a fresh install (New: US) with onboarding skipped, leaving one unnamed baby
-- a second baby added with no name and no birth date
+- a second baby added with the name left empty, next to the one unnamed baby
 
-**Steps** (9)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 73,319<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 73,319">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 275,289<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 275,289">
 
-4. after: click at 288,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+4. after: scroll down at 620,130<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 620,130">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+5. after: click at 26,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 26,27">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
-
-7. after: click at 73,319<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 73,319">
-
-8. after: click at 275,289<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 275,289">
-
-9. after: scroll down at 600,130<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 600,130">
-
-**The screen it ended on**, after: click at 26,27
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="an unnamed second baby: the final screen">

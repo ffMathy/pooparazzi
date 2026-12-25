@@ -1,6 +1,6 @@
 # RemoveBaby · removing a baby
 
-✅ **Holds.** After tapping Remove in the "Remove Ida?" dialog, Settings showed the section called "Baby" with only Noa's field and no remove button. Home's top bar now reads "Noa" as plain text, with no switcher (the screen reader reads "Noa", not a button).
+✅ **Holds.** After tapping Remove in the "Remove Ida?" dialog, the Settings section was called "Baby" again, with only Noa's field and no remove button. Home's top bar now reads "Noa" as plain text (the screen reader reads "Noa", not a button), without a switcher.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Home's top bar reads "Noa", without a switcher
 
 **Test data**
 
-- two babies, "Noa" and "Ida", in Settings; Ida was then removed
+- two babies, "Noa" and "Ida", with Ida then removed
 
 **Steps** (4)
 
