@@ -1,6 +1,6 @@
 # WatchTile · a fresh tile
 
-✅ **Holds.** On a fresh install with nothing logged, the Tile reads "No feeds yet" in the Feed row, "No diapers yet" in the Diaper row and "Start sleep" on the bottom button. The space above the Feed row is empty, and the screen reader list has only those three buttons, so there is no title.
+✅ **Holds.** Opened from the fresh watch face, the Tile reads "No feeds yet" in the Feed row, "No diapers yet" in the Diaper row and "Start sleep" on the bottom button. No title is shown above the rows, and the screen reader list has only those three buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

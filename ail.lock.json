@@ -667,7 +667,7 @@
       ]
     },
     "WatchComplications": {
-      "key": "2c4b146f19508ddccefae037345e3c7e6adacf214653e2ccaa70ac00d53a4d80",
+      "key": "77349e732ced14cb1c98d09e7f5f200226433ec58e9c519a978135803e8b56cd",
       "tests": [
         "complications before anything is logged",
         "complications after a feed and a pee",
@@ -711,7 +711,7 @@
       ]
     },
     "WatchOngoing": {
-      "key": "8b38c40e8d6aed9c693024e27a48bd0ae6d4adab80955d7dbe92bffaf8e47eaa",
+      "key": "fa7b9449cc7591daecfc790d701aee7bb66a1237e4be1461a700aaa227544d15",
       "tests": [
         "a running sleep shows on the watch face",
         "no ongoing activity while awake with nothing predicted",
@@ -753,7 +753,7 @@
       ]
     },
     "WatchTile": {
-      "key": "9e09c77e51795e45389a211a9d049d53b9ae20bd5ff91a849f74052d631d4bb2",
+      "key": "fba81f3c50861157fea4e7360cf700df77f35631e01e57346dab1966f5c10c66",
       "tests": [
         "a fresh tile",
         "the tile shows the last feed and diaper",
