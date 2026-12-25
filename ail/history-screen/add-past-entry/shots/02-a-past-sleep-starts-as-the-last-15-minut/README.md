@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep starts as the last 15 minutes
 
-✅ **Holds.** After Add entry then Sleep on a new install, the sheet shows Fell asleep 8:57 PM with "Today", Woke up 9:12 PM with "Today", and "Duration 15m". The phone's clock in the shade read 9:13 PM about a minute after the sheet opened, so Woke up was the time now and Fell asleep 15 minutes earlier.
+✅ **Holds.** After Add entry, then Sleep on a fresh install, Fell asleep reads "Today" 2:37 AM and Woke up reads "Today" 2:52 AM, with "Duration 15m". The app's home screen showed 2:52 AM just before, so Woke up is the time now and Fell asleep is 15 minutes ago.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Fell asleep reads 15 minutes ago and Woke up the time now, both "Today", wi
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (8)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,15 +36,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 204,26<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
 
-6. after: click at 243,654<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-7. after: click at 65,127<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 65,127">
-
-8. after: click at 258,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 258,712">
-
-**The screen it ended on**, after: click at 54,712
+**The screen it ended on**, after: click at 65,125
 
 <img src="final.png" width="512" alt="a past sleep starts as the last 15 minutes: the final screen">
