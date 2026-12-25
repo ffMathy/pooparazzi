@@ -1,6 +1,6 @@
 # WatchBottle · an amount chip sets the amount
 
-✅ **Holds.** From "No amount", one tap on the 3 fl oz chip left that chip chosen and the amount reading "3 fl oz". One tap on + then made the amount read "3.5 fl oz" (spoken "Amount, 3.5 fl oz"), and the 2, 3 and 4 fl oz chips all show unchosen.
+✅ **Holds.** From "No amount", one tap on the 3 fl oz chip showed that chip chosen and the amount "3 fl oz". One tap on + then made the amount read "3.5 fl oz" (spoken "Amount, 3.5 fl oz"), with none of the 2, 3 and 4 fl oz chips chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,17 +16,17 @@ And a step up makes it "3.5 fl oz", with no chip chosen
 
 **Test data**
 
-- an unsaved bottle with no contents, set to 3 fl oz by the chip and then stepped up to 3.5 fl oz
+- nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 76,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
+2. after: click at 75,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 75,712">
 
 3. after: click at 227,376<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,376">
@@ -34,11 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: scroll down at 227,300<br>
    <img src="step-04.png" width="512" alt="step 4: after: scroll down at 227,300">
 
-5. after: scroll down at 227,300<br>
-   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 227,300">
-
-6. after: click at 227,380<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 227,380">
+5. after: click at 227,380<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,380">
 
 **The screen it ended on**, after: click at 361,286
 

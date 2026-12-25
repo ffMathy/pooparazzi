@@ -1,6 +1,6 @@
 # WatchDiaper · the diaper screen
 
-✅ **Holds.** Tapping the Diaper row on Main at 9:58 opened Diaper, titled "Diaper · 9:58 AM", over the Pee and Poop tiles, both "not checked", and Save. No Colour or Texture is shown. In the watched screens at 0.5 s and 0.7 s after the tap, Pee, Poop and Save were all dimmed and read "disabled"; by 0.9 s they were enabled. The screen appeared between 0.3 s and 0.5 s, which is consistent with a half-second hold.
+✅ **Holds.** After tapping the Diaper row on Main at 4:04, the screen reads "Diaper · 4:04 PM" over the Pee and Poop tiles, both "not checked", and Save, with no Colour or Texture. On the watched screens at 0.5 s and 0.7 s, Pee, Poop and Save were dimmed and read as disabled; Main was still showing at 0.3 s, and by 0.8 s all three were enabled, which fits a hold of about half a second from when the screen appeared.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -40,14 +40,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 0.7 s after click at 227,376<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.7 s after click at 227,376">
 
-7. 👁 watched, 0.9 s after click at 227,376<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.9 s after click at 227,376">
+7. 👁 watched, 0.8 s after click at 227,376<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.8 s after click at 227,376">
 
 8. 👁 watched, 1.1 s after click at 227,376<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 227,376">
 
-9. 👁 watched, 1.3 s after click at 227,376<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.3 s after click at 227,376">
+9. 👁 watched, 1.2 s after click at 227,376<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.2 s after click at 227,376">
 
 10. 👁 watched, 1.5 s after click at 227,376<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click at 227,376">

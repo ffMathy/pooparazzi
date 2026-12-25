@@ -1,6 +1,6 @@
 # WatchSide · ticking both sides records their order
 
-✅ **Holds.** Left was ticked first (badge 1, spoken "Left, first") and Right second (badge 2, spoken "Right, second"); the order line read "Left → Right", spoken "Left then right". After Save, Logged showed "Breast at 9:49 AM", the time of the Feed tap, over "Left → Right", spoken "Left then right".
+✅ **Holds.** On a freshly opened Side, ticking Left and then Right showed badges 1 and 2, spoken "Left, first" and "Right, second". The order line, seen after scrolling, read "Left → Right", spoken "Left then right". Save showed Logged with "Breast at 3:55 PM", the time of the Feed tap, over "Left → Right", spoken "Left then right".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Save shows Logged "Breast at" the time of the Feed tap over "Left → Right"
 
 **Test data**
 
-- a breast feed at 9:49 AM, left then right, logged on the watch
+- a breast feed at 3:55 PM, left then right, logged on the watch
 
 **Steps** (16)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 75,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 75,712">
+2. after: click at 76,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
 
 3. after: click at 227,264<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,264">

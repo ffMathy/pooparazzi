@@ -572,7 +572,7 @@
       ]
     },
     "WatchBottle": {
-      "key": "6d4d1c219aa54cf2e4e17a7b0f3f61ee990620a4517c58a96ae81c45069769a8",
+      "key": "0e4385a8f4dfff320bec7539ed58c343b5187238a95a6fd0867271242e9c3296",
       "tests": [
         "the bottle screen",
         "a second tap within half a second keeps a choice",
@@ -592,7 +592,7 @@
       ]
     },
     "WatchDiaper": {
-      "key": "2b338de0d98c3a1242cc3bbf796091a08687b46d43932a20f8888f6677d4d01e",
+      "key": "7b96845ef040905799f6550637189eaf57296bdb5ae8d711c5845d2e59b095c7",
       "tests": [
         "the diaper screen",
         "poop shows its colour and texture",
@@ -642,7 +642,7 @@
       ]
     },
     "WatchSide": {
-      "key": "57ccd722d2c4dd94347a5170fa2302202e5ade9c228e1cb8344578287d9bd9f9",
+      "key": "1e0e5f1fa4e86190953fa1a23244bec4821d45589601b85a06678f5b3ff44e11",
       "tests": [
         "the side screen",
         "ticking both sides records their order",
