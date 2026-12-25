@@ -246,7 +246,7 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "3584eaa8bbdcec38300b3340865b838054f50b4695de48c6a67cad55043b132c",
+      "key": "f00059b354743e10855952b8f1e7fa0d52b8a90059564be2ed40067bec6c891d",
       "tests": [
         "the next feed in a notification",
         "the next feed soon",
@@ -528,7 +528,7 @@
       "key": "81f9ed8cc078c8144ccee7eb70eb964f60f4ef072802effde2e233076d5b4537"
     },
     "Timing": {
-      "key": "45a9e05261428b587a247fc19ae81111906aa8c945d76a9a9f5012a6d4796d98"
+      "key": "92eee4e9a1870c923dee8249ea6e3aac08dbbebabf068371a3fa46195e0aa4d7"
     },
     "TodayGrid": {
       "key": "5a1afadb8a0510d156722fb1331100a5e71a2a105e8776b239469f2722f5133d",
