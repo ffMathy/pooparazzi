@@ -667,7 +667,7 @@
       ]
     },
     "WatchComplications": {
-      "key": "77349e732ced14cb1c98d09e7f5f200226433ec58e9c519a978135803e8b56cd",
+      "key": "b7c951563a8e34e03490e2301894a2512f4ea5a6d5723d81ff4fb8784b21b290",
       "tests": [
         "complications before anything is logged",
         "complications after a feed and a pee",
@@ -711,7 +711,7 @@
       ]
     },
     "WatchOngoing": {
-      "key": "fa7b9449cc7591daecfc790d701aee7bb66a1237e4be1461a700aaa227544d15",
+      "key": "06b1ac5aa70514803a36ecd26b99af9773ffe8d41ab0b0178e24023205c92534",
       "tests": [
         "a running sleep shows on the watch face",
         "no ongoing activity while awake with nothing predicted",

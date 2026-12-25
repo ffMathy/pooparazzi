@@ -1,6 +1,6 @@
 # WatchTile · the tile's background moves a running sleep's start
 
-✅ **Holds.** Tapping the Tile's background with the sleep running and its confirmation gone opened Time reading "Asleep" over the sleep's start, 4:58 AM, with −5m, +5m and Done. After −5m (4:53 AM) and Done, Main reads "Asleep 5m" at clock 4:58, spoken "Asleep, 5 minutes, since 4:53 AM", with "Woke up" over 5m on the sleep button.
+✅ **Holds.** With the confirmation gone, tapping the Tile's background opened Time reading "Asleep" over 10:14 AM, with −5m, +5m and Done. −5m moved the start to 10:12 AM (only 2 minutes, after which −5m was disabled, apparently limited by an earlier sleep's end). After Done, Main at 10:14 reads "Asleep 2m", spoken "Asleep, 2 minutes, since 10:12 AM", with "Woke up" over 2m: the clock minutes since the moved start.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,74 +16,24 @@ And after −5m and Done, Main reads "Asleep" and the clock minutes since the mo
 
 **Test data**
 
-- a sleep started from the Tile at 4:58 AM, its start then moved to 4:53 AM with −5m
+- a sleep started from the Tile at 10:14 AM, its start then moved to 10:12 AM with −5m
+- already logged in the app: a food feed at 10:03 AM and a pee diaper at 10:04 AM
 
-**Steps** (21)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. 👁 watched, 1.1 s after click at 227,494<br>
-   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 1.1 s after click at 227,494">
+2. after: wait 11 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 11 s">
 
-3. 👁 watched, 2.1 s after click at 227,494<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 227,494">
+3. after: click at 227,150<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,150">
 
-4. 👁 watched, 3.1 s after click at 227,494<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 3.1 s after click at 227,494">
-
-5. 👁 watched, 4.1 s after click at 227,494<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 4.1 s after click at 227,494">
-
-6. 👁 watched, 5.1 s after click at 227,494<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 5.1 s after click at 227,494">
-
-7. 👁 watched, 6.1 s after click at 227,494<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 6.1 s after click at 227,494">
-
-8. 👁 watched, 7.1 s after click at 227,494<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 7.1 s after click at 227,494">
-
-9. 👁 watched, 8.1 s after click at 227,494<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 8.1 s after click at 227,494">
-
-10. 👁 watched, 9.1 s after click at 227,494<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 9.1 s after click at 227,494">
-
-11. 👁 watched, wait 2 s<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, wait 2 s">
-
-12. after: click at 227,494<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 227,494">
-
-13. after: wait 2 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 2 s">
-
-14. 👁 watched, 0.6 s after click at 227,508<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.6 s after click at 227,508">
-
-15. 👁 watched, 1.1 s after click at 227,508<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click at 227,508">
-
-16. 👁 watched, 1.6 s after click at 227,508<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.6 s after click at 227,508">
-
-17. 👁 watched, 2.1 s after click at 227,508<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.1 s after click at 227,508">
-
-18. 👁 watched, 2.6 s after click at 227,508<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.6 s after click at 227,508">
-
-19. 👁 watched, 3.1 s after click at 227,508<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.1 s after click at 227,508">
-
-20. 👁 watched, 3.6 s after click at 227,508<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3.6 s after click at 227,508">
-
-21. 👁 watched, 4.1 s after click at 227,508<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 4.1 s after click at 227,508">
+4. after: click at 155,324<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 155,324">
 
 **The screen it ended on**, after: click at 227,508
 
