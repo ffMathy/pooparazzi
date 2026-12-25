@@ -7,9 +7,9 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "After a new install with the first run skipped without a name, Home's top bar reads \"Baby\" with the icon buttons spoken \"History · button\", \"Statistics · button\" and \"Settings · button\", and the watch icon under the name is spoken \"Synced with watch · 7:52 AM\".",
+      "why": "On a new install with the first run skipped without a name, the top bar reads \"Baby\" with three icon buttons that the screen reader names \"History · button\", \"Statistics · button\" and \"Settings · button\". The watch icon under the name is spoken \"Synced with watch · 2:02 PM\".",
       "data": [
-        "a new US install with nothing logged, the baby's name skipped and the welcome tour skipped"
+        "a new US install with nothing logged, its first run skipped without giving a baby name"
       ],
       "steps": [
         {
@@ -76,12 +76,12 @@
           "watched": true
         },
         {
-          "action": "3.2 s after click at 288,23",
+          "action": "3.1 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-14.png",
           "watched": true
         },
         {
-          "action": "4.2 s after click at 288,23",
+          "action": "4.1 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-15.png",
           "watched": true
         }
@@ -93,10 +93,10 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "On a new install (\"Baby\", \"No feeds yet\"), tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\" and tapping Settings opened \"Settings\". The back arrow returned to Home each time, and Home is on the screen now with its top bar, Feed, Diaper and Start sleep.",
+      "why": "On a new install (\"Baby\", \"No feeds yet\"), tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\" and tapping Settings opened \"Settings\". Back returned to Home each time; the screen now shows Home with \"Baby\", the three top bar buttons, Last fed, Today, Feed, Diaper and Start sleep.",
       "steps": [
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-01.png"
         },
         {
@@ -108,35 +108,37 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
-        },
-        {
-          "action": "click at 247,26",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
-        },
-        {
-          "action": "1.1 s after click at 247,26",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "click at 26,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-07.png",
+          "action": "0.6 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-04.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 247,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 247,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 289,26",
+          "action": "1.1 s after click at 247,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 289,26",
+          "action": "1.6 s after click at 247,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-10.png",
           "watched": true
         },
@@ -146,13 +148,63 @@
           "watched": true
         },
         {
-          "action": "1.4 s after click at 26,27",
+          "action": "0.6 s after click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-12.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 26,27",
+          "action": "1.1 s after click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 289,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 289,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 289,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-23.png",
           "watched": true
         }
       ]

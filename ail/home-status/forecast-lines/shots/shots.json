@@ -7,10 +7,10 @@
       "file": "01-no-forecast-without-a-week-to-go-on/final.png",
       "doc": "01-no-forecast-without-a-week-to-go-on/README.md",
       "ok": true,
-      "why": "On a new install with one feed logged now (\"Last fed just now, 7:48 AM\", Today: 1 feed), Feed, Diaper and Start sleep each show only their icon and label, with no second line; the screen reader also reads just \"Feed\", \"Diaper\" and \"Start sleep\".",
+      "why": "On a new install with one feed logged just now (\"Last fed just now, 1:58 PM\", Today: 1 feed), the Feed, Diaper and Start sleep buttons each show only their label, with no second line. The screen reader list also reads just \"Feed\", \"Diaper\" and \"Start sleep\", with no forecast.",
       "data": [
-        "a new US install with no earlier logs, onboarding skipped",
-        "one feed logged now (7:48 AM) with Just the time"
+        "a fresh US install with no earlier logs",
+        "one feed logged now (1:58 PM) with Just the time"
       ],
       "steps": [
         {
@@ -18,20 +18,50 @@
           "file": "01-no-forecast-without-a-week-to-go-on/step-01.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 160,429",
-          "file": "01-no-forecast-without-a-week-to-go-on/step-02.png"
+          "file": "01-no-forecast-without-a-week-to-go-on/step-04.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "01-no-forecast-without-a-week-to-go-on/step-03.png"
+          "file": "01-no-forecast-without-a-week-to-go-on/step-05.png"
         },
         {
           "action": "click at 85,553",
-          "file": "01-no-forecast-without-a-week-to-go-on/step-04.png"
+          "file": "01-no-forecast-without-a-week-to-go-on/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "01-no-forecast-without-a-week-to-go-on/step-05.png"
+          "action": "scroll down at 160,640",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-07.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-08.png"
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,641",
+          "file": "01-no-forecast-without-a-week-to-go-on/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -41,13 +71,13 @@
       "file": "02-feed-says-when-the-next-feed-is-expected/final.png",
       "doc": "02-feed-says-when-the-next-feed-is-expected/README.md",
       "ok": true,
-      "why": "Feed's second line reads \"3h 00m\", and the screen reader speaks \"next feed in about 3 hours, around 10:49 AM\", exactly 3 hours after the feed logged now at 7:49 AM.",
+      "why": "After logging a feed at 1:58 PM with Just the time, Feed's second line reads \"3h 00m\" and the screen reader list says \"next feed in about 3 hours, around 4:58 PM\", exactly 3 hours after 1:58 PM.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds at 8:00 AM and 11:00 AM four days ago (Mon 21 Dec)",
-        "feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago (Tue 22 Dec)",
-        "feeds at 8:00 AM, 11:00 AM and 2:00 PM two days ago (Wed 23 Dec)",
-        "a feed logged now (Fri 25 Dec, 7:49 AM) with Just the time"
+        "feeds four days ago (Mon 21 Dec) at 8:00 AM and 11:00 AM",
+        "feeds three days ago (Tue 22 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "feeds two days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "a feed logged now (Fri 25 Dec, 1:58 PM) with Just the time"
       ],
       "steps": [
         {
@@ -59,47 +89,32 @@
           "file": "02-feed-says-when-the-next-feed-is-expected/step-02.png"
         },
         {
-          "action": "2.2 s after click at 359,712",
+          "action": "3.6 s after click at 359,712",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-03.png",
           "watched": true
         },
         {
-          "action": "4.2 s after click at 359,712",
+          "action": "click at 86,553",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-04.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-05.png",
-          "watched": true
+          "action": "click at 159,641",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-05.png"
         },
         {
-          "action": "8.1 s after click at 359,712",
+          "action": "1.1 s after click at 159,641",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
+          "action": "2.1 s after click at 159,641",
           "file": "02-feed-says-when-the-next-feed-is-expected/step-07.png",
           "watched": true
         },
         {
-          "action": "click at 159,641",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-08.png"
-        },
-        {
-          "action": "1.1 s after click at 159,641",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,641",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-10.png",
-          "watched": true
-        },
-        {
           "action": "3.1 s after click at 159,641",
-          "file": "02-feed-says-when-the-next-feed-is-expected/step-11.png",
+          "file": "02-feed-says-when-the-next-feed-is-expected/step-08.png",
           "watched": true
         }
       ]
@@ -110,30 +125,55 @@
       "file": "03-the-feed-forecast-reads-soon-in-its-last/final.png",
       "doc": "03-the-feed-forecast-reads-soon-in-its-last/README.md",
       "ok": true,
-      "why": "With the last feed 2 h 58 m ago (4:51 AM, now 7:49 AM), Feed's second line reads \"soon\" and the screen reader list reads \"next feed soon · button\".",
+      "why": "With the last feed 2 h 58 m ago (11:01 AM, now 1:59 PM), Feed's second line reads \"soon\" and the screen reader list reads \"next feed soon\" for that button.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds four days ago (Mon 21 Dec) at 8:00 AM and 11:00 AM",
-        "feeds three days ago (Tue 22 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
-        "feeds two days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
-        "a feed 2 hours 58 minutes ago (Fri 25 Dec, 4:51 AM)"
+        "feeds at 8:00 AM and 11:00 AM four days ago",
+        "feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago",
+        "feeds at 8:00 AM, 11:00 AM and 2:00 PM two days ago",
+        "a feed 2 hours 58 minutes ago (11:01 AM today)"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-01.png"
         },
         {
-          "action": "click at 957,497",
+          "action": "click at 957,498",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-02.png"
         },
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-03.png"
         },
         {
           "action": "click at 359,712",
           "file": "03-the-feed-forecast-reads-soon-in-its-last/step-04.png"
+        },
+        {
+          "action": "2.1 s after click at 359,712",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "6.2 s after click at 359,712",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after click at 359,712",
+          "file": "03-the-feed-forecast-reads-soon-in-its-last/step-09.png",
+          "watched": true
         }
       ]
     },
@@ -143,17 +183,17 @@
       "file": "04-the-feed-forecast-reads-now-once-it-is-d/final.png",
       "doc": "04-the-feed-forecast-reads-now-once-it-is-d/README.md",
       "ok": true,
-      "why": "With the last feed 3 hours 10 minutes ago (4:40 AM, now 7:50 AM), Feed's second line reads \"now\" beside the upcoming icon, and the screen reader list reads \"next feed expected now\" for that button.",
+      "why": "With the last feed 3 h 10 m ago (10:50 AM, now 2:00 PM), Feed's second line reads \"now\" beside the upcoming icon, and the screen reader list reads \"next feed expected now\" for the button.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds at 8:00 AM and 11:00 AM four days ago",
-        "feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago",
-        "feeds at 8:00 AM, 11:00 AM and 2:00 PM two days ago",
-        "a feed 3 hours 10 minutes ago (4:40 AM today)"
+        "feeds four days ago (Mon 21 Dec) at 8:00 AM and 11:00 AM",
+        "feeds three days ago (Tue 22 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "feeds two days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "a feed 3 hours 10 minutes ago (Fri 25 Dec, 10:50 AM)"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,497",
           "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-01.png"
         },
         {
@@ -167,6 +207,31 @@
         {
           "action": "click at 359,712",
           "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-04.png"
+        },
+        {
+          "action": "2.1 s after click at 359,712",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "8.2 s after click at 359,712",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after click at 359,712",
+          "file": "04-the-feed-forecast-reads-now-once-it-is-d/step-09.png",
+          "watched": true
         }
       ]
     },
@@ -176,15 +241,15 @@
       "file": "05-diaper-says-when-the-next-poop-is-expect/final.png",
       "doc": "05-diaper-says-when-the-next-poop-is-expect/README.md",
       "ok": true,
-      "why": "With poops at 9:00 AM and 9:00 PM on each of the last four days and one logged now (7:51 AM), Diaper's second line reads \"12h 00m\", and it is spoken \"next poop in about 12 hours, around 7:51 PM\", 12 hours from now.",
+      "why": "With poops at 9:00 AM and 9:00 PM on each of the last four days and one logged now (2:00 PM), Diaper's second line reads \"12h 00m\", and it is spoken \"next poop in about 12 hours, around 2:00 AM\", which is 12 hours from 2:00 PM.",
       "data": [
         "typed “poop 4d 09:00; poop 4d 21:00; poop 3d 0…”",
         "poop diapers at 9:00 AM and 9:00 PM on each of the last four days (Mon 21 to Thu 24 Dec)",
-        "a poop diaper logged now (Fri 25 Dec, 7:51 AM)"
+        "a poop diaper logged now (Fri 25 Dec, 2:00 PM)"
       ],
       "steps": [
         {
-          "action": "type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 620,496",
+          "action": "type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 630,496",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-01.png"
         },
         {
@@ -192,7 +257,7 @@
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-02.png"
         },
         {
-          "action": "type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…”",
+          "action": "type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 630,496",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-03.png"
         },
         {
@@ -200,18 +265,28 @@
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-04.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
+          "action": "2.2 s after click at 359,712",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-05.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
+          "action": "4.1 s after click at 359,712",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-06.png",
           "watched": true
         },
         {
-          "action": "9.2 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "05-diaper-says-when-the-next-poop-is-expect/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "8.2 s after click at 359,712",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after click at 359,712",
+          "file": "05-diaper-says-when-the-next-poop-is-expect/step-09.png",
           "watched": true
         }
       ]
@@ -222,15 +297,15 @@
       "file": "06-woke-up-says-when-the-baby-is-expected-t/final.png",
       "doc": "06-woke-up-says-when-the-baby-is-expected-t/README.md",
       "ok": true,
-      "why": "After Start sleep and Done, the sleep button shows \"Woke up\" with the second line \"1h 30m\". The screen reader panel reads \"Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 9:21 AM\", which is 90 minutes after the 7:51 AM start.",
+      "why": "After Start sleep and Done at 2:01 PM, the sleep button (\"Woke up\") has the second line \"1h 30m\", and the screen reader list reads \"Woke up, end sleep, wakes up in about 1 hour 30 minutes, around 3:31 PM\", which is 90 minutes after 2:01 PM.",
       "data": [
         "typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…”",
-        "six sleeps: 12:00 PM to 1:30 PM and 3:00 PM to 4:30 PM, each two, three and four days ago",
-        "a running sleep started at 7:51 AM with Start sleep, then Done"
+        "a new US install with six logged sleeps: 12:00 PM to 1:30 PM and 3:00 PM to 4:30 PM, four, three and two days ago (21, 22 and 23 Dec)",
+        "a running sleep started with Start sleep at 2:01 PM on Fri 25 Dec"
       ],
       "steps": [
         {
-          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,496",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 620,497",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-01.png"
         },
         {
@@ -238,7 +313,7 @@
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-02.png"
         },
         {
-          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,496",
+          "action": "type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 620,497",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-03.png"
         },
         {
@@ -246,50 +321,52 @@
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-04.png"
         },
         {
-          "action": "2.2 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-05.png",
           "watched": true
         },
         {
-          "action": "4.2 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-06.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
+          "action": "click at 160,641",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-07.png",
           "watched": true
         },
         {
-          "action": "8.2 s after click at 359,712",
+          "action": "1.1 s after click at 160,641",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 160,641",
+          "action": "2.1 s after click at 160,641",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-09.png",
           "watched": true
         },
         {
           "action": "click at 159,378",
-          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-10.png"
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,378",
+          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-11.png",
+          "watched": true
         },
         {
           "action": "click at 234,647",
-          "file": "06-woke-up-says-when-the-baby-is-expected-t/step-11.png"
-        },
-        {
-          "action": "1.1 s after click at 234,647",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-12.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 234,647",
+          "action": "1.1 s after click at 234,647",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-13.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 234,647",
+          "action": "2.1 s after click at 234,647",
           "file": "06-woke-up-says-when-the-baby-is-expected-t/step-14.png",
           "watched": true
         }

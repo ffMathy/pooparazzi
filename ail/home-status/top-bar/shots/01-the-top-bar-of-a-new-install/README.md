@@ -1,6 +1,6 @@
 # TopBar · the top bar of a new install
 
-✅ **Holds.** After a new install with the first run skipped without a name, Home's top bar reads "Baby" with the icon buttons spoken "History · button", "Statistics · button" and "Settings · button", and the watch icon under the name is spoken "Synced with watch · 7:52 AM".
+✅ **Holds.** On a new install with the first run skipped without a name, the top bar reads "Baby" with three icon buttons that the screen reader names "History · button", "Statistics · button" and "Settings · button". The watch icon under the name is spoken "Synced with watch · 2:02 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And the watch icon is spoken "Synced with watch ·" and a time, once the watch h
 
 **Test data**
 
-- a new US install with nothing logged, the baby's name skipped and the welcome tour skipped
+- a new US install with nothing logged, its first run skipped without giving a baby name
 
 **Steps** (15)
 
@@ -60,11 +60,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. 👁 watched, 2.2 s after click at 288,23<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.2 s after click at 288,23">
 
-14. 👁 watched, 3.2 s after click at 288,23<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.2 s after click at 288,23">
+14. 👁 watched, 3.1 s after click at 288,23<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click at 288,23">
 
-15. 👁 watched, 4.2 s after click at 288,23<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.2 s after click at 288,23">
+15. 👁 watched, 4.1 s after click at 288,23<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.1 s after click at 288,23">
 
 **The screen it ended on**, after: click at 359,712
 
