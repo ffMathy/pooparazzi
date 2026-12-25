@@ -1,6 +1,6 @@
 # WakeUp · a sleep ended within a minute is cancelled
 
-✅ **Holds.** After one tap on Woke up, within a minute of the start, the receipt reads "Sleep cancelled" over "Slept &lt;1m", with Undo and Done. No nudges and no Edit are shown. The screen reader list reads the sleep button as "Start sleep · button".
+✅ **Holds.** After one tap on Woke up, within a minute of starting the sleep, the receipt reads "Sleep cancelled" over "Slept &lt;1m", with Undo and Done. It shows no nudges and no Edit. The sleep button behind it is read by the screen reader as "Start sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,7 @@ And the sleep button reads "Start sleep"
 
 **Test data**
 
-- a fresh US install with no logs, on the stepped clock
-- a sleep started at 7:04 PM, its receipt closed with Done, then ended with Woke up within a minute
+- a sleep started at 10:43 PM on a freshly installed app with no logs, its receipt closed with Done, then ended with Woke up within a minute
 
 **Steps** (11)
 
@@ -27,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 956,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 956,498">
+2. after: click at 956,497<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 956,497">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
@@ -57,6 +56,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 830,712<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 830,712">
 
-**The screen it ended on**, after: scroll down at 560,130
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="a sleep ended within a minute is cancelled: the final screen">

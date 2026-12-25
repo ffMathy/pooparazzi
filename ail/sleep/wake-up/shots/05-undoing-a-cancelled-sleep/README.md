@@ -1,6 +1,6 @@
 # WakeUp · undoing a cancelled sleep
 
-✅ **Holds.** After tapping Undo on the "Sleep cancelled" receipt, the Lamp reads "Asleep", "just now", since 7:04 PM, which is the cancelled sleep's original start. The sleep button reads "Woke up", and the notice "Undone" is shown.
+✅ **Holds.** After tapping Undo on the "Sleep cancelled" receipt, the Lamp reads "Asleep" 1 m since 10:43 PM, the start time the sleep had before it was cancelled, and the sleep button reads "Woke up" (screen reader: "Woke up, end sleep · Asleep since 10:43 PM").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sleep runs again from its start, and the sleep button reads "Woke up"
 
 **Test data**
 
-- a sleep started at 7:04 PM, its receipt closed with Done, then ended within a minute with Woke up so that it was cancelled
+- a sleep started at 10:43 PM, its receipt closed with Done, then cancelled by tapping Woke up within a minute
 
 **Steps** (5)
 
@@ -24,18 +24,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 831,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 831,712">
+2. after: click at 830,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 830,712">
 
-3. after: click at 831,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 831,712">
+3. after: click at 830,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 830,712">
 
-4. after: click at 831,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 831,712">
+4. after: click at 830,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 830,712">
 
-5. after: click at 831,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 831,712">
+5. after: click at 830,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 830,712">
 
-**The screen it ended on**, after: click at 831,712
+**The screen it ended on**, after: click at 830,712
 
 <img src="final.png" width="512" alt="undoing a cancelled sleep: the final screen">
