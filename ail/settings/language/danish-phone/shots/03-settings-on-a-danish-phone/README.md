@@ -1,6 +1,6 @@
 # DanishPhone · settings on a danish phone
 
-✅ **Holds.** After opening Indstillinger on a new Danish install with the first run skipped, the sections read "Konto", "Barn", "Udseende", "Sprog", "Ur", "Notifikationer" (seen while scrolling) and "Om" (on screen now). The account reads "Backup er ikke sat op i denne version. Alt gemmes på denne telefon.", and the footer reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er open source".
+✅ **Holds.** On a fresh Danish install with the first run skipped, Indstillinger showed the sections "Konto", "Barn", "Udseende", "Sprog", "Ur" and "Notifikationer" while scrolling, and "Om" on the final screen. The account read "Backup er ikke sat op i denne version. Alt gemmes på denne telefon." (still listed in the screen reader panel), and the footer reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er open source".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And the footer reads "Lavet med ❤️ af en far i Aarhus" and "Pooparazzi er op
 
 **Test data**
 
-- a new install on a phone set to Danish, with "Dit barn" skipped by "Spring over for nu" and the introduction by "Spring over"
+- a new install on a phone set to Danish, with Dit barn and the introduction both skipped
 
 **Steps** (7)
 
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 266,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 266,23">
 
-5. after: click at 289,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
 6. after: wait 1.5 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">

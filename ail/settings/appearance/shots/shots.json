@@ -7,30 +7,23 @@
       "file": "01-a-new-install-follows-auto/final.png",
       "doc": "01-a-new-install-follows-auto/README.md",
       "ok": true,
-      "why": "After a new install with its first run skipped, Settings shows Appearance with Auto, Night and Day. Auto is chosen (filled, with a check) and Night and Day are not. Under it is the text \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
-      "data": [
-        "a new US install, with the 'Your baby' step and the welcome tour both skipped"
-      ],
+      "why": "After skipping the first run and opening Settings from Home, Appearance offers Auto, Night and Day, with Auto chosen (filled, with a check) and the other two not. Under it the hint reads \"Auto uses Night in the evening and at night, while a sleep runs, and when the phone is in dark theme.\"",
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 160,429",
           "file": "01-a-new-install-follows-auto/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "wait 2 s",
           "file": "01-a-new-install-follows-auto/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 289,27",
           "file": "01-a-new-install-follows-auto/step-03.png"
         },
         {
-          "action": "click at 289,26",
-          "file": "01-a-new-install-follows-auto/step-04.png"
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "01-a-new-install-follows-auto/step-05.png"
+          "file": "01-a-new-install-follows-auto/step-04.png"
         }
       ]
     },
@@ -40,7 +33,7 @@
       "file": "02-choosing-night/final.png",
       "doc": "02-choosing-night/README.md",
       "ok": true,
-      "why": "Starting from Settings with Auto chosen, one tap on Night made Night the chosen segment, with Auto and Day not chosen. After going back to Home and opening Settings again, Night is still filled with a check before its label, and Auto and Day show no fill or check.",
+      "why": "After tapping Night once with Auto chosen, Night showed the check and the fill, and Auto and Day did not. After going back to Home and opening Settings again, the screen still shows \"✓ Night\" filled, with Auto and Day unfilled and without a check.",
       "steps": [
         {
           "action": "click at 159,485",
@@ -62,13 +55,10 @@
       "file": "03-choosing-day/final.png",
       "doc": "03-choosing-day/README.md",
       "ok": true,
-      "why": "With Night chosen in Settings, tapping Day left Day filled with a check mark (\"✓ Day\"), while Night (and Auto) show no fill and no check; the screen is in the light Day theme.",
-      "data": [
-        "Appearance set to Night in Settings before tapping Day"
-      ],
+      "why": "With Night chosen in Settings, one tap on Day made Day the chosen segment: it is filled and has a check before its label. Night has no fill and no check, and neither does Auto. The screen also turned to the light Day theme.",
       "steps": [
         {
-          "action": "click at 256,485",
+          "action": "wait 2 s",
           "file": "03-choosing-day/step-01.png"
         }
       ]

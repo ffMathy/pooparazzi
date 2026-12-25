@@ -77,7 +77,7 @@
       ]
     },
     "Appearance": {
-      "key": "66e4590f954f893d0635fc21023ac06a448cfdfcf10056831f81ddaca07b503e",
+      "key": "c95c7164cf7db9cc26c805221315aa53dcea1ddcba896e4b3a419eb7830ddb33",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -141,7 +141,7 @@
       ]
     },
     "DanishPhone": {
-      "key": "7bec1693d66f802c3612eea4729442e3c3f6920ee5afccb7ea446888dcb0de74",
+      "key": "32f86d97e2de88f83ad1b5f0cdbbf55f1621bfe570a9d1bbcbc2048823c78e18",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -347,7 +347,7 @@
       ]
     },
     "Language": {
-      "key": "61d311497e4bea42e892669c1291f763cd840f7dadd4537602e9c3d412e1592a",
+      "key": "18d6a1a0c6abc45604b54dd8f298ae95ee49451cf6ccecb76cc689eef064cccb",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"

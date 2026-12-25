@@ -1,6 +1,6 @@
 # Language · choosing dansk
 
-✅ **Holds.** With Settings open and "System default" chosen, Dansk was tapped once. The Language section now shows Dansk's radio button filled, while "System default" and "English" are both empty, so Dansk is chosen.
+✅ **Holds.** With "System default" chosen in Settings, Dansk was tapped once. The Dansk row now shows a filled radio button, while "System default" and "English" are both empty, so Dansk is chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,16 +17,13 @@ Then Dansk is chosen
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (2)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 160,428<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 160,428">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 159,412
 
 <img src="final.png" width="512" alt="choosing dansk: the final screen">
