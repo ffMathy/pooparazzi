@@ -1,6 +1,6 @@
 # AddPastEntry · Add entry opens a feed 15 minutes ago
 
-✅ **Holds.** After one tap on Add entry, "Add past entry" is open on "Today · Fri 25 Dec" with Sleep, Feed and Diaper, Feed picked. "Type · Optional" offers Breast, Bottle and Food with Breast picked, and "Side · Optional" shows Left, Right and "No side". The Time block reads "Today" and 7:43 AM, with −5m, −1m, +1m and +5m, then Cancel and Save. The phone's clock read 7:59 AM when I opened the shade one step after the sheet opened. The clock runs in real time, so I take the extra minute as time passing between the two steps, with the sheet opened at about 7:58 AM; I did not read the clock at the moment of the tap.
+✅ **Holds.** After tapping Add entry on a new install's History, the "Add past entry" sheet shows "Today · Fri 25 Dec" and Sleep, Feed and Diaper with Feed checked. "Type · Optional" offers Breast (checked), Bottle and Food, and "Side · Optional" shows Left, Right and "No side". The Time block reads "Today" and 1:54 PM, 15 minutes before the phone's clock (2:09 PM in the shade), with −5m, −1m, +1m and +5m, then Cancel and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,21 +19,24 @@ And the Time block reads "Today" and the time 15 minutes ago, with −5m, −1m,
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 204,26<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 204,26">
+2. after: click at 204,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 204,27">
 
-3. after: click at 243,654<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 243,654">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: click at 258,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 258,712">
+4. after: click at 243,654<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 243,654">
+
+5. after: click at 257,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 257,712">
 
 **The screen it ended on**, after: click at 53,712
 

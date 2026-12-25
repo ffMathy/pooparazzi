@@ -65,7 +65,7 @@
       ]
     },
     "AddPastEntry": {
-      "key": "a847b8a5f389edc0a913c01d3eb205695439591ebc7d4c4cfe5a13682f4ac2c0",
+      "key": "9ce3202de8a44334d17ca61fcf3cfba5e35ed6b1218ae1a2ff867e61a8eaf9bc",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
@@ -188,7 +188,7 @@
       ]
     },
     "EditSheet": {
-      "key": "86b262075574638f579c41b027e0844de0297a8b8cba88706b5858f13e603cba",
+      "key": "d9f71929ccc0b2f1bc84838163e0b5412942948c71e01fe918e61d2ce638e738",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -268,7 +268,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "54edd9b9d9cadcd1042358484b7a362b09477b3b9814a803b0f70f206f689c2c",
+      "key": "adabcc58ea51b00135e3a3e1c1616d01ce448bd7e6a55fc0ee028ff02688a5e5",
       "tests": [
         "History of a new install",
         "today's entries, newest first",

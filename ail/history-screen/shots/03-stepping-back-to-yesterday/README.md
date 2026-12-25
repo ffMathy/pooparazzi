@@ -1,6 +1,6 @@
 # HistoryScreen · stepping back to yesterday
 
-✅ **Holds.** After Previous day, the day read "Yesterday · Thu 24 Dec" with "1h 00m" sleep, the row "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After Next day, it reads "Today · Fri 25 Dec" again, the list says "Nothing logged on this day.", and Previous day is an enabled button (bright arrow, not marked disabled in the TalkBack list, while Next day is).
+✅ **Holds.** After one tap on Previous day, the day read "Yesterday · Thu 24 Dec" with "1h 00m" sleep. The list read "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After one tap on Next day, the day reads "Today · Fri 25 Dec", the list reads "Nothing logged on this day.", and Previous day is enabled (bright chevron, read as "Previous day · button" without "disabled").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then the day reads "Today ·" and today's short date again, its list "Nothing lo
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a sleep yesterday (Thu 24 Dec) from 1:00 PM to 2:00 PM, on a new US install with nothing else logged
+- a new US install with one sleep logged yesterday, Thu 24 Dec, 1:00 PM to 2:00 PM, and nothing before it
 
 **Steps** (8)
 
@@ -38,14 +38,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. 👁 watched, 6.2 s after click at 359,712<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.2 s after click at 359,712">
 
-5. 👁 watched, click at 204,26<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 204,26">
+5. 👁 watched, click at 204,27<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 204,27">
 
 6. after: click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. after: click at 36,78<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
+7. after: click at 35,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 35,78">
 
 8. after: scroll down at 600,130<br>
    <img src="step-08.png" width="512" alt="step 8: after: scroll down at 600,130">

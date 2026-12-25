@@ -1,6 +1,6 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** After one tap on History on a new install's Home, "History" opened with a Back arrow and a Statistics button, on "Today · Fri 25 Dec". Previous day and Next day are both dimmed, and I noted them as disabled before scrolling the screen reader list. The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day.", with the "Add entry" button.
+✅ **Holds.** After one tap on History on a new install's Home, "History" opened with a Back arrow and a Statistics button, on "Today · Fri 25 Dec". The Previous day and Next day arrows are dimmed, and the screen reader list showed both as disabled. The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day.", with the "Add entry" button at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And the list reads "Nothing logged on this day.", with "Add entry"
 
 **Test data**
 
-- a new install (US region) with the baby setup skipped and nothing logged
+- a new install (US) with onboarding skipped and nothing logged
 
 **Steps** (5)
 
@@ -33,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 288,23<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 204,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 204,27">
+4. after: click at 204,26<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 204,26">
 
 5. after: wait 1.5 s<br>
    <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">

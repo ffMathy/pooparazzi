@@ -1,6 +1,6 @@
 # EditSheet · nudges add up and back
 
-✅ **Holds.** After −5m once and +1m five times under Fell asleep, Fell asleep reads "Yesterday" 1:00 PM with no "was" beside it, and the duration row reads just "Duration 1h 00m".
+✅ **Holds.** After tapping −5m once and +1m five times under Fell asleep, Fell asleep reads "1:00 PM" again with no "was" beside it, and the duration row reads "Duration 1h 00m" with no "was".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Fell asleep reads 1:00 PM again, with no "was", and "Duration 1h 00m"
 
 **Test data**
 
-- a sleep yesterday (Thu 24 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install
+- a sleep yesterday (Thu 24 Dec) from 1:00 PM to 2:00 PM, logged on a freshly reset US app
 
 **Steps** (10)
 
@@ -27,11 +27,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 359,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
-3. after: click at 204,26<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 204,26">
+3. after: click at 204,27<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 204,27">
 
-4. after: click at 36,78<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
+4. after: click at 36,79<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 36,79">
 
 5. after: click at 159,298<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
