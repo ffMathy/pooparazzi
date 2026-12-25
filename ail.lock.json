@@ -834,7 +834,7 @@
       ]
     },
     "Widgets": {
-      "key": "488ddb1a9c17b00cd251cd9f2cc843a87262fb577f9f80cc62418a4147ebce70",
+      "key": "fa2314896cc3365fde1fce186bbc98f4856319e08644bd67abcd6dafeb855663",
       "tests": [
         "Feed on a widget opens the Feed sheet",
         "Diaper on a widget opens the Diaper sheet",

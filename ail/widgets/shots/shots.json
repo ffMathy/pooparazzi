@@ -7,15 +7,23 @@
       "file": "01-feed-on-a-widget-opens-the-feed-sheet/final.png",
       "doc": "01-feed-on-a-widget-opens-the-feed-sheet/README.md",
       "ok": true,
-      "why": "Tapping the 4×2 widget's Feed button (spoken \"Log feed\") opened the app on Home, dimmed behind, with the Feed sheet on top. Its title shows as \"Feed\" with \"7:55 PM\" beneath, and is read as \"Feed · 7:55 PM\", the phone's time at the tap. The sheet offers Breast, Bottle, Food and Just the time.",
+      "why": "Tapping the 4×2 widget's Feed button (spoken \"Log feed\") opened the app on Home with the Feed sheet over it. The sheet's title is spoken \"Feed · 1:04 AM\", the time of the tap, and it shows Breast, Bottle, Food and Just the time.",
       "steps": [
         {
-          "action": "click at 160,712",
+          "action": "click at 160,429",
           "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-01.png"
         },
         {
-          "action": "click at 66,163",
+          "action": "click at 288,23",
           "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-03.png"
+        },
+        {
+          "action": "click at 66,163",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-04.png"
         }
       ]
     },
@@ -25,7 +33,7 @@
       "file": "02-diaper-on-a-widget-opens-the-diaper-shee/final.png",
       "doc": "02-diaper-on-a-widget-opens-the-diaper-shee/README.md",
       "ok": true,
-      "why": "Tapping Diaper on the 4×2 widget opened the app on Home (\"Last fed\", \"No feeds yet\" behind) with the Diaper sheet: it shows \"Diaper\" over \"7:56 PM\", the screen reader names the window \"Diaper · 7:56 PM\", the phone's time at the tap, and Pee, Poop and Save are shown.",
+      "why": "Tapping the 4×2 widget's Diaper button (spoken \"Log diaper\") opened the app on Home with the Diaper sheet over it. The sheet is titled \"Diaper · 1:04 AM\" (the window title the screen reader reads, shown as \"Diaper\" with \"1:04 AM\" beneath), matching the phone's clock of 1:04 AM, and it shows Pee, Poop and Save.",
       "steps": [
         {
           "action": "click at 160,712",
@@ -43,23 +51,23 @@
       "file": "03-what-the-sheets-log-shows-on-the-widget/final.png",
       "doc": "03-what-the-sheets-log-shows-on-the-widget/README.md",
       "ok": true,
-      "why": "After logging Food from the 4×2 widget's Feed button, Feed read \"just now\", spoken \"Log feed, Last feed just now\"; once the minute turned it reads \"1m\", spoken \"Log feed, Last feed 1 minute ago\". After logging a poop from its Diaper button, Diaper reads \"just now\", spoken \"Log diaper, Last diaper just now\". The first poop's \"just now\" was missed because the minute turned (it read \"1m\", spoken \"Last diaper 1 minute ago\"), so a second poop was logged the same way to see it.",
+      "why": "After logging Food and a poop from the 4×2 widget at 1:05 AM, its Feed and Diaper both read \"just now\", spoken \"Log feed, Last feed just now\" and \"Log diaper, Last diaper just now\" (seen on the earlier screen within that minute). Now that the clock has turned to 1:06 AM, both read \"1m\", spoken \"Log feed, Last feed 1 minute ago\" and \"Log diaper, Last diaper 1 minute ago\".",
       "data": [
-        "a Food feed logged at 7:56 PM from the 4×2 widget's Feed button",
-        "a poop logged at 7:56 PM from the 4×2 widget's Diaper button",
-        "a second poop logged at 7:57 PM from the 4×2 widget's Diaper button, to see \"just now\" within its minute"
+        "a fresh US install with onboarding skipped and nothing logged",
+        "a Food feed logged at 1:05 AM from the 4×2 widget's Feed button",
+        "a poop diaper logged at 1:05 AM from the 4×2 widget's Diaper button"
       ],
       "steps": [
         {
-          "action": "click at 160,712",
+          "action": "click at 359,712",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-01.png"
         },
         {
-          "action": "click at 66,163",
+          "action": "click at 160,429",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-02.png"
         },
         {
-          "action": "click at 159,576",
+          "action": "click at 288,23",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-03.png"
         },
         {
@@ -67,36 +75,46 @@
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-04.png"
         },
         {
-          "action": "click at 159,163",
+          "action": "click at 66,163",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-05.png"
         },
         {
-          "action": "click at 231,566",
+          "action": "click at 160,576",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-06.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "click at 160,712",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-07.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 159,163",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-08.png"
         },
         {
-          "action": "click at 159,163",
+          "action": "click at 231,566",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-09.png"
         },
         {
-          "action": "click at 231,566",
+          "action": "click at 233,647",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-10.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "click at 160,712",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-11.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-12.png"
+        },
+        {
+          "action": "5.1 s after wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
+          "file": "03-what-the-sheets-log-shows-on-the-widget/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
+          "file": "03-what-the-sheets-log-shows-on-the-widget/step-14.png",
+          "watched": true
         }
       ]
     },
@@ -106,98 +124,15 @@
       "file": "04-the-widget-s-background-opens-home/final.png",
       "doc": "04-the-widget-s-background-opens-home/README.md",
       "ok": true,
-      "why": "Tapping the 4×2 widget outside its buttons opened the app on Home: \"Baby\", \"Last fed – No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. No Feed, Diaper or other sheet is open, on the screen or in the screen reader's list.",
+      "why": "Tapping the 4×2 widget's background, above its buttons, opened the app on Home: it shows \"Last fed 1m\", \"Poop 1m · 1:05 AM\", the Today summary and the Feed, Diaper and Start sleep buttons. No Feed or Diaper sheet is open, and the screen reader list has only Home's own items. \"Start sleep\" confirms the baby is awake.",
       "data": [
-        "a freshly installed US phone with onboarding and the welcome tour skipped: baby \"Baby\", awake, nothing just logged",
-        "a 4×2 widget on the home screen for that baby"
+        "a 4×2 widget on the home screen, with the baby awake",
+        "a food feed and a poop, both at 1:05 AM, already logged a minute before the tap"
       ],
       "steps": [
         {
-          "action": "click at 533,712",
-          "file": "04-the-widget-s-background-opens-home/step-01.png"
-        },
-        {
-          "action": "click at 358,712",
-          "file": "04-the-widget-s-background-opens-home/step-02.png"
-        },
-        {
-          "action": "3.1 s after click at 358,712",
-          "file": "04-the-widget-s-background-opens-home/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 358,712",
-          "file": "04-the-widget-s-background-opens-home/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "click at 605,712",
-          "file": "04-the-widget-s-background-opens-home/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "click at 358,712",
-          "file": "04-the-widget-s-background-opens-home/step-06.png"
-        },
-        {
-          "action": "4.1 s after click at 358,712",
-          "file": "04-the-widget-s-background-opens-home/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,429",
-          "file": "04-the-widget-s-background-opens-home/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 160,429",
-          "file": "04-the-widget-s-background-opens-home/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "click at 288,23",
-          "file": "04-the-widget-s-background-opens-home/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 288,23",
-          "file": "04-the-widget-s-background-opens-home/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "04-the-widget-s-background-opens-home/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 160,712",
-          "file": "04-the-widget-s-background-opens-home/step-13.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,84",
-          "file": "04-the-widget-s-background-opens-home/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 160,84",
-          "file": "04-the-widget-s-background-opens-home/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 160,84",
-          "file": "04-the-widget-s-background-opens-home/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.2 s after click at 160,84",
-          "file": "04-the-widget-s-background-opens-home/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "4.2 s after click at 160,84",
-          "file": "04-the-widget-s-background-opens-home/step-18.png",
-          "watched": true
+          "file": "04-the-widget-s-background-opens-home/step-01.png"
         }
       ]
     }
