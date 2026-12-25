@@ -176,6 +176,8 @@ internal class SystemUi(
     /** Back: the system's screen on top goes. False when the app shows, for the app to take it. */
     fun back(): Boolean {
         if (!covering) return false
+        // A widget's sizes close first, as a launcher's menu does.
+        if (resizing != null && screens.lastOrNull() == Screen.HOME) { resizing = null; draw(); return true }
         val top = screens.removeAt(screens.lastIndex)
         if (top == Screen.PERMISSION) answerPermission(false)
         if (screens.isEmpty() && (top == Screen.HOME || activity() == null)) screens += Screen.HOME
@@ -568,7 +570,7 @@ internal class SystemUi(
             list.addView(runCatching { widgetView(p) }.getOrElse { problem("widget ${p.name}", it); text("(cover widget could not be drawn)", 14f) },
                 LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT).apply { topMargin = dp(8); gravity = Gravity.CENTER_HORIZONTAL })
         }
-        list.addView(text("Long-press a widget to resize it.", 12f, dim = true, top = 12))
+        list.addView(text("Long-press a widget (in the window, a right-click) to resize it.", 12f, dim = true, top = 12))
         val home = FrameLayout(app)
         home.addView(ScrollView(app).apply {
             setBackgroundColor(WALLPAPER)

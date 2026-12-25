@@ -428,6 +428,12 @@ abstract class LiveDevice {
             "move" -> touch(MotionEvent.ACTION_MOVE, numbers[0], numbers[1])
             "up" -> { fingerDown = false; touch(MotionEvent.ACTION_UP, numbers[0], numbers[1]) }
             "scroll" -> swipe(numbers[0], numbers[1], numbers[2])
+            // A long press (the window's right-click): the finger held still for 0.6 s, then lifted.
+            "hold" -> {
+                fingerDown = true; downTime = SystemClock.uptimeMillis(); touch(MotionEvent.ACTION_DOWN, numbers[0], numbers[1])
+                idle(HOLD_MILLIS)
+                fingerDown = false; touch(MotionEvent.ACTION_UP, numbers[0], numbers[1])
+            }
             "back" -> key(KeyEvent.KEYCODE_BACK)
             "key" -> key(KeyEvent.keyCodeFromString(if (args.startsWith("KEYCODE_")) args else "KEYCODE_$args"))
             // A step of the clock with nothing touched (the window's Wait one step).
@@ -440,6 +446,8 @@ abstract class LiveDevice {
     companion object {
         const val TOUCH_MILLIS = 20L
         const val FRAME_MILLIS = 16L
+        /** A long press: longer than Android's 0.5 s (ViewConfiguration's long-press timeout) and a launcher's. */
+        const val HOLD_MILLIS = 600L
 
         /**
          * The commands from the window, kept outside Robolectric's sandbox (in the system properties) so that they and

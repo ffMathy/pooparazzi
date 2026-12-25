@@ -132,11 +132,18 @@ public class Viewer {
                     boolean box = logsH > 0 && e.getX() >= width + 10 && e.getY() >= logsTop() + 4 && e.getY() <= logsTop() + 40;
                     if (box && e.getX() >= width + panel - 34) { logs.setLength(0); typing = true; repaint(); return; }
                     if (box != typing) { typing = box; repaint(); }
+                    // A right-click: a long press where it points (a held finger), for what a click can't hold.
+                    if (SwingUtilities.isRightMouseButton(e)) {
+                        if (onScreen(e.getX(), e.getY())) send("hold", e);
+                        else if (inZoom(e.getX(), e.getY())) sendZoomed("hold", e);
+                        return;
+                    }
                     if (onScreen(e.getX(), e.getY())) { down = true; send("down", e); }
                     else if (inZoom(e.getX(), e.getY())) { down = true; sendZoomed("down", e); }
                 }
                 public void mouseDragged(MouseEvent e) { if (down) { if (zoomed) sendZoomed("move", e); else send("move", e); } }
                 public void mouseReleased(MouseEvent e) {
+                    if (SwingUtilities.isRightMouseButton(e)) return;
                     if (down) { down = false; if (zoomed) sendZoomed("up", e); else send("up", e); zoomed = false; }
                     // The navigation bar: Back, Home, and the notification shade, each a third of it (the watch's: Back,
                     // its face, its tile).
@@ -369,7 +376,7 @@ public class Viewer {
             } : new String[] {
                 "New: the app as just installed (~10 s), on a phone in that region. Toggled on, for each New after: + a week: a",
                 "sample baby's last 9 days logged; + backup: the build with a backup, on the Firebase emulators (emptied at New).",
-                "Home: the home screen, its widgets (long-press one to resize it) and Mail (the emails the app sent). Shade, or a drag",
+                "Home: the home screen, its widgets and Mail. Right-click: a long press (on a widget: its sizes). Shade, or a drag",
                 "down from the top edge: the notifications. Logs: what New logs first, for a Given (click the box, type, then New;",
                 "it stays for the next New; × clears). Split by ; each is food, breast, bottle, feed (just the time), pee, poop,",
                 "pee+poop or sleep, then when: 4d 08:00 (4 days ago at 8:00; 0d: today), 2h58m or 15m (that long ago), or now.",
