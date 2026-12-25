@@ -93,7 +93,7 @@
       ]
     },
     "BackupConsent": {
-      "key": "c7f2bf66b3da61d19dcb4437329cf8d987526f6ec6235f0d8e521c25dece6bbf",
+      "key": "8ffe3f983cd886566e598523bbf3a864cf5e0ee3bd89dfa6752b442d28f732c0",
       "tests": [
         "the consent after signing in",
         "not now signs out",
@@ -518,23 +518,11 @@
       ]
     },
     "SignInLink": {
-      "key": "2bcaf5d37ba2413450fb4952e183e88345be041977127c74cdbdac4eebe9b1d7",
-      "elsewhere": [
-        {
-          "test": "the link in the email signs in",
-          "needs": "the app built with Firebase backup, running against the local Firebase emulators (Authentication emulator for email links)"
-        },
-        {
-          "test": "a link opened on a phone that didn't ask for it",
-          "needs": "An Android phone running the app against the local Firebase emulators (Authentication email links), with a second request for parent@example.com and a way to open the sent link as an App Link"
-        },
-        {
-          "test": "a link that was used",
-          "needs": "a build of the app with backup set up, running against the local Firebase emulators (Authentication emulator for email links)"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "ef098f4fb5bd64dbec3b2cc8c63d80de9dbe01ad27830109b539f45227390c53",
+      "tests": [
+        "the link in the email signs in",
+        "a link opened on a phone that didn't ask for it",
+        "a link that was used"
       ]
     },
     "SinceRows": {
@@ -794,7 +782,7 @@
       ]
     },
     "Welcome": {
-      "key": "131529511e92c16611448e9666faa609f6e0eefd768d32151aec126dd5a0c008",
+      "key": "e8d6bad3ef032c5b152fdb99bb0aa0f9ce14d4f418c3feb145de677ff41e54df",
       "tests": [
         "the welcome on a first run with backup",
         "continuing without an account",

@@ -7,15 +7,156 @@
       "file": "01-the-link-in-the-email-signs-in/final.png",
       "doc": "01-the-link-in-the-email-signs-in/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Opening the email's link on this phone brought up the consent \"Back up to Google Firebase?\" for parent@example.com. After \"I agree\" the app showed Home, its cloud icon spoken \"Backed up · 12:35 AM\" (the time of the backup, in the US 12-hour format). Settings › Account's row now reads \"parent@example.com\" over \"Backed up · 12:35 AM\".",
+      "data": [
+        "typed “parent@example.com”",
+        "a fresh US install with backup on the Firebase emulators, with no account and no baby set up",
+        "a sign-in link sent to parent@example.com from Settings › Account, opened from the phone's Mail"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-the-link-in-the-email-signs-in/step-01.png"
+        },
+        {
+          "action": "3.6 s after click at 359,712",
+          "file": "01-the-link-in-the-email-signs-in/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,337",
+          "file": "01-the-link-in-the-email-signs-in/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,429",
+          "file": "01-the-link-in-the-email-signs-in/step-04.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-link-in-the-email-signs-in/step-05.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-the-link-in-the-email-signs-in/step-06.png"
+        },
+        {
+          "action": "click at 150,124",
+          "file": "01-the-link-in-the-email-signs-in/step-07.png"
+        },
+        {
+          "action": "type “parent@example.com” at 159,331",
+          "file": "01-the-link-in-the-email-signs-in/step-08.png"
+        },
+        {
+          "action": "click at 159,386",
+          "file": "01-the-link-in-the-email-signs-in/step-09.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-link-in-the-email-signs-in/step-10.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "01-the-link-in-the-email-signs-in/step-11.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "01-the-link-in-the-email-signs-in/step-12.png"
+        },
+        {
+          "action": "1.1 s after click at 159,118",
+          "file": "01-the-link-in-the-email-signs-in/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,118",
+          "file": "01-the-link-in-the-email-signs-in/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,118",
+          "file": "01-the-link-in-the-email-signs-in/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,554",
+          "file": "01-the-link-in-the-email-signs-in/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,554",
+          "file": "01-the-link-in-the-email-signs-in/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,554",
+          "file": "01-the-link-in-the-email-signs-in/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,554",
+          "file": "01-the-link-in-the-email-signs-in/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 159,554",
+          "file": "01-the-link-in-the-email-signs-in/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-the-link-in-the-email-signs-in/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-the-link-in-the-email-signs-in/step-22.png"
+        }
+      ]
     },
     {
       "test": "a link opened on a phone that didn't ask for it",
-      "dir": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it",
-      "file": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it/final.png",
-      "doc": "02-a-link-opened-on-a-phone-that-didn-t-ask-for-it/README.md",
+      "dir": "02-a-link-opened-on-a-phone-that-didn-t-ask",
+      "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/final.png",
+      "doc": "02-a-link-opened-on-a-phone-that-didn-t-ask/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "On a new install showing the Welcome, opening the link another phone asked for showed the card \"To finish signing in, enter the email address the link was sent to.\" with the Email field and \"Sign in\". After typing parent@example.com and tapping \"Sign in\", the consent asks \"Back up to Google Firebase?\" and says \"You're signed in as parent@example.com\".",
+      "data": [
+        "typed “parent@example.com”",
+        "a new install (US, with backup) showing the Welcome",
+        "a sign-in link to parent@example.com asked for by another phone, from the Mail screen"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-01.png"
+        },
+        {
+          "action": "click at 161,712",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-02.png"
+        },
+        {
+          "action": "click at 135,395",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-03.png"
+        },
+        {
+          "action": "click at 159,247",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-04.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-05.png"
+        },
+        {
+          "action": "type “parent@example.com” at 159,548",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-06.png"
+        },
+        {
+          "action": "click at 159,602",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-07.png"
+        }
+      ]
     },
     {
       "test": "a link that was used",
@@ -23,7 +164,82 @@
       "file": "03-a-link-that-was-used/final.png",
       "doc": "03-a-link-that-was-used/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Opening the already used link after signing out showed the Account screen asking \"To finish signing in, enter the email address the link was sent to.\" After typing parent@example.com and tapping \"Sign in\", it says \"That link has expired or was already used. Send a new one.\" under the Email field.",
+      "data": [
+        "typed “parent@example.com”",
+        "a new US install with backup, signed in as parent@example.com with an emailed sign-in link, consent agreed, then signed out",
+        "the same sign-in link in Mail, opened a second time after signing out"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-a-link-that-was-used/step-01.png"
+        },
+        {
+          "action": "type “parent@example.com” at 159,588",
+          "file": "03-a-link-that-was-used/step-02.png"
+        },
+        {
+          "action": "click at 159,643",
+          "file": "03-a-link-that-was-used/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-a-link-that-was-used/step-04.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-a-link-that-was-used/step-05.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "03-a-link-that-was-used/step-06.png"
+        },
+        {
+          "action": "click at 159,554",
+          "file": "03-a-link-that-was-used/step-07.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "03-a-link-that-was-used/step-08.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-a-link-that-was-used/step-09.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-a-link-that-was-used/step-10.png"
+        },
+        {
+          "action": "click at 159,116",
+          "file": "03-a-link-that-was-used/step-11.png"
+        },
+        {
+          "action": "click at 159,229",
+          "file": "03-a-link-that-was-used/step-12.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-a-link-that-was-used/step-13.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-a-link-that-was-used/step-14.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "03-a-link-that-was-used/step-15.png"
+        },
+        {
+          "action": "type “parent@example.com” at 159,290",
+          "file": "03-a-link-that-was-used/step-16.png"
+        },
+        {
+          "action": "click at 159,345",
+          "file": "03-a-link-that-was-used/step-17.png"
+        }
+      ]
     }
   ]
 }
