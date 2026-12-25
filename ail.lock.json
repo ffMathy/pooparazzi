@@ -363,35 +363,14 @@
       ]
     },
     "LogWidget": {
-      "key": "fd35db8100824dd6fb006e4a1df4bddc7c2e9a4902df49e8cbf71feddb787c43",
-      "elsewhere": [
-        {
-          "test": "a new widget has nothing to show yet",
-          "needs": "An Android phone or emulator with a home screen launcher, to place the 4×2 \"Log and status\" widget at 358 × 208dp"
-        },
-        {
-          "test": "the sleep button says how long the baby has slept",
-          "needs": "an Android phone (or emulator) with a launcher, where a 4×2 \"Log and status\" widget can be placed on the home screen"
-        },
-        {
-          "test": "after waking the sleep button says how long the baby is awake",
-          "needs": "An Android phone (or emulator) with a launcher where a 4×2 Pooparazzi widget can be placed"
-        },
-        {
-          "test": "Feed says when the next feed is expected",
-          "needs": "An Android phone (or emulator) with a home screen launcher, to place the 4×2 \"Log and status\" widget"
-        },
-        {
-          "test": "a small log widget keeps only the icons",
-          "needs": "An Android phone (or emulator) with a home-screen launcher, to place the 4×2 \"Log and status\" widget and resize it to 120 × 100"
-        },
-        {
-          "test": "a log widget that is not tall enough has no status row",
-          "needs": "an Android phone (or emulator) with a launcher, to place the 4×2 \"Log and status\" widget and resize it to 240 × 130"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "1dd06a1ddec82431e4574c293790e0285613dc16ffeb5edcf61b903e5c06238f",
+      "tests": [
+        "a new widget has nothing to show yet",
+        "the sleep button says how long the baby has slept",
+        "after waking the sleep button says how long the baby is awake",
+        "Feed says when the next feed is expected",
+        "a small log widget keeps only the icons",
+        "a log widget that is not tall enough has no status row"
       ]
     },
     "Notifications": {
@@ -782,51 +761,21 @@
       ]
     },
     "WidgetReceipt": {
-      "key": "39cce50e5e368529b58fda32295b26c1ec290a176bbcad056350fc8a5e9c9f97",
-      "elsewhere": [
-        {
-          "test": "Start sleep on the widget logs at once",
-          "needs": "an Android phone (or emulator) with a launcher, with Pooparazzi's 4×2 widget placed on its home screen"
-        },
-        {
-          "test": "Undo on the widget takes the sleep back",
-          "needs": "An Android phone (or emulator) with a launcher home screen and the Pooparazzi 4×2 widget placed on it"
-        },
-        {
-          "test": "a second tap within two seconds changes nothing",
-          "needs": "An Android phone with Pooparazzi's 4×2 widget placed on its home screen"
-        },
-        {
-          "test": "the receipt goes after ten seconds",
-          "needs": "An Android phone (or emulator with a launcher) with the Pooparazzi 4×2 widget placed on its home screen"
-        },
-        {
-          "test": "Woke up on the widget",
-          "needs": "An Android phone with a home-screen launcher, with Pooparazzi's 4×2 widget added"
-        },
-        {
-          "test": "the background opens the receipt in the app",
-          "needs": "An Android phone with Pooparazzi's 4×2 log widget placed on the home screen"
-        },
-        {
-          "test": "the background moves a running sleep's start",
-          "needs": "An Android phone with a launcher, with the app's 4×2 widget placed on its home screen"
-        },
-        {
-          "test": "a sleep ended within a minute is cancelled on the widget",
-          "needs": "an Android phone (or emulator) with a launcher, where the Pooparazzi 4×2 widget can be placed on the home screen"
-        },
-        {
-          "test": "a feed logged from the widget's sheet leaves the receipt",
-          "needs": "An Android phone with the app's 4×2 widget placed on its home screen"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "64c63916f8711327d696d316e50dc372059d1b92e8c42fb6619433be9dc1c046",
+      "tests": [
+        "Start sleep on the widget logs at once",
+        "Undo on the widget takes the sleep back",
+        "a second tap within two seconds changes nothing",
+        "the receipt goes after ten seconds",
+        "Woke up on the widget",
+        "the background opens the receipt in the app",
+        "the background moves a running sleep's start",
+        "a sleep ended within a minute is cancelled on the widget",
+        "a feed logged from the widget's sheet leaves the receipt"
       ]
     },
     "Widgets": {
-      "key": "c3bc48ad2c27a793ed4541b67619238ec102727dad042dd73057915e2f309833",
+      "key": "df0b327dabca0e259dd04786aff7d5756eccfaa4b7e3cdb9a660f21037f3b8eb",
       "tests": [
         "Feed on a widget opens the Feed sheet",
         "Diaper on a widget opens the Diaper sheet",

@@ -1,6 +1,6 @@
 # LogWidget · a new widget has nothing to show yet
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** On a fresh install with an unnamed baby, the 4×2 widget at 358 × 208 shows "Feed", "Diaper" and "Start sleep" with no line under any label. The status row above the buttons is empty, and the screen reader list reads only "Log feed", "Log diaper" and "Start sleep" for the widget.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,24 @@ And its status row is empty, as the only baby has no name
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- a fresh US install with onboarding skipped, so the only baby has no name and nothing is logged
 
-**Steps** (0)
+**Steps** (4)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="a new widget has nothing to show yet: the final screen">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+
+3. after: click at 160,429<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+
+**The screen it ended on**, after: click at 160,712
+
+<img src="final.png" width="512" alt="a new widget has nothing to show yet: the final screen">
