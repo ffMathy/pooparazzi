@@ -1,6 +1,6 @@
 # SwitchBaby · the switch baby sheet
 
-✅ **Holds.** After tapping the top bar's button spoken "Noa. Switch baby", a bottom sheet titled "Switch baby" shows Noa and Ida as radio rows, with Noa chosen (filled radio, read as "Noa · selected · radiobutton") and Ida not chosen, and a Cancel button beside the title.
+✅ **Holds.** Tapping the top bar's button spoken "Noa. Switch baby" opened a bottom sheet titled "Switch baby" listing Noa and Ida, with Noa's radio filled (spoken "Noa · selected · radiobutton") and Ida's empty, and a Cancel button beside the title.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,33 +15,41 @@ Then a sheet titled "Switch baby" lists Noa and Ida, with Noa chosen, and Cancel
 
 **Test data**
 
+- typed “Noa”
 - typed “Ida”
-- a second baby, "Ida", added in Settings with Add a baby, next to the existing baby "Noa", who stayed the current baby
+- a baby named Noa, entered in onboarding and current on Home
+- a second baby named Ida, added in Settings with Add a baby
 
-**Steps** (7)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 289,27<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
+2. after: type “Noa” at 160,151<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Noa” at 160,151">
 
-3. after: click at 73,317<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 73,317">
+3. after: click at 160,376<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 160,376">
 
-4. after: type “Ida” at 159,89<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Ida” at 159,89">
+4. after: click at 288,23<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 275,288<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 275,288">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-6. after: click at 26,27<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 26,27">
+6. after: click at 73,317<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 73,317">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: type “Ida” at 160,89<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Ida” at 160,89">
+
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
+
+9. after: click at 26,27<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 26,27">
 
 **The screen it ended on**, after: click at 40,27
 
