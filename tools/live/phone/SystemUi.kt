@@ -42,6 +42,7 @@ import androidx.work.WorkQuery
 import androidx.work.testing.WorkManagerTestInitHelper
 import java.util.concurrent.Executors
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
 import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
 import com.ffmathy.pooparazzi.phone.MainActivity
@@ -191,7 +192,15 @@ internal class SystemUi(
     private fun show(screen: Screen) {
         screens.remove(screen)
         screens += screen
-        if (screen == Screen.HOME) stopApp()
+        when (screen) {
+            // The shade is drawn over the app, which stays resumed, as on a phone.
+            Screen.SHADE -> Unit
+            // A dialog-like screen over the app (the permission prompt, the share sheet): the app pauses.
+            Screen.PERMISSION, Screen.SHARE -> pauseApp()
+            // Any other screen is another app's (the launcher, Mail, the system's settings): the app stops, and
+            // resumes when it comes back (its onResume: notifications allowed meanwhile are posted then).
+            else -> stopApp()
+        }
         draw()
     }
 
@@ -254,6 +263,13 @@ internal class SystemUi(
 
     private fun stopApp() {
         if (activity() != null) runCatching { moveApp(Lifecycle.State.CREATED) }.onFailure { problem("stopping the app", it) }
+    }
+
+    private fun pauseApp() {
+        val activity = activity() ?: return
+        if (activity is LifecycleOwner && activity.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) {
+            runCatching { moveApp(Lifecycle.State.STARTED) }.onFailure { problem("pausing the app", it) }
+        }
     }
 
     /**
@@ -338,7 +354,8 @@ internal class SystemUi(
         addView(dialog, FrameLayout.LayoutParams(dp(320), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
     }
 
-    private fun afterPrompt() = draw()
+    /** The prompt answered: the app, paused under it, resumes once nothing else covers it. */
+    private fun afterPrompt() = if (screens.isEmpty()) openApp(null) else draw()
 
     private fun shade(): View {
         val list = column(SHADE_BACKGROUND, padding = 12)
