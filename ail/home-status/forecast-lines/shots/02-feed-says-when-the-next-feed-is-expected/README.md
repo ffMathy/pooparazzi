@@ -1,6 +1,6 @@
 # ForecastLines · Feed says when the next feed is expected
 
-✅ **Holds.** After logging a feed at 2:41 AM with Just the time, Feed's second line reads "3h 00m", and the screen reader list says "next feed in about 3 hours, around 5:41 AM", which is exactly 3 hours from 2:41 AM.
+✅ **Holds.** Feed's second line reads "3h 00m", and the screen reader speaks "next feed in about 3 hours, around 10:49 AM", exactly 3 hours after the feed logged now at 7:49 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And it is spoken "next feed in about 3 hours, around" the time 3 hours from now
 **Test data**
 
 - typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”
-- feeds four days ago (Mon 21 Dec) at 8:00 AM and 11:00 AM
-- feeds three days ago (Tue 22 Dec) at 8:00 AM, 11:00 AM and 2:00 PM
-- feeds two days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM
-- a feed logged now (Fri 25 Dec, 2:41 AM) with Just the time
+- feeds at 8:00 AM and 11:00 AM four days ago (Mon 21 Dec)
+- feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago (Tue 22 Dec)
+- feeds at 8:00 AM, 11:00 AM and 2:00 PM two days ago (Wed 23 Dec)
+- a feed logged now (Fri 25 Dec, 7:49 AM) with Just the time
 
 **Steps** (11)
 
@@ -41,11 +41,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. 👁 watched, 6.2 s after click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.2 s after click at 359,712">
 
-6. 👁 watched, 8.2 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.2 s after click at 359,712">
+6. 👁 watched, 8.1 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.1 s after click at 359,712">
 
-7. 👁 watched, click at 86,553<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 86,553">
+7. 👁 watched, click at 85,553<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 85,553">
 
 8. after: click at 359,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">

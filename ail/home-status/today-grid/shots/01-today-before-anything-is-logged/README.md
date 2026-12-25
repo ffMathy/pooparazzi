@@ -1,6 +1,6 @@
 # TodayGrid · Today before anything is logged
 
-✅ **Holds.** On a new install (onboarding skipped, nothing logged, "No feeds yet"), Today on Home reads "0" feeds, "0" pee, "0" poop and "&lt;1m" sleep, and the screen reader panel reads "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep" (button).
+✅ **Holds.** On a new install's Home, Today reads "0" feeds, "0" pee, "0" poop and "&lt;1m" sleep, and the screen reader panel reads "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep" (followed by its role, button).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

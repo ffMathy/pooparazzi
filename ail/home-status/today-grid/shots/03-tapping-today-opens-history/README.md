@@ -1,6 +1,6 @@
 # TodayGrid · tapping Today opens History
 
-✅ **Holds.** On a new install, tapping Today on Home once opened the History screen (title "History") with the day header "Today · Fri 25 Dec", which is today's date (Friday 25 December 2026); the screen reader list also reads "History" and "Today · Fri 25 Dec".
+✅ **Holds.** On a new install, tapping Today on Home opened the "History" screen with the day header "Today · Fri 25 Dec", which is today's date (25 December 2026, a Friday). It shows 0 feeds, 0 pee, 0 poop, &lt;1m sleep and "Nothing logged on this day."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then History opens on "Today ·" and today's date
 
 **Test data**
 
-- a new US install with nothing logged, with the baby setup and the welcome tour skipped
+- a new install (New: US) with an empty Logs box and onboarding skipped, nothing logged
 
-**Steps** (14)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,11 +45,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, click at 288,23<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 288,23">
 
-9. 👁 watched, 1.1 s after click at 288,23<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 288,23">
+9. 👁 watched, 1.2 s after click at 288,23<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.2 s after click at 288,23">
 
-10. 👁 watched, 2.1 s after click at 288,23<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 288,23">
+10. 👁 watched, 2.2 s after click at 288,23<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.2 s after click at 288,23">
 
 11. 👁 watched, click at 150,430<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 150,430">
@@ -59,9 +59,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 13. 👁 watched, 2.1 s after click at 150,430<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click at 150,430">
-
-14. 👁 watched, 3.1 s after click at 150,430<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click at 150,430">
 
 **The screen it ended on**, after: click at 359,712
 
