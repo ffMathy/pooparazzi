@@ -236,7 +236,7 @@
       ]
     },
     "FirstRun": {
-      "key": "27d26cedc5110bcf3437e14a0628248c30351810bbac4b94933f3e15e6551b13",
+      "key": "a5338166be64518521d2c4f1c784104747b537fe52a4f499e7b428e28fe5d639",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -324,7 +324,7 @@
       ]
     },
     "Introduction": {
-      "key": "04751c17d61aff023abb43554d3c4e8a928ab52dd5d7bd50c9256877db3ecd25",
+      "key": "1082f7e908340b6d1fc0c35b537f1a6d80cda0d15a8e8c171c677a8fe29c6414",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -887,7 +887,7 @@
       ]
     },
     "YourBaby": {
-      "key": "0054d7a0ad3781409b2801793b5abd1a31d63287071ed7adce4e1c2ef2ad0339",
+      "key": "96590c5b9b732d581fdfaf7ca5f86c1fb68b93343df733db2d41c50415a63387",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",
