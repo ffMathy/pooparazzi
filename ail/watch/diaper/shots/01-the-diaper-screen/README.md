@@ -1,6 +1,6 @@
 # WatchDiaper · the diaper screen
 
-✅ **Holds.** After tapping the Diaper row on Main at 4:04, the screen reads "Diaper · 4:04 PM" over the Pee and Poop tiles, both "not checked", and Save, with no Colour or Texture. On the watched screens at 0.5 s and 0.7 s, Pee, Poop and Save were dimmed and read as disabled; Main was still showing at 0.3 s, and by 0.8 s all three were enabled, which fits a hold of about half a second from when the screen appeared.
+✅ **Holds.** Tapping the Diaper row on Main at 10:00 opened Diaper, titled "Diaper · 10:00 PM", over the Pee and Poop tiles, both unticked ("not checked"), and Save. No Colour or Texture is shown. On the watched screens at 0.5 s and 0.7 s after the tap, Pee, Poop and Save were dimmed and read as "disabled"; by 0.9 s all three were enabled. That fits the half-second hold, to within the 0.2 s between screens.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And there is no colour or texture yet, and for half a second nothing can be tapp
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (10)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,17 +40,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 0.7 s after click at 227,376<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.7 s after click at 227,376">
 
-7. 👁 watched, 0.8 s after click at 227,376<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.8 s after click at 227,376">
+7. 👁 watched, 0.9 s after click at 227,376<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.9 s after click at 227,376">
 
 8. 👁 watched, 1.1 s after click at 227,376<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 227,376">
-
-9. 👁 watched, 1.2 s after click at 227,376<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.2 s after click at 227,376">
-
-10. 👁 watched, 1.5 s after click at 227,376<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click at 227,376">
 
 **The screen it ended on**, after: click at 227,376
 

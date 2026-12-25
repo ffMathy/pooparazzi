@@ -1,6 +1,6 @@
 # WatchBottle · the bottle screen
 
-✅ **Holds.** After tapping Bottle on Feed type ("Feed · 3:58 PM"), the title read "Bottle · 3:58 PM" over Milk and Formula, neither chosen. Scrolled down, the amount reads "No amount", "0.5 fl oz less" is disabled while "0.5 fl oz more" is not, and the chips read 2, 3 and 4 fl oz with none chosen.
+✅ **Holds.** After one tap on Bottle from Feed type (Feed tapped at 9:54 PM), the title read "Bottle · 9:54 PM" over Milk and Formula, both with empty radio circles. The amount reads "No amount", "0.5 fl oz less" is dimmed and listed as "button, disabled", and the chips read 2, 3 and 4 fl oz with none highlighted or checked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
