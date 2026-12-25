@@ -7,15 +7,15 @@
       "file": "01-the-open-row-s-chart/final.png",
       "doc": "01-the-open-row-s-chart/README.md",
       "ok": true,
-      "why": "Poop's row is open. Its chart shows the scale \"2\", the dates \"25 Nov\" and \"24 Dec\", and the range name \"Last 30 days\". The legend reads \"Poop only 1.3\" and \"Pee + poop 0.0\". The screen reader list says \"Poop per day, 25 November to 24 December. Highest 2 on Thursday 24 December. Lowest 1 on Wednesday 23 December. Days before 22 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day.\" The phone's date is Fri 25 Dec, so the highest is yesterday and the lowest is two days ago. 22 December is the first counted day (3 of 30 days logged).",
+      "why": "Poop's open chart shows the scale \"2\", the dates \"25 Nov\" and \"24 Dec\", and the range's name \"Last 30 days\". Its legend reads \"Poop only 1.3\" and \"Pee + poop 0.0\". It is spoken \"Poop per day, 25 November to 24 December. Highest 2 on Thursday 24 December. Lowest 1 on Wednesday 23 December. Days before 22 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day.\" Now is Fri 25 Dec, so the highest is yesterday and the lowest is two days ago; 22 December is the first counted day (4 poops over 22-24 Dec = 1.3).",
       "data": [
         "typed “poop 4d 09:00; poop 3d 09:00; poop 2d 0…”",
-        "poop diapers at 9:00 AM on Mon 21, Tue 22, Wed 23 and Thu 24 December (the last four days, with the phone at Fri 25 December 03:19)",
-        "one more poop diaper at 1:00 PM on Thu 24 December (yesterday)"
+        "Poop diapers at 9:00 AM on Mon 21, Tue 22, Wed 23 and Thu 24 Dec (the last four days)",
+        "One more poop diaper at 1:00 PM on Thu 24 Dec (yesterday)"
       ],
       "steps": [
         {
-          "action": "type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,497",
+          "action": "type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,496",
           "file": "01-the-open-row-s-chart/step-01.png"
         },
         {
@@ -23,7 +23,7 @@
           "file": "01-the-open-row-s-chart/step-02.png"
         },
         {
-          "action": "type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,497",
+          "action": "type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,496",
           "file": "01-the-open-row-s-chart/step-03.png"
         },
         {
@@ -31,29 +31,8 @@
           "file": "01-the-open-row-s-chart/step-04.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
-          "file": "01-the-open-row-s-chart/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "6.2 s after click at 359,712",
-          "file": "01-the-open-row-s-chart/step-06.png",
-          "watched": true
-        },
-        {
           "action": "click at 247,27",
-          "file": "01-the-open-row-s-chart/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 247,27",
-          "file": "01-the-open-row-s-chart/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 247,27",
-          "file": "01-the-open-row-s-chart/step-09.png",
-          "watched": true
+          "file": "01-the-open-row-s-chart/step-05.png"
         }
       ]
     },
@@ -63,10 +42,10 @@
       "file": "02-pressing-a-bar-shows-its-day-value-and-k/final.png",
       "doc": "02-pressing-a-bar-shows-its-day-value-and-k/README.md",
       "ok": true,
-      "why": "The first press on yesterday's bar replaced the dates with \"Thu 24 Dec · 2\" and the legend read \"Poop only 2\" and \"Pee + poop 0\". The second press took them away: the dates \"25 Nov\" and \"24 Dec\" are back and the legend reads \"Poop only 1.3\" and \"Pee + poop 0.0\" again.",
+      "why": "Pressing yesterday's bar replaced the dates with \"Thu 24 Dec · 2\" and the legend read \"Poop only 2\" and \"Pee + poop 0\". Pressing the same bar again took them away: the chart shows \"25 Nov\" and \"24 Dec\" again, and the legend reads \"Poop only 1.3\" and \"Pee + poop 0.0\".",
       "data": [
-        "poop diapers at 9:00 AM on each of the last four days (21, 22, 23 and 24 December)",
-        "one more poop diaper at 1:00 PM yesterday (24 December)"
+        "poop diapers at 9:00 AM on 21, 22, 23 and 24 December (the last four days)",
+        "one more poop diaper at 1:00 PM on 24 December (yesterday)"
       ],
       "steps": [
         {
@@ -85,63 +64,52 @@
       "file": "03-feeds-chart-stacks-the-feed-types/final.png",
       "doc": "03-feeds-chart-stacks-the-feed-types/README.md",
       "ok": true,
-      "why": "After tapping Feeds, the row read \"3.3\" and the legend read \"Breast 1.0\", \"Bottle 1.0\", \"Food 0.3\" and \"Just the time 1.0\". The chart is spoken with \"Breast 1.0 a day. Bottle 1.0 a day. Food 0.3 a day. Just the time 1.0 a day.\" Pressing yesterday's bar shows \"Thu 24 Dec · 4\" and the legend \"Breast 1\", \"Bottle 1\", \"Food 1\" and \"Just the time 1\".",
+      "why": "Feeds reads \"3.3\". Before the press, the legend read \"Breast 1.0\", \"Bottle 1.0\", \"Food 0.3\" and \"Just the time 1.0\". The chart is spoken with \"Breast 1.0 a day. Bottle 1.0 a day. Food 0.3 a day. Just the time 1.0 a day.\" After pressing yesterday's bar, the readout is \"Thu 24 Dec · 4\" and the legend reads \"Breast 1\", \"Bottle 1\", \"Food 1\" and \"Just the time 1\".",
       "data": [
         "typed “breast 4d 07:00; bottle 4d 11:00; feed …”",
-        "Breast feeds at 7:00 AM on each of the last four days (21 to 24 Dec)",
-        "Bottle feeds at 11:00 AM on each of the last four days (21 to 24 Dec)",
-        "Feeds with Just the time at 3:00 PM on each of the last four days (21 to 24 Dec)",
-        "Food at 6:00 PM yesterday (Thu 24 Dec)"
+        "a Breast feed at 7:00 AM on each of the last four days (21 to 24 Dec)",
+        "a Bottle feed at 11:00 AM on each of the last four days (21 to 24 Dec)",
+        "a feed with Just the time at 3:00 PM on each of the last four days (21 to 24 Dec)",
+        "a Food feed at 6:00 PM yesterday (Thu 24 Dec)"
       ],
       "steps": [
         {
-          "action": "type “breast 4d 07:00; bottle 4d 11:00; feed …” at 630,489",
+          "action": "type “breast 4d 07:00; bottle 4d 11:00; feed …” at 630,490",
           "file": "03-feeds-chart-stacks-the-feed-types/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 358,712",
           "file": "03-feeds-chart-stacks-the-feed-types/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-03.png",
+          "action": "click at 957,497",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-03.png"
+        },
+        {
+          "action": "type “breast 4d 07:00; bottle 4d 11:00; feed …” at 630,490",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-04.png"
+        },
+        {
+          "action": "click at 358,712",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-05.png"
+        },
+        {
+          "action": "3.7 s after click at 358,712",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-06.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-04.png",
+          "action": "click at 247,26",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-07.png",
           "watched": true
         },
         {
-          "action": "click at 956,497",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "type “breast 4d 07:00; bottle 4d 11:00; feed …” at 630,497",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-06.png"
-        },
-        {
-          "action": "click at 359,712",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-07.png"
-        },
-        {
-          "action": "3.7 s after click at 359,712",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "click at 247,27",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,157",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-10.png"
+          "action": "click at 150,180",
+          "file": "03-feeds-chart-stacks-the-feed-types/step-08.png"
         },
         {
           "action": "click at 285,300",
-          "file": "03-feeds-chart-stacks-the-feed-types/step-11.png"
+          "file": "03-feeds-chart-stacks-the-feed-types/step-09.png"
         }
       ]
     },
@@ -151,11 +119,10 @@
       "file": "04-sleep-s-chart-stacks-night-and-day/final.png",
       "doc": "04-sleep-s-chart-stacks-night-and-day/README.md",
       "ok": true,
-      "why": "After opening Statistics and tapping Sleep, the Sleep row reads \"3h 30m\" and its chart's legend reads \"By night 2h 00m\" and \"By day 1h 30m\", with each bar stacked in two shades, night at the bottom and day above.",
+      "why": "With Statistics open and Sleep tapped, the Sleep row reads \"3h 30m\" and its chart's legend reads \"By night 2h 00m\" and \"By day 1h 30m\", with the bars stacked in two shades (night at the bottom, day on top).",
       "data": [
         "typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…”",
-        "a sleep from 12:00 PM to 1:30 PM on each of the last four days (Mon 21 to Thu 24 December)",
-        "a sleep from 9:00 PM to 11:00 PM on each of the last four days (Mon 21 to Thu 24 December)"
+        "Eight sleeps on a newly installed app (now Fri 25 Dec 08:29): 12:00 PM to 1:30 PM and 9:00 PM to 11:00 PM on each of the last four days, 21 to 24 December"
       ],
       "steps": [
         {
@@ -179,27 +146,12 @@
           "file": "04-sleep-s-chart-stacks-night-and-day/step-05.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "6.2 s after click at 359,712",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-07.png",
-          "watched": true
-        },
-        {
           "action": "click at 247,27",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-08.png",
-          "watched": true
+          "file": "04-sleep-s-chart-stacks-night-and-day/step-06.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-09.png"
-        },
-        {
-          "action": "click at 159,471",
-          "file": "04-sleep-s-chart-stacks-night-and-day/step-10.png"
+          "action": "click at 160,471",
+          "file": "04-sleep-s-chart-stacks-night-and-day/step-07.png"
         }
       ]
     },
@@ -209,11 +161,11 @@
       "file": "05-an-unusual-day-is-grey-and-left-out-of-t/final.png",
       "doc": "05-an-unusual-day-is-grey-and-left-out-of-t/README.md",
       "ok": true,
-      "why": "Sleep reads \"1h 30m\". The chart shows \"Unusual day\" with a grey bar, and the note \"Grey bars are days unlike the others, such as a half-logged day. They are left out of the average.\" The screen reader list included \"1 day unlike the others is left out of the average.\" Pressing yesterday's bar reads \"Thu 24 Dec · 5h 30m · Unusual\".",
+      "why": "Sleep reads \"1h 30m\". The chart shows the \"Unusual day\" legend and \"Grey bars are days unlike the others, such as a half-logged day. They are left out of the average.\", and yesterday's bar is grey. The TalkBack list, scrolled earlier, included \"1 day unlike the others is left out of the average.\" Pressing yesterday's bar replaced the dates with \"Thu 24 Dec · 5h 30m · Unusual\" (today in the app is Fri 25 Dec).",
       "data": [
         "typed “sleep 5d 12:00 to 5d 13:30; sleep 4d 12…”",
-        "sleeps from 12:00 PM to 1:30 PM on each of the last five days (20 to 24 December)",
-        "one more sleep from 3:00 PM to 7:00 PM yesterday (Thu 24 December)"
+        "five sleeps from 12:00 PM to 1:30 PM, one on each day from 20 to 24 December",
+        "one more sleep from 3:00 PM to 7:00 PM yesterday, 24 December"
       ],
       "steps": [
         {
@@ -221,7 +173,7 @@
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-01.png"
         },
         {
-          "action": "click at 956,497",
+          "action": "click at 957,497",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-02.png"
         },
         {
@@ -233,32 +185,38 @@
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-04.png"
         },
         {
+          "action": "3.7 s after click at 359,712",
+          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-05.png",
+          "watched": true
+        },
+        {
           "action": "click at 247,27",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-05.png"
+          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-06.png",
+          "watched": true
         },
         {
           "action": "wait 1.5 s",
-          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-06.png"
-        },
-        {
-          "action": "click at 160,471",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-07.png"
         },
         {
-          "action": "scroll down at 160,560",
+          "action": "click at 160,471",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-08.png"
         },
         {
-          "action": "scroll down at 650,150",
+          "action": "scroll down at 640,140",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-09.png"
         },
         {
-          "action": "scroll up at 160,300",
+          "action": "scroll up at 640,140",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-10.png"
         },
         {
-          "action": "click at 285,280",
+          "action": "scroll down at 160,350",
           "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-11.png"
+        },
+        {
+          "action": "click at 285,370",
+          "file": "05-an-unusual-day-is-grey-and-left-out-of-t/step-12.png"
         }
       ]
     }
