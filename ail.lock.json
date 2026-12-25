@@ -48,7 +48,7 @@
       ]
     },
     "Account": {
-      "key": "3ee5876c1a91cee185fa7d26831edd70311b87d94f0a627caea3e44e9fb0ac6a",
+      "key": "a5c9d13dfe7fb7313176b622a598b61256c7d1bdc5a2722139b25a30fc85754e",
       "tests": [
         "a build without a backup"
       ]
@@ -510,7 +510,7 @@
       ]
     },
     "SignIn": {
-      "key": "b6d1c0a5eb285b0fd38930e6cee0d2c18495c00fcd1c6b618259297d66263fc3",
+      "key": "ed627b10c60920f5a113b25c0e361652f6ef592af7f77001355a4757ae876b4d",
       "tests": [
         "the account screen signed out",
         "asking for a sign-in link",
@@ -774,7 +774,7 @@
       ]
     },
     "Welcome": {
-      "key": "e8d6bad3ef032c5b152fdb99bb0aa0f9ce14d4f418c3feb145de677ff41e54df",
+      "key": "3411acd04307589abedd6bf32a023b718103b7519141a93edcd788ec1b409383",
       "tests": [
         "the welcome on a first run with backup",
         "continuing without an account",
