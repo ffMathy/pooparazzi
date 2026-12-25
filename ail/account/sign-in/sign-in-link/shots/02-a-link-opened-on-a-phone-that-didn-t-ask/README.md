@@ -1,6 +1,6 @@
 # SignInLink · a link opened on a phone that didn't ask for it
 
-✅ **Holds.** On a new install showing the Welcome, opening the link another phone asked for showed the card with "To finish signing in, enter the email address the link was sent to.", the Email field and "Sign in". After typing parent@example.com and tapping "Sign in", the consent asks "Back up to Google Firebase?" and says "You're signed in as parent@example.com."
+✅ **Holds.** On a new install showing the Welcome, opening the link another phone asked for showed the card asking "To finish signing in, enter the email address the link was sent to." with the Email field and "Sign in". After typing parent@example.com and tapping "Sign in", the consent asks "Back up to Google Firebase?" and says "You're signed in as parent@example.com."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,8 +18,8 @@ Then the consent asks "Back up to Google Firebase?" for parent@example.com
 **Test data**
 
 - typed “parent@example.com”
-- a new install (New: US, with + backup) showing the Welcome
-- a sign-in link to parent@example.com asked for by another phone, through Mail's 'Ask for a sign-in link there'
+- a fresh US install with the backup build, on emptied Firebase emulators
+- a sign-in link to parent@example.com asked for by another phone, from the Mail screen
 
 **Steps** (7)
 
@@ -34,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 160,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,712">
 
-4. after: click at 135,390<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 135,390">
+4. after: click at 136,390<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 136,390">
 
 5. after: click at 159,247<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 159,247">

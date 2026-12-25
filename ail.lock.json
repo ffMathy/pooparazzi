@@ -93,7 +93,7 @@
       ]
     },
     "BackupConsent": {
-      "key": "9cfd05407e52e4e808d375020594443daf59b69b59682f9d05608f39482170b1",
+      "key": "cb062194204eb53bcc6701a9cdd59b3594171c7df4fab127a1fdea58a8944233",
       "tests": [
         "the consent after signing in",
         "not now signs out",
@@ -774,7 +774,7 @@
       ]
     },
     "Welcome": {
-      "key": "3411acd04307589abedd6bf32a023b718103b7519141a93edcd788ec1b409383",
+      "key": "797b08aca294c7234db2d082ac6ab382745df7173db65f16c0eff394bd078a9a",
       "tests": [
         "the welcome on a first run with backup",
         "continuing without an account",
