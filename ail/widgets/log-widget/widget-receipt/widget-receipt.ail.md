@@ -55,6 +55,8 @@ node WidgetReceipt : flow   level: 2-experience
       because every log can be taken back at once, as in the app (DESIGN_SPEC §1, §10.7)
     decide a second tap on the sleep button within two seconds changes nothing and the row says what is true ("Already asleep since …", "Already awake since …") for two seconds; the guard is each baby's own
       because a double tap must never toggle a sleep twice, and twins' widgets can be tapped one after the other (DESIGN_SPEC §4.4, §10.7; BABIES_AND_BACKUP §2.4)
+    decide the checks tap twice within two seconds with the live phone on real time
+      because on its stepped clock the second tap on a widget is lost while the first one's work is still finishing, and a phone's clock never stands still (seen driving it, 2026-12-25: real time shows "Already asleep since …", the stepped clock nothing)
     decide a sleep ended less than 60 seconds after it started is discarded, as in the app: "Sleep cancelled", with Undo
       because such sleeps are mis-taps (DESIGN_SPEC §4.4)
     decide the background opens the app on the receipt of the last widget log, where it can be nudged, edited or undone; with none, while a sleep runs, on that sleep's "Edit sleep" (as the Lamp opens it); else on Home
