@@ -1,6 +1,6 @@
 # WatchTime · moving a running sleep's start from main
 
-✅ **Holds.** Tapping Main's "Asleep 30m" title opened Time reading "Asleep" over 10:23 PM, the sleep's start. After one −5m it read "Asleep · −5m" over 10:18 PM, 35 minutes before the clock's 10:53. Done went back to Main, which now shows the title "Asleep 35m" (spoken "Asleep, 35 minutes, since 10:18 PM") and the sleep edge button "Woke up".
+✅ **Holds.** Tapping Main's "Asleep" title opened Time reading "Asleep" over 3:57 AM, the sleep's start (clock 4:27). After one tap on −5m it read "Asleep · −5m" over 3:52 AM, 35 minutes ago. After Done, Main is back with the title "Asleep 35m" (spoken "Asleep, 35 minutes, since 3:52 AM") and the sleep edge button reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,36 +16,35 @@ And Main is back with the title "Asleep" and the clock minutes since the moved s
 
 **Test data**
 
-- a fresh watch (New watch), with the clock in 0.85 s step mode
-- a sleep started on the watch at 10:53 PM, its start moved back 30 minutes to 10:23 PM through Logged's Time, with Logged then left to close
+- a running sleep on the watch, its start moved back from 4:17 AM to 3:57 AM through Time so that it started 30 minutes before the clock's 4:27 AM, with Logged closed
 
-**Steps** (24)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 572,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
+2. 👁 watched, 1.1 s after click at 840,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 1.1 s after click at 840,712">
 
-3. after: click at 841,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 841,712">
+3. 👁 watched, 2.1 s after click at 840,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 840,712">
 
-4. after: drag from 900,712 to 500,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: drag from 900,712 to 500,712">
+4. 👁 watched, click at 228,191<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 228,191">
 
-5. after: click at 912,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 912,712">
+5. after: click at 840,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 840,712">
 
-6. after: click at 950,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 950,712">
+6. 👁 watched, 0.6 s after click at 952,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 952,712">
 
-7. after: click at 950,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 950,712">
+7. 👁 watched, click at 155,324<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 155,324">
 
-8. after: click at 950,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 950,712">
+8. after: click at 952,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 952,712">
 
 9. after: click at 155,324<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 155,324">
@@ -56,45 +55,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 155,324<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 155,324">
 
-12. after: wait 1 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 1 s">
+12. after: click at 228,508<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 228,508">
 
-13. after: wait 1 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 1 s">
+13. after: click at 228,191<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 228,191">
 
-14. after: wait 1 s<br>
-   <img src="step-14.png" width="512" alt="step 14: after: wait 1 s">
+14. 👁 watched, 0.8 s after click at 952,712<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.8 s after click at 952,712">
 
-15. after: wait 1 s<br>
-   <img src="step-15.png" width="512" alt="step 15: after: wait 1 s">
+15. 👁 watched, click at 155,324<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, click at 155,324">
 
-16. after: click at 950,712<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 950,712">
+16. after: click at 952,712<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 952,712">
 
-17. after: click at 950,712<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click at 950,712">
-
-18. after: click at 950,712<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 950,712">
-
-19. after: click at 950,712<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click at 950,712">
-
-20. after: click at 950,712<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click at 950,712">
-
-21. after: click at 950,712<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 950,712">
-
-22. after: click at 950,712<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click at 950,712">
-
-23. after: click at 155,324<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click at 155,324">
-
-24. after: wait 1 s<br>
-   <img src="step-24.png" width="512" alt="step 24: after: wait 1 s">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click at 228,508
 
 <img src="final.png" width="512" alt="moving a running sleep's start from main: the final screen">

@@ -1,6 +1,6 @@
 # WatchFeed · swiping back from feed type logs nothing
 
-✅ **Holds.** From a freshly opened Feed type, Back (which the app's legend defines as "a swipe right") returned to Main, and the Feed row still reads "No feeds yet" (screen reader: "Feed. No feeds yet"). Caveat: the swipe was performed with the Back control, not a real finger swipe; an earlier mouse drag from 60,345 to 400,345 on Feed type acted as a tap and opened Bottle instead of going back.
+✅ **Holds.** From Feed type, opened by tapping the Feed row, the swipe right (made with the simulator's Back control, documented on screen as "Back: a swipe right") returned to Main: it shows the Feed, Diaper and Start sleep targets, and the Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet"). A raw mouse drag from 60,320 to 420,320 had not left Feed type before that, so the swipe was proven through the Back control only.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Main is back, and the Feed row still reads "No feeds yet"
 
 - a new watch with no feeds or diapers logged (New watch)
 
-**Steps** (7)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,17 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
-4. after: drag from 60,345 to 400,345<br>
-   <img src="step-04.png" width="512" alt="step 4: after: drag from 60,345 to 400,345">
-
-5. after: click at 75,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 75,712">
-
-6. after: click at 75,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">
-
-7. after: click at 227,271<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 227,271">
+4. after: drag from 60,320 to 420,320<br>
+   <img src="step-04.png" width="512" alt="step 4: after: drag from 60,320 to 420,320">
 
 **The screen it ended on**, after: click at 75,712
 
