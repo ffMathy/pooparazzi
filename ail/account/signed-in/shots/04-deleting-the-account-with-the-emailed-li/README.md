@@ -1,6 +1,6 @@
 # SignedIn · deleting the account with the emailed link
 
-✅ **Holds.** After one tap on "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account.", with Cancel and "Send again". Opening the emailed link in Mail on this phone left the Account screen signed out, with the Email field and "Email me a sign-in link" (seen in the earlier step). The backend now shows "Authentication › Users: No users.", so the account is deleted. Firestore still lists a families document with only createdBy and createdAt, which the scenario doesn't mention.
+✅ **Holds.** After tapping "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account.", with Cancel and "Send again". After opening the emailed link in the phone's Mail, the backend listed "No users.", so the account is deleted, and the Account screen is signed out, showing the Email field and "Email me a sign-in link".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,10 @@ Then the account is deleted from the backend, and the Account screen is signed o
 
 **Test data**
 
-- an account signed in by email as parent@example.com, with the backup on, deleted through the emailed link
+- an account signed in by email as parent@example.com on the local Firebase emulators, with the backup build
+- the deletion email sent to parent@example.com, whose link was opened in the phone's Mail
 
-**Steps** (7)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,6 +45,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 161,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 161,712">
 
-**The screen it ended on**, after: click at 194,390
+8. after: click at 194,390<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 194,390">
+
+9. after: click at 161,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 161,712">
+
+**The screen it ended on**, after: click at 72,390
 
 <img src="final.png" width="512" alt="deleting the account with the emailed link: the final screen">
