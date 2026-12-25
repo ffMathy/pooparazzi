@@ -1,6 +1,6 @@
 # Feeds · opening the Feed sheet
 
-✅ **Holds.** After one tap on Feed from Home with nothing logged ("No feeds yet"), the sheet "Feed" is open over 1:10 PM with Cancel. It offers −15m, −10m and −5m as enabled buttons and +5m dimmed, which the screen reader list showed as disabled when scrolled. The rows are Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food and Just the time.
+✅ **Holds.** After tapping Feed on Home (awake, "No feeds yet"), the sheet "Feed" opened over the time 7:06 PM, with Cancel. It shows −15m, −10m, −5m and +5m, with +5m dimmed and read by TalkBack as "5 minutes later · button, disabled". It offers Breast "Then the sides, if you like", Bottle "Then milk or formula and the amount, if you like", Food and Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -29,15 +29,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 160,429<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: wait 2 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 2 s">
+3. after: click at 288,23<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 86,553<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 86,553">
+4. after: click at 85,553<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
 
-5. after: scroll down at 600,130<br>
-   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 600,130">
+5. after: scroll down at 160,620<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 160,620">
 
-**The screen it ended on**, after: scroll up at 600,130
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="opening the Feed sheet: the final screen">
