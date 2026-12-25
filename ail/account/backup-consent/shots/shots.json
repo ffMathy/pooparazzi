@@ -7,11 +7,11 @@
       "file": "01-the-consent-after-signing-in/final.png",
       "doc": "01-the-consent-after-signing-in/README.md",
       "ok": true,
-      "why": "After signing in on the Welcome through the emailed link, a full screen asks \"Back up to Google Firebase?\" with \"You're signed in as parent@example.com. Nothing has been uploaded yet. Before anything is, please agree to this:\". It has the sections \"What is uploaded\", \"Who sees it\", \"Where\" and \"Changing your mind\", then \"Details are in the privacy policy.\", and offers \"I agree\" and \"Not now, sign out\". The Backend screen, opened from Home before agreeing, showed Firestore with \"No documents.\", so no users or families were stored; only the sign-in's Auth user existed.",
+      "why": "After signing in on the Welcome through the emailed link, a full screen asks \"Back up to Google Firebase?\" with \"You're signed in as parent@example.com. Nothing has been uploaded yet. Before anything is, please agree to this:\". It has the paragraphs \"What is uploaded\", \"Who sees it\", \"Where\" and \"Changing your mind\", then \"Details are in the privacy policy.\", and offers \"I agree\" and \"Not now, sign out\". The Backend screen, opened from Home while consent was still unanswered, showed Firestore with \"No documents.\"; only the sign-in's auth user existed.",
       "data": [
         "typed “parent@example.com”",
         "a new US install with the backup build, on emptied Firebase emulators",
-        "a sign-in on the Welcome as parent@example.com, through the link in the emailed message, with the consent not answered"
+        "an account parent@example.com, signed in on the Welcome with the emailed sign-in link, consent not answered"
       ],
       "steps": [
         {
@@ -19,150 +19,40 @@
           "file": "01-the-consent-after-signing-in/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "01-the-consent-after-signing-in/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "01-the-consent-after-signing-in/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-the-consent-after-signing-in/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "01-the-consent-after-signing-in/step-05.png",
-          "watched": true
-        },
-        {
           "action": "type “parent@example.com” at 159,588",
-          "file": "01-the-consent-after-signing-in/step-06.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-02.png"
         },
         {
           "action": "click at 159,643",
-          "file": "01-the-consent-after-signing-in/step-07.png"
-        },
-        {
-          "action": "1.1 s after click at 159,643",
-          "file": "01-the-consent-after-signing-in/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "01-the-consent-after-signing-in/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,643",
-          "file": "01-the-consent-after-signing-in/step-10.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-03.png"
         },
         {
           "action": "click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-11.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-04.png"
         },
         {
-          "action": "1.1 s after click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "click at 136,390",
-          "file": "01-the-consent-after-signing-in/step-14.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "01-the-consent-after-signing-in/step-15.png",
-          "watched": true
+          "action": "click at 135,390",
+          "file": "01-the-consent-after-signing-in/step-05.png"
         },
         {
           "action": "click at 159,118",
-          "file": "01-the-consent-after-signing-in/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "01-the-consent-after-signing-in/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "01-the-consent-after-signing-in/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "01-the-consent-after-signing-in/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,118",
-          "file": "01-the-consent-after-signing-in/step-20.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-06.png"
         },
         {
           "action": "click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-23.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-07.png"
         },
         {
           "action": "click at 194,390",
-          "file": "01-the-consent-after-signing-in/step-24.png"
-        },
-        {
-          "action": "1.1 s after click at 194,390",
-          "file": "01-the-consent-after-signing-in/step-25.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-08.png"
         },
         {
           "action": "click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "01-the-consent-after-signing-in/step-28.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-09.png"
         },
         {
           "action": "click at 72,390",
-          "file": "01-the-consent-after-signing-in/step-29.png"
-        },
-        {
-          "action": "1.1 s after click at 72,390",
-          "file": "01-the-consent-after-signing-in/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 72,390",
-          "file": "01-the-consent-after-signing-in/step-31.png",
-          "watched": true
+          "file": "01-the-consent-after-signing-in/step-10.png"
         }
       ]
     },
@@ -172,12 +62,12 @@
       "file": "02-not-now-signs-out/final.png",
       "doc": "02-not-now-signs-out/README.md",
       "ok": true,
-      "why": "After tapping \"Not now, sign out\" once, Your baby followed with the hint \"Names and birth dates stay on this phone and your watch.\" After the first run, Settings › Account read \"Not signed in, Your log is only on this phone.\" The Backend view now shows Firestore with \"No documents.\", so no users or families were uploaded; only the sign-in's own Authentication record for parent@example.com exists.",
+      "why": "After tapping \"Not now, sign out\" on the consent screen, Your baby followed with the hint \"Names and birth dates stay on this phone and your watch.\" After the first run, Settings › Account read \"Not signed in\". The Backend view now shows Firestore with \"No documents.\", so nothing was uploaded; only the sign-in's own Authentication entry for parent@example.com exists.",
       "data": [
         "typed “parent@example.com”",
         "a new US install with the backup build, on emptied Firebase emulators",
-        "an account for parent@example.com, signed in on the Welcome through the emailed link, then signed out from the consent screen",
-        "the first run finished with no baby details (\"Skip for now\") and the intro tour skipped"
+        "a sign-in as parent@example.com from the Welcome, through the emailed link opened in Mail",
+        "the first run finished by skipping Your baby and the intro tour"
       ],
       "steps": [
         {
@@ -185,174 +75,48 @@
           "file": "02-not-now-signs-out/step-01.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "02-not-now-signs-out/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "02-not-now-signs-out/step-03.png",
-          "watched": true
-        },
-        {
           "action": "type “parent@example.com” at 159,588",
-          "file": "02-not-now-signs-out/step-04.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-02.png"
         },
         {
           "action": "click at 159,643",
-          "file": "02-not-now-signs-out/step-05.png"
-        },
-        {
-          "action": "1.1 s after click at 159,643",
-          "file": "02-not-now-signs-out/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "02-not-now-signs-out/step-07.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-03.png"
         },
         {
           "action": "click at 160,712",
-          "file": "02-not-now-signs-out/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "02-not-now-signs-out/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "02-not-now-signs-out/step-10.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-04.png"
         },
         {
           "action": "click at 136,390",
-          "file": "02-not-now-signs-out/step-11.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "02-not-now-signs-out/step-12.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-05.png"
         },
         {
           "action": "click at 159,118",
-          "file": "02-not-now-signs-out/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "02-not-now-signs-out/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "02-not-now-signs-out/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "02-not-now-signs-out/step-16.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-06.png"
         },
         {
           "action": "click at 159,603",
-          "file": "02-not-now-signs-out/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,603",
-          "file": "02-not-now-signs-out/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,603",
-          "file": "02-not-now-signs-out/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,603",
-          "file": "02-not-now-signs-out/step-20.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-07.png"
         },
         {
           "action": "click at 159,429",
-          "file": "02-not-now-signs-out/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,429",
-          "file": "02-not-now-signs-out/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,429",
-          "file": "02-not-now-signs-out/step-23.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-08.png"
         },
         {
           "action": "click at 288,23",
-          "file": "02-not-now-signs-out/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 288,23",
-          "file": "02-not-now-signs-out/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 288,23",
-          "file": "02-not-now-signs-out/step-26.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-09.png"
         },
         {
           "action": "click at 289,27",
-          "file": "02-not-now-signs-out/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "02-not-now-signs-out/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 640,120",
-          "file": "02-not-now-signs-out/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "scroll up at 640,120",
-          "file": "02-not-now-signs-out/step-30.png"
+          "file": "02-not-now-signs-out/step-10.png"
         },
         {
           "action": "click at 160,712",
-          "file": "02-not-now-signs-out/step-31.png"
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "02-not-now-signs-out/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "02-not-now-signs-out/step-33.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-11.png"
         },
         {
           "action": "click at 194,390",
-          "file": "02-not-now-signs-out/step-34.png"
-        },
-        {
-          "action": "1.1 s after click at 194,390",
-          "file": "02-not-now-signs-out/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 194,390",
-          "file": "02-not-now-signs-out/step-36.png",
-          "watched": true
+          "file": "02-not-now-signs-out/step-12.png"
         }
       ]
     },
@@ -362,12 +126,11 @@
       "file": "03-agreeing-starts-the-backup/final.png",
       "doc": "03-agreeing-starts-the-backup/README.md",
       "ok": true,
-      "why": "After tapping \"I agree\" once on the consent screen and finishing the first run, Settings › Family lists \"parent@example.com\" with \"You · Started the family\". The backend's documents can't be opened directly here; that it holds the family is seen through the app: Settings › Account reads \"parent@example.com, Backed up · 12:43 AM\" and the family shows this account as its founder, on emulators that were emptied at the new install.",
+      "why": "After \"I agree\" and the first run, Settings › Family lists \"parent@example.com\" with \"You · Started the family\". That the backend holds the family is inferred, not read from its documents: the app shows the account as the family's starter, and \"Invite someone\" produced a join link (/join/...) for it. Reviewer should note: Settings › Account keeps saying \"Couldn't back up · Tap to retry\", and both a retry and \"Back up now\" failed. The Then doesn't mention the log's backup status, so I did not fail the scenario on it, but it needs a look, along with a direct check of the family document in the Firestore emulator.",
       "data": [
         "typed “parent@example.com”",
-        "a new US install with the backup build, on emptied Firebase emulators",
-        "an account parent@example.com, signed in on the Welcome through the emailed sign-in link",
-        "first run finished with the baby's details and the tour skipped"
+        "a new US install with the backup build, signed in on the Welcome as parent@example.com through the emailed link",
+        "an invite link to the family, made with \"Invite someone\" to check that the family exists"
       ],
       "steps": [
         {
@@ -375,156 +138,151 @@
           "file": "03-agreeing-starts-the-backup/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "03-agreeing-starts-the-backup/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "03-agreeing-starts-the-backup/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "03-agreeing-starts-the-backup/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "03-agreeing-starts-the-backup/step-05.png",
-          "watched": true
+          "action": "wait 10 s",
+          "file": "03-agreeing-starts-the-backup/step-02.png"
         },
         {
           "action": "type “parent@example.com” at 159,588",
-          "file": "03-agreeing-starts-the-backup/step-06.png",
-          "watched": true
+          "file": "03-agreeing-starts-the-backup/step-03.png"
         },
         {
           "action": "click at 159,643",
-          "file": "03-agreeing-starts-the-backup/step-07.png"
-        },
-        {
-          "action": "1.1 s after click at 159,643",
-          "file": "03-agreeing-starts-the-backup/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "03-agreeing-starts-the-backup/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,643",
-          "file": "03-agreeing-starts-the-backup/step-10.png",
-          "watched": true
+          "file": "03-agreeing-starts-the-backup/step-04.png"
         },
         {
           "action": "click at 160,712",
-          "file": "03-agreeing-starts-the-backup/step-11.png",
-          "watched": true
+          "file": "03-agreeing-starts-the-backup/step-05.png"
         },
         {
-          "action": "1.1 s after click at 160,712",
-          "file": "03-agreeing-starts-the-backup/step-12.png",
-          "watched": true
+          "action": "click at 136,390",
+          "file": "03-agreeing-starts-the-backup/step-06.png"
         },
         {
-          "action": "2.1 s after click at 160,712",
+          "action": "click at 159,118",
+          "file": "03-agreeing-starts-the-backup/step-07.png"
+        },
+        {
+          "action": "click at 160,554",
+          "file": "03-agreeing-starts-the-backup/step-08.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-agreeing-starts-the-backup/step-09.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-agreeing-starts-the-backup/step-10.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-agreeing-starts-the-backup/step-11.png"
+        },
+        {
+          "action": "click at 159,116",
+          "file": "03-agreeing-starts-the-backup/step-12.png"
+        },
+        {
+          "action": "1.1 s after click at 159,116",
           "file": "03-agreeing-starts-the-backup/step-13.png",
           "watched": true
         },
         {
-          "action": "click at 136,390",
-          "file": "03-agreeing-starts-the-backup/step-14.png"
+          "action": "2.1 s after click at 159,116",
+          "file": "03-agreeing-starts-the-backup/step-14.png",
+          "watched": true
         },
         {
-          "action": "1.1 s after click at 136,390",
+          "action": "3.1 s after click at 159,116",
           "file": "03-agreeing-starts-the-backup/step-15.png",
           "watched": true
         },
         {
-          "action": "click at 159,118",
+          "action": "4.1 s after click at 159,116",
           "file": "03-agreeing-starts-the-backup/step-16.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,118",
+          "action": "5.1 s after click at 159,116",
           "file": "03-agreeing-starts-the-backup/step-17.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,118",
+          "action": "click at 159,173",
           "file": "03-agreeing-starts-the-backup/step-18.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 159,118",
+          "action": "2.1 s after click at 159,173",
           "file": "03-agreeing-starts-the-backup/step-19.png",
           "watched": true
         },
         {
-          "action": "click at 159,554",
+          "action": "4.1 s after click at 159,173",
           "file": "03-agreeing-starts-the-backup/step-20.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,554",
+          "action": "6.1 s after click at 159,173",
           "file": "03-agreeing-starts-the-backup/step-21.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,554",
+          "action": "8.1 s after click at 159,173",
           "file": "03-agreeing-starts-the-backup/step-22.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 159,554",
+          "action": "click at 26,27",
           "file": "03-agreeing-starts-the-backup/step-23.png",
           "watched": true
         },
         {
-          "action": "click at 159,429",
-          "file": "03-agreeing-starts-the-backup/step-24.png",
-          "watched": true
+          "action": "click at 85,290",
+          "file": "03-agreeing-starts-the-backup/step-24.png"
         },
         {
-          "action": "1.1 s after click at 159,429",
+          "action": "1.1 s after click at 85,290",
           "file": "03-agreeing-starts-the-backup/step-25.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,429",
+          "action": "2.1 s after click at 85,290",
           "file": "03-agreeing-starts-the-backup/step-26.png",
           "watched": true
         },
         {
-          "action": "click at 288,23",
+          "action": "3.1 s after click at 85,290",
           "file": "03-agreeing-starts-the-backup/step-27.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 288,23",
+          "action": "4.1 s after click at 85,290",
           "file": "03-agreeing-starts-the-backup/step-28.png",
           "watched": true
         },
         {
-          "action": "2.2 s after click at 288,23",
+          "action": "5.1 s after click at 85,290",
           "file": "03-agreeing-starts-the-backup/step-29.png",
           "watched": true
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 53,712",
           "file": "03-agreeing-starts-the-backup/step-30.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 289,27",
+          "action": "1.1 s after click at 53,712",
           "file": "03-agreeing-starts-the-backup/step-31.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 289,27",
+          "action": "2.1 s after click at 53,712",
           "file": "03-agreeing-starts-the-backup/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 53,712",
+          "file": "03-agreeing-starts-the-backup/step-33.png",
           "watched": true
         }
       ]

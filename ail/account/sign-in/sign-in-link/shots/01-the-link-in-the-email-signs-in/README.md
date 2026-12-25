@@ -1,6 +1,6 @@
 # SignInLink · the link in the email signs in
 
-✅ **Holds.** Opening the email's link on this phone brought up the consent "Back up to Google Firebase?" for parent@example.com. After "I agree" the app showed Home, its cloud icon spoken "Backed up · 12:35 AM" (the time of the backup, in the US 12-hour format). Settings › Account's row now reads "parent@example.com" over "Backed up · 12:35 AM".
+✅ **Holds.** Opening the emailed link on this phone showed the consent "Back up to Google Firebase?" for parent@example.com. After "I agree" (and skipping Your baby and the intro), Home showed its cloud icon spoken "Backed up · 5:48 AM", and Settings › Account's row now reads "parent@example.com" over "Backed up · 5:48 AM" (the time of the backup, in the US phone's 12-hour format).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,78 +17,51 @@ And after "I agree", Home, its cloud icon spoken "Backed up · 14:31" (the time 
 **Test data**
 
 - typed “parent@example.com”
-- a fresh US install with backup on the Firebase emulators, with no account and no baby set up
-- a sign-in link sent to parent@example.com from Settings › Account, opened from the phone's Mail
+- a new US install with the backup build on emptied Firebase emulators
+- a sign-in link requested from the Welcome for parent@example.com, opened from the phone's Mail
 
-**Steps** (22)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. 👁 watched, 3.6 s after click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.6 s after click at 359,712">
+2. after: click at 604,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 604,712">
 
-3. 👁 watched, click at 159,337<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, click at 159,337">
+3. after: click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
-4. after: click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 359,712">
+4. after: wait 10 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 10 s">
 
-5. after: click at 159,429<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,429">
+5. after: type “parent@example.com” at 159,588<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “parent@example.com” at 159,588">
 
-6. after: click at 288,23<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 288,23">
+6. after: click at 159,643<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,643">
 
-7. after: click at 289,27<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 289,27">
+7. after: click at 160,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 160,712">
 
-8. after: click at 150,124<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 150,124">
+8. after: click at 136,390<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 136,390">
 
-9. after: type “parent@example.com” at 159,331<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “parent@example.com” at 159,331">
+9. after: click at 159,118<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 159,118">
 
-10. after: click at 159,386<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 159,386">
+10. after: click at 160,554<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 160,554">
 
-11. after: click at 160,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 160,712">
+11. after: click at 160,429<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 160,429">
 
-12. after: click at 136,390<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 136,390">
+12. after: click at 288,23<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 288,23">
 
-13. 👁 watched, 1.1 s after click at 159,118<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 159,118">
-
-14. 👁 watched, 2.1 s after click at 159,118<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click at 159,118">
-
-15. 👁 watched, 3.1 s after click at 159,118<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3.1 s after click at 159,118">
-
-16. 👁 watched, click at 159,554<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, click at 159,554">
-
-17. 👁 watched, 1.1 s after click at 159,554<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.1 s after click at 159,554">
-
-18. 👁 watched, 2.1 s after click at 159,554<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.1 s after click at 159,554">
-
-19. 👁 watched, 3.1 s after click at 159,554<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.1 s after click at 159,554">
-
-20. 👁 watched, 4.1 s after click at 159,554<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 4.1 s after click at 159,554">
-
-21. 👁 watched, click at 289,27<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, click at 289,27">
-
-22. after: click at 159,118<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click at 159,118">
+13. after: click at 289,26<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 289,26">
 
 **The screen it ended on**, after: wait 1.5 s
 

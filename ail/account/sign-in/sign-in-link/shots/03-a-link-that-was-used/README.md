@@ -1,6 +1,6 @@
 # SignInLink · a link that was used
 
-✅ **Holds.** Opening the already used link after signing out showed the Account screen asking "To finish signing in, enter the email address the link was sent to." After typing parent@example.com and tapping "Sign in", it says "That link has expired or was already used. Send a new one." under the Email field.
+✅ **Holds.** Reopening the used link after signing out showed the Account screen asking "To finish signing in, enter the email address the link was sent to." After typing parent@example.com and tapping "Sign in", it says "That link has expired or was already used. Send a new one." under the Email field.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,8 +18,8 @@ Then it says "That link has expired or was already used. Send a new one."
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with backup, signed in as parent@example.com with an emailed sign-in link, consent agreed, then signed out
-- the same sign-in link in Mail, opened a second time after signing out
+- a new install (US, with backup) that asked for a sign-in link for parent@example.com from the Welcome
+- the account parent@example.com, signed in with that link from Mail, consent agreed, then signed out in Settings › Account
 
 **Steps** (17)
 
@@ -55,11 +55,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 288,23<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 288,23">
 
-11. after: click at 289,27<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 289,27">
+11. after: click at 289,26<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 289,26">
 
-12. after: click at 159,116<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 159,116">
+12. after: click at 150,116<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 150,116">
 
 13. after: click at 159,229<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 159,229">

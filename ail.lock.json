@@ -93,7 +93,7 @@
       ]
     },
     "BackupConsent": {
-      "key": "8ffe3f983cd886566e598523bbf3a864cf5e0ee3bd89dfa6752b442d28f732c0",
+      "key": "9cfd05407e52e4e808d375020594443daf59b69b59682f9d05608f39482170b1",
       "tests": [
         "the consent after signing in",
         "not now signs out",
@@ -501,7 +501,7 @@
       ]
     },
     "SignedIn": {
-      "key": "ad12df3858c32a3873fa574160a00034525bbbb7a65fa815844ab3ee1d067e04",
+      "key": "e4af3110059f509544f6dc3c5a9a65765b4e196f90038a3a5ef7b8fc681753bd",
       "tests": [
         "the account screen signed in",
         "signing out",
@@ -518,7 +518,7 @@
       ]
     },
     "SignInLink": {
-      "key": "ef098f4fb5bd64dbec3b2cc8c63d80de9dbe01ad27830109b539f45227390c53",
+      "key": "f4080e1ba13a9f02de81c91143c725b98527d00909af3d1b528a093e70f1a57d",
       "tests": [
         "the link in the email signs in",
         "a link opened on a phone that didn't ask for it",

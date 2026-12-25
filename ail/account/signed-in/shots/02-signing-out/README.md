@@ -16,9 +16,9 @@ And Settings › Account's row reads "Not signed in"
 
 **Test data**
 
-- an account signed in by email as parent@example.com on the Firebase emulators, then signed out
+- an account signed in by email as parent@example.com on the build with a backup (Firebase emulators)
 
-**Steps** (3)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,9 +28,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 159,229<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 159,229">
 
-3. after: click at 26,27<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 26,27">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 26,27
 
 <img src="final.png" width="512" alt="signing out: the final screen">

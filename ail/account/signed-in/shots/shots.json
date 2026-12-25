@@ -7,65 +7,44 @@
       "file": "01-the-account-screen-signed-in/final.png",
       "doc": "01-the-account-screen-signed-in/README.md",
       "ok": true,
-      "why": "Opened from Settings › Account, the screen reads \"Signed in as\", \"parent@example.com\" and \"Backed up · 12:44 AM\" (the time of the backup just made, in the US phone's 12-hour format), with \"Back up now\", \"Sign out\" and \"Delete account…\", and the hint \"Signing out keeps the log on this phone.\"",
+      "why": "Opened from Settings › Account, the screen reads \"Signed in as\", \"parent@example.com\" and \"Backed up · 5:51 AM\" (the backup's time, in the US phone's 12-hour format), with \"Back up now\", \"Sign out\" and \"Delete account…\", and the hint \"Signing out keeps the log on this phone.\"",
       "data": [
         "typed “parent@example.com”",
-        "a fresh US phone with the backup build, on the emptied Firebase emulators",
-        "an account signed in by the emailed link as parent@example.com, agreed to the backup, and backed up at 12:44 AM",
-        "no baby added (the baby step was skipped)"
+        "an email account parent@example.com, signed in with the link from the phone's Mail",
+        "agreement to the backup given on the consent screen, followed by a backup at 5:51 AM"
       ],
       "steps": [
         {
-          "action": "click at 605,712",
+          "action": "type “parent@example.com” at 159,331",
           "file": "01-the-account-screen-signed-in/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 159,386",
           "file": "01-the-account-screen-signed-in/step-02.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 160,712",
           "file": "01-the-account-screen-signed-in/step-03.png"
         },
         {
-          "action": "type “parent@example.com” at 159,588",
+          "action": "click at 136,390",
           "file": "01-the-account-screen-signed-in/step-04.png"
         },
         {
-          "action": "click at 159,643",
+          "action": "click at 159,118",
           "file": "01-the-account-screen-signed-in/step-05.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 159,554",
           "file": "01-the-account-screen-signed-in/step-06.png"
         },
         {
-          "action": "click at 136,390",
+          "action": "click at 289,27",
           "file": "01-the-account-screen-signed-in/step-07.png"
         },
         {
-          "action": "click at 159,118",
-          "file": "01-the-account-screen-signed-in/step-08.png"
-        },
-        {
-          "action": "click at 160,554",
-          "file": "01-the-account-screen-signed-in/step-09.png"
-        },
-        {
-          "action": "click at 160,429",
-          "file": "01-the-account-screen-signed-in/step-10.png"
-        },
-        {
-          "action": "click at 288,23",
-          "file": "01-the-account-screen-signed-in/step-11.png"
-        },
-        {
-          "action": "click at 289,27",
-          "file": "01-the-account-screen-signed-in/step-12.png"
-        },
-        {
           "action": "click at 159,116",
-          "file": "01-the-account-screen-signed-in/step-13.png"
+          "file": "01-the-account-screen-signed-in/step-08.png"
         }
       ]
     },
@@ -77,7 +56,7 @@
       "ok": true,
       "why": "After tapping \"Sign out\" once, the Account screen was signed out, showing the Email field and \"Email me a sign-in link\". Back in Settings, the Account row reads \"Not signed in\" (\"Your log is only on this phone. Sign in to back it up.\").",
       "data": [
-        "an account signed in by email as parent@example.com on the Firebase emulators, then signed out"
+        "an account signed in by email as parent@example.com on the build with a backup (Firebase emulators)"
       ],
       "steps": [
         {
@@ -87,10 +66,6 @@
         {
           "action": "click at 26,27",
           "file": "02-signing-out/step-02.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-signing-out/step-03.png"
         }
       ]
     },
@@ -100,50 +75,50 @@
       "file": "03-deleting-the-account-asks-first/final.png",
       "doc": "03-deleting-the-account-asks-first/README.md",
       "ok": true,
-      "why": "Tapping \"Delete account…\" opened \"Delete account?\" in place on the Account screen, with the body text, \"We'll email you a link to confirm. Open it on this phone.\", Cancel and \"Email me a link\" as the spec words them. After tapping Cancel the confirmation closed, and \"Delete account…\" is back under \"Back up now\", \"Sign out\" and the hint, still signed in as parent@example.com.",
+      "why": "Tapping \"Delete account…\" showed \"Delete account?\" in place, with the body text, \"We'll email you a link to confirm. Open it on this phone.\", Cancel and \"Email me a link\" as the spec states. After tapping Cancel the confirmation is gone and \"Delete account…\" is back under \"Back up now\" and \"Sign out\", still signed in as parent@example.com.",
       "data": [
         "typed “parent@example.com”",
-        "an account signed in by emailed link as parent@example.com, agreed to the backup and backed up (12:46 AM)"
+        "an account signed in by the emailed link as parent@example.com, agreed to the backup and backed up"
       ],
       "steps": [
         {
-          "action": "click at 159,124",
+          "action": "click at 158,124",
           "file": "03-deleting-the-account-asks-first/step-01.png"
         },
         {
-          "action": "type “parent@example.com” at 159,331",
+          "action": "wait 1.5 s",
           "file": "03-deleting-the-account-asks-first/step-02.png"
         },
         {
-          "action": "click at 159,386",
+          "action": "type “parent@example.com” at 158,331",
           "file": "03-deleting-the-account-asks-first/step-03.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 159,386",
           "file": "03-deleting-the-account-asks-first/step-04.png"
         },
         {
-          "action": "click at 136,390",
+          "action": "click at 160,712",
           "file": "03-deleting-the-account-asks-first/step-05.png"
         },
         {
-          "action": "click at 159,118",
+          "action": "click at 136,390",
           "file": "03-deleting-the-account-asks-first/step-06.png"
         },
         {
-          "action": "click at 159,554",
+          "action": "click at 158,118",
           "file": "03-deleting-the-account-asks-first/step-07.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 159,554",
           "file": "03-deleting-the-account-asks-first/step-08.png"
         },
         {
-          "action": "click at 159,116",
+          "action": "click at 289,27",
           "file": "03-deleting-the-account-asks-first/step-09.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 158,116",
           "file": "03-deleting-the-account-asks-first/step-10.png"
         },
         {
@@ -151,7 +126,7 @@
           "file": "03-deleting-the-account-asks-first/step-11.png"
         },
         {
-          "action": "click at 143,492",
+          "action": "click at 142,492",
           "file": "03-deleting-the-account-asks-first/step-12.png"
         }
       ]
@@ -162,9 +137,9 @@
       "file": "04-deleting-the-account-with-the-emailed-li/final.png",
       "doc": "04-deleting-the-account-with-the-emailed-li/README.md",
       "ok": true,
-      "why": "After tapping \"Email me a link\" the confirmation read \"Check your email. Tapping the link in it on this phone deletes your account.\" with Cancel and \"Send again\". After opening the emailed link in Mail, the backend's Authentication > Users says \"No users.\", and the Account screen is signed out, showing the Email field and \"Email me a sign-in link\".",
+      "why": "After one tap on \"Email me a link\" the confirmation read \"Check your email. Tapping the link in it on this phone deletes your account.\", with Cancel and \"Send again\". Opening the emailed link in Mail on this phone left the Account screen signed out, with the Email field and \"Email me a sign-in link\" (seen in the earlier step). The backend now shows \"Authentication › Users: No users.\", so the account is deleted. Firestore still lists a families document with only createdBy and createdAt, which the scenario doesn't mention.",
       "data": [
-        "an account signed in by email as parent@example.com on the local Firebase emulators, deleted by the emailed link"
+        "an account signed in by email as parent@example.com, with the backup on, deleted through the emailed link"
       ],
       "steps": [
         {
@@ -176,7 +151,7 @@
           "file": "04-deleting-the-account-with-the-emailed-li/step-02.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 161,712",
           "file": "04-deleting-the-account-with-the-emailed-li/step-03.png"
         },
         {
@@ -188,20 +163,12 @@
           "file": "04-deleting-the-account-with-the-emailed-li/step-05.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 161,712",
           "file": "04-deleting-the-account-with-the-emailed-li/step-06.png"
         },
         {
           "action": "click at 194,390",
           "file": "04-deleting-the-account-with-the-emailed-li/step-07.png"
-        },
-        {
-          "action": "click at 160,712",
-          "file": "04-deleting-the-account-with-the-emailed-li/step-08.png"
-        },
-        {
-          "action": "click at 72,390",
-          "file": "04-deleting-the-account-with-the-emailed-li/step-09.png"
         }
       ]
     }
