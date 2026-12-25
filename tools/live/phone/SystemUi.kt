@@ -35,6 +35,7 @@ import android.content.BroadcastReceiver
 import android.os.Bundle
 import android.util.SizeF
 import android.widget.RemoteViews
+import android.graphics.drawable.Icon
 import androidx.work.Configuration
 import androidx.work.WorkInfo
 import androidx.work.WorkManager
@@ -368,11 +369,32 @@ internal class SystemUi(
         return ScrollView(app).apply { setBackgroundColor(SHADE_BACKGROUND); addView(list) }
     }
 
+    private val bitmapIcons = mutableMapOf<String, Icon>()
+
+    /** [icon] drawn into a bitmap once (a resource icon by its drawable, never through ImageDecoder). */
+    private fun asBitmap(icon: Icon): Icon {
+        if (icon.type == Icon.TYPE_BITMAP || icon.type == Icon.TYPE_ADAPTIVE_BITMAP) return icon
+        val key = if (icon.type == Icon.TYPE_RESOURCE) "${icon.resPackage}:${icon.resId}" else return icon
+        if (icon.resPackage != app.packageName) return icon
+        return bitmapIcons.getOrPut(key) {
+            val drawable = app.resources.getDrawable(icon.resId, app.theme)
+            val size = dp(48)
+            val bitmap = android.graphics.Bitmap.createBitmap(size, size, android.graphics.Bitmap.Config.ARGB_8888)
+            drawable.setBounds(0, 0, size, size)
+            drawable.draw(android.graphics.Canvas(bitmap))
+            Icon.createWithBitmap(bitmap)
+        }
+    }
+
     private fun notificationCard(sbn: StatusBarNotification): View {
         val key = sbn.key
         val open = key in expanded
         val n = sbn.notification
         val builder = Notification.Builder.recoverBuilder(app, n)
+        // The icons as bitmaps: a resource icon is decoded with Robolectric's native ImageDecoder, which now and then
+        // crashes the whole JVM (SIGSEGV in libc); a bitmap one is drawn as it is.
+        n.smallIcon?.let { builder.setSmallIcon(asBitmap(it)) }
+        n.getLargeIcon()?.let { builder.setLargeIcon(asBitmap(it)) }
         val content = (if (open) builder.createBigContentView() else builder.createContentView())
         val card = SwipeCard(app, dismissible = !sbn.isOngoing) {
             notifications.cancel(sbn.tag, sbn.id)
