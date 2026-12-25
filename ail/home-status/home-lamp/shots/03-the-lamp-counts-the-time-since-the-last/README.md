@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** Right after logging a breast feed 75 minutes ago, the Lamp read "1h 15m" over "7:35 PM · Left → Right", spoken with "1 hour 15 minutes ago". Once the minute turned it reads "Last fed", "1h 16m", "7:35 PM · Left → Right", and is spoken "Last feed, breast, left then right, 1 hour 16 minutes ago, at 7:35 PM".
+✅ **Holds.** Right after the feed was logged (2:31 AM) the Lamp read "1h 15m" over "1:16 AM · Left → Right", spoken with "1 hour 15 minutes ago". Once the minute turned it reads "1h 16m" over the same line, spoken "Last feed, breast, left then right, 1 hour 16 minutes ago, at 1:16 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 **Test data**
 
 - typed “breast 1h15m”
-- a new US install with one breast feed, Left then Right, logged 75 minutes ago (7:35 PM, logged at 8:50 PM)
+- a breast feed, Left then Right, logged 75 minutes ago (Fri 25 Dec 01:16, with the phone at 02:31) on a new US install
 
-**Steps** (9)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,11 +43,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, wait 1 s<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, wait 1 s">
 
-8. 👁 watched, 5.2 s after wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 5.2 s after wait 1 s">
+8. 👁 watched, wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, wait 1 s">
 
-9. 👁 watched, 10.1 s after wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 10.1 s after wait 1 s">
+9. 👁 watched, wait 1 s<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, wait 1 s">
+
+10. 👁 watched, wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, wait 1 s">
+
+11. 👁 watched, 9.2 s after wait 1 s<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 9.2 s after wait 1 s">
 
 **The screen it ended on**, after: click at 359,712
 
