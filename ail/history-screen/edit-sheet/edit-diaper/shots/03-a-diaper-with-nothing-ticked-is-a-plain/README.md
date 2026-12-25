@@ -1,6 +1,6 @@
 # EditDiaper · a diaper with nothing ticked is a plain change
 
-✅ **Holds.** After unticking Pee (Poop was already off) and tapping Save, the sheet closed and "Yesterday · Wed 23 Dec" lists a single row, "Diaper" at 9:00 AM, with the pee count at 0.
+✅ **Holds.** After unticking Pee (Poop was already off) and tapping Save, the sheet closed and History's "Yesterday · Thu 24 Dec" lists one row reading "Diaper" at 9:00 AM, with 0 pee and 0 poop counted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,29 +15,32 @@ Then yesterday lists "Diaper" at 9:00 AM
 
 **Test data**
 
-- a pee diaper logged yesterday (Wed 23 Dec) at 9:00 AM
+- a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, on a fresh US install
 
-**Steps** (6)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. 👁 watched, 3.6 s after click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.6 s after click at 359,712">
 
-3. after: click at 204,26<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 204,26">
+3. 👁 watched, click at 204,27<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, click at 204,27">
 
-4. after: click at 36,78<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
+4. after: click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 359,712">
 
-5. after: click at 159,298<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
+5. after: click at 36,78<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 36,78">
 
-6. after: click at 87,313<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,313">
+6. after: click at 159,298<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,298">
+
+7. after: click at 87,313<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 87,313">
 
 **The screen it ended on**, after: click at 233,615
 

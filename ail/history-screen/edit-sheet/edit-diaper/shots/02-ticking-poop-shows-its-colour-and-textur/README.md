@@ -1,6 +1,6 @@
 # EditDiaper · ticking Poop shows its colour and texture
 
-✅ **Holds.** After ticking Poop, the sheet showed "Colour" with Yellow, Green, Brown, Black, Red and Pale, and "Texture" with Watery, Seedy, Mushy, Formed and Hard. After Save, History on "Yesterday · Wed 23 Dec" lists "Pee + poop" at 9:00 AM, with 1 pee and 1 poop counted.
+✅ **Holds.** After ticking Poop, the sheet showed "Colour" with Yellow, Green, Brown, Black, Red and Pale, and "Texture" with Watery, Seedy, Mushy, Formed and Hard. After Save, History for "Yesterday · Thu 24 Dec" lists "Pee + poop" at 9:00 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Save lists "Pee + poop" at 9:00 AM
 
 **Test data**
 
-- a pee diaper logged yesterday (Wed 23 Dec) at 9:00 AM, with the phone's time at Thu 24 Dec 21:30
+- a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, via the log box: pee 1d 09:00
 
 **Steps** (2)
 
@@ -28,6 +28,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 231,313<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 231,313">
 
-**The screen it ended on**, after: click at 234,615
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="ticking Poop shows its colour and texture: the final screen">

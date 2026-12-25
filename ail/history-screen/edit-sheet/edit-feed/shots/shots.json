@@ -7,10 +7,10 @@
       "file": "01-a-bottle-feed-s-sheet/final.png",
       "doc": "01-a-bottle-feed-s-sheet/README.md",
       "ok": true,
-      "why": "Tapping the Bottle row on yesterday opened \"Edit feed\" (Yesterday · Wed 23 Dec). It shows \"Type · Optional\" with Bottle picked (filled, with a check), \"Contents · Optional\" with Milk and Formula, and \"Amount · Optional\" with \"No amount\" and a slider. The single Time block reads \"Yesterday\" and 11:00 AM.",
+      "why": "Tapping the Bottle row on yesterday opened \"Edit feed\" (Yesterday · Thu 24 Dec). It shows \"Type · Optional\" with Breast, Bottle and Food, and Bottle is picked (filled, with a check). \"Contents · Optional\" offers Milk and Formula, and \"Amount · Optional\" reads \"No amount\" above a slider. There is one Time block, reading \"Yesterday\" and 11:00 AM.",
       "data": [
         "typed “bottle 1d 11:00”",
-        "a Bottle feed yesterday (Wed 23 Dec) at 11:00 AM, with no contents or amount, logged on a fresh US install"
+        "a Bottle feed logged yesterday (Thu 24 Dec) at 11:00 AM, with no contents or amount, on a fresh US install"
       ],
       "steps": [
         {
@@ -22,20 +22,41 @@
           "file": "01-a-bottle-feed-s-sheet/step-02.png"
         },
         {
-          "action": "click at 204,27",
-          "file": "01-a-bottle-feed-s-sheet/step-03.png"
+          "action": "3.1 s after click at 359,712",
+          "file": "01-a-bottle-feed-s-sheet/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-a-bottle-feed-s-sheet/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 204,26",
+          "file": "01-a-bottle-feed-s-sheet/step-05.png",
+          "watched": true
         },
         {
           "action": "wait 1.5 s",
-          "file": "01-a-bottle-feed-s-sheet/step-04.png"
+          "file": "01-a-bottle-feed-s-sheet/step-06.png"
         },
         {
           "action": "click at 36,78",
-          "file": "01-a-bottle-feed-s-sheet/step-05.png"
+          "file": "01-a-bottle-feed-s-sheet/step-07.png"
         },
         {
           "action": "click at 159,298",
-          "file": "01-a-bottle-feed-s-sheet/step-06.png"
+          "file": "01-a-bottle-feed-s-sheet/step-08.png"
+        },
+        {
+          "action": "1.1 s after click at 159,298",
+          "file": "01-a-bottle-feed-s-sheet/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,298",
+          "file": "01-a-bottle-feed-s-sheet/step-10.png",
+          "watched": true
         }
       ]
     },
@@ -45,9 +66,9 @@
       "file": "02-changing-a-feed-s-type-to-breast/final.png",
       "doc": "02-changing-a-feed-s-type-to-breast/README.md",
       "ok": true,
-      "why": "After tapping Breast, ticking Left and tapping Save, the sheet closed and History for \"Yesterday · Wed 23 Dec\" lists a single row \"Breast · Left\" at 11:00 AM, with the feed count at 1.",
+      "why": "After tapping Breast, ticking Left and tapping Save, the sheet closed and History for \"Yesterday · Thu 24 Dec\" lists one row, \"Breast · Left\" at 11:00 AM, in place of the Bottle feed.",
       "data": [
-        "a Bottle feed yesterday (Wed 23 Dec) at 11:00 AM, logged with \"bottle 1d 11:00\", then changed to Breast · Left"
+        "a Bottle feed yesterday (Thu 24 Dec) at 11:00 AM, logged with \"bottle 1d 11:00\""
       ],
       "steps": [
         {
@@ -59,7 +80,7 @@
           "file": "02-changing-a-feed-s-type-to-breast/step-02.png"
         },
         {
-          "action": "click at 234,615",
+          "action": "wait 2 s",
           "file": "02-changing-a-feed-s-type-to-breast/step-03.png"
         }
       ]
@@ -70,9 +91,9 @@
       "file": "03-tapping-the-picked-type-clears-it/final.png",
       "doc": "03-tapping-the-picked-type-clears-it/README.md",
       "ok": true,
-      "why": "After tapping the picked Bottle type and then Save, History on \"Yesterday · Wed 23 Dec\" lists a single row reading \"Feed\" at \"11:00 AM\", with no Bottle type.",
+      "why": "After tapping the picked Bottle to clear it and tapping Save, the sheet closed and Yesterday · Thu 24 Dec lists one row, \"Feed\" at 11:00 AM, no longer \"Bottle\".",
       "data": [
-        "a Bottle feed yesterday (Wed 23 Dec) at 11:00 AM, logged on a fresh US install"
+        "a Bottle feed logged yesterday (Thu 24 Dec) at 11:00 AM, on a freshly reset US phone"
       ],
       "steps": [
         {
@@ -80,58 +101,35 @@
           "file": "03-tapping-the-picked-type-clears-it/step-01.png"
         },
         {
-          "action": "3.7 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "03-tapping-the-picked-type-clears-it/step-02.png",
           "watched": true
         },
         {
-          "action": "click at 204,26",
+          "action": "6.1 s after click at 359,712",
           "file": "03-tapping-the-picked-type-clears-it/step-03.png",
           "watched": true
         },
         {
+          "action": "click at 204,27",
+          "file": "03-tapping-the-picked-type-clears-it/step-04.png",
+          "watched": true
+        },
+        {
           "action": "click at 36,78",
-          "file": "03-tapping-the-picked-type-clears-it/step-04.png"
+          "file": "03-tapping-the-picked-type-clears-it/step-05.png"
         },
         {
-          "action": "0.8 s after click at 36,78",
-          "file": "03-tapping-the-picked-type-clears-it/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,298",
-          "file": "03-tapping-the-picked-type-clears-it/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "0.9 s after click at 160,298",
-          "file": "03-tapping-the-picked-type-clears-it/step-07.png",
-          "watched": true
+          "action": "click at 159,298",
+          "file": "03-tapping-the-picked-type-clears-it/step-06.png"
         },
         {
           "action": "click at 160,156",
-          "file": "03-tapping-the-picked-type-clears-it/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "0.9 s after click at 160,156",
-          "file": "03-tapping-the-picked-type-clears-it/step-09.png",
-          "watched": true
+          "file": "03-tapping-the-picked-type-clears-it/step-07.png"
         },
         {
           "action": "click at 234,615",
-          "file": "03-tapping-the-picked-type-clears-it/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "0.9 s after click at 234,615",
-          "file": "03-tapping-the-picked-type-clears-it/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 234,615",
-          "file": "03-tapping-the-picked-type-clears-it/step-12.png",
-          "watched": true
+          "file": "03-tapping-the-picked-type-clears-it/step-08.png"
         }
       ]
     },
@@ -141,9 +139,9 @@
       "file": "04-moving-a-feed-s-time/final.png",
       "doc": "04-moving-a-feed-s-time/README.md",
       "ok": true,
-      "why": "After one tap on +5m, Time in the edit sheet read 11:05 AM with \"was 11:00 AM\"; after Save, History for Yesterday · Wed 23 Dec lists \"Bottle\" at 11:05 AM as its only row.",
+      "why": "After one tap on +5m the Edit feed sheet's Time read 11:05 AM with \"was 11:00 AM\"; after Save, History on \"Yesterday · Thu 24 Dec\" lists \"Bottle\" at 11:05 AM as its only entry.",
       "data": [
-        "a Bottle feed logged yesterday (Wed 23 Dec) at 11:00 AM, with no contents or amount, on a fresh US install"
+        "a Bottle feed yesterday (Thu 24 Dec) at 11:00 AM, logged with \"bottle 1d 11:00\" on a fresh US install"
       ],
       "steps": [
         {
@@ -151,58 +149,24 @@
           "file": "04-moving-a-feed-s-time/step-01.png"
         },
         {
-          "action": "3.7 s after click at 359,712",
-          "file": "04-moving-a-feed-s-time/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "click at 204,27",
-          "file": "04-moving-a-feed-s-time/step-03.png",
-          "watched": true
+          "action": "click at 204,26",
+          "file": "04-moving-a-feed-s-time/step-02.png"
         },
         {
           "action": "click at 36,79",
-          "file": "04-moving-a-feed-s-time/step-04.png"
-        },
-        {
-          "action": "0.8 s after click at 36,79",
-          "file": "04-moving-a-feed-s-time/step-05.png",
-          "watched": true
+          "file": "04-moving-a-feed-s-time/step-03.png"
         },
         {
           "action": "click at 159,298",
-          "file": "04-moving-a-feed-s-time/step-06.png",
-          "watched": true
+          "file": "04-moving-a-feed-s-time/step-04.png"
         },
         {
-          "action": "0.8 s after click at 159,298",
-          "file": "04-moving-a-feed-s-time/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "click at 266,315",
-          "file": "04-moving-a-feed-s-time/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after click at 266,315",
-          "file": "04-moving-a-feed-s-time/step-09.png",
-          "watched": true
+          "action": "click at 267,315",
+          "file": "04-moving-a-feed-s-time/step-05.png"
         },
         {
           "action": "click at 234,615",
-          "file": "04-moving-a-feed-s-time/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after click at 234,615",
-          "file": "04-moving-a-feed-s-time/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click at 234,615",
-          "file": "04-moving-a-feed-s-time/step-12.png",
-          "watched": true
+          "file": "04-moving-a-feed-s-time/step-06.png"
         }
       ]
     }
