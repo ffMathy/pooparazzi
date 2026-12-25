@@ -1,6 +1,6 @@
 # WidgetReceipt · the receipt goes after ten seconds
 
-✅ **Holds.** After Start sleep was tapped on the 4×2 widget, its status row read "Sleep started at 5:48 PM". Once ten seconds had passed the status row is empty (no receipt and no Undo, on screen or in the screen reader list), and the sleep button still reads "Woke up" ("Woke up, end sleep, Asleep &lt;1m").
+✅ **Holds.** After Start sleep was tapped on the 4×2 widget, its status row read "Sleep started at 6:14 PM" with Undo on every watched screen up to 10.1 s. On the screen now, after the ten seconds, the status row is empty (the screen reader list has no receipt or Undo either) and the sleep button still reads "Woke up" with "&lt;1m".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the status row is empty, and the sleep button still reads "Woke up"
 
 **Test data**
 
-- a fresh US install with onboarding skipped and the baby awake
-- a sleep started at 5:48 PM with Start sleep on the 4×2 widget
+- a fresh US install with the baby awake, onboarding skipped, clock on real time
+- a sleep started at 6:14 PM with Start sleep on the 4×2 widget
 
-**Steps** (23)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -76,20 +76,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 18. 👁 watched, 9.1 s after click at 252,163<br>
    <img src="step-18.png" width="512" alt="step 18: 👁 watched, 9.1 s after click at 252,163">
 
-19. 👁 watched, wait 1 s<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, wait 1 s">
-
-20. 👁 watched, 1.1 s after wait 1 s<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.1 s after wait 1 s">
-
-21. 👁 watched, 2.1 s after wait 1 s<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.1 s after wait 1 s">
-
-22. 👁 watched, 3.1 s after wait 1 s<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 3.1 s after wait 1 s">
-
-23. 👁 watched, 4.1 s after wait 1 s<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 4.1 s after wait 1 s">
+19. 👁 watched, 10.1 s after click at 252,163<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 10.1 s after click at 252,163">
 
 **The screen it ended on**, after: click at 252,163
 

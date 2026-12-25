@@ -125,7 +125,7 @@
       "key": "5b0f19d0300e50a36173d2838bb998c0e8d0ed0b8f3b1726a83e582bc364f7aa"
     },
     "CoverWidget": {
-      "key": "7caf195ed3b86825a40a9c08e1fae90239c292b03425766dcffa52f353f397c5",
+      "key": "f2e766e9b6d49c4e5632cc1ea5f40fc036a500d66abcab64bca8d3f0da2074b0",
       "tests": [
         "the cover widget shows the three buttons",
         "Start sleep on the cover widget logs at once"

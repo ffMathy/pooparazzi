@@ -1,6 +1,6 @@
 # Notifications · a tap on the notification opens Home
 
-✅ **Holds.** Tapping the "Asleep" notification in the shade closed the shade and opened the app on Home, whose ring reads "Asleep", 2m, 12:18 PM, with Feed, Diaper and Woke up below it.
+✅ **Holds.** With a sleep running and its notification in the shade ("Asleep", "&lt;1m · since 6:23 PM"), tapping the notification opened the app on Home, which reads "Asleep", 1 m, 6:23 PM, with the Feed, Diaper and Woke up buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Home, reading "Asleep"
 
 **Test data**
 
-- a running sleep since 12:18 PM, with its "Asleep" notification in the shade
+- a running sleep started at 6:23 PM, with its notification in the shade
 
 **Steps** (1)
 

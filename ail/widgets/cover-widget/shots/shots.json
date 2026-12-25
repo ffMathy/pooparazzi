@@ -7,19 +7,38 @@
       "file": "01-the-cover-widget-shows-the-three-buttons/final.png",
       "doc": "01-the-cover-widget-shows-the-three-buttons/README.md",
       "ok": true,
-      "why": "The widget captioned \"Cover screen widget · 352 × 339\" shows three stacked rows, Feed, Diaper and Start sleep, and the screen reader list under that same caption reads \"Log feed · button\", \"Log diaper · button\" and \"Start sleep · button\".",
+      "why": "The cover screen widget at 352 × 339 shows three stacked buttons, Feed, Diaper and Start sleep, and the screen reader list under \"Cover screen widget · 352 × 339\" reads \"Log feed\", \"Log diaper\" and \"Start sleep\", each as a button.",
+      "data": [
+        "a fresh US install with onboarding skipped and nothing logged, so the baby is awake"
+      ],
       "steps": [
         {
-          "action": "click at 160,712",
+          "action": "click at 957,498",
           "file": "01-the-cover-widget-shows-the-three-buttons/step-01.png"
         },
         {
-          "action": "scroll down at 160,560",
+          "action": "click at 359,712",
           "file": "01-the-cover-widget-shows-the-three-buttons/step-02.png"
         },
         {
-          "action": "scroll down at 600,120",
+          "action": "click at 160,429",
           "file": "01-the-cover-widget-shows-the-three-buttons/step-03.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-cover-widget-shows-the-three-buttons/step-04.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-cover-widget-shows-the-three-buttons/step-05.png"
+        },
+        {
+          "action": "scroll down at 160,560",
+          "file": "01-the-cover-widget-shows-the-three-buttons/step-06.png"
+        },
+        {
+          "action": "scroll down at 500,120",
+          "file": "01-the-cover-widget-shows-the-three-buttons/step-07.png"
         }
       ]
     },
@@ -29,43 +48,33 @@
       "file": "02-start-sleep-on-the-cover-widget-logs-at/final.png",
       "doc": "02-start-sleep-on-the-cover-widget-logs-at/README.md",
       "ok": true,
-      "why": "After one tap on Start sleep, the cover screen widget (352 × 339) reads \"Sleep started at 12:15 PM\", matching the phone's clock (12:15 PM), with Undo beside it, and its sleep button reads \"Woke up\" with \"<1m\". Not part of the scenario: the first watched frame (0.6 s) briefly showed a Feed sheet, gone by 1.1 s without input; its cause is not clear from the screens.",
+      "why": "After one tap on Start sleep, the 352 × 339 cover widget reads \"Sleep started at 6:20 PM\", matching the phone's time of 6:20 PM, with Undo beside it, and its sleep button now reads \"Woke up\" (<1m). It logged at once, with no sheet opening.",
       "data": [
-        "a running sleep started at 12:15 PM from the cover widget's Start sleep"
+        "a sleep started at 6:20 PM from the cover widget, still running"
       ],
       "steps": [
         {
-          "action": "click at 159,609",
+          "action": "click at 159,608",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-01.png"
         },
         {
-          "action": "0.6 s after click at 159,609",
+          "action": "1.1 s after click at 159,608",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-02.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,609",
+          "action": "2.1 s after click at 159,608",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-03.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 159,609",
+          "action": "3.1 s after click at 159,608",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-04.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,609",
+          "action": "4.1 s after click at 159,608",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 159,609",
-          "file": "02-start-sleep-on-the-cover-widget-logs-at/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,609",
-          "file": "02-start-sleep-on-the-cover-widget-logs-at/step-07.png",
           "watched": true
         }
       ]
