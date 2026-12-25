@@ -1,6 +1,6 @@
 # Watch · main after waking up
 
-✅ **Holds.** After tapping Woke up (confirmed as "Woke up at 2:48 PM"), Main shows the sleep edge button reading "Start sleep" over the history icon and "just now" while the clock is still 2:48, and the screen reader gives its state as "Awake since 2:48 PM". No title line is shown under the system time or read by the screen reader.
+✅ **Holds.** Back on Main after Woke up, the sleep edge button reads "Start sleep" over the history icon and "just now", and the screen reader gives its state as "Awake since 8:44 PM", the wake-up's time (the clock still shows 8:44). The title line is empty: nothing shows between the clock and the Feed row, and the screen reader lists only the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,11 +16,10 @@ And the title line says nothing
 
 **Test data**
 
-- typed “sleep 10m to now”
-- a sleep started 10 minutes earlier (2:37 PM), set up by resetting the phone with the log "sleep 10m to now" and synced to the watch
-- that sleep ended at 2:48 PM with Woke up on the watch (slept 11m)
+- a fresh watch with no feeds or diapers logged
+- a sleep started on the watch with its start set back 10 minutes to 8:34 PM, ended with Woke up at 8:44 PM
 
-**Steps** (12)
+**Steps** (26)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,36 +29,78 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 572,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
-3. after: click at 494,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 494,712">
+3. after: click at 227,494<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
 
-4. after: type “sleep 10m to now” at 620,489<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 10m to now” at 620,489">
+4. after: click at 227,382<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,382">
 
-5. after: click at 956,498<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 956,498">
+5. after: click at 75,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 75,712">
 
-6. after: type “sleep 10m to now” at 620,497<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “sleep 10m to now” at 620,497">
+6. after: click at 840,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 840,712">
 
-7. after: click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 359,712">
+7. after: drag from 900,712 to 560,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: drag from 900,712 to 560,712">
 
-8. after: click at 912,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 912,712">
+8. 👁 watched, 0.6 s after click at 227,494<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click at 227,494">
 
-9. 👁 watched, 1.1 s after click at 227,490<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 227,490">
+9. 👁 watched, 1.1 s after click at 227,494<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 227,494">
 
-10. 👁 watched, 2.1 s after click at 227,490<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 227,490">
+10. 👁 watched, 1.6 s after click at 227,494<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 227,494">
 
-11. 👁 watched, 3.1 s after click at 227,490<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click at 227,490">
+11. 👁 watched, 2.1 s after click at 227,494<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 227,494">
 
-12. 👁 watched, 4.1 s after click at 227,490<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 4.1 s after click at 227,490">
+12. 👁 watched, 2.6 s after click at 227,494<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.6 s after click at 227,494">
 
-**The screen it ended on**, after: click at 227,490
+13. 👁 watched, 3.1 s after click at 227,494<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 227,494">
+
+14. after: click at 227,494<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 227,494">
+
+15. after: click at 840,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 840,712">
+
+16. after: click at 572,712<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 572,712">
+
+17. after: click at 840,712<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 840,712">
+
+18. after: click at 227,494<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 227,494">
+
+19. after: click at 950,712<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click at 950,712">
+
+20. after: click at 227,382<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click at 227,382">
+
+21. after: click at 155,324<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click at 155,324">
+
+22. after: click at 155,324<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click at 155,324">
+
+23. after: click at 950,712<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click at 950,712">
+
+24. after: click at 227,250<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click at 227,250">
+
+25. after: click at 227,494<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click at 227,494">
+
+26. after: click at 950,712<br>
+   <img src="step-26.png" width="512" alt="step 26: after: click at 950,712">
+
+**The screen it ended on**, after: click at 227,236
 
 <img src="final.png" width="512" alt="main after waking up: the final screen">
