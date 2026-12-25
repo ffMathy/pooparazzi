@@ -1,6 +1,6 @@
 # ForgotToLog · picking the expected time moves the feed there
 
-✅ **Holds.** After tapping Expected, the Feed sheet's time read "7:10 PM · was 7:38 PM" and the Expected 7:10 PM chip was picked, with a check. After tapping Food, the Lamp reads "Last fed", 29 m, "7:10 PM · Food", which is the expected time.
+✅ **Holds.** With the week logged and Food an hour ago (10:18 PM), tapping Expected made the sheet's time read "10:50 PM · was 11:19 PM", with the "Expected 10:50 PM" chip filled and showing a check. After tapping Food, the Lamp reads "Last fed", 30m, "10:50 PM · Food", which is the expected time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,11 @@ And the Lamp reads "Last fed" at the expected time, with "Food"
 
 **Test data**
 
-- Food feeds 30 minutes apart: 3 days ago at 18:30 and 19:00; 2 days ago and 1 day ago at 18:15, 18:45 and 19:15
-- Food logged 60 minutes ago today (6:38 PM)
-- Food logged through the Feed sheet at the expected time, 7:10 PM
+- food 3 days ago at 22:00 and 22:30
+- food 2 days ago at 21:45, 22:15 and 22:45
+- food 1 day ago at 21:45, 22:15 and 22:45
+- food 60 minutes ago (10:18 PM)
+- food logged through the Feed sheet at the expected time, 10:50 PM
 
 **Steps** (4)
 
@@ -33,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 98,372<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 98,372">
+4. after: click at 102,372<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 102,372">
 
 **The screen it ended on**, after: wait 2 s
 
