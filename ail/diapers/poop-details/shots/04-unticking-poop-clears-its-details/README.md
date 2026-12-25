@@ -1,6 +1,6 @@
 # PoopDetails · unticking poop clears its details
 
-✅ **Holds.** With Poop ticked and Pale and Seedy picked, unticking Poop removed the Colour and Texture sections from the sheet. After ticking Poop again, both sections are back with no chip picked: Pale shows only its plain swatch with no fill or check, Seedy is an unfilled outline with no check, and no hint shows.
+✅ **Holds.** With Pale and Seedy picked, unticking Poop removed the Colour and Texture sections from the sheet. After ticking Poop again, both sections are back with all chips unpicked: neither Pale nor Seedy is filled or checked, and no hint shows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And when Poop is ticked again, neither Pale nor Seedy is picked
 
 **Test data**
 
-- an unsaved diaper change in the Diaper sheet with Poop ticked, Pale and Seedy picked
+- an unsaved diaper change on the Diaper sheet with Poop ticked, Pale and Seedy picked
 
 **Steps** (4)
 

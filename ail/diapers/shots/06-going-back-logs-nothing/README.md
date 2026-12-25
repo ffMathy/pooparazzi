@@ -1,6 +1,6 @@
 # Diapers · going back logs nothing
 
-✅ **Holds.** With the Diaper sheet open and Pee ticked, pressing Back closed the sheet. Home shows no diaper row: only "Last fed" with "No feeds yet", Today at 0 feeds, 0 pee, 0 poop, and the Feed, Diaper and Start sleep buttons. The screen reader list has no "Last diaper" entry either.
+✅ **Holds.** With the Diaper sheet open and Pee ticked, pressing Back closed the sheet. Home shows only "Last fed / No feeds yet", Today (0 feeds, 0 pee, 0 poop) and the Feed, Diaper and Start sleep buttons. There is no diaper row on the screen or in the screen reader list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then the sheet closes and Home shows no diaper row
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a fresh US install with onboarding skipped and nothing logged
+- a Diaper sheet opened now with Pee ticked, left with Back and not saved
 
 **Steps** (6)
 
@@ -39,6 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-**The screen it ended on**, after: click at 52,712
+**The screen it ended on**, after: click at 55,712
 
 <img src="final.png" width="512" alt="going back logs nothing: the final screen">

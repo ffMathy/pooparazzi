@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet, and Home showed no diaper row (Today still 0 pee, 0 poop). One tap on Diaper opened the "Diaper" sheet again at once (already open 0.6 s after the tap, at 2:15 AM), with the Pee and Poop boxes both empty.
+✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row (Today 0 pee, 0 poop). Tapping Diaper right after opened the sheet "Diaper" 7:26 AM again on that first tap, already open 0.6 s later, with the Pee and Poop boxes both empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the sheet closes, Home shows no diaper row, and Diaper opens the sheet agai
 
 **Test data**
 
-- a fresh install (New: US) with onboarding skipped and nothing logged
-- a Diaper sheet with Pee ticked, then cancelled, so nothing was saved
+- a fresh US install with onboarding skipped and nothing logged
+- a Diaper sheet opened at the current time with Pee ticked, then cancelled
 
-**Steps** (11)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 265,441<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 265,441">
 
 8. 👁 watched, 0.6 s after click at 233,553<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click at 233,553">
@@ -51,9 +51,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 10. 👁 watched, 1.6 s after click at 233,553<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 233,553">
-
-11. 👁 watched, 2.1 s after click at 233,553<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 233,553">
 
 **The screen it ended on**, after: click at 233,553
 

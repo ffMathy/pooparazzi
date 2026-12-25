@@ -1,6 +1,6 @@
 # Diapers · saving with nothing ticked logs a plain change
 
-✅ **Holds.** After tapping Save with nothing ticked, the sheet closed and Home's diaper row reads "Diaper" over "just now · 2:14 AM", the time the sheet was opened at. Today shows 0 pee and 0 poop.
+✅ **Holds.** After Save with nothing ticked, the sheet closed and Home's diaper row reads "Diaper" over "just now · 7:25 AM", the time the sheet was opened at. Today shows 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Today counts 0 pee and 0 poop
 **Test data**
 
 - a fresh US install with onboarding skipped and nothing logged
-- one plain diaper change at 2:14 AM, with neither Pee nor Poop ticked
+- one plain diaper change at 7:25 AM, with neither Pee nor Poop ticked
 
 **Steps** (5)
 
