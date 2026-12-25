@@ -1,6 +1,6 @@
 # SignIn · asking for a sign-in link
 
-✅ **Holds.** After typing parent@example.com and tapping "Email me a sign-in link", Mail showed one sign-in email to parent@example.com and the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone.", with "Send again" and "Use another email". After "Send again" the screen still read "Check your email" and Mail showed two emails. After "Use another email" the Email field (holding parent@example.com) and "Email me a sign-in link" are back.
+✅ **Holds.** After typing parent@example.com and tapping "Email me a sign-in link", the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone.", with "Send again" and "Use another email", and Mail showed exactly 1 email to parent@example.com. After "Send again" the screen still read "Check your email" and Mail showed 2 emails. After "Use another email" the Email field and the "Email me a sign-in link" button are back, as the screen shows now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ Then the Email field and "Email me a sign-in link" are back
 **Test data**
 
 - typed “parent@example.com”
-- two sign-in emails sent to parent@example.com on the local Firebase emulators, neither link opened
+- two sign-in link emails sent to parent@example.com on the Firebase emulator, neither opened
 
 **Steps** (12)
 
@@ -63,6 +63,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: click at 72,390<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 72,390">
 
-**The screen it ended on**, after: click at 83,441
+**The screen it ended on**, after: click at 84,441
 
 <img src="final.png" width="512" alt="asking for a sign-in link: the final screen">
