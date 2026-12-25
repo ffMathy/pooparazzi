@@ -1,6 +1,6 @@
 # DeleteEntry · Done keeps the delete
 
-✅ **Holds.** After tapping Done on the "Feed deleted" receipt, the receipt is closed (Home shows only the Lamp, Today and the Feed, Diaper and Start sleep buttons) and the Lamp still reads "No feeds yet", with Today at 0 feeds.
+✅ **Holds.** After tapping Done on the "Feed deleted" receipt, the receipt is closed (Home shows in full, with no sheet and no receipt items in the screen reader list) and the Lamp still reads "No feeds yet", with 0 feeds today.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the receipt closes and the Lamp still reads "No feeds yet"
 
 **Test data**
 
-- a feed logged 15 minutes ago with Just the time (feed 15m, Fri 25 Dec 02:58), deleted from the Lamp's edit sheet
+- a feed logged 15 minutes ago with just the time (Fri 25 Dec 08:06), deleted from the Lamp's edit sheet
 
 **Steps** (3)
 

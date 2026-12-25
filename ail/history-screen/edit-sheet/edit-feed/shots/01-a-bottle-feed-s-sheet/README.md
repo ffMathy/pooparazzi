@@ -1,6 +1,6 @@
 # EditFeed · a bottle feed's sheet
 
-✅ **Holds.** Tapping the Bottle row on yesterday opened "Edit feed" (Yesterday · Thu 24 Dec). It shows "Type · Optional" with Breast, Bottle and Food, and Bottle is picked (filled, with a check). "Contents · Optional" offers Milk and Formula, and "Amount · Optional" reads "No amount" above a slider. There is one Time block, reading "Yesterday" and 11:00 AM.
+✅ **Holds.** Tapping the Bottle row on yesterday opened "Edit feed" with "Type · Optional" and Bottle picked (filled, with a check), "Contents · Optional" with Milk and Formula, and "Amount · Optional" ("No amount" and a slider). There is one Time block, reading "Yesterday" and 11:00 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And one Time block reads "Yesterday" and 11:00 AM
 **Test data**
 
 - typed “bottle 1d 11:00”
-- a Bottle feed logged yesterday (Thu 24 Dec) at 11:00 AM, with no contents or amount, on a fresh US install
+- a Bottle feed yesterday (Thu 24 Dec) at 11:00 AM, with no contents or amount
 
 **Steps** (10)
 
@@ -26,17 +26,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “bottle 1d 11:00” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “bottle 1d 11:00” at 630,496">
+2. after: type “bottle 1d 11:00” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “bottle 1d 11:00” at 630,490">
 
-3. 👁 watched, 3.1 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
+3. 👁 watched, 3.2 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.2 s after click at 359,712">
 
-4. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
+4. 👁 watched, 6.2 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.2 s after click at 359,712">
 
-5. 👁 watched, click at 204,26<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 204,26">
+5. 👁 watched, click at 204,27<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 204,27">
 
 6. after: click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">

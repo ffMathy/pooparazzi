@@ -10,19 +10,19 @@
       "why": "Tapping the Pee row on yesterday opened a sheet titled \"Edit diaper\" (Yesterday · Thu 24 Dec) with a single Time block reading \"Yesterday\" and \"9:00 AM\", and the Pee (ticked) and Poop (unticked) tiles below it.",
       "data": [
         "typed “pee 1d 09:00”",
-        "a pee diaper logged yesterday, Thu 24 Dec, at 9:00 AM (phone's now: Fri 25 Dec 03:10)"
+        "a pee diaper logged yesterday, Thu 24 Dec, at 9:00 AM (phone's now: Fri 25 Dec 08:18, US region)"
       ],
       "steps": [
         {
-          "action": "type “pee 1d 09:00” at 630,489",
+          "action": "type “pee 1d 09:00” at 600,490",
           "file": "01-a-pee-diaper-s-sheet/step-01.png"
         },
         {
-          "action": "click at 956,498",
+          "action": "click at 956,497",
           "file": "01-a-pee-diaper-s-sheet/step-02.png"
         },
         {
-          "action": "type “pee 1d 09:00” at 630,489",
+          "action": "type “pee 1d 09:00”",
           "file": "01-a-pee-diaper-s-sheet/step-03.png"
         },
         {
@@ -30,40 +30,36 @@
           "file": "01-a-pee-diaper-s-sheet/step-04.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "3.2 s after click at 359,712",
           "file": "01-a-pee-diaper-s-sheet/step-05.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "6.2 s after click at 359,712",
           "file": "01-a-pee-diaper-s-sheet/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 204,27",
           "file": "01-a-pee-diaper-s-sheet/step-07.png",
           "watched": true
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 36,78",
           "file": "01-a-pee-diaper-s-sheet/step-08.png"
         },
         {
-          "action": "click at 36,78",
+          "action": "click at 159,298",
           "file": "01-a-pee-diaper-s-sheet/step-09.png"
         },
         {
-          "action": "click at 159,298",
-          "file": "01-a-pee-diaper-s-sheet/step-10.png"
-        },
-        {
           "action": "1.1 s after click at 159,298",
-          "file": "01-a-pee-diaper-s-sheet/step-11.png",
+          "file": "01-a-pee-diaper-s-sheet/step-10.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 159,298",
-          "file": "01-a-pee-diaper-s-sheet/step-12.png",
+          "file": "01-a-pee-diaper-s-sheet/step-11.png",
           "watched": true
         }
       ]
@@ -74,9 +70,9 @@
       "file": "02-ticking-poop-shows-its-colour-and-textur/final.png",
       "doc": "02-ticking-poop-shows-its-colour-and-textur/README.md",
       "ok": true,
-      "why": "After ticking Poop, the sheet showed \"Colour\" with Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" with Watery, Seedy, Mushy, Formed and Hard. After Save, History for \"Yesterday · Thu 24 Dec\" lists \"Pee + poop\" at 9:00 AM.",
+      "why": "After ticking Poop, the edit sheet showed \"Colour\" with Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" with Watery, Seedy, Mushy, Formed and Hard. After Save, Yesterday · Thu 24 Dec lists \"Pee + poop\" at 9:00 AM.",
       "data": [
-        "a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, via the log box: pee 1d 09:00"
+        "a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, changed to Pee + poop through its edit sheet"
       ],
       "steps": [
         {
@@ -84,7 +80,7 @@
           "file": "02-ticking-poop-shows-its-colour-and-textur/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 234,615",
           "file": "02-ticking-poop-shows-its-colour-and-textur/step-02.png"
         }
       ]
@@ -95,9 +91,9 @@
       "file": "03-a-diaper-with-nothing-ticked-is-a-plain/final.png",
       "doc": "03-a-diaper-with-nothing-ticked-is-a-plain/README.md",
       "ok": true,
-      "why": "After unticking Pee (Poop was already off) and tapping Save, the sheet closed and History's \"Yesterday · Thu 24 Dec\" lists one row reading \"Diaper\" at 9:00 AM, with 0 pee and 0 poop counted.",
+      "why": "After unticking Pee and tapping Save, the sheet closed and History on \"Yesterday · Thu 24 Dec\" lists one row reading \"Diaper\" at 9:00 AM, with 0 pee and 0 poop counted.",
       "data": [
-        "a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, on a fresh US install"
+        "a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, on a freshly installed US phone"
       ],
       "steps": [
         {
@@ -105,30 +101,24 @@
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-01.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-02.png",
-          "watched": true
-        },
-        {
           "action": "click at 204,27",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-03.png",
-          "watched": true
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-02.png"
         },
         {
-          "action": "click at 36,78",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-04.png"
+          "action": "click at 36,79",
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-03.png"
         },
         {
           "action": "click at 159,298",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-05.png"
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-04.png"
         },
         {
           "action": "click at 87,313",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-06.png"
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-05.png"
         },
         {
           "action": "click at 233,615",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-07.png"
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-06.png"
         }
       ]
     }
