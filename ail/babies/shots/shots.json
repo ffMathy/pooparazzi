@@ -7,31 +7,36 @@
       "file": "01-naming-the-baby-in-settings/final.png",
       "doc": "01-naming-the-baby-in-settings/README.md",
       "ok": true,
-      "why": "After skipping the first run, Home read \"Baby\". After typing \"Noa\" into Settings › Baby › Name and tapping Back, Home's top bar reads \"Noa\", and the screen reader list also reads \"Noa\".",
+      "why": "After typing \"Noa\" into Settings › Baby › Name and going back, Home's top bar reads \"Noa\" (it read \"Baby\" before), and the screen reader list also reads \"Noa\".",
       "data": [
         "typed “Noa”",
-        "a new install with its first run skipped and one unnamed baby, then named \"Noa\" in Settings"
+        "a new US install with its first run skipped and one unnamed baby",
+        "the baby's name set to \"Noa\" in Settings"
       ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 359,712",
           "file": "01-naming-the-baby-in-settings/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 160,429",
           "file": "01-naming-the-baby-in-settings/step-02.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 288,23",
           "file": "01-naming-the-baby-in-settings/step-03.png"
         },
         {
-          "action": "type “Noa” at 159,227",
+          "action": "click at 289,27",
           "file": "01-naming-the-baby-in-settings/step-04.png"
         },
         {
-          "action": "click at 26,27",
+          "action": "type “Noa” at 160,227",
           "file": "01-naming-the-baby-in-settings/step-05.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "01-naming-the-baby-in-settings/step-06.png"
         }
       ]
     },
@@ -41,18 +46,11 @@
       "file": "02-one-baby-has-no-remove-button/final.png",
       "doc": "02-one-baby-has-no-remove-button/README.md",
       "ok": true,
-      "why": "Settings with one baby shows the section \"Baby\" with one Name field (Noa), \"Add birth date\" and \"Add a baby\", and no remove button on the screen or in the screen reader's list between the Name field and the hint. Under them it reads \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
-      "data": [
-        "one baby named Noa without a birth date, left by an earlier scenario"
-      ],
+      "why": "Settings with one baby shows the section heading \"Baby\", a single Name field (Noa) with no remove button (the screen reader list also has none between the Name field, \"Add birth date\" and \"Add a baby\"), and under them \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\" and \"Names and birth dates stay on this phone and your watch.\"",
       "steps": [
         {
           "action": "click at 289,27",
           "file": "02-one-baby-has-no-remove-button/step-01.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-one-baby-has-no-remove-button/step-02.png"
         }
       ]
     },
@@ -62,17 +60,18 @@
       "file": "03-giving-and-removing-a-birth-date-in-sett/final.png",
       "doc": "03-giving-and-removing-a-birth-date-in-sett/README.md",
       "ok": true,
-      "why": "After picking today and tapping OK, the pill read \"Born Dec 25, 2026\" (today) and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads \"Add birth date\" again.",
+      "why": "After picking today and tapping OK, the pill read \"Born Dec 25, 2026\" and the line about why a birth date helps was gone. After tapping that pill and then Remove, the pill reads \"Add birth date\" again.",
       "data": [
-        "one baby, Noa, given the birth date Dec 25, 2026 (today), which was then removed"
+        "one baby, Noa, without a birth date",
+        "birth date 25 Dec 2026 (today) set on Noa, then removed"
       ],
       "steps": [
         {
-          "action": "click at 84,275",
+          "action": "click at 83,275",
           "file": "03-giving-and-removing-a-birth-date-in-sett/step-01.png"
         },
         {
-          "action": "click at 237,321",
+          "action": "click at 238,321",
           "file": "03-giving-and-removing-a-birth-date-in-sett/step-02.png"
         },
         {
