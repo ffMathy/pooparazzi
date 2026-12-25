@@ -1,6 +1,6 @@
 # Appearance · choosing day
 
-✅ **Holds.** With Night chosen in Settings, one tap on Day made Day the chosen segment: it is filled and has a check before its label. Night has no fill and no check, and neither does Auto. The screen also turned to the light Day theme.
+✅ **Holds.** Starting from Settings with Night chosen, one tap on Day left the Day segment filled with a check before its label, while Night (and Auto) show no fill and no check. The screen is in the light Day theme.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,6 +24,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click at 256,485
 
 <img src="final.png" width="512" alt="choosing day: the final screen">

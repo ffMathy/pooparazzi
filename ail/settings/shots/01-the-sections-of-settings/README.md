@@ -1,6 +1,6 @@
 # Settings · the sections of settings
 
-✅ **Holds.** After tapping Settings on Home, the screen reads "Settings" with a Back arrow. Scrolling showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom are "Made with ❤️ by a father in Aarhus, Denmark", "Pooparazzi is open source" and the GitHub and LinkedIn logos, which the screen reader list speaks as "Source code on GitHub · button" and "The maker on LinkedIn · button".
+✅ **Holds.** Tapping Settings on a fresh Home opened a screen titled "Settings" with a Back arrow. Scrolling down showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it reads "Made with ❤️ by a father in Aarhus, Denmark" and "Pooparazzi is open source", with the GitHub and LinkedIn logos under them. The screen reader list ends with "Source code on GitHub · button" and "The maker on LinkedIn · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And at the very bottom "Made with ❤️ by a father in Aarhus, Denmark", "Poopa
 
 **Test data**
 
-- a new US install with its first run skipped and nothing logged
+- nothing typed or made beyond what the steps below show
 
 **Steps** (5)
 
@@ -37,6 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: scroll down at 160,500<br>
    <img src="step-05.png" width="512" alt="step 5: after: scroll down at 160,500">
 
-**The screen it ended on**, after: scroll down at 640,130
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="the sections of settings: the final screen">
