@@ -246,35 +246,14 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "0547ff58f410948b0f250b15355e52cada63ada452a76fe911ff3b08ca2056ba",
-      "elsewhere": [
-        {
-          "test": "the next feed in a notification",
-          "needs": "An Android phone (or emulator) with the system notification shade and notifications allowed for the app"
-        },
-        {
-          "test": "the next feed soon",
-          "needs": "an Android phone (or emulator) with a notification shade and notifications allowed for the app"
-        },
-        {
-          "test": "the next feed due now",
-          "needs": "An Android phone (or emulator with system UI) with notifications allowed for the app"
-        },
-        {
-          "test": "no week to go on, no prediction",
-          "needs": "An Android phone or emulator with its notification shade, the app freshly installed and notifications allowed"
-        },
-        {
-          "test": "a kind turned off in the system's settings",
-          "needs": "An Android phone or emulator with the notification shade and system notification settings"
-        },
-        {
-          "test": "Settings opens a kind's system page",
-          "needs": "An Android phone or emulator running Pooparazzi, with notifications allowed"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "3584eaa8bbdcec38300b3340865b838054f50b4695de48c6a67cad55043b132c",
+      "tests": [
+        "the next feed in a notification",
+        "the next feed soon",
+        "the next feed due now",
+        "no week to go on, no prediction",
+        "a kind turned off in the system's settings",
+        "Settings opens a kind's system page"
       ]
     },
     "ForgotToLog": {
@@ -549,7 +528,7 @@
       "key": "cf005ebcf430c66ec9a69abc4c41a93e328074d59355637a0810fc118694cfb7"
     },
     "Timing": {
-      "key": "2012a326be98113b65369e37a1eee0663f8c436699f116596b8cdfe5ba45c416"
+      "key": "45a9e05261428b587a247fc19ae81111906aa8c945d76a9a9f5012a6d4796d98"
     },
     "TodayGrid": {
       "key": "115ade80d42f000a0482d898079d3f8a44360078bc7cc868790d2e617a7dbf53",
@@ -742,23 +721,11 @@
       ]
     },
     "WokenByLog": {
-      "key": "fc9a6f7ed7342c740513ba451cdcb95f91b32099e6ab37e3ec34540d353d163d",
-      "elsewhere": [
-        {
-          "test": "a diaper ends the sleep",
-          "needs": "An Android phone with Pooparazzi installed, notifications allowed for it, and its notification shade to pull down"
-        },
-        {
-          "test": "a feed ends the sleep",
-          "needs": "An Android phone (or emulator) with Pooparazzi installed, its notifications allowed, and the notification shade to read"
-        },
-        {
-          "test": "a log that ended the sleep over half an hour ago says nothing",
-          "needs": "an Android phone running Pooparazzi, with notifications allowed and the notification shade to check"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "240edc1c9e2720fb25b66774f02c08f88bb04a879ca331677ddced7a0804cb94",
+      "tests": [
+        "a diaper ends the sleep",
+        "a feed ends the sleep",
+        "a log that ended the sleep over half an hour ago says nothing"
       ]
     },
     "WokeUpNotification": {
