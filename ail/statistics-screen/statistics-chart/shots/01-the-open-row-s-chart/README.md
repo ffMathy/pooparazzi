@@ -1,6 +1,6 @@
 # StatisticsChart · the open row's chart
 
-✅ **Holds.** Poop's open chart shows the scale "2", the dates "25 Nov" and "24 Dec", and the range's name "Last 30 days". Its legend reads "Poop only 1.3" and "Pee + poop 0.0". It is spoken "Poop per day, 25 November to 24 December. Highest 2 on Thursday 24 December. Lowest 1 on Wednesday 23 December. Days before 22 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day." Now is Fri 25 Dec, so the highest is yesterday and the lowest is two days ago; 22 December is the first counted day (4 poops over 22-24 Dec = 1.3).
+✅ **Holds.** Poop's row is open and its chart shows the scale "2", the dates "25 Nov" and "24 Dec", and the range's name "Last 30 days". The legend reads "Poop only 1.3" and "Pee + poop 0.0". The screen reader list reads "Poop per day, 25 November to 24 December. Highest 2 on Thursday 24 December. Lowest 1 on Wednesday 23 December. Days before 22 December are left out. Poop only 1.3 a day. Pee + poop 0.0 a day." Now is Fri 25 Dec, so 24 Dec is yesterday and 23 Dec is two days ago. 22 Dec is the first counted day (3 of 30 days logged).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,8 +18,8 @@ And it is spoken "Poop per day," the range's dates, "Highest 2 on" yesterday, "L
 **Test data**
 
 - typed “poop 4d 09:00; poop 3d 09:00; poop 2d 0…”
-- Poop diapers at 9:00 AM on Mon 21, Tue 22, Wed 23 and Thu 24 Dec (the last four days)
-- One more poop diaper at 1:00 PM on Thu 24 Dec (yesterday)
+- poop diapers at 9:00 AM on 21, 22, 23 and 24 December (the last four days; now is Fri 25 Dec 14:35)
+- one more poop diaper at 1:00 PM on 24 December (yesterday)
 
 **Steps** (5)
 
@@ -28,14 +28,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,496">
+2. after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,497<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,497">
 
 3. after: click at 956,497<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
 
-4. after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,496<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,496">
+4. after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,497<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “poop 4d 09:00; poop 3d 09:00; poop 2d 0…” at 630,497">
 
 5. after: click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">

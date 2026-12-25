@@ -1,6 +1,6 @@
 # StatisticsScreen · averages per day over the last 30 days
 
-✅ **Holds.** Statistics opened from Home with the range "Last 30 days", spoken with 25 November to 24 December and "3 of 30 days logged". Feeds read "2.0", Pee "1.0", Poop "0.3" and Sleep "1h 30m". The rows are spoken in the stated form: Feeds, Pee and Poop were checked on the earlier screen, and this one shows "Sleep. Last 30 days: 1 hour 30 minutes a day." The footnote begins "Averages count whole days up to yesterday."
+✅ **Holds.** The range reads "Last 30 days", spoken "Last 30 days, 25 November to 24 December, 3 of 30 days logged". Feeds reads 2.0, Pee 1.0, Poop 0.3 and Sleep 1h 30m, spoken "Feeds. Last 30 days: 2.0 a day.", "Pee. Last 30 days: 1.0 a day.", "Poop. Last 30 days: 0.3 a day." and likewise for Sleep (seen in the list a step earlier). The footnote on screen begins "Averages count whole days up to yesterday."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,10 +18,8 @@ And the footnote begins "Averages count whole days up to yesterday."
 **Test data**
 
 - typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”
-- a feed at 8:00 AM on each of the last four days (21 to 24 Dec)
-- a Bottle at 11:00 AM on each of those four days
-- a pee diaper at 9:00 AM on each of those four days, with Poop too four and two days ago (21 and 23 Dec)
-- a sleep from 12:00 PM to 1:30 PM on each of those four days
+- On each of the last four days (21 to 24 December): a feed at 8:00 AM, a Bottle at 11:00 AM, and a sleep from 12:00 PM to 1:30 PM
+- A diaper at 9:00 AM on each of those days: pee + poop four and two days ago, pee only three days ago and yesterday
 
 **Steps** (7)
 
@@ -30,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496">
+2. after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,490">
 
 3. 👁 watched, 3.7 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.7 s after click at 359,712">
@@ -39,15 +37,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. 👁 watched, click at 247,27<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 247,27">
 
-5. 👁 watched, 1.1 s after click at 247,27<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 247,27">
+5. 👁 watched, 1.6 s after click at 247,27<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.6 s after click at 247,27">
 
-6. 👁 watched, scroll down at 160,500<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, scroll down at 160,500">
+6. 👁 watched, scroll down at 640,130<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, scroll down at 640,130">
 
 7. after: click at 359,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 359,712">
 
-**The screen it ended on**, after: scroll down at 640,130
+**The screen it ended on**, after: scroll down at 160,500
 
 <img src="final.png" width="512" alt="averages per day over the last 30 days: the final screen">
