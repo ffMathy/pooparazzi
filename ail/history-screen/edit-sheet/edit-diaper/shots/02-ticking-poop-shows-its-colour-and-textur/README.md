@@ -1,6 +1,6 @@
 # EditDiaper · ticking Poop shows its colour and texture
 
-✅ **Holds.** Ticking Poop showed "Colour" with Yellow, Green, Brown, Black, Red and Pale, and "Texture" with Watery, Seedy, Mushy, Formed and Hard. After Save, yesterday (Thu 24 Dec) lists "Pee + poop" at 9:00 AM.
+✅ **Holds.** After ticking Poop, "Colour" offered Yellow, Green, Brown, Black, Red and Pale, and "Texture" offered Watery, Seedy, Mushy, Formed and Hard. After Save, Yesterday · Thu 24 Dec lists "Pee + poop" at 9:00 AM, with 1 pee and 1 poop counted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Save lists "Pee + poop" at 9:00 AM
 
 **Test data**
 
-- a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, changed to Pee + poop in its edit sheet
+- a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, changed to Pee + poop through its edit sheet
 
 **Steps** (2)
 

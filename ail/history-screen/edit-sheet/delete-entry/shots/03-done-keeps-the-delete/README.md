@@ -1,6 +1,6 @@
 # DeleteEntry · Done keeps the delete
 
-✅ **Holds.** After tapping Done on the "Feed deleted" receipt, the receipt sheet is gone and Home is fully visible; the Lamp still reads "No feeds yet" and Today shows 0 feeds.
+✅ **Holds.** After tapping Done on the "Feed deleted" receipt, the receipt is closed (only Home shows, with Feed, Diaper and Start sleep) and the Lamp still reads "No feeds yet", with 0 feeds today.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the receipt closes and the Lamp still reads "No feeds yet"
 
 **Test data**
 
-- a feed logged 15 minutes earlier (Fri 25 Dec 14:14, just the time), then deleted from the Lamp's edit sheet
+- a feed logged 15 minutes ago (Fri 25 Dec 20:11) with just the time, then deleted from the edit sheet opened from the Lamp
 
 **Steps** (3)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 160,184<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 160,184">
+2. after: click at 161,182<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 161,182">
 
 3. after: click at 263,59<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 263,59">

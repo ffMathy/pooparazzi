@@ -1,6 +1,6 @@
 # DeleteEntry · deleting from Home, and Undo
 
-✅ **Holds.** After Delete, the receipt read "Feed deleted" with Undo and Done, no nudges and no Edit, and the Lamp read "No feeds yet". After tapping Undo, the notice "Undone" showed on Home and the Lamp counted from the feed again: "Last fed 16m, 2:14 PM" (feed logged at 2:14 PM, now 2:30 PM).
+✅ **Holds.** After Delete the receipt read "Feed deleted" with only Undo and Done (no nudges, no Edit) and the Lamp read "No feeds yet". After tapping Undo the notice "Undone" showed for about two seconds and the Lamp counts from the feed again: "Last fed 15m, 8:11 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And tapping Undo shows the notice "Undone" and the Lamp counts from the feed aga
 **Test data**
 
 - typed “feed 15m”
-- a feed logged 15 minutes ago (Fri 25 Dec 2:14 PM) with just the time, on a fresh US install
+- a feed logged 15 minutes ago (8:11 PM) with just the time, on a fresh US install
 
-**Steps** (24)
+**Steps** (22)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,20 +29,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “feed 15m” at 630,489<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 630,489">
 
-3. after: click at 956,498<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
+3. after: click at 957,498<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 957,498">
 
-4. after: type “feed 15m”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m”">
+4. after: type “feed 15m” at 630,489<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 630,489">
 
 5. 👁 watched, 3.1 s after click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.1 s after click at 359,712">
 
-6. 👁 watched, 6.2 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.2 s after click at 359,712">
+6. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.1 s after click at 359,712">
 
-7. 👁 watched, click at 161,180<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 161,180">
+7. 👁 watched, click at 161,182<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 161,182">
 
 8. after: click at 359,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
@@ -88,12 +88,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 22. 👁 watched, 3.3 s after click at 264,589<br>
    <img src="step-22.png" width="512" alt="step 22: 👁 watched, 3.3 s after click at 264,589">
-
-23. 👁 watched, 3.7 s after click at 264,589<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 3.7 s after click at 264,589">
-
-24. 👁 watched, 4.1 s after click at 264,589<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 4.1 s after click at 264,589">
 
 **The screen it ended on**, after: click at 263,59
 
