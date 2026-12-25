@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · saving the diaper ends the sleep
 
-✅ **Holds.** After one tap on Save, Home reads "Awake" 1m · 7:29 AM (the change's time) and the sleep button reads "Start sleep". The diaper row reads "Pee" 1m · 7:29 AM, and Today shows 1 pee and "20m" sleep, which matches the sleep's start at 7:09 to the change at 7:29.
+✅ **Holds.** After Save, Home reads "Awake" 1m · 1:38 PM (the change's time), the sleep button reads "Start sleep", the diaper row reads "Pee" 1m · 1:38 PM, and Today shows 1 pee and "20m" sleep, which is 1:18 PM to 1:38 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And Home's diaper row reads "Pee", and Today counts the sleep from its start to 
 
 **Test data**
 
-- a running sleep started 20 minutes ago, at 7:09 AM (logged with "sleep 20m to now")
-- a diaper at 7:29 AM with Pee ticked, saved from the Diaper sheet
+- a running sleep started 20 minutes ago (Fri 25 Dec 1:18 PM), logged with "sleep 20m to now"
+- a Pee diaper saved at 1:38 PM from the Diaper sheet while that sleep was running
 
 **Steps** (2)
 
@@ -29,6 +29,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 87,566<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 87,566">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click at 234,648
 
 <img src="final.png" width="512" alt="saving the diaper ends the sleep: the final screen">

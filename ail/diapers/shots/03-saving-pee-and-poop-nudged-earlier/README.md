@@ -1,6 +1,6 @@
 # Diapers · saving pee and poop, nudged earlier
 
-✅ **Holds.** With Pee and Poop ticked and −5m tapped twice, the open sheet read "7:14 AM, was 7:24 AM" (10 minutes earlier). After Save, Home's diaper row reads "Both" over "10m · 7:14 AM", and Today counts 1 pee and 1 poop.
+✅ **Holds.** With the sheet opened at 1:33 PM, Pee and Poop ticked and −5m tapped twice, its time read "1:23 PM · was 1:33 PM". After Save, Home's diaper row reads "Both" over "10m · 1:23 PM", and Today shows 1 pee and 1 poop (0 feeds).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 pee and 1 poop
 
 **Test data**
 
-- a fresh US install with nothing logged
-- one diaper change with pee and poop, opened at 7:24 AM and nudged back to 7:14 AM
+- a fresh US install with onboarding skipped and nothing logged
+- one diaper change with pee and poop, logged at 1:33 PM and nudged back to 1:23 PM
 
 **Steps** (9)
 
@@ -42,8 +42,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 87,566<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
 
-7. after: click at 232,566<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 232,566">
+7. after: click at 231,566<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 231,566">
 
 8. after: click at 195,272<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 195,272">
@@ -51,6 +51,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 195,272<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 195,272">
 
-**The screen it ended on**, after: click at 234,647
+**The screen it ended on**, after: click at 233,647
 
 <img src="final.png" width="512" alt="saving pee and poop, nudged earlier: the final screen">

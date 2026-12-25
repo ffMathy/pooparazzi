@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · the Diaper sheet says the sleep will end
 
-✅ **Holds.** With a sleep running since 7:09 AM (Home shows Asleep 20m at 7:29 AM), tapping Diaper opened the Diaper sheet, which reads "Woke up will be logged too" directly under the −15m/−10m/−5m/+5m nudges.
+✅ **Holds.** With a sleep running since 1:18 PM (Home reads "Asleep 20m"), tapping Diaper opened the Diaper sheet at 1:38 PM, and it reads "Woke up will be logged too" directly under the nudges −15m, −10m, −5m and +5m.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the Diaper sheet reads "Woke up will be logged too" under the nudges
 **Test data**
 
 - typed “sleep 20m to now”
-- a running sleep that started 20 minutes ago (7:09 AM, now 7:29 AM), on a fresh US install
+- a running sleep that started 20 minutes ago (Fri 25 Dec 13:18, now 13:38), on a fresh US install
 
 **Steps** (8)
 
