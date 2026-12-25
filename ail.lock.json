@@ -132,7 +132,7 @@
       ]
     },
     "DanishPhone": {
-      "key": "32f86d97e2de88f83ad1b5f0cdbbf55f1621bfe570a9d1bbcbc2048823c78e18",
+      "key": "961d4f0d218767dbe382897322e669d1a312120bd0e60a23d7a14dc7da597dac",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -317,7 +317,7 @@
       ]
     },
     "Language": {
-      "key": "18d6a1a0c6abc45604b54dd8f298ae95ee49451cf6ccecb76cc689eef064cccb",
+      "key": "e0d7bb5385ab7c7c86e24bef1e782eba08ed2e8502b79bdb0b6e3dfd859e9154",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -635,7 +635,7 @@
       ]
     },
     "WatchSettings": {
-      "key": "ba5fc9ff4940932945def736e70ffd74dfc909c0347daa1d489e72e0a1f52e38",
+      "key": "cb625be0f61b3c8150e03ccc62713db4ba6e078b7edef77851c3bd37c1ac432d",
       "tests": [
         "a phone with its watch",
         "what the watch face shows"

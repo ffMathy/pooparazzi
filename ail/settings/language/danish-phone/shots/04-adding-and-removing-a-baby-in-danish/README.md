@@ -18,7 +18,7 @@ Then a dialog asks "Fjern Ida?" with "Barnets log bliver slettet fra telefonen o
 **Test data**
 
 - typed “Ida”
-- a second baby named Ida, added beside the one unnamed baby on a phone set to Danish
+- a second baby named Ida, added next to the one unnamed baby on a phone set to Danish
 
 **Steps** (6)
 
