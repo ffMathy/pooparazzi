@@ -48,7 +48,7 @@
       ]
     },
     "Account": {
-      "key": "a5c9d13dfe7fb7313176b622a598b61256c7d1bdc5a2722139b25a30fc85754e",
+      "key": "70b2f411edec1564b21ad6df8275186540a8c3d0acbfdb20a8175a4ee7dfab68",
       "tests": [
         "a build without a backup"
       ]
@@ -510,7 +510,7 @@
       ]
     },
     "SignIn": {
-      "key": "ed627b10c60920f5a113b25c0e361652f6ef592af7f77001355a4757ae876b4d",
+      "key": "428faae26ce5d19cf905b14fd18c2a2743b0dca2bb45225819f0eafdf7a60672",
       "tests": [
         "the account screen signed out",
         "asking for a sign-in link",
@@ -599,7 +599,7 @@
       ]
     },
     "SwitchBaby": {
-      "key": "b65ed379c6fa000761fc37ae494fc8be56e2d77e45a5bf218cdba416a30e7173",
+      "key": "bbc83e905e05c223b8f9210d1ea08c35f4fd2eda4e56e42ae808684dbb4248e8",
       "tests": [
         "the switch baby sheet",
         "switching to the other baby",
