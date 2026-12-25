@@ -1,6 +1,6 @@
 # HistoryScreen · today's entries, newest first
 
-✅ **Holds.** History on "Today · Fri 25 Dec" lists "Pee" 2:05 PM over "Feed" 2:05 PM; the screen reader reads "Pee, 2:05 PM" then "Feed, 2:05 PM"; the counts read "1" "feed" and "1" "pee".
+✅ **Holds.** History on "Today · Fri 25 Dec" lists "Pee" (8:01 PM) over "Feed" (8:01 PM). The screen reader list reads "Pee, 8:01 PM" and then "Feed, 8:01 PM". The counts read "1" "feed" and "1" "pee".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And the counts read "1" "feed" and "1" "pee"
 
 **Test data**
 
-- a feed logged now (2:05 PM) from Home with Just the time
-- a pee diaper logged now (2:05 PM) from Home, after the feed
+- a feed logged now (8:01 PM) from Home with Just the time
+- a pee diaper logged now (8:01 PM) from Home, after the feed
 
-**Steps** (8)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,21 +32,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 159,641<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,641">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
-5. after: click at 234,553<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 234,553">
+5. after: click at 159,641<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
 
-6. after: click at 87,566<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 87,566">
+6. after: click at 233,553<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 233,553">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 87,566<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 87,566">
 
-8. after: click at 204,27<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 204,27">
+8. after: click at 233,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 233,647">
 
-**The screen it ended on**, after: scroll down at 600,130
+9. after: click at 204,27<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 204,27">
+
+10. after: wait 1.5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1.5 s">
+
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="today's entries, newest first: the final screen">
