@@ -1,6 +1,6 @@
 # AddBaby · an unnamed second baby
 
-✅ **Holds.** After adding a baby with no name, the Settings spoken list had "Remove Baby 1 · button" and "Remove Baby 2 · button". Back on Home, the top bar shows "Baby 1" with a chevron and is spoken "Baby 1. Switch baby · button".
+✅ **Holds.** After adding a baby with no name, Settings' spoken list had "Remove Baby 1 · button" and "Remove Baby 2 · button"; back on Home the top bar is spoken "Baby 1. Switch baby · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,8 @@ And Home's top bar is spoken "Baby 1. Switch baby"
 
 **Test data**
 
-- a second baby added with the name left empty, next to the one unnamed baby
+- one unnamed baby, as the app is just installed (US)
+- a second baby added with no name and no birth date (Baby 2)
 
 **Steps** (5)
 
@@ -31,8 +32,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 275,289<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 275,289">
 
-4. after: scroll down at 620,130<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 620,130">
+4. after: scroll down at 620,120<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 620,120">
 
 5. after: click at 26,27<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 26,27">

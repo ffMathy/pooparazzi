@@ -7,14 +7,35 @@
       "file": "01-what-add-a-baby-asks/final.png",
       "doc": "01-what-add-a-baby-asks/README.md",
       "ok": true,
-      "why": "After tapping \"Add a baby\" in Settings with one baby, Noa, a dialog titled \"Add a baby\" shows a Name field, an \"Add birth date\" button, \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\", \"Names and birth dates stay on this phone and your watch.\", and the Cancel and Add buttons.",
+      "why": "After tapping \"Add a baby\" in Settings with one baby, Noa, a dialog titled \"Add a baby\" shows a Name field, an \"Add birth date\" button, \"The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age.\", \"Names and birth dates stay on this phone and your watch.\", and the Cancel and Add buttons. The screen reader list names the same items.",
       "data": [
-        "one baby named \"Noa\" in Settings"
+        "typed “Noa”",
+        "one baby named \"Noa\", without a birth date, added in onboarding"
       ],
       "steps": [
         {
-          "action": "click at 73,317",
+          "action": "type “Noa” at 160,151",
           "file": "01-what-add-a-baby-asks/step-01.png"
+        },
+        {
+          "action": "click at 160,376",
+          "file": "01-what-add-a-baby-asks/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-what-add-a-baby-asks/step-03.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-what-add-a-baby-asks/step-04.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-what-add-a-baby-asks/step-05.png"
+        },
+        {
+          "action": "click at 73,317",
+          "file": "01-what-add-a-baby-asks/step-06.png"
         }
       ]
     },
@@ -24,10 +45,11 @@
       "file": "02-adding-a-second-baby/final.png",
       "doc": "02-adding-a-second-baby/README.md",
       "ok": true,
-      "why": "After adding \"Ida\", the Settings section was called \"Babies\" with the fields of Noa and Ida, and the screen reader list had the buttons \"Remove Noa\" and \"Remove Ida\". Back on Home, the top bar shows \"Noa\" with a chevron and is spoken \"Noa. Switch baby · button\", so Noa is still the current baby.",
+      "why": "After adding \"Ida\", Settings showed the section \"Babies\" with the Name fields of Noa and Ida, and the screen reader list had \"Remove Noa · button\" and \"Remove Ida · button\". Back on Home the top bar shows \"Noa\" with a chevron and is read as \"Noa. Switch baby · button\", so Noa stays the current baby.",
       "data": [
         "typed “Ida”",
-        "a second baby named \"Ida\", with no birth date, added in Settings next to the existing baby \"Noa\""
+        "a first baby named Noa, the only baby in Settings",
+        "a second baby named Ida, added through the Add a baby dialog without a birth date"
       ],
       "steps": [
         {
@@ -66,51 +88,34 @@
       "file": "03-adding-a-baby-with-a-birth-date/final.png",
       "doc": "03-adding-a-baby-with-a-birth-date/README.md",
       "ok": true,
-      "why": "After tapping Add birth date, picking today (Dec 25, 2026), OK and Add, Settings shows a second baby whose pill reads \"Born Dec 25, 2026\", which is today's date; the first baby still shows \"Add birth date\".",
+      "why": "After tapping Add birth date, picking today, OK and Add, Settings shows a new third baby (empty Name field) whose pill reads \"Born Dec 25, 2026\", which is today's date; Noa and Ida still show \"Add birth date\".",
       "data": [
-        "a fresh US install with one unnamed baby and no birth date",
-        "a second, unnamed baby added with the birth date Dec 25, 2026 (today)"
+        "an unnamed third baby with birth date Dec 25, 2026 (today), added next to the existing Noa and Ida"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 289,27",
           "file": "03-adding-a-baby-with-a-birth-date/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 73,424",
           "file": "03-adding-a-baby-with-a-birth-date/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 87,139",
           "file": "03-adding-a-baby-with-a-birth-date/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 237,320",
           "file": "03-adding-a-baby-with-a-birth-date/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 278,438",
           "file": "03-adding-a-baby-with-a-birth-date/step-05.png"
         },
         {
-          "action": "click at 73,319",
-          "file": "03-adding-a-baby-with-a-birth-date/step-06.png"
-        },
-        {
-          "action": "click at 87,139",
-          "file": "03-adding-a-baby-with-a-birth-date/step-07.png"
-        },
-        {
-          "action": "click at 237,321",
-          "file": "03-adding-a-baby-with-a-birth-date/step-08.png"
-        },
-        {
-          "action": "click at 278,438",
-          "file": "03-adding-a-baby-with-a-birth-date/step-09.png"
-        },
-        {
           "action": "click at 275,289",
-          "file": "03-adding-a-baby-with-a-birth-date/step-10.png"
+          "file": "03-adding-a-baby-with-a-birth-date/step-06.png"
         }
       ]
     },
@@ -120,11 +125,11 @@
       "file": "04-cancelling-adds-nothing/final.png",
       "doc": "04-cancelling-adds-nothing/README.md",
       "ok": true,
-      "why": "After tapping Cancel with \"Ida\" typed, the dialog closed and Settings still shows the section called \"Baby\" with a single, empty Name field, followed by \"Add birth date\" and \"Add a baby\". No remove button is shown, and the screen reader list for the section reads only Baby, Name text field, Add birth date, Add a baby.",
+      "why": "After tapping Cancel with \"Ida\" typed, the dialog closed and Settings still shows the section called \"Baby\" with a single, empty Name field, \"Add birth date\" and \"Add a baby\". No remove button is shown, and the screen reader list for the section has none either.",
       "data": [
         "typed “Ida”",
-        "a freshly installed app (New: US) with one unnamed baby",
-        "\"Ida\" typed as the name in the Add a baby dialog, then cancelled"
+        "a freshly installed app (New: US) with one unnamed baby, onboarding skipped",
+        "\"Ida\" typed in the Add a baby dialog's Name field, then cancelled"
       ],
       "steps": [
         {
@@ -132,28 +137,83 @@
           "file": "04-cancelling-adds-nothing/step-01.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "04-cancelling-adds-nothing/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "04-cancelling-adds-nothing/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 160,429",
-          "file": "04-cancelling-adds-nothing/step-02.png"
+          "file": "04-cancelling-adds-nothing/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "04-cancelling-adds-nothing/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,429",
+          "file": "04-cancelling-adds-nothing/step-06.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "04-cancelling-adds-nothing/step-03.png"
+          "file": "04-cancelling-adds-nothing/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 288,23",
+          "file": "04-cancelling-adds-nothing/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 288,23",
+          "file": "04-cancelling-adds-nothing/step-09.png",
+          "watched": true
         },
         {
           "action": "click at 289,27",
-          "file": "04-cancelling-adds-nothing/step-04.png"
+          "file": "04-cancelling-adds-nothing/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 289,27",
+          "file": "04-cancelling-adds-nothing/step-11.png",
+          "watched": true
         },
         {
           "action": "click at 73,319",
-          "file": "04-cancelling-adds-nothing/step-05.png"
+          "file": "04-cancelling-adds-nothing/step-12.png",
+          "watched": true
         },
         {
-          "action": "type “Ida” at 160,89",
-          "file": "04-cancelling-adds-nothing/step-06.png"
+          "action": "1.1 s after click at 73,319",
+          "file": "04-cancelling-adds-nothing/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "type “Ida” at 159,89",
+          "file": "04-cancelling-adds-nothing/step-14.png",
+          "watched": true
         },
         {
           "action": "click at 220,288",
-          "file": "04-cancelling-adds-nothing/step-07.png"
+          "file": "04-cancelling-adds-nothing/step-15.png"
+        },
+        {
+          "action": "0.8 s after click at 220,288",
+          "file": "04-cancelling-adds-nothing/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 220,288",
+          "file": "04-cancelling-adds-nothing/step-17.png",
+          "watched": true
         }
       ]
     },
@@ -163,9 +223,10 @@
       "file": "05-an-unnamed-second-baby/final.png",
       "doc": "05-an-unnamed-second-baby/README.md",
       "ok": true,
-      "why": "After adding a baby with no name, the Settings spoken list had \"Remove Baby 1 · button\" and \"Remove Baby 2 · button\". Back on Home, the top bar shows \"Baby 1\" with a chevron and is spoken \"Baby 1. Switch baby · button\".",
+      "why": "After adding a baby with no name, Settings' spoken list had \"Remove Baby 1 · button\" and \"Remove Baby 2 · button\"; back on Home the top bar is spoken \"Baby 1. Switch baby · button\".",
       "data": [
-        "a second baby added with the name left empty, next to the one unnamed baby"
+        "one unnamed baby, as the app is just installed (US)",
+        "a second baby added with no name and no birth date (Baby 2)"
       ],
       "steps": [
         {
@@ -177,7 +238,7 @@
           "file": "05-an-unnamed-second-baby/step-02.png"
         },
         {
-          "action": "scroll down at 620,130",
+          "action": "scroll down at 620,120",
           "file": "05-an-unnamed-second-baby/step-03.png"
         },
         {
@@ -196,94 +257,91 @@
       "file": "06-at-most-eight-babies/final.png",
       "doc": "06-at-most-eight-babies/README.md",
       "ok": true,
-      "why": "After adding the eighth baby, \"Add a baby\" is gone: the last baby's \"Add birth date\" is followed directly by the birth date hint, both on the phone and in the TalkBack list. The list ends with \"Remove Baby 8\", and each baby from 1 to 8 has its own Name field, so there are eight Name fields.",
+      "why": "After adding the eighth baby, \"Add a baby\" is gone: the last Name field and its \"Add birth date\" are followed directly by the birth date hint and Appearance. There are eight Name fields: scrolling showed those of babies 1-5 at the top and 4-8 at the bottom, and the screen reader list ran to \"Remove Baby 8\" with no \"Add a baby\" after it. With seven babies, \"Add a baby\" was still shown.",
       "data": [
-        "eight unnamed babies without birth dates: two were already there, five were added to reach the Given's seven, and the eighth was added as the When"
+        "seven unnamed babies without birth dates in Settings (two left from an earlier scenario, five added here)",
+        "an eighth unnamed baby, added as the When"
       ],
       "steps": [
         {
-          "action": "click at 289,26",
+          "action": "click at 289,27",
           "file": "06-at-most-eight-babies/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 73,427",
           "file": "06-at-most-eight-babies/step-02.png"
         },
         {
-          "action": "click at 73,427",
+          "action": "click at 275,289",
           "file": "06-at-most-eight-babies/step-03.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "click at 73,535",
           "file": "06-at-most-eight-babies/step-04.png"
         },
         {
-          "action": "click at 73,535",
+          "action": "click at 275,289",
           "file": "06-at-most-eight-babies/step-05.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "click at 73,643",
           "file": "06-at-most-eight-babies/step-06.png"
         },
         {
-          "action": "click at 73,643",
+          "action": "click at 275,289",
           "file": "06-at-most-eight-babies/step-07.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "scroll down at 160,500",
           "file": "06-at-most-eight-babies/step-08.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "click at 73,278",
           "file": "06-at-most-eight-babies/step-09.png"
         },
         {
-          "action": "scroll up at 160,400",
+          "action": "click at 275,289",
           "file": "06-at-most-eight-babies/step-10.png"
         },
         {
-          "action": "scroll up at 160,400",
+          "action": "click at 73,386",
           "file": "06-at-most-eight-babies/step-11.png"
         },
         {
-          "action": "click at 73,274",
+          "action": "click at 275,289",
           "file": "06-at-most-eight-babies/step-12.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "scroll down at 600,130",
           "file": "06-at-most-eight-babies/step-13.png"
         },
         {
-          "action": "click at 73,382",
+          "action": "scroll down at 600,130",
           "file": "06-at-most-eight-babies/step-14.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "click at 73,493",
           "file": "06-at-most-eight-babies/step-15.png"
         },
         {
-          "action": "scroll down at 600,120",
+          "action": "click at 275,289",
           "file": "06-at-most-eight-babies/step-16.png"
         },
         {
-          "action": "scroll down at 600,120",
+          "action": "scroll down at 600,130",
           "file": "06-at-most-eight-babies/step-17.png"
         },
         {
-          "action": "click at 73,490",
+          "action": "scroll down at 600,130",
           "file": "06-at-most-eight-babies/step-18.png"
         },
         {
-          "action": "click at 275,289",
+          "action": "scroll up at 160,300",
           "file": "06-at-most-eight-babies/step-19.png"
         },
         {
-          "action": "scroll down at 600,120",
+          "action": "scroll down at 160,500",
           "file": "06-at-most-eight-babies/step-20.png"
-        },
-        {
-          "action": "scroll down at 600,120",
-          "file": "06-at-most-eight-babies/step-21.png"
         }
       ]
     }

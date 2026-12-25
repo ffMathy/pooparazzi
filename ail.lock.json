@@ -54,7 +54,7 @@
       ]
     },
     "AddBaby": {
-      "key": "ee13f35c5a79a9a14450571bf0a485b0f3eb57f61553ffd4009a3b18c94cf141",
+      "key": "3e8fcc819375a974145818217cb6461bc17fd7a8b2e98566dea792c7f946d0e3",
       "tests": [
         "what add a baby asks",
         "adding a second baby",
@@ -397,7 +397,7 @@
       ]
     },
     "RemoveBaby": {
-      "key": "c585475d3c1108edcca8c18d5abff9be1e985bbab547baa9a32821f81b678028",
+      "key": "ba32cf91c6e6d4ee231ce9d6691ec3114777db5e6adad807a1624134981e5ce9",
       "tests": [
         "removing asks first",
         "cancelling keeps the baby",
@@ -515,7 +515,7 @@
       ]
     },
     "SwitchBaby": {
-      "key": "bbc83e905e05c223b8f9210d1ea08c35f4fd2eda4e56e42ae808684dbb4248e8",
+      "key": "ccf726eb3ac8f190626b8d23929510c6027bc872bac70516525aca0bccbb56c0",
       "tests": [
         "the switch baby sheet",
         "switching to the other baby",

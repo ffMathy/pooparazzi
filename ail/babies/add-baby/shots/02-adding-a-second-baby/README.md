@@ -1,6 +1,6 @@
 # AddBaby · adding a second baby
 
-✅ **Holds.** After adding "Ida", the Settings section was called "Babies" with the fields of Noa and Ida, and the screen reader list had the buttons "Remove Noa" and "Remove Ida". Back on Home, the top bar shows "Noa" with a chevron and is spoken "Noa. Switch baby · button", so Noa is still the current baby.
+✅ **Holds.** After adding "Ida", Settings showed the section "Babies" with the Name fields of Noa and Ida, and the screen reader list had "Remove Noa · button" and "Remove Ida · button". Back on Home the top bar shows "Noa" with a chevron and is read as "Noa. Switch baby · button", so Noa stays the current baby.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,8 @@ And back on Home the top bar is a button spoken "Noa. Switch baby": Noa stays th
 **Test data**
 
 - typed “Ida”
-- a second baby named "Ida", with no birth date, added in Settings next to the existing baby "Noa"
+- a first baby named Noa, the only baby in Settings
+- a second baby named Ida, added through the Add a baby dialog without a birth date
 
 **Steps** (7)
 
