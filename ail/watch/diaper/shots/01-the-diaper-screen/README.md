@@ -1,6 +1,6 @@
 # WatchDiaper · the diaper screen
 
-✅ **Holds.** Tapping the Diaper row on Main at 4:48 opened Diaper, titled "Diaper · 4:48 AM", over the Pee and Poop tiles, both "not checked", and Save. No Colour or Texture is shown. On the watched screens at 0.5 s and 0.7 s after the tap, Pee, Poop and Save were all dimmed and read as "disabled"; from 0.9 s they were enabled, which fits the half second in which nothing can be tapped.
+✅ **Holds.** Tapping the Diaper row on Main at 9:58 opened Diaper, titled "Diaper · 9:58 AM", over the Pee and Poop tiles, both "not checked", and Save. No Colour or Texture is shown. In the watched screens at 0.5 s and 0.7 s after the tap, Pee, Poop and Save were all dimmed and read "disabled"; by 0.9 s they were enabled. The screen appeared between 0.3 s and 0.5 s, which is consistent with a half-second hold.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And there is no colour or texture yet, and for half a second nothing can be tapp
 
 **Test data**
 
-- a bottle feed at 4:46 AM, already on the watch's Main before the Diaper row was tapped; no diapers logged yet
+- nothing typed or made beyond what the steps below show
 
 **Steps** (10)
 

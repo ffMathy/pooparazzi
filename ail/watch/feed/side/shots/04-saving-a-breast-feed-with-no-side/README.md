@@ -1,6 +1,6 @@
 # WatchSide · saving a breast feed with no side
 
-✅ **Holds.** After tapping Save on Side with nothing ticked, Logged read "Breast at 4:41 AM", the time of the Feed tap, with no order or side line under it; the screen reader list also has only "Breast at 4:41 AM", the synced image and Undo besides Dismiss.
+✅ **Holds.** After tapping Save with neither side ticked, Logged showed "Breast at 9:51 AM", the time of the Feed tap, with no side or order line under it; the screen reader list read only Dismiss, "Breast at 9:51 AM", "Synced with phone · 9:51 AM" and Undo.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then Logged reads "Breast at" the time of the Feed tap, with no second line
 
 **Test data**
 
-- a new watch with no feeds, then a breast feed with no side logged at 4:41 AM
+- a new watch with nothing logged, joined to the phone
+- a breast feed with no side, logged at 9:51 AM
 
 **Steps** (10)
 
@@ -24,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 571,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 571,712">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">

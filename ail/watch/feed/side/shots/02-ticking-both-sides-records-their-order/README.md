@@ -1,6 +1,6 @@
 # WatchSide · ticking both sides records their order
 
-✅ **Holds.** On Side, Left was ticked first (badge 1, spoken "Left, first") and Right second (spoken "Right, second"); after scrolling, the order line read "Left → Right", spoken "Left then right". Save showed Logged "Breast at 4:39 AM", the time of the Feed tap, over "Left → Right", spoken "Left then right".
+✅ **Holds.** Left was ticked first (badge 1, spoken "Left, first") and Right second (badge 2, spoken "Right, second"); the order line read "Left → Right", spoken "Left then right". After Save, Logged showed "Breast at 9:49 AM", the time of the Feed tap, over "Left → Right", spoken "Left then right".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And Save shows Logged "Breast at" the time of the Feed tap over "Left → Right"
 
 **Test data**
 
-- a breast feed at 4:39 AM, left then right, logged on the watch
+- a breast feed at 9:49 AM, left then right, logged on the watch
 
 **Steps** (16)
 

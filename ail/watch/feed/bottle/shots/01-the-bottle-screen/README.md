@@ -1,6 +1,6 @@
 # WatchBottle · the bottle screen
 
-✅ **Holds.** After one tap on Bottle, the title read "Bottle · 4:42 AM", the same time Feed type showed for the Feed tap, over Milk and Formula with neither radio chosen. Scrolled down, the amount reads "No amount", the screen reader list gives "0.5 fl oz less · button, disabled" while "0.5 fl oz more" is enabled, and the chips read 2, 3 and 4 fl oz with none chosen (no check or border).
+✅ **Holds.** Bottle opened titled "Bottle · 9:52 AM", the time of the Feed tap, over Milk and Formula, neither chosen (seen on the earlier screens before scrolling). The amount reads "No amount"; "0.5 fl oz less" is listed as disabled and tapping it left "No amount" unchanged. The chips read 2, 3 and 4 fl oz, none chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And the amount reads "No amount", its "0.5 fl oz less" button can't be tapped, a
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,6 +31,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,376<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,376">
 
-**The screen it ended on**, after: scroll down at 227,300
+4. after: scroll down at 227,330<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 227,330">
+
+5. after: scroll down at 227,330<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll down at 227,330">
+
+**The screen it ended on**, after: click at 93,250
 
 <img src="final.png" width="512" alt="the bottle screen: the final screen">
