@@ -1,6 +1,6 @@
 # Settings · the sections of settings
 
-✅ **Holds.** After tapping Settings on a fresh Home, the screen reads "Settings" with a Back arrow, and scrolling showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows "Made with ❤️ by a father in Aarhus, Denmark", "Pooparazzi is open source" and the GitHub and LinkedIn logos, which the screen reader list reads as "Source code on GitHub · button" and "The maker on LinkedIn · button".
+✅ **Holds.** After one tap on Settings from Home, the screen read "Settings" with a Back arrow, and scrolling down showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows "Made with ❤️ by a father in Aarhus, Denmark" and "Pooparazzi is open source", then the GitHub and LinkedIn logos, which the screen reader list reads as "Source code on GitHub · button" and "The maker on LinkedIn · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And at the very bottom "Made with ❤️ by a father in Aarhus, Denmark", "Poopa
 
 **Test data**
 
-- a new US install with its first run (baby step and intro) skipped, nothing logged
+- a new install (New: US) with the baby step and the introduction skipped, nothing logged
 
 **Steps** (8)
 
@@ -40,11 +40,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: wait 1.5 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-7. after: scroll down at 160,560<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,560">
+7. after: scroll down at 160,520<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,520">
 
-8. after: scroll down at 160,560<br>
-   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,560">
+8. after: scroll down at 160,520<br>
+   <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,520">
 
 **The screen it ended on**, after: scroll down at 640,120
 

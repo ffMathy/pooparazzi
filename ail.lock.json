@@ -77,7 +77,7 @@
       ]
     },
     "Appearance": {
-      "key": "98a8f118a58d250f8de73f3fd7a5c70b45b4fbaecb66b0fe15d288c46c5aca60",
+      "key": "66e4590f954f893d0635fc21023ac06a448cfdfcf10056831f81ddaca07b503e",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -488,13 +488,13 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "191ec80a04fee53265ebc5263324f72b6f3eef9a0d327da19ee060361bf58518",
+      "key": "7de481747c433196906b6a2dbbf02280d8ca6cebf6c267335b8b4e8758faec0e",
       "tests": [
         "a new install is not asked"
       ]
     },
     "Settings": {
-      "key": "9f99ed4687733e54c6ac115844f74ba769b134c23622424ba137b83d2640441e",
+      "key": "00d2821adcb31d82b74339d14557701800c0e02292de637a5fcb9f79f2194287",
       "tests": [
         "the sections of settings",
         "back returns to home"
