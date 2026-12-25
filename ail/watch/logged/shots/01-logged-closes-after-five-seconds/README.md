@@ -1,6 +1,6 @@
 # WatchLogged · logged closes after five seconds
 
-✅ **Holds.** After tapping Food and doing nothing else, Logged appeared within 0.6 s and still read "Food at 3:32 AM" on the screens at 4.6 s and 5.1 s after the tap, at least four seconds after it appeared. By 5.6 s it had closed by itself and Main was back, the Feed row reading "just now" (spoken "Last feed, food, just now, at 3:32 AM") with the clock at 3:32.
+✅ **Holds.** With nothing touched after logging, Logged still read "Food at 8:39 AM" 4.1 s after the tap (and at 5.1 s, its arc almost drained). At 5.6 s Main was back, its Feed row reading "1m" (spoken "Last feed, food, 1 minute ago, at 8:39 AM"). The clock shows 8:40 and the feed was at 8:39, so 1m is right in clock minutes; "just now" only applies within the feed's own minute.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And after five seconds Main is back, the Feed row reading how long since the fee
 
 **Test data**
 
-- a food feed logged on the watch at 3:32 AM
+- a food feed logged on the watch at 8:39 AM, just before the clock turned to 8:40
 
-**Steps** (17)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -69,9 +69,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 16. 👁 watched, 7.1 s after click at 227,484<br>
    <img src="step-16.png" width="512" alt="step 16: 👁 watched, 7.1 s after click at 227,484">
-
-17. 👁 watched, 7.6 s after click at 227,484<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 7.6 s after click at 227,484">
 
 **The screen it ended on**, after: click at 227,484
 
