@@ -177,7 +177,7 @@
       ]
     },
     "DurationText": {
-      "key": "1afef2d25c331705edbdbc36a5b0267ff26763699342c0c6a746c24252f2793a"
+      "key": "8fce49fcac8aaf768e58576af4b4f1049b24d0169613ebe7aeeb92b148296e42"
     },
     "EditDiaper": {
       "key": "30e50c9ab611e0978ff15c490a26c047985ba28de13aa972effd2f304103255a",
@@ -542,7 +542,7 @@
       ]
     },
     "SleepEnding": {
-      "key": "0e92e7cd2c6c5500071a3f6f7793c9c17599962ed37390328ffb0111a107a50f"
+      "key": "b7d5fab8a0345223e07e2792c1c1ae7f42158cf2ebb46afc8dfe0875ca8b641f"
     },
     "SleepNotification": {
       "key": "040e641d879affd35b732bec2a9ccb6cc282a77d249d0a52021cd10432c7ec9d",
@@ -637,7 +637,7 @@
       ]
     },
     "WakeUp": {
-      "key": "a017fdebb535b846aa72a210c6f3e96c656efdbf4615e4372b410505edf97aa3",
+      "key": "c9d1b04d3beeebd0b09aadf186fd2b191660ad330755c2ae5997067dfcf3d5e6",
       "tests": [
         "waking up",
         "undoing a wake-up",
