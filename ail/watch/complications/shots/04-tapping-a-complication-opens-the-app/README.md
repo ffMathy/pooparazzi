@@ -1,6 +1,6 @@
 # WatchComplications · tapping a complication opens the app
 
-✅ **Holds.** With the app left on Feed type and a sleep running since 10:16 AM, tapping "Asleep or awake" on the face opened the app on Main: the title line reads "Asleep 1m", with the Feed row (2m), the Diaper row (1m) and the "Woke up" edge button (1m) below it. The screen reader list says "Asleep, 1 minute, since 10:16 AM" and "Woke up, end sleep", so the sleep is still running.
+✅ **Holds.** With a sleep running since 4:17 PM and the app left on Feed type, tapping "Asleep or awake" on the face opened the app on Main, not Feed type: it shows the title "Asleep 1m", the Feed row (2m), the Diaper row (1m) and the "Woke up" edge button. The screen reader panel reads "Asleep, 1 minute, since 4:17 PM" and "Woke up, end sleep", so the sleep is still running.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Main, with the sleep running
 
 **Test data**
 
-- a sleep running on the watch since 10:16 AM
+- a sleep running on the watch since 4:17 PM, already there from an earlier scenario
 - the app left on Feed type, opened from Main's Feed row, before going to the face
 
 **Steps** (4)

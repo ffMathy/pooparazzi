@@ -7,7 +7,7 @@
       "file": "01-a-fresh-tile/final.png",
       "doc": "01-a-fresh-tile/README.md",
       "ok": true,
-      "why": "On a freshly installed watch with nothing logged, going from the watch face to the Tile shows \"No feeds yet\" in the Feed row, \"No diapers yet\" in the Diaper row and \"Start sleep\" on the bottom button. There is no title above the rows, and the screen reader list has only those three items.",
+      "why": "On a newly installed watch with nothing logged, swiping to the Tile shows \"No feeds yet\" in the Feed row, \"No diapers yet\" in the Diaper row and \"Start sleep\" on the bottom button. No title is shown above the rows, and the screen reader lists only those three buttons.",
       "steps": [
         {
           "action": "click at 912,712",
@@ -18,12 +18,8 @@
           "file": "01-a-fresh-tile/step-02.png"
         },
         {
-          "action": "click at 226,712",
+          "action": "click at 363,712",
           "file": "01-a-fresh-tile/step-03.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-a-fresh-tile/step-04.png"
         }
       ]
     },
@@ -33,10 +29,11 @@
       "file": "02-the-tile-shows-the-last-feed-and-diaper/final.png",
       "doc": "02-the-tile-shows-the-last-feed-and-diaper/README.md",
       "ok": true,
-      "why": "After swiping to the Tile, its title reads \"Pee 1m ago\", spoken \"Last diaper, pee, 1 minute ago\". The Feed and Diaper rows both read \"1m\", spoken \"Feed. Last feed 1 minute ago\" and \"Diaper. Last diaper 1 minute ago\", the same time since as the title.",
+      "why": "The Tile's title reads \"Pee 1m ago\", spoken \"Last diaper, pee, 1 minute ago\". The Feed and Diaper rows both read \"1m\", spoken \"Feed. Last feed 1 minute ago\" and \"Diaper. Last diaper 1 minute ago\", the same time since as the title.",
       "data": [
-        "a food feed logged on the watch at 10:20 AM",
-        "a pee diaper logged on the watch at 10:20 AM, after the feed"
+        "a new watch (New watch), with nothing logged",
+        "a food feed logged on the watch at 4:11 PM",
+        "a pee diaper logged on the watch at 4:11 PM, after the feed"
       ],
       "steps": [
         {
@@ -52,48 +49,332 @@
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-03.png"
         },
         {
-          "action": "click at 227,484",
+          "action": "click at 227,483",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-04.png"
         },
         {
-          "action": "click at 227,250",
+          "action": "click at 75,712",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-05.png"
         },
         {
-          "action": "click at 75,712",
+          "action": "click at 227,430",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-06.png"
         },
         {
-          "action": "click at 227,376",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-07.png"
+          "action": "0.6 s after click at 227,430",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-07.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-08.png"
+          "action": "1.1 s after click at 227,430",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 133,254",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-09.png"
+          "action": "1.6 s after click at 227,430",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-09.png",
+          "watched": true
         },
         {
-          "action": "click at 227,495",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-10.png"
+          "action": "click at 141,281",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-10.png",
+          "watched": true
         },
         {
-          "action": "click at 227,250",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-11.png"
+          "action": "0.6 s after click at 141,281",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-11.png",
+          "watched": true
         },
         {
-          "action": "click at 75,712",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-12.png"
+          "action": "1.1 s after click at 141,281",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-12.png",
+          "watched": true
         },
         {
-          "action": "click at 225,712",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-13.png"
+          "action": "1.6 s after click at 141,281",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-13.png",
+          "watched": true
         },
         {
           "action": "click at 363,712",
-          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-14.png"
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 227,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 250,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 250,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 250,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 250,362",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "click at 494,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 494,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 494,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 494,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "click at 912,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 912,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 912,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 912,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "click at 572,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 572,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 572,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 572,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,271",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 227,271",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,271",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,271",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 227,271",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,483",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-47.png"
+        },
+        {
+          "action": "0.6 s after click at 227,483",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,483",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,483",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 227,483",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,376",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-52.png"
+        },
+        {
+          "action": "0.6 s after click at 227,376",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,376",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,376",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "click at 133,254",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 133,254",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 133,254",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 133,254",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 133,254",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-60.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,496",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-61.png"
+        },
+        {
+          "action": "0.6 s after click at 227,496",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-62.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,496",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-63.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,496",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-64.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 227,496",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-65.png",
+          "watched": true
+        },
+        {
+          "action": "click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-66.png"
+        },
+        {
+          "action": "0.6 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-67.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-68.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-69.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-70.png",
+          "watched": true
         }
       ]
     },
@@ -103,9 +384,10 @@
       "file": "03-starting-a-sleep-from-the-tile/final.png",
       "doc": "03-starting-a-sleep-from-the-tile/README.md",
       "ok": true,
-      "why": "Right after the single tap on Start sleep, the watched screens showed the confirmation title with Undo, spoken with the time 10:21 AM and \"Tap the tile to undo\", and the sleep button turned to \"Woke up\" over \"just now\", spoken \"Woke up, end sleep, Asleep since 10:21 AM\". After the ten seconds the title reads \"Asleep <1m\" (spoken \"Asleep, less than a minute\"), the confirmation and Undo are gone, and the button still reads \"Woke up\" / \"just now\".",
+      "why": "After one tap on Start sleep, the Tile's title read \"Asleep 4:12 PM · Undo\", spoken \"Asleep at 4:12 PM. Tap the tile to undo\". The sleep button read \"Woke up\" over \"just now\", spoken \"Woke up, end sleep, Asleep since 4:12 PM\". The confirmation was still there at 10.1 s, and on the screen now, just after, the title is \"Asleep <1m\" and the Undo confirmation is gone.",
       "data": [
-        "a sleep started from the Tile at 10:21 AM, still running"
+        "a sleep started from the Tile at 4:12 PM, still running",
+        "a feed and a diaper from about 1 minute before, already logged when the Tile was opened"
       ],
       "steps": [
         {
@@ -158,28 +440,8 @@
           "watched": true
         },
         {
-          "action": "wait 0.5 s",
+          "action": "10.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after wait 0.5 s",
-          "file": "03-starting-a-sleep-from-the-tile/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after wait 0.5 s",
-          "file": "03-starting-a-sleep-from-the-tile/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after wait 0.5 s",
-          "file": "03-starting-a-sleep-from-the-tile/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after wait 0.5 s",
-          "file": "03-starting-a-sleep-from-the-tile/step-15.png",
           "watched": true
         }
       ]
@@ -190,451 +452,250 @@
       "file": "04-the-tile-s-background-opens-logged-with/final.png",
       "doc": "04-the-tile-s-background-opens-logged-with/README.md",
       "ok": true,
-      "why": "With a sleep just started from the Tile (title \"Asleep · Undo\"), a tap on the Tile's background opened the app on Logged \"Asleep at 10:26 AM\" with Undo. A tap on Undo there showed \"Undone\", and then Main followed, reading \"Pee 7m ago\" with \"Start sleep\" and no sleep running. The clock was slowed to 0.85 s a step while Undo was tapped, because in real time Logged closed before my tap reached it, then set back to real time.",
+      "why": "With 'Asleep 4:13 PM · Undo' on the Tile, tapping its background opened the app on Logged 'Asleep at 4:13 PM' with Undo, which took the tap at once. It showed 'Undone', then Main, which now reads 'Pee 3m ago' with 'Start sleep' and no sleep running.",
       "data": [
-        "a sleep started from the Tile at 10:26 AM, taken back with Undo on Logged",
-        "earlier sleeps started from the Tile between 10:22 and 10:26 AM, each ended with Woke up before the final try",
-        "a food feed and a pee at 10:20 AM, already logged before this scenario"
+        "a sleep started from the Tile at 4:13 PM, then undone",
+        "a food feed and a pee at 4:11 PM, already logged on the watch"
       ],
       "steps": [
         {
-          "action": "click at 364,712",
+          "action": "click at 227,480",
           "file": "04-the-tile-s-background-opens-logged-with/step-01.png"
         },
         {
-          "action": "click at 227,480",
+          "action": "wait 11 s",
           "file": "04-the-tile-s-background-opens-logged-with/step-02.png"
         },
         {
-          "action": "wait 11 s",
+          "action": "click at 227,470",
           "file": "04-the-tile-s-background-opens-logged-with/step-03.png"
         },
         {
-          "action": "click at 227,464",
+          "action": "click at 227,197",
           "file": "04-the-tile-s-background-opens-logged-with/step-04.png"
         },
         {
-          "action": "click at 227,196",
+          "action": "click at 227,508",
           "file": "04-the-tile-s-background-opens-logged-with/step-05.png"
         },
         {
-          "action": "0.6 s after click at 227,196",
+          "action": "0.6 s after click at 227,508",
           "file": "04-the-tile-s-background-opens-logged-with/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,196",
+          "action": "1.1 s after click at 227,508",
           "file": "04-the-tile-s-background-opens-logged-with/step-07.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,196",
+          "action": "1.6 s after click at 227,508",
           "file": "04-the-tile-s-background-opens-logged-with/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-09.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-10.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-11.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-12.png"
-        },
-        {
-          "action": "0.6 s after wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-22.png"
-        },
-        {
-          "action": "0.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,196",
-          "file": "04-the-tile-s-background-opens-logged-with/step-25.png"
-        },
-        {
-          "action": "click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-26.png"
-        },
-        {
-          "action": "0.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-29.png",
-          "watched": true
-        },
-        {
           "action": "2.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-30.png",
+          "file": "04-the-tile-s-background-opens-logged-with/step-09.png",
           "watched": true
         },
         {
           "action": "2.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-31.png",
+          "file": "04-the-tile-s-background-opens-logged-with/step-10.png",
           "watched": true
         },
         {
           "action": "3.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-32.png",
+          "file": "04-the-tile-s-background-opens-logged-with/step-11.png",
           "watched": true
         },
         {
           "action": "3.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-33.png",
+          "file": "04-the-tile-s-background-opens-logged-with/step-12.png",
           "watched": true
         },
         {
           "action": "4.1 s after click at 227,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "4.6 s after click at 227,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 227,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-16.png"
+        },
+        {
+          "action": "click at 364,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-17.png"
+        },
+        {
+          "action": "wait 0.5 s",
+          "file": "04-the-tile-s-background-opens-logged-with/step-18.png"
+        },
+        {
+          "action": "wait 0.5 s",
+          "file": "04-the-tile-s-background-opens-logged-with/step-19.png"
+        },
+        {
+          "action": "click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-20.png"
+        },
+        {
+          "action": "0.6 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "3.5 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "4.5 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "5.6 s after click at 240,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-34.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-35.png"
+          "action": "1.5 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-35.png",
+          "watched": true
         },
         {
-          "action": "click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-36.png"
+          "action": "2.1 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-36.png",
+          "watched": true
         },
         {
-          "action": "click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-37.png"
+          "action": "2.6 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-37.png",
+          "watched": true
         },
         {
-          "action": "click at 227,480",
-          "file": "04-the-tile-s-background-opens-logged-with/step-38.png"
+          "action": "3 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-38.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 227,480",
+          "action": "3.5 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-39.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,480",
+          "action": "4 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-40.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
+          "action": "4.6 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-41.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-42.png"
+          "action": "click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-42.png",
+          "watched": true
         },
         {
-          "action": "click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-43.png"
+          "action": "0.6 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-43.png",
+          "watched": true
         },
         {
-          "action": "click at 227,196",
-          "file": "04-the-tile-s-background-opens-logged-with/step-44.png"
+          "action": "1.1 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-44.png",
+          "watched": true
         },
         {
-          "action": "click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-45.png"
+          "action": "1.6 s after click at 841,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-45.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 227,508",
+          "action": "2.1 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-46.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,508",
+          "action": "2.6 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-47.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,508",
+          "action": "3.1 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-48.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,508",
+          "action": "3.6 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-49.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,508",
+          "action": "4.1 s after click at 841,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "click at 364,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-52.png"
-        },
-        {
-          "action": "click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-53.png"
-        },
-        {
-          "action": "click at 227,196",
-          "file": "04-the-tile-s-background-opens-logged-with/step-54.png"
-        },
-        {
-          "action": "click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-55.png"
-        },
-        {
-          "action": "0.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-57.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-61.png",
-          "watched": true
-        },
-        {
-          "action": "click at 364,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-62.png"
-        },
-        {
-          "action": "click at 227,464",
-          "file": "04-the-tile-s-background-opens-logged-with/step-63.png"
-        },
-        {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-64.png"
-        },
-        {
-          "action": "click at 227,196",
-          "file": "04-the-tile-s-background-opens-logged-with/step-65.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-66.png"
-        },
-        {
-          "action": "wait 0.3 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-67.png"
-        },
-        {
-          "action": "0.6 s after wait 0.3 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-68.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after wait 0.3 s",
-          "file": "04-the-tile-s-background-opens-logged-with/step-69.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-70.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-71.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-72.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-73.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-74.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-75.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-76.png",
-          "watched": true
-        },
-        {
-          "action": "3.5 s after click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-77.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-78.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-79.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-80.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-81.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-82.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-83.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-84.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-85.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-86.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-87.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-88.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-89.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-90.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-91.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-92.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-93.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-94.png",
           "watched": true
         }
       ]
@@ -645,9 +706,9 @@
       "file": "05-the-tile-s-background-moves-a-running-sl/final.png",
       "doc": "05-the-tile-s-background-moves-a-running-sl/README.md",
       "ok": true,
-      "why": "With a sleep started from the Tile at 10:28 AM and its confirmation gone, tapping the Tile's background opened Time reading \"Asleep\" over 10:28 AM, with −5m, +5m and Done. After −5m (10:23 AM) and Done, Main at 10:28 reads \"Asleep 5m\" (spoken \"Asleep, 5 minutes, since 10:23 AM\"), and the sleep button reads \"Woke up\" over 5m.",
+      "why": "Tapping the Tile's background, with the confirmation gone, opened the app on Time reading \"Asleep\" over 4:15 PM (the sleep's start), with −5m, +5m and Done. After −5m and Done, Main reads \"Asleep 5m\" at 4:15, spoken \"Asleep, 5 minutes, since 4:10 PM\", and its sleep button reads \"Woke up\" over 5m.",
       "data": [
-        "a sleep started from the Tile at 10:28 AM, its start then moved to 10:23 AM"
+        "a sleep started from the Tile at 4:15 PM, its start then moved to 4:10 PM with −5m, still running"
       ],
       "steps": [
         {
@@ -659,41 +720,20 @@
           "file": "05-the-tile-s-background-moves-a-running-sl/step-02.png"
         },
         {
-          "action": "2.1 s after click at 227,464",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,464",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 227,464",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 227,464",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "10.1 s after click at 227,464",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-07.png",
-          "watched": true
+          "action": "wait 11 s",
+          "file": "05-the-tile-s-background-moves-a-running-sl/step-03.png"
         },
         {
           "action": "click at 227,150",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-08.png"
+          "file": "05-the-tile-s-background-moves-a-running-sl/step-04.png"
         },
         {
           "action": "click at 155,324",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-09.png"
+          "file": "05-the-tile-s-background-moves-a-running-sl/step-05.png"
         },
         {
           "action": "click at 227,508",
-          "file": "05-the-tile-s-background-moves-a-running-sl/step-10.png"
+          "file": "05-the-tile-s-background-moves-a-running-sl/step-06.png"
         }
       ]
     },
@@ -703,7 +743,10 @@
       "file": "06-the-tile-s-rows-open-the-app/final.png",
       "doc": "06-the-tile-s-rows-open-the-app/README.md",
       "ok": true,
-      "why": "Tapping the Tile's Feed row opened Feed type titled \"Feed · 10:28 AM\" with the watch clock at 10:28. Tapping the Tile's Diaper row opened Diaper titled \"Diaper · 10:29 AM\", with Pee, Poop and Save, and the watch clock at 10:29. Each was stamped with the time of the tap.",
+      "why": "Tapping the Tile's Feed row opened Feed type titled \"Feed · 4:15 PM\" while the clock read 4:15. Tapping its Diaper row opened Diaper titled \"Diaper · 4:16 PM\", with Pee, Poop and Save, while the clock reads 4:16. Each is stamped with the time of its tap.",
+      "data": [
+        "a sleep running since 4:10 PM when the Tile's rows were tapped"
+      ],
       "steps": [
         {
           "action": "click at 364,712",

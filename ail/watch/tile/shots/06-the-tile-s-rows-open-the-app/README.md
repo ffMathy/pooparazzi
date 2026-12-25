@@ -1,6 +1,6 @@
 # WatchTile · the tile's rows open the app
 
-✅ **Holds.** Tapping the Tile's Feed row opened Feed type titled "Feed · 10:28 AM" with the watch clock at 10:28. Tapping the Tile's Diaper row opened Diaper titled "Diaper · 10:29 AM", with Pee, Poop and Save, and the watch clock at 10:29. Each was stamped with the time of the tap.
+✅ **Holds.** Tapping the Tile's Feed row opened Feed type titled "Feed · 4:15 PM" while the clock read 4:15. Tapping its Diaper row opened Diaper titled "Diaper · 4:16 PM", with Pee, Poop and Save, while the clock reads 4:16. Each is stamped with the time of its tap.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Feed type, or on Diaper, stamped with the time of the tap
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a sleep running since 4:10 PM when the Tile's rows were tapped
 
 **Steps** (4)
 
