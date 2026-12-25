@@ -7,80 +7,19 @@
       "file": "01-the-feed-type-screen/final.png",
       "doc": "01-the-feed-type-screen/README.md",
       "ok": true,
-      "why": "Tapping the Feed row on Main at 9:02 AM opened Feed type, titled \"Feed · 9:02 AM\" over Breast, Bottle, Food and Just the time. With the clock stepped, a tap on Food right after it opened was ignored (still on Feed type, choices disabled). After 0.6 s of stepped time the same tap worked and opened Logged, \"Food at 9:02 AM\", so the choices were blocked only at first.",
-      "data": [
-        "a food feed logged on the watch at 9:02 AM, by the second Food tap that showed the choices work after the half second"
-      ],
+      "why": "Tapping the Feed row on Main at 3:17 opened Feed type, titled \"Feed · 3:17 PM\", over Breast, Bottle, Food and Just the time (the last is partly below the fold and is listed in full by the screen reader). With the clock slowed to 0.3 s a step, the screen reader first listed all four buttons as disabled. A tap on Breast in that state did nothing: Feed type stayed open and Side did not appear. All four are now listed as plain buttons, no longer disabled.",
       "steps": [
         {
-          "action": "click at 227,271",
+          "action": "click at 840,712",
           "file": "01-the-feed-type-screen/step-01.png"
         },
         {
-          "action": "0.3 s after click at 227,271",
-          "file": "01-the-feed-type-screen/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click at 227,271",
-          "file": "01-the-feed-type-screen/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "0.7 s after click at 227,271",
-          "file": "01-the-feed-type-screen/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "0.9 s after click at 227,271",
-          "file": "01-the-feed-type-screen/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,271",
-          "file": "01-the-feed-type-screen/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.3 s after click at 227,271",
-          "file": "01-the-feed-type-screen/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "01-the-feed-type-screen/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "click at 76,712",
-          "file": "01-the-feed-type-screen/step-09.png"
-        },
-        {
           "action": "click at 227,271",
-          "file": "01-the-feed-type-screen/step-10.png"
+          "file": "01-the-feed-type-screen/step-02.png"
         },
         {
-          "action": "click at 227,484",
-          "file": "01-the-feed-type-screen/step-11.png"
-        },
-        {
-          "action": "click at 227,484",
-          "file": "01-the-feed-type-screen/step-12.png"
-        },
-        {
-          "action": "0.6 s after click at 227,484",
-          "file": "01-the-feed-type-screen/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,484",
-          "file": "01-the-feed-type-screen/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,484",
-          "file": "01-the-feed-type-screen/step-15.png",
-          "watched": true
+          "action": "click at 227,264",
+          "file": "01-the-feed-type-screen/step-03.png"
         }
       ]
     },
@@ -90,10 +29,10 @@
       "file": "02-logging-food-on-the-watch/final.png",
       "doc": "02-logging-food-on-the-watch/README.md",
       "ok": true,
-      "why": "After tapping Food once, Logged read \"Food at 9:05 AM\" (the time of the Feed tap, 9:05) with an Undo button. Once it closed by itself, Main's Feed row reads \"just now\" with the clock still at 9:05, and it is spoken \"Feed. Last feed, food, just now, at 9:05 AM\".",
+      "why": "Feed type's title read \"Feed · 3:19 PM\"; after tapping Food, Logged read \"Food at 3:19 PM\" with an Undo button. Once Logged closed by itself, Main (clock 3:19) shows the Feed row as \"just now\", spoken \"Feed. Last feed, food, just now, at 3:19 PM\".",
       "data": [
-        "a new watch with nothing logged",
-        "a food feed logged on the watch at 9:05 AM"
+        "a new watch, reset with New watch, with no feeds or diapers logged",
+        "a food feed logged on the watch at 3:19 PM"
       ],
       "steps": [
         {
@@ -196,9 +135,9 @@
       "file": "03-logging-just-the-time-of-a-feed/final.png",
       "doc": "03-logging-just-the-time-of-a-feed/README.md",
       "ok": true,
-      "why": "After one tap on Just the time, Logged showed \"Feed at 9:05 AM\", the time of the Feed tap as shown in the Feed type title, with an Undo button below it (watched screen 3). Logged then closed by itself and Main's Feed row reads \"just now\", spoken \"Last feed, just now, at 9:05 AM\".",
+      "why": "After one tap on Just the time, Logged read \"Feed at 3:20 PM\" with an Undo button. 3:20 PM is the time of the Feed tap, as Feed type's title \"Feed · 3:20 PM\" showed.",
       "data": [
-        "a feed with no type logged on the watch at 9:05 AM through Feed, then Just the time"
+        "a feed with no type, logged on the watch at 3:20 PM through Feed > Just the time"
       ],
       "steps": [
         {
@@ -206,41 +145,37 @@
           "file": "03-logging-just-the-time-of-a-feed/step-01.png"
         },
         {
-          "action": "scroll down at 227,380",
-          "file": "03-logging-just-the-time-of-a-feed/step-02.png"
-        },
-        {
-          "action": "click at 227,487",
-          "file": "03-logging-just-the-time-of-a-feed/step-03.png"
-        },
-        {
-          "action": "0.6 s after click at 227,487",
-          "file": "03-logging-just-the-time-of-a-feed/step-04.png",
+          "action": "0.6 s after click at 227,271",
+          "file": "03-logging-just-the-time-of-a-feed/step-02.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,487",
+          "action": "scroll down at 227,376",
+          "file": "03-logging-just-the-time-of-a-feed/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 227,487",
+          "file": "03-logging-just-the-time-of-a-feed/step-04.png"
+        },
+        {
+          "action": "0.6 s after click at 227,487",
           "file": "03-logging-just-the-time-of-a-feed/step-05.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,487",
+          "action": "1.1 s after click at 227,487",
           "file": "03-logging-just-the-time-of-a-feed/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,487",
+          "action": "1.6 s after click at 227,487",
           "file": "03-logging-just-the-time-of-a-feed/step-07.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,487",
+          "action": "2.1 s after click at 227,487",
           "file": "03-logging-just-the-time-of-a-feed/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,487",
-          "file": "03-logging-just-the-time-of-a-feed/step-09.png",
           "watched": true
         }
       ]
@@ -251,138 +186,269 @@
       "file": "04-the-same-feed-twice-within-five-seconds/final.png",
       "doc": "04-the-same-feed-twice-within-five-seconds/README.md",
       "ok": true,
-      "why": "Tapping the Feed row and Food again within five seconds of a food feed showed Logged reading \"Food at 9:07 AM\" over \"Already logged\". The phone's History held exactly 2 food feeds at 9:07 AM: one from an earlier pass outside the five seconds, and the first feed of this pass, so the repeat was not logged. With Logged closed, Main's Feed row reads \"just now\" at 9:07, spoken \"Feed. Last feed, food, just now, at 9:07 AM\".",
+      "why": "Tapping the Feed row and Food again right after the first food feed showed Logged reading \"Food at 3:20 PM\" (the first feed's time) over \"Already logged\", so no second feed was logged. Once Logged closed by itself, Main's Feed row reads \"just now\", spoken \"Feed. Last feed, food, just now, at 3:20 PM\", with the watch clock still at 3:20, within the feed's minute.",
       "data": [
-        "a food feed logged on the watch at 9:07 AM, in an earlier pass whose repeat came after more than five seconds",
-        "a second food feed logged on the watch at 9:07 AM, used as the first feed of the scenario, then Feed row and Food tapped again within five seconds",
-        "the watch reset with New watch and its clock set to 0.85 s a step"
+        "an untyped feed at 3:20 PM, already on the watch from before",
+        "an earlier food feed at 3:20 PM, logged on a first attempt at the setup",
+        "a breast feed at 3:20 PM, logged by a mis-tap and removed with Undo",
+        "a fresh food feed at 3:20 PM, logged on the watch just before the repeat, with the app's clock slowed to 0.85 s a step"
       ],
       "steps": [
         {
-          "action": "click at 572,712",
+          "action": "click at 840,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-01.png"
         },
         {
-          "action": "click at 840,712",
+          "action": "click at 227,271",
           "file": "04-the-same-feed-twice-within-five-seconds/step-02.png"
         },
         {
-          "action": "click at 227,270",
+          "action": "click at 227,484",
           "file": "04-the-same-feed-twice-within-five-seconds/step-03.png"
         },
         {
-          "action": "wait 0.5 s",
+          "action": "click at 75,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-04.png"
         },
         {
-          "action": "click at 227,270",
+          "action": "click at 227,271",
           "file": "04-the-same-feed-twice-within-five-seconds/step-05.png"
         },
         {
-          "action": "click at 227,270",
+          "action": "click at 227,484",
           "file": "04-the-same-feed-twice-within-five-seconds/step-06.png"
         },
         {
-          "action": "click at 227,484",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-07.png"
+          "action": "0.6 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-07.png",
+          "watched": true
         },
         {
-          "action": "click at 572,712",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-08.png"
+          "action": "1.1 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 227,270",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-09.png"
+          "action": "1.6 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-09.png",
+          "watched": true
         },
         {
-          "action": "click at 840,712",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-10.png"
+          "action": "2.1 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-10.png",
+          "watched": true
         },
         {
-          "action": "wait 0.3 s",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-11.png"
+          "action": "2.6 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-11.png",
+          "watched": true
         },
         {
-          "action": "wait 0.2 s",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-12.png"
+          "action": "click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-12.png",
+          "watched": true
         },
         {
-          "action": "wait 0.2 s",
+          "action": "click at 227,508",
           "file": "04-the-same-feed-twice-within-five-seconds/step-13.png"
         },
         {
-          "action": "wait 0.2 s",
+          "action": "click at 950,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-14.png"
         },
         {
-          "action": "click at 227,270",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-15.png"
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-15.png",
+          "watched": true
         },
         {
-          "action": "click at 227,484",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-16.png"
+          "action": "1.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-16.png",
+          "watched": true
         },
         {
-          "action": "0.4 s after click at 227,484",
+          "action": "1.6 s after click at 950,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-17.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 227,484",
+          "action": "click at 227,271",
           "file": "04-the-same-feed-twice-within-five-seconds/step-18.png",
           "watched": true
         },
         {
-          "action": "1 s after click at 227,484",
+          "action": "0.5 s after click at 227,271",
           "file": "04-the-same-feed-twice-within-five-seconds/step-19.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 227,484",
+          "action": "0.9 s after click at 227,271",
           "file": "04-the-same-feed-twice-within-five-seconds/step-20.png",
           "watched": true
         },
         {
-          "action": "click at 75,712",
+          "action": "click at 227,484",
           "file": "04-the-same-feed-twice-within-five-seconds/step-21.png",
           "watched": true
         },
         {
-          "action": "0.4 s after click at 75,712",
+          "action": "0.5 s after click at 227,484",
           "file": "04-the-same-feed-twice-within-five-seconds/step-22.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 75,712",
+          "action": "0.9 s after click at 227,484",
           "file": "04-the-same-feed-twice-within-five-seconds/step-23.png",
           "watched": true
         },
         {
-          "action": "1 s after click at 75,712",
+          "action": "click at 75,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-24.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 75,712",
+          "action": "0.5 s after click at 75,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-25.png",
           "watched": true
         },
         {
-          "action": "click at 494,712",
+          "action": "0.9 s after click at 75,712",
           "file": "04-the-same-feed-twice-within-five-seconds/step-26.png",
           "watched": true
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 227,271",
           "file": "04-the-same-feed-twice-within-five-seconds/step-27.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-28.png"
+          "action": "0.5 s after click at 227,271",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-28.png",
+          "watched": true
         },
         {
-          "action": "click at 912,712",
-          "file": "04-the-same-feed-twice-within-five-seconds/step-29.png"
+          "action": "click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,484",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-52.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 950,712",
+          "file": "04-the-same-feed-twice-within-five-seconds/step-53.png",
+          "watched": true
         }
       ]
     },
@@ -392,7 +458,7 @@
       "file": "05-swiping-back-from-feed-type-logs-nothing/final.png",
       "doc": "05-swiping-back-from-feed-type-logs-nothing/README.md",
       "ok": true,
-      "why": "From Feed type, opened just before by tapping the Feed row, a swipe right brought Main back: it shows the time, the Feed row, the Diaper row and Start sleep. The Feed row still reads \"No feeds yet\" (spoken \"Feed. No feeds yet\"), so nothing was logged. The swipe was made with the simulator's Back control, which its help text defines as \"a swipe right\"; a mouse drag across the watch from 60,320 to 420,320 had not been taken as a swipe and left Feed type open.",
+      "why": "From Feed type, swiping right (performed with the harness's Back control, which its legend defines as \"a swipe right\"; an earlier mouse drag was not registered as a swipe) brought Main back, with the Feed row, Diaper row and Start sleep. The Feed row still reads \"No feeds yet\", and the screen reader reads \"Feed. No feeds yet\", so nothing was logged.",
       "data": [
         "a new watch with no feeds or diapers logged (New watch)"
       ],
@@ -410,7 +476,7 @@
           "file": "05-swiping-back-from-feed-type-logs-nothing/step-03.png"
         },
         {
-          "action": "click at 75,712",
+          "action": "click at 76,712",
           "file": "05-swiping-back-from-feed-type-logs-nothing/step-04.png"
         }
       ]
