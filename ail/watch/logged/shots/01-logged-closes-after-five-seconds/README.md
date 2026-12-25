@@ -1,6 +1,6 @@
 # WatchLogged · logged closes after five seconds
 
-✅ **Holds.** With nothing touched after logging, Logged still read "Food at 8:39 AM" 4.1 s after the tap (and at 5.1 s, its arc almost drained). At 5.6 s Main was back, its Feed row reading "1m" (spoken "Last feed, food, 1 minute ago, at 8:39 AM"). The clock shows 8:40 and the feed was at 8:39, so 1m is right in clock minutes; "just now" only applies within the feed's own minute.
+✅ **Holds.** With nothing tapped after logging Food, Logged still read "Food at 2:48 PM" at 4.1 s and 4.6 s (and at 5.1 s, its arc almost drained). By 5.6 s Main was back, the Feed row reading "just now" at 2:48, within the feed's minute.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And after five seconds Main is back, the Feed row reading how long since the fee
 
 **Test data**
 
-- a food feed logged on the watch at 8:39 AM, just before the clock turned to 8:40
+- a food feed logged on the watch at 2:48 PM
 
 **Steps** (16)
 
