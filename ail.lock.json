@@ -476,7 +476,7 @@
       "key": "ff612d1b9f2638f94be57b3fcf1deb474757d42b588f5807b5780a899853d533"
     },
     "SleepNotification": {
-      "key": "77ba8b9eab4388593bbc2e7775975afad2c51c91e444389ddcc80b14a1c603b8",
+      "key": "ff52b6871b44a339820976339d4c69d29a1588d6a49003bc3644abde565bd2b2",
       "tests": [
         "the notification of a running sleep",
         "the last feed shows in the expanded notification",

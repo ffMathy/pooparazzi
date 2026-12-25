@@ -1,6 +1,6 @@
 # SleepNotification · the notification of a running sleep
 
-✅ **Holds.** The shade shows "Asleep" over "20m · since 12:01 PM" at 12:21 PM. Expanded, it adds "Today · 0 feeds · 0 pee · 0 poop · 20m sleep". Its only action button is Woke up (drawn "WOKE UP"), and after a sideways drag the notification is still there.
+✅ **Holds.** The shade shows "Asleep" over "20m · since 6:05 PM" at 6:25 PM; expanded it adds "Today · 0 feeds · 0 pee · 0 poop · 20m sleep"; its only action button is "WOKE UP"; and after a sideways swipe across it the notification is still there.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,49 +16,43 @@ And it has one button, Woke up, and cannot be swiped away
 
 **Test data**
 
-- an unnamed baby on a fresh US install, with notifications allowed
-- a running sleep started on Home at 12:21 PM and nudged 20 minutes back to 12:01 PM
+- an unnamed baby (onboarding skipped), notifications allowed
+- a running sleep started on Home at 6:25 PM and nudged back 20 minutes (-15m, -5m) to 6:05 PM
 
-**Steps** (12)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 160,429<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. after: click at 288,23<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 288,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+4. after: wait 2 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 2 s">
 
-5. after: click at 160,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 160,641">
+5. after: click at 159,378<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,378">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click at 52,592<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 52,592">
 
-7. after: click at 159,378<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,378">
+7. after: click at 195,592<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 195,592">
 
-8. after: click at 52,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 52,592">
+8. after: click at 234,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 234,647">
 
-9. after: click at 195,592<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 195,592">
+9. after: click at 258,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 258,712">
 
-10. after: click at 234,648<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 234,648">
+10. after: click at 286,114<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 286,114">
 
-11. after: click at 258,712<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 258,712">
-
-12. after: click at 286,114<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 286,114">
-
-**The screen it ended on**, after: drag from 80,150 to 300,150
+**The screen it ended on**, after: drag from 80,140 to 300,140
 
 <img src="final.png" width="512" alt="the notification of a running sleep: the final screen">
