@@ -1,0 +1,455 @@
+{
+  "node": "Notifications",
+  "shots": [
+    {
+      "test": "the first sleep asks for notifications",
+      "dir": "01-the-first-sleep-asks-for-notifications",
+      "file": "01-the-first-sleep-asks-for-notifications/final.png",
+      "doc": "01-the-first-sleep-asks-for-notifications/README.md",
+      "ok": true,
+      "why": "On a new install, tapping Start sleep once made the system ask \"Allow Pooparazzi to send you notifications?\". After Allow, the shade showed \"Asleep\" over \"<1m · since 12:16 PM\" within the start's minute, and now shows \"1m · since 12:16 PM\" at 12:17 PM, with a \"Woke up\" button.",
+      "data": [
+        "a new install (US) with the baby screen and intro skipped",
+        "a sleep started on Home at 12:16 PM, still running"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-the-first-sleep-asks-for-notifications/step-01.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "01-the-first-sleep-asks-for-notifications/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-first-sleep-asks-for-notifications/step-03.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-the-first-sleep-asks-for-notifications/step-04.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "01-the-first-sleep-asks-for-notifications/step-05.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-the-first-sleep-asks-for-notifications/step-06.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "01-the-first-sleep-asks-for-notifications/step-07.png"
+        }
+      ]
+    },
+    {
+      "test": "notifications not allowed show nothing",
+      "dir": "02-notifications-not-allowed-show-nothing",
+      "file": "02-notifications-not-allowed-show-nothing/final.png",
+      "doc": "02-notifications-not-allowed-show-nothing/README.md",
+      "ok": true,
+      "why": "After Don't allow was tapped on the system's question, with the sleep running, the shade read \"No notifications\". After that sleep was ended, tapping Start sleep again started a second sleep and no permission dialog appeared over the 3 s watched. The shade, open now with the second sleep running, still reads \"No notifications\".",
+      "data": [
+        "a new US install with onboarding skipped",
+        "a first sleep started on Home at 12:17 PM, with notifications answered Don't allow, then ended with Woke up",
+        "a second sleep started on Home at 12:18 PM, still running"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-notifications-not-allowed-show-nothing/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "02-notifications-not-allowed-show-nothing/step-03.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-notifications-not-allowed-show-nothing/step-05.png"
+        },
+        {
+          "action": "click at 159,422",
+          "file": "02-notifications-not-allowed-show-nothing/step-06.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-07.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-08.png"
+        },
+        {
+          "action": "click at 234,647",
+          "file": "02-notifications-not-allowed-show-nothing/step-09.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-10.png"
+        },
+        {
+          "action": "click at 234,647",
+          "file": "02-notifications-not-allowed-show-nothing/step-11.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-12.png"
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-15.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "notifications allowed later in the system's settings",
+      "dir": "03-notifications-allowed-later-in-the-syste",
+      "file": "03-notifications-allowed-later-in-the-syste/final.png",
+      "doc": "03-notifications-allowed-later-in-the-syste/README.md",
+      "ok": false,
+      "why": "With a sleep running since 12:18 PM and notifications denied, I turned Allow notifications On in the system's settings and came back to the app with Back. Home read \"Asleep\", but the shade still said \"No notifications\" on two separate looks (12:19 and 12:20 PM), and the setting was confirmed still On. The spec says the shade shows \"Asleep\" for the running sleep, posted at once as the app comes back. \"Asleep\" appeared only after I also pressed the phone's Home and reopened the app from its icon, as the screen shows now. It then reads \"<1m · since 12:18 PM\" although the phone's clock says 12:20 PM.",
+      "data": [
+        "a new US install, with baby setup and the welcome tour skipped",
+        "a sleep started on Home at 12:18 PM and left running, with the notification question answered Don't allow",
+        "Allow notifications turned On later in the system's App notifications page"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-01.png"
+        },
+        {
+          "action": "3.1 s after click at 359,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-notifications-allowed-later-in-the-syste/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "03-notifications-allowed-later-in-the-syste/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,429",
+          "file": "03-notifications-allowed-later-in-the-syste/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-notifications-allowed-later-in-the-syste/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 288,23",
+          "file": "03-notifications-allowed-later-in-the-syste/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 288,23",
+          "file": "03-notifications-allowed-later-in-the-syste/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,641",
+          "file": "03-notifications-allowed-later-in-the-syste/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "03-notifications-allowed-later-in-the-syste/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "03-notifications-allowed-later-in-the-syste/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,422",
+          "file": "03-notifications-allowed-later-in-the-syste/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,422",
+          "file": "03-notifications-allowed-later-in-the-syste/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-notifications-allowed-later-in-the-syste/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 233,647",
+          "file": "03-notifications-allowed-later-in-the-syste/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 233,647",
+          "file": "03-notifications-allowed-later-in-the-syste/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,143",
+          "file": "03-notifications-allowed-later-in-the-syste/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 159,143",
+          "file": "03-notifications-allowed-later-in-the-syste/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,143",
+          "file": "03-notifications-allowed-later-in-the-syste/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "03-notifications-allowed-later-in-the-syste/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 281,116",
+          "file": "03-notifications-allowed-later-in-the-syste/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "03-notifications-allowed-later-in-the-syste/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 53,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,143",
+          "file": "03-notifications-allowed-later-in-the-syste/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 159,143",
+          "file": "03-notifications-allowed-later-in-the-syste/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,143",
+          "file": "03-notifications-allowed-later-in-the-syste/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 160,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 160,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "03-notifications-allowed-later-in-the-syste/step-52.png"
+        },
+        {
+          "action": "0.6 s after click at 102,390",
+          "file": "03-notifications-allowed-later-in-the-syste/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 102,390",
+          "file": "03-notifications-allowed-later-in-the-syste/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 102,390",
+          "file": "03-notifications-allowed-later-in-the-syste/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 258,712",
+          "file": "03-notifications-allowed-later-in-the-syste/step-60.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a tap on the notification opens Home",
+      "dir": "04-a-tap-on-the-notification-opens-home",
+      "file": "04-a-tap-on-the-notification-opens-home/final.png",
+      "doc": "04-a-tap-on-the-notification-opens-home/README.md",
+      "ok": true,
+      "why": "Tapping the \"Asleep\" notification in the shade closed the shade and opened the app on Home, whose ring reads \"Asleep\", 2m, 12:18 PM, with Feed, Diaper and Woke up below it.",
+      "data": [
+        "a running sleep since 12:18 PM, with its \"Asleep\" notification in the shade"
+      ],
+      "steps": [
+        {
+          "action": "click at 150,114",
+          "file": "04-a-tap-on-the-notification-opens-home/step-01.png"
+        }
+      ]
+    }
+  ]
+}

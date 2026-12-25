@@ -497,27 +497,12 @@
       "key": "5725f7e8cee1a9a4d4f6593a2518a4d5315f2ffbefe572b054c92ff4a0aaaa80"
     },
     "SleepNotification": {
-      "key": "040e641d879affd35b732bec2a9ccb6cc282a77d249d0a52021cd10432c7ec9d",
-      "elsewhere": [
-        {
-          "test": "the notification of a running sleep",
-          "needs": "An Android phone or emulator with the system notification shade and notifications allowed for the app"
-        },
-        {
-          "test": "the last feed shows in the expanded notification",
-          "needs": "an Android phone (or emulator) with the system notification shade and notifications allowed for Pooparazzi"
-        },
-        {
-          "test": "Woke up on the notification ends the sleep",
-          "needs": "an Android phone or emulator with its system notification shade, notifications allowed"
-        },
-        {
-          "test": "Woke up within a minute cancels the sleep",
-          "needs": "an Android phone or emulator with the system notification shade, notifications allowed"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "77ba8b9eab4388593bbc2e7775975afad2c51c91e444389ddcc80b14a1c603b8",
+      "tests": [
+        "the notification of a running sleep",
+        "the last feed shows in the expanded notification",
+        "Woke up on the notification ends the sleep",
+        "Woke up within a minute cancels the sleep"
       ]
     },
     "StartSleep": {
@@ -777,27 +762,12 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "68295f039863f76ef9fd41bee65ba8eec9eb4c5749b68c75fc817b81aa41ccc6",
-      "elsewhere": [
-        {
-          "test": "the woke-up notification",
-          "needs": "An Android phone or emulator with a notification shade, the app's notifications allowed and a sleep running"
-        },
-        {
-          "test": "an Earlier offset moves the wake-up",
-          "needs": "An Android phone with notifications allowed for the app and the system notification shade"
-        },
-        {
-          "test": "the selected offset tapped again goes back to the tapped time",
-          "needs": "An Android phone or emulator with the system notification shade, and notifications allowed for the app"
-        },
-        {
-          "test": "offsets before the start are left out",
-          "needs": "An Android phone with notifications allowed for Pooparazzi, and its notification shade"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "5c7859b269de17e1032c57c5d09c879e679288f4df344bb7d6f3d579dc88c302",
+      "tests": [
+        "the woke-up notification",
+        "an Earlier offset moves the wake-up",
+        "the selected offset tapped again goes back to the tapped time",
+        "offsets before the start are left out"
       ]
     },
     "YourBaby": {
