@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** After tapping Undo the receipt closed and the notice read "Undone" (watched screens from 0.5 s to 2.1 s), with the sleep button reading "Start sleep" again; by 2.5 s the notice was gone and the Today summary was back in its place, about two seconds later.
+✅ **Holds.** After tapping Undo on the receipt, the receipt closed and the notice read "Undone" in place of Today (watched screens 1-4, 0.6 s to 2.1 s). The sleep button read "Start sleep" again. By 2.6 s the notice was gone and Today was back, so it left about two seconds after it appeared.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a fresh US install with onboarding skipped and no logs
-- a sleep started now with Start sleep, then undone from its receipt
+- a fresh US install with onboarding skipped and nothing logged
+- a sleep started now (1:44 AM) with Start sleep, then undone from its receipt
 
-**Steps** (16)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,38 +39,35 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 160,641<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 160,641">
 
-6. after: click at 159,378<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,378">
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-7. 👁 watched, 0.5 s after click at 264,540<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.5 s after click at 264,540">
+7. after: click at 159,422<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,422">
 
-8. 👁 watched, 0.9 s after click at 264,540<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.9 s after click at 264,540">
+8. 👁 watched, 0.6 s after click at 264,540<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click at 264,540">
 
-9. 👁 watched, 1.3 s after click at 264,540<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.3 s after click at 264,540">
+9. 👁 watched, 1.1 s after click at 264,540<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 264,540">
 
-10. 👁 watched, 1.7 s after click at 264,540<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.7 s after click at 264,540">
+10. 👁 watched, 1.6 s after click at 264,540<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 264,540">
 
 11. 👁 watched, 2.1 s after click at 264,540<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 264,540">
 
-12. 👁 watched, 2.5 s after click at 264,540<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.5 s after click at 264,540">
+12. 👁 watched, 2.6 s after click at 264,540<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.6 s after click at 264,540">
 
-13. 👁 watched, 2.9 s after click at 264,540<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.9 s after click at 264,540">
+13. 👁 watched, 3.1 s after click at 264,540<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 264,540">
 
-14. 👁 watched, 3.3 s after click at 264,540<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.3 s after click at 264,540">
+14. 👁 watched, 3.6 s after click at 264,540<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.6 s after click at 264,540">
 
-15. 👁 watched, 3.7 s after click at 264,540<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3.7 s after click at 264,540">
-
-16. 👁 watched, 4.1 s after click at 264,540<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 4.1 s after click at 264,540">
+15. 👁 watched, 4.1 s after click at 264,540<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.1 s after click at 264,540">
 
 **The screen it ended on**, after: click at 264,540
 
