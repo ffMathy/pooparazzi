@@ -1,6 +1,6 @@
 # WakeUp · waking up
 
-✅ **Holds.** After one tap on Woke up, the receipt read "Woke up" over "1:46 AM · Slept 21m", with Undo. That is the correct clock-minute count from the 1:25 AM start to 1:46 AM, because the phone's clock moved on a minute during setup. It offered −15m, −10m, −5m and +5m, with +5m dimmed and read out as "5 minutes later · button, disabled". With the receipt closed by Done, the sleep button reads "Start sleep" and Home reads "Awake", "&lt;1m · 1:46 AM" (screen reader: "Awake less than a minute, since 1:46 AM").
+✅ **Holds.** With a sleep running since 6:38 AM, tapping Woke up at 6:59 AM brought up the receipt "Woke up" over "6:59 AM · Slept 21m", which is the correct count of clock minutes from 6:38 to 6:59 (the clock passed a minute during setup), with Undo. It offered −15m, −10m, −5m and +5m, with +5m dimmed; tapping +5m changed nothing. After closing the receipt with Done, the sleep button reads "Start sleep" and Home reads "Awake", "&lt;1m · 6:59 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ And Home reads "Awake" since the time now
 **Test data**
 
 - typed “sleep 20m to now”
-- a fresh US install with a running sleep logged as "sleep 20m to now", started Fri 25 Dec 1:25 AM and ended with Woke up at 1:46 AM
+- a running sleep started 20 minutes before the app was set up (Fri 25 Dec 6:38 AM), logged through the Logs box as "sleep 20m to now" on a new US phone
 
-**Steps** (7)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,17 +34,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
+4. after: click at 160,641<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,641">
 
 5. after: scroll down at 600,130<br>
    <img src="step-05.png" width="512" alt="step 5: after: scroll down at 600,130">
-
-6. after: scroll up at 600,130<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll up at 600,130">
-
-7. after: scroll down at 600,130<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 600,130">
 
 **The screen it ended on**, after: click at 234,647
 
