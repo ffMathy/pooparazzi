@@ -1,6 +1,6 @@
 # LogWidget · the sleep button says how long the baby has slept
 
-✅ **Holds.** With the sleep nudged from 11:46 AM to 11:31 AM and the phone's clock at 11:46 AM, the 4×2 widget (358 × 208) shows its sleep button as "Woke up" over "15m", which is the clock minutes slept. The screen reader list reads it as "Woke up, end sleep, Asleep 15m".
+✅ **Holds.** With the sleep running since 5:22 PM and the phone's clock at 5:37 PM, the 4×2 widget's sleep button reads "Woke up" over "15m", the clock minutes slept, and the screen reader list says "Woke up, end sleep, Asleep 15m" for it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And it is spoken "Woke up, end sleep, Asleep" and that duration
 
 **Test data**
 
-- a sleep started on Home at 11:46 AM and nudged 15 minutes back to 11:31 AM, still running
+- a sleep started on Home at 5:37 PM and nudged 15 minutes back to 5:22 PM, still running
 
 **Steps** (6)
 
@@ -36,9 +36,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 52,592<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 52,592">
 
-6. after: click at 234,648<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 234,648">
+6. after: click at 234,647<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 234,647">
 
-**The screen it ended on**, after: click at 159,712
+**The screen it ended on**, after: click at 160,712
 
 <img src="final.png" width="512" alt="the sleep button says how long the baby has slept: the final screen">

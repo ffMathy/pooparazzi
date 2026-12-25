@@ -333,7 +333,7 @@
       ]
     },
     "LogWidget": {
-      "key": "1dd06a1ddec82431e4574c293790e0285613dc16ffeb5edcf61b903e5c06238f",
+      "key": "9b89c2115d972129cc5855a7decabca166575b4b50b2164d6bdc4a7e0ab8aef4",
       "tests": [
         "a new widget has nothing to show yet",
         "the sleep button says how long the baby has slept",
@@ -387,7 +387,7 @@
       ]
     },
     "QuickWidget": {
-      "key": "bdee6054b863c9627677c0f827999b5aa1f9a5672141b21f365d7f7b68c49b74",
+      "key": "a421081547f2a39359fc2bef7779d655927d4a9306a3dfda69759b0901f1aa11",
       "tests": [
         "the quick widget shows three labelled buttons",
         "the sleep button logs in place",

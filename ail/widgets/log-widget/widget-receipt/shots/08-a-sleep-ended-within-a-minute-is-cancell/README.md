@@ -1,6 +1,6 @@
 # WidgetReceipt · a sleep ended within a minute is cancelled on the widget
 
-✅ **Holds.** After tapping Woke up on the 4×2 widget within a minute of starting the sleep (guard over), the status row read "Sleep cancelled" with Undo, spoken "Undo sleep cancelled", and the sleep button read "Start sleep". After tapping Undo, the row read "Undone" and the sleep button reads "Woke up" again, spoken "Woke up, end sleep, Asleep 1m", so the sleep is running again.
+✅ **Holds.** Tapping Woke up a few seconds after Start sleep (guard over) made the status row read "Sleep cancelled" with Undo, spoken "Undo sleep cancelled", and the sleep button "Start sleep". Tapping Undo showed "Undone", and the sleep button reads "Woke up" again with "&lt;1m" (spoken "Woke up, end sleep, Asleep &lt;1m"), so the sleep runs again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And Undo makes the sleep run again: the sleep button reads "Woke up"
 **Test data**
 
 - a fresh US install with onboarding skipped and the baby awake
-- a sleep started on the 4×2 widget, ended a few seconds later with its Woke up (cancelled), then restored with Undo
+- a sleep started on the 4×2 widget, ended a few seconds later with Woke up (cancelled), then restored with Undo
 
-**Steps** (14)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -47,24 +47,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, click at 252,163<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 252,163">
 
-9. 👁 watched, 1.1 s after click at 252,163<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 252,163">
+9. 👁 watched, 0.6 s after click at 252,163<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 252,163">
 
-10. 👁 watched, 2.1 s after click at 252,163<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 252,163">
+10. 👁 watched, 1.1 s after click at 252,163<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 252,163">
 
-11. after: click at 252,163<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 252,163">
+11. 👁 watched, click at 264,82<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 264,82">
 
-12. 👁 watched, 1.1 s after click at 265,82<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 265,82">
+12. 👁 watched, 0.6 s after click at 264,82<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click at 264,82">
 
-13. 👁 watched, 2.1 s after click at 265,82<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click at 265,82">
+13. 👁 watched, 1.1 s after click at 264,82<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 264,82">
 
-14. 👁 watched, 3.1 s after click at 265,82<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click at 265,82">
+14. 👁 watched, 1.6 s after click at 264,82<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click at 264,82">
 
-**The screen it ended on**, after: click at 265,82
+15. 👁 watched, 2.1 s after click at 264,82<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 264,82">
+
+16. 👁 watched, 2.6 s after click at 264,82<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.6 s after click at 264,82">
+
+17. 👁 watched, 3.1 s after click at 264,82<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 3.1 s after click at 264,82">
+
+**The screen it ended on**, after: click at 252,163
 
 <img src="final.png" width="512" alt="a sleep ended within a minute is cancelled on the widget: the final screen">

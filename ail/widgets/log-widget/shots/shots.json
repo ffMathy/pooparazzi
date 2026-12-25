@@ -7,26 +7,22 @@
       "file": "01-a-new-widget-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-widget-has-nothing-to-show-yet/README.md",
       "ok": true,
-      "why": "On a fresh install with an unnamed baby, the 4×2 widget at 358 × 208 shows \"Feed\", \"Diaper\" and \"Start sleep\" with no line under any label. The status row above the buttons is empty, and the screen reader list reads only \"Log feed\", \"Log diaper\" and \"Start sleep\" for the widget.",
+      "why": "On a new install with an unnamed baby, the 4×2 widget at 358 × 208 shows Feed, Diaper and Start sleep with no line under any of them. The status row above the buttons is empty, and the screen reader reads only \"Log feed\", \"Log diaper\" and \"Start sleep\" for it.",
       "data": [
-        "a fresh US install with onboarding skipped, so the only baby has no name and nothing is logged"
+        "a new US install with onboarding skipped: one unnamed baby and nothing logged"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 160,429",
           "file": "01-a-new-widget-has-nothing-to-show-yet/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "wait 2 s",
           "file": "01-a-new-widget-has-nothing-to-show-yet/step-02.png"
         },
         {
-          "action": "click at 288,23",
-          "file": "01-a-new-widget-has-nothing-to-show-yet/step-03.png"
-        },
-        {
           "action": "click at 160,712",
-          "file": "01-a-new-widget-has-nothing-to-show-yet/step-04.png"
+          "file": "01-a-new-widget-has-nothing-to-show-yet/step-03.png"
         }
       ]
     },
@@ -36,9 +32,9 @@
       "file": "02-the-sleep-button-says-how-long-the-baby/final.png",
       "doc": "02-the-sleep-button-says-how-long-the-baby/README.md",
       "ok": true,
-      "why": "With the sleep nudged from 11:46 AM to 11:31 AM and the phone's clock at 11:46 AM, the 4×2 widget (358 × 208) shows its sleep button as \"Woke up\" over \"15m\", which is the clock minutes slept. The screen reader list reads it as \"Woke up, end sleep, Asleep 15m\".",
+      "why": "With the sleep running since 5:22 PM and the phone's clock at 5:37 PM, the 4×2 widget's sleep button reads \"Woke up\" over \"15m\", the clock minutes slept, and the screen reader list says \"Woke up, end sleep, Asleep 15m\" for it.",
       "data": [
-        "a sleep started on Home at 11:46 AM and nudged 15 minutes back to 11:31 AM, still running"
+        "a sleep started on Home at 5:37 PM and nudged 15 minutes back to 5:22 PM, still running"
       ],
       "steps": [
         {
@@ -58,11 +54,11 @@
           "file": "02-the-sleep-button-says-how-long-the-baby/step-04.png"
         },
         {
-          "action": "click at 234,648",
+          "action": "click at 234,647",
           "file": "02-the-sleep-button-says-how-long-the-baby/step-05.png"
         },
         {
-          "action": "click at 159,712",
+          "action": "click at 160,712",
           "file": "02-the-sleep-button-says-how-long-the-baby/step-06.png"
         }
       ]
@@ -73,32 +69,32 @@
       "file": "03-after-waking-the-sleep-button-says-how-l/final.png",
       "doc": "03-after-waking-the-sleep-button-says-how-l/README.md",
       "ok": true,
-      "why": "After ending the sleep on the 4×2 widget (358 × 208), at 11:46 AM with the receipt \"Woke up at 11:46 AM\", its sleep button reads \"Start sleep\" over \"<1m\" within the same minute, and the screen reader reads it as \"Start sleep, Awake <1m\".",
+      "why": "After the running sleep was ended with the 4×2 widget's own button (receipt \"Woke up at 5:37 PM\", phone clock still 5:37 PM), its sleep button reads \"Start sleep\" over \"<1m\" with the history icon, and the screen reader list reads it as \"Start sleep, Awake <1m\".",
       "data": [
-        "a running sleep, ended by tapping Woke up on the 4×2 widget at 11:46 AM"
+        "a running sleep, ended at 5:37 PM by tapping Woke up on the 4×2 widget"
       ],
       "steps": [
         {
-          "action": "click at 252,164",
+          "action": "click at 252,163",
           "file": "03-after-waking-the-sleep-button-says-how-l/step-01.png"
         },
         {
-          "action": "1.1 s after click at 252,164",
+          "action": "1.1 s after click at 252,163",
           "file": "03-after-waking-the-sleep-button-says-how-l/step-02.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 252,164",
+          "action": "2.1 s after click at 252,163",
           "file": "03-after-waking-the-sleep-button-says-how-l/step-03.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 252,164",
+          "action": "3.1 s after click at 252,163",
           "file": "03-after-waking-the-sleep-button-says-how-l/step-04.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 252,164",
+          "action": "4.1 s after click at 252,163",
           "file": "03-after-waking-the-sleep-button-says-how-l/step-05.png",
           "watched": true
         }
@@ -110,16 +106,17 @@
       "file": "04-feed-says-when-the-next-feed-is-expected/final.png",
       "doc": "04-feed-says-when-the-next-feed-is-expected/README.md",
       "ok": true,
-      "why": "At 11:47 AM, right after logging a feed with Just the time, the 4×2 widget (358 × 208) shows Feed with \"just now\" over \"3h 00m\". The screen reader list reads it as \"Log feed, Last feed just now, next feed expected around 2:45 PM\". Three hours from 11:47 AM is 2:47 PM, which is 2:45 PM rounded to the nearest 5 minutes.",
+      "why": "The 4×2 widget (358 × 208) shows Feed with \"just now\" over \"3h 00m\", and the screen reader list reads \"Log feed, Last feed just now, next feed expected around 8:40 PM\": the feed was logged at 5:38 PM, and 3 hours later is 8:38 PM, rounded to 5 minutes 8:40 PM.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "a new US install with feeds logged at 8:00 AM and 11:00 AM four days ago (Mon 21 Dec)",
-        "feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago (Tue 22 Dec) and two days ago (Wed 23 Dec)",
-        "a feed logged now (Fri 25 Dec, 11:47 AM) on Home with Just the time"
+        "feeds four days ago (Mon 21 Dec) at 8:00 AM and 11:00 AM",
+        "feeds three days ago (Tue 22 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "feeds two days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "a feed logged now (Fri 25 Dec, 5:38 PM) on Home with Just the time"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,489",
           "file": "04-feed-says-when-the-next-feed-is-expected/step-01.png"
         },
         {
@@ -127,7 +124,7 @@
           "file": "04-feed-says-when-the-next-feed-is-expected/step-02.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "04-feed-says-when-the-next-feed-is-expected/step-03.png",
           "watched": true
         },
@@ -146,8 +143,12 @@
           "file": "04-feed-says-when-the-next-feed-is-expected/step-06.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "wait 1.5 s",
           "file": "04-feed-says-when-the-next-feed-is-expected/step-07.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "04-feed-says-when-the-next-feed-is-expected/step-08.png"
         }
       ]
     },
@@ -157,14 +158,14 @@
       "file": "05-a-small-log-widget-keeps-only-the-icons/final.png",
       "doc": "05-a-small-log-widget-keeps-only-the-icons/README.md",
       "ok": true,
-      "why": "The 4×2 \"Log and status\" widget, resized to 120 × 100, shows three narrow buttons with only their icons (bottle, diaper, moon) and no text. The screen reader list reads them as \"Log feed\", \"Log diaper\" and \"Start sleep\".",
+      "why": "The log and status widget, captioned 120 × 100, shows three narrow buttons with only their icons (bottle, diaper, moon) and no text. The screen reader list reads them as \"Log feed\", \"Log diaper\" and \"Start sleep\".",
       "data": [
-        "a fresh US install with no logs",
-        "the Log and status (4×2) widget resized to 120 × 100"
+        "a fresh US install with nothing logged",
+        "the 4×2 Log and status widget resized to 120 × 100 from its long-press sizes"
       ],
       "steps": [
         {
-          "action": "right-click at 160,84",
+          "action": "right-click at 159,85",
           "file": "05-a-small-log-widget-keeps-only-the-icons/step-01.png"
         },
         {
@@ -195,12 +196,33 @@
           "watched": true
         },
         {
-          "action": "right-click at 160,84",
-          "file": "05-a-small-log-widget-keeps-only-the-icons/step-08.png"
+          "action": "1.1 s after click at 160,712",
+          "file": "05-a-small-log-widget-keeps-only-the-icons/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "05-a-small-log-widget-keeps-only-the-icons/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "right-click at 159,85",
+          "file": "05-a-small-log-widget-keeps-only-the-icons/step-10.png",
+          "watched": true
         },
         {
           "action": "click at 159,469",
-          "file": "05-a-small-log-widget-keeps-only-the-icons/step-09.png"
+          "file": "05-a-small-log-widget-keeps-only-the-icons/step-11.png"
+        },
+        {
+          "action": "1.1 s after click at 159,469",
+          "file": "05-a-small-log-widget-keeps-only-the-icons/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,469",
+          "file": "05-a-small-log-widget-keeps-only-the-icons/step-13.png",
+          "watched": true
         }
       ]
     },
@@ -210,14 +232,14 @@
       "file": "06-a-log-widget-that-is-not-tall-enough-has/final.png",
       "doc": "06-a-log-widget-that-is-not-tall-enough-has/README.md",
       "ok": true,
-      "why": "The Log and status widget, labelled 240 × 130, reads \"Feed\", \"Diaper\" and \"Woke up\" (over \"<1m\") after one tap on its Start sleep. It shows no receipt row: no \"Sleep started\" text and no Undo in its panel, on any watched screen from 1.1 s after the tap or on the screen now. The receipt visible lower down is in the separate Cover screen widget.",
+      "why": "The Log and status widget, labelled 240 × 130, shows only three buttons after its Start sleep was tapped: \"Feed\", \"Diaper\" and \"Woke up\" (with 1m under it). It has no receipt or Undo row; the screen reader list also gives only the three buttons for it. The \"Sleep started at 5:39 PM / Undo\" receipt on screen belongs to the separate Cover screen widget.",
       "data": [
-        "the Log and status (4×2) widget resized to 240 × 130",
-        "a running sleep started at 11:48 AM from that widget's Start sleep"
+        "the Log and status widget resized to 240 × 130",
+        "a running sleep started at 5:39 PM from that widget's Start sleep"
       ],
       "steps": [
         {
-          "action": "right-click at 114,103",
+          "action": "right-click at 159,67",
           "file": "06-a-log-widget-that-is-not-tall-enough-has/step-01.png"
         },
         {
@@ -227,26 +249,6 @@
         {
           "action": "click at 220,115",
           "file": "06-a-log-widget-that-is-not-tall-enough-has/step-03.png"
-        },
-        {
-          "action": "1.1 s after click at 220,115",
-          "file": "06-a-log-widget-that-is-not-tall-enough-has/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 220,115",
-          "file": "06-a-log-widget-that-is-not-tall-enough-has/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 220,115",
-          "file": "06-a-log-widget-that-is-not-tall-enough-has/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 220,115",
-          "file": "06-a-log-widget-that-is-not-tall-enough-has/step-07.png",
-          "watched": true
         }
       ]
     }
