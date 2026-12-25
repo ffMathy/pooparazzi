@@ -257,7 +257,7 @@
       ]
     },
     "ForgotToLog": {
-      "key": "f665e4c092783645e45953d63b773995b94407356f8380011ec3fd80357ea9cd",
+      "key": "593acf2784314bb258a735bbc9595131fc7892028e0761e18c57d44014bd4eb6",
       "tests": [
         "a forgotten feed is offered its expected time",
         "picking the expected time moves the feed there",
@@ -288,7 +288,7 @@
       ]
     },
     "HomeStatus": {
-      "key": "3d86173efb842bdcae4ee830b4858a735fecec600ef66b6659e2999628efe1b9",
+      "key": "799852d936bee787c82e756b6dd92aa9a8418f4b06130abd6ce7999eeed16300",
       "tests": [
         "a new install has nothing to show yet"
       ]
@@ -406,7 +406,7 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "2ba85ad9169d9627037befc219be2e84b3efaf7983734a2d9887643f45b23639",
+      "key": "9f21fd4e37a5b8128cc06aa8b40406beb52aa7270fa04303cb698be0656a0fe5",
       "tests": [
         "the same diaper again within five seconds"
       ]

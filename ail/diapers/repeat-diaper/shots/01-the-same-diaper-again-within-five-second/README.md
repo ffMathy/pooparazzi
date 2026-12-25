@@ -1,6 +1,6 @@
 # RepeatDiaper · the same diaper again within five seconds
 
-✅ **Holds.** After the second pee was saved (second Diaper tap about 4 clock steps of 0.85 s, roughly 3.4 s, after the first), the notice read "Pee" over "Already logged at 1:40 PM", the first change's time, in place of Today. It was still shown after one 0.85 s step and went during the second, about two seconds in all. Today is now back in its place, showing 0 feeds, 1 pee, 0 poop.
+✅ **Holds.** With the second Diaper tap about 2.55 s of phone time after the first, saving a second pee showed the notice "Pee" over "Already logged at 7:36 PM" (the first change's time) in place of Today. It was still shown about 1.7 s later and gone at the next step (about 2.55 s). Today is now back in its place, reading 0 feeds, 1 pee, 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And two seconds later the notice is gone, and Today is back in its place, still 
 
 **Test data**
 
-- a pee saved from the Diaper sheet at 1:40 PM
-- a second pee saved from the Diaper sheet within five seconds of the first Diaper tap, refused as a repeat
+- a pee saved from the Diaper sheet at 7:36 PM
+- a second pee saved from the Diaper sheet, opened about 2.55 s of phone time after the first Diaper tap (refused as a repeat)
 
-**Steps** (18)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -53,30 +53,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: wait 1 s<br>
    <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
 
-11. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 830,712">
-
-12. 👁 watched, 1.1 s after click at 830,712<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 830,712">
-
-13. 👁 watched, 1.6 s after click at 830,712<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click at 830,712">
-
-14. 👁 watched, click at 830,712<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, click at 830,712">
-
-15. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.6 s after click at 830,712">
-
-16. 👁 watched, 1.1 s after click at 830,712<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 830,712">
-
-17. 👁 watched, 1.6 s after click at 830,712<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click at 830,712">
-
-18. 👁 watched, 2.1 s after click at 830,712<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.1 s after click at 830,712">
-
-**The screen it ended on**, after: click at 830,712
+**The screen it ended on**, after: click at 833,712
 
 <img src="final.png" width="512" alt="the same diaper again within five seconds: the final screen">

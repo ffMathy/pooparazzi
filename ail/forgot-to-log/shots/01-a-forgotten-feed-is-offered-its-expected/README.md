@@ -1,6 +1,6 @@
 # ForgotToLog · a forgotten feed is offered its expected time
 
-✅ **Holds.** With Food last logged at 12:42 PM (1h 00m ago, now 1:42 PM), the Feed sheet offered "Expected 1:10 PM" under the nudges, outlined with the upcoming icon and not picked: 12:42 + 30 min = 1:12, to the nearest 5 minutes 1:10. The Diaper sheet now open shows only the nudges, Pee, Poop and Save, with no Expected.
+✅ **Holds.** With Food logged at 6:38 PM and the time now 7:38 PM, tapping Feed opened a sheet offering "Expected 7:10 PM" under the nudges, outlined and not picked (6:38 + 30 min = 7:08, to the nearest 5 minutes 7:10). The Diaper sheet, open now, shows only the nudges, Pee, Poop and Save, with no Expected.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,31 +16,55 @@ And the Diaper sheet offers no Expected
 
 **Test data**
 
-- typed “food 3d 13:00; food 3d 13:30; food 2d 1…”
-- Food logged at 13:00 and 13:30 three days ago (Tue 22 Dec)
-- Food logged at 13:00, 13:30 and 14:00 two days ago (Wed 23 Dec)
-- Food logged at 13:00, 13:30 and 14:00 yesterday (Thu 24 Dec)
-- Food logged an hour ago, at 12:42 PM today (Fri 25 Dec, now 1:42 PM)
+- typed “food 3d 18:30; food 3d 19:00; food 2d 1…”
+- Food logged 3 days ago at 18:30 and 19:00
+- Food logged 2 days ago at 18:15, 18:45 and 19:15
+- Food logged 1 day ago at 18:15, 18:45 and 19:15
+- Food logged 60 minutes ago (6:38 PM, with the time now 7:38 PM)
 
-**Steps** (5)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “food 3d 13:00; food 3d 13:30; food 2d 1…” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 13:00; food 3d 13:30; food 2d 1…” at 630,496">
+2. after: type “food 3d 18:30; food 3d 19:00; food 2d 1…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 18:30; food 3d 19:00; food 2d 1…” at 630,496">
 
-3. after: click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
+3. 👁 watched, 2.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
 
-4. after: click at 85,552<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 85,552">
+4. 👁 watched, 4.2 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.2 s after click at 359,712">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.1 s after click at 359,712">
 
-**The screen it ended on**, after: click at 233,552
+6. 👁 watched, 8.1 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.1 s after click at 359,712">
+
+7. 👁 watched, click at 85,553<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 85,553">
+
+8. 👁 watched, 1.1 s after click at 85,553<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 85,553">
+
+9. 👁 watched, click at 265,283<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 265,283">
+
+10. 👁 watched, 0.9 s after click at 265,283<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.9 s after click at 265,283">
+
+11. 👁 watched, click at 233,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 233,553">
+
+12. 👁 watched, 0.8 s after click at 233,553<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.8 s after click at 233,553">
+
+13. 👁 watched, 1.5 s after click at 233,553<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.5 s after click at 233,553">
+
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="a forgotten feed is offered its expected time: the final screen">

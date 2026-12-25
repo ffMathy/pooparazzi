@@ -1,6 +1,6 @@
 # ForgotToLog · a late Start sleep is offered its expected start
 
-✅ **Holds.** After Start sleep at 1:46 PM, with the last wake-up at 1:21 PM, the receipt offered "Expected 1:35 PM" (1:21 + 15 min = 1:36, to the nearest 5 minutes). One tap on it made the time line read "1:35 PM · was 1:46 PM" with Expected picked, and the Lamp now reads "Asleep", 11m, since 1:35 PM.
+✅ **Holds.** After Start sleep at 7:42 PM, the receipt offered "Expected 7:30 PM" (wake-up at 7:17 PM + 15 min, to the nearest 5 minutes). After one tap on it, the time line reads "7:30 PM · was 7:42 PM", Expected is picked with a check, and the Lamp behind the sheet reads "Asleep", 12m, since 7:30 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,66 +16,54 @@ And a tap on it moves the sleep's start there: the time line reads it followed b
 
 **Test data**
 
-- typed “sleep 3d 13:00 to 3d 13:15; sleep 3d 13…”
-- sleeps three days ago: 13:00-13:15 and 13:30-13:45
-- sleeps two days ago and yesterday: 13:00-13:15, 13:30-13:45 and 14:00-14:15 on each day
-- a sleep today from 40 to 25 minutes ago, ending at 1:21 PM
-- a running sleep started at 1:46 PM with Start sleep, moved to 1:35 PM with Expected
+- typed “sleep 1d 19:00 to 1d 19:15; sleep 1d 19…”
+- 15-minute sleeps at 19:00, 19:30 and 20:00 on each of the two days before today
+- 15-minute sleeps at 19:00 and 19:30 three days ago
+- a sleep today from 40 to 25 minutes ago, ending at 7:17 PM
+- a sleep started at 7:42 PM with Start sleep, then moved to 7:30 PM with Expected
 
-**Steps** (17)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 3d 13:00 to 3d 13:15; sleep 3d 13…” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 3d 13:00 to 3d 13:15; sleep 3d 13…” at 630,490">
+2. after: type “sleep 1d 19:00 to 1d 19:15; sleep 1d 19…” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 19:00 to 1d 19:15; sleep 1d 19…” at 630,490">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
-4. after: click at 956,498<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 956,498">
+4. after: click at 957,497<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 957,497">
 
-5. after: type “sleep 3d 13:00 to 3d 13:15; sleep 3d 13…” at 630,490<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 3d 13:00 to 3d 13:15; sleep 3d 13…” at 630,490">
+5. after: type “sleep 1d 19:00 to 1d 19:15; sleep 1d 19…” at 630,497<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 1d 19:00 to 1d 19:15; sleep 1d 19…” at 630,497">
 
-6. after: click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
+6. 👁 watched, 3.7 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3.7 s after click at 359,712">
 
-7. 👁 watched, 1.1 s after click at 159,640<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 159,640">
+7. 👁 watched, click at 159,641<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 159,641">
 
-8. 👁 watched, 2.1 s after click at 159,640<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click at 159,640">
+8. 👁 watched, 1.1 s after click at 159,641<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 159,641">
 
-9. 👁 watched, click at 159,378<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 159,378">
+9. 👁 watched, 2.1 s after click at 159,641<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 159,641">
 
-10. after: click at 159,640<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 159,640">
+10. 👁 watched, click at 159,378<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 159,378">
 
-11. 👁 watched, 0.6 s after click at 97,592<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 97,592">
+11. after: click at 359,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 359,712">
 
 12. 👁 watched, 1.1 s after click at 97,592<br>
    <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 97,592">
 
-13. 👁 watched, 1.6 s after click at 97,592<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click at 97,592">
-
-14. 👁 watched, click at 234,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, click at 234,647">
-
-15. 👁 watched, 0.6 s after click at 234,647<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.6 s after click at 234,647">
-
-16. 👁 watched, 1.1 s after click at 234,647<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 234,647">
-
-17. 👁 watched, 1.6 s after click at 234,647<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click at 234,647">
+13. 👁 watched, 2.1 s after click at 97,592<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click at 97,592">
 
 **The screen it ended on**, after: click at 97,592
 
