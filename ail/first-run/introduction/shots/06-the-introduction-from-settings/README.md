@@ -1,6 +1,6 @@
 # Introduction · the introduction from settings
 
-✅ **Holds.** Tapping Introduction under About in Settings opened the introduction on "Welcome to Pooparazzi" (Page 1 of 6), and going back on that first page returned to Settings. Opened again, Next showed "Sleep" (Page 2 of 6), and going back shows the first page again: "Welcome to Pooparazzi", "Page 1 of 6".
+✅ **Holds.** Tapping Introduction under About in Settings opened the introduction on "Welcome to Pooparazzi". The system Back on that first page returned to Settings. Opened again, Next showed "Sleep", and going back shows the first page again: "Welcome to Pooparazzi", "Page 1 of 6".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -30,17 +30,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: scroll down at 160,450<br>
-   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,450">
+3. after: scroll down at 160,500<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,500">
 
-4. after: click at 159,312<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,312">
+4. after: click at 150,312<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 150,312">
 
 5. after: click at 53,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 53,712">
 
-6. after: click at 159,312<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,312">
+6. after: click at 150,312<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 150,312">
 
 7. after: click at 159,605<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,605">
