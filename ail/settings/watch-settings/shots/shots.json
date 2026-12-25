@@ -56,9 +56,9 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "On a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\", its checkbox is empty while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "On a new install, Settings showed \"On the watch face\" with \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" all ticked, and under them \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After one tap on \"Next poop\", its checkbox is empty and the other two are still ticked.",
       "data": [
-        "a new US install with its first run skipped, nothing logged"
+        "a new install (New: US) with its first run skipped"
       ],
       "steps": [
         {
@@ -78,15 +78,15 @@
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "scroll down at 160,500",
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "scroll up at 160,350",
+          "action": "scroll up at 160,400",
           "file": "02-what-the-watch-face-shows/step-06.png"
         },
         {
-          "action": "click at 160,211",
+          "action": "click at 160,217",
           "file": "02-what-the-watch-face-shows/step-07.png"
         }
       ]

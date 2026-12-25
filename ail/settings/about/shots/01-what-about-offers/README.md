@@ -15,27 +15,33 @@ And its rows read "Introduction" ("How to use Pooparazzi, step by step"), "Priva
 
 **Test data**
 
-- a fresh US install with the introduction skipped and no baby or entries added
+- a new install of the app (New: US), with the introduction skipped and nothing logged
 
-**Steps** (5)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. 👁 watched, 3.1 s after click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.1 s after click at 359,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 6.1 s after click at 359,712">
 
-4. after: click at 288,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+4. 👁 watched, click at 160,429<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 160,429">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+5. after: click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-**The screen it ended on**, after: scroll down at 160,400
+6. after: click at 288,23<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 288,23">
+
+7. after: click at 289,26<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 289,26">
+
+**The screen it ended on**, after: scroll down at 160,500
 
 <img src="final.png" width="512" alt="what about offers: the final screen">
