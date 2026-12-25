@@ -1,6 +1,6 @@
 # Introduction · getting started
 
-✅ **Holds.** After tapping "Get started" on the first run's last introduction page (6 of 6), Home shows: the Baby header with History, Statistics and Settings, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. The introduction is no longer on screen.
+✅ **Holds.** After tapping "Get started" once on the first run's last introduction page (Page 6 of 6), Home shows: the "Baby" title with History, Statistics and Settings, "Last fed – No feeds yet", the Today row, and the Feed, Diaper and Start sleep buttons. Nothing of the introduction remains.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

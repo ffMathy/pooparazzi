@@ -1,6 +1,6 @@
 # YourBaby · going back skips your baby
 
-✅ **Holds.** With "Noa" typed on Your baby in a new install, pressing Back led to the introduction ("Welcome to Pooparazzi", page 1 of 6). After skipping it, Home's top bar reads "Baby", not "Noa", and the screen reader list also says "Baby".
+✅ **Holds.** With "Noa" typed on Your baby, pressing Back led to the introduction ("Welcome to Pooparazzi", page 1 of 6). After skipping it, Home's top bar reads "Baby", not "Noa".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the introduction follows, and afterwards Home's top bar reads "Baby"
 - typed “Noa”
 - a new US install with "Noa" typed in the Name field on Your baby, not saved
 
-**Steps** (15)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,30 +43,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 359,712<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 359,712">
 
-8. 👁 watched, 0.6 s after click at 52,712<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click at 52,712">
+8. 👁 watched, 1.1 s after click at 53,712<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 53,712">
 
-9. 👁 watched, 1.1 s after click at 52,712<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 52,712">
+9. 👁 watched, 2.1 s after click at 53,712<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 53,712">
 
-10. 👁 watched, 1.6 s after click at 52,712<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 52,712">
+10. 👁 watched, click at 288,23<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 288,23">
 
-11. 👁 watched, click at 288,23<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 288,23">
+11. 👁 watched, 1.2 s after click at 288,23<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.2 s after click at 288,23">
 
-12. 👁 watched, 0.6 s after click at 288,23<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click at 288,23">
+12. 👁 watched, 2.1 s after click at 288,23<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 288,23">
 
-13. 👁 watched, 1.1 s after click at 288,23<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 288,23">
+13. 👁 watched, 3.1 s after click at 288,23<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 288,23">
 
-14. 👁 watched, 1.6 s after click at 288,23<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click at 288,23">
-
-15. 👁 watched, 2.1 s after click at 288,23<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 288,23">
-
-**The screen it ended on**, after: click at 52,712
+**The screen it ended on**, after: click at 53,712
 
 <img src="final.png" width="512" alt="going back skips your baby: the final screen">
