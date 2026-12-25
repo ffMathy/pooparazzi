@@ -1,6 +1,6 @@
 # WatchFeed · swiping back from feed type logs nothing
 
-✅ **Holds.** From Feed type, opened by tapping the Feed row, the swipe right (made with the simulator's Back control, documented on screen as "Back: a swipe right") returned to Main: it shows the Feed, Diaper and Start sleep targets, and the Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet"). A raw mouse drag from 60,320 to 420,320 had not left Feed type before that, so the swipe was proven through the Back control only.
+✅ **Holds.** From Feed type, opened just before by tapping the Feed row, a swipe right brought Main back: it shows the time, the Feed row, the Diaper row and Start sleep. The Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet"), so nothing was logged. The swipe was made with the simulator's Back control, which its help text defines as "a swipe right"; a mouse drag across the watch from 60,320 to 420,320 had not been taken as a swipe and left Feed type open.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
