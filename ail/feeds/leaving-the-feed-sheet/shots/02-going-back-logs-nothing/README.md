@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · going back logs nothing
 
-✅ **Holds.** After pressing Back once with the Feed sheet open, the sheet closed and Home is showing; the Lamp still reads "No feeds yet" and Today shows 0 feeds.
+✅ **Holds.** After pressing Back once with the Feed sheet open, the sheet is closed and Home is shown. The Lamp still reads "No feeds yet" (screen reader: "Last fed, No feeds yet") and Today shows 0 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

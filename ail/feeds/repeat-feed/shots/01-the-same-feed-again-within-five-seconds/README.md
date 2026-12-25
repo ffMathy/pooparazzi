@@ -1,6 +1,6 @@
 # RepeatFeed · the same feed again within five seconds
 
-✅ **Holds.** After Food was logged at 2:01 AM and Feed then Food were tapped again within five seconds, the notice read "Food" over "Already logged at 2:01 AM", the first feed's time. About two seconds later (stepped clock, 0.85 s a step) the notice is gone and Today is back in its place, still counting 1 feed, with the last feed at 2:01 AM · Food.
+✅ **Holds.** The second tap on Feed came within 5 s of the first (stepped clock, about 3.4-4.2 s). After tapping Food again, the notice showed "Food" over "Already logged at 7:14 AM", the first feed's time, in place of Today. It was still shown one 0.85 s step later and was gone after the next step, about 2 s after it appeared. Today now shows 1 feed, and the screen reader list says "Today: 1 feed".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- one Food feed logged from the Feed sheet at 2:01 AM on a fresh US install
-- a repeat Food feed from the Feed sheet within five seconds of the first, refused as already logged
+- a Food feed logged from the Feed sheet at 7:14 AM
+- a second Food feed tried from the Feed sheet within 5 s of the first, refused as a repeat
 
 **Steps** (8)
 

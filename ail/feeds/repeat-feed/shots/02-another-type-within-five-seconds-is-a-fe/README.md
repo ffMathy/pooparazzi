@@ -1,6 +1,6 @@
 # RepeatFeed · another type within five seconds is a feed of its own
 
-✅ **Holds.** Food was logged from the Feed sheet, then Feed was tapped again about 3.4 s (stepped clock) after the first tap and Just the time was chosen. No "Already logged at" notice shows: Today is in its usual place and reads "2 feeds", and the screen reader list says "Today: 2 feeds, 0 pee, 0 poop" with no notice.
+✅ **Holds.** After Food was logged, Feed was tapped again about 4.25 s (phone time, stepped clock) after the first tap on Feed, and Just the time was tapped. Today now reads "2 feeds" (the screen reader says "Today: 2 feeds"), and the Today row is in its place with no "Already logged at" notice.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ Then no notice shows, and Today counts 2 feeds
 **Test data**
 
 - a fresh US install with onboarding skipped and no feeds logged
-- a Food feed logged from the Feed sheet at about 2:02 AM
-- a Just the time feed logged from the Feed sheet, opened within five seconds of the first
+- a Food feed logged from the Feed sheet at 7:16 AM
+- a Just the time feed logged at 7:16 AM, its sheet opened about 4.25 s after the first
 
 **Steps** (8)
 

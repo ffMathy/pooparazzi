@@ -226,7 +226,7 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "ce82838511774d44774403503f0e951e41873652fc039a98470c92143f641c75",
+      "key": "5194149f445bf9bd49a96c25f98cd63dd2bc8b46051c580605dbf77b6fc652c5",
       "tests": [
         "the sheet says the sleep will end",
         "a nudge to before the sleep began hides the note",
@@ -354,7 +354,7 @@
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "c915290d40b31078f8a0e2755d78aa0fee39204c964dd4efbae5a4c5835b7452",
+      "key": "cd602200e6411365bdbf91aea9088206d662a0bb5e08798d87abaadae5dd5ba2",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -481,7 +481,7 @@
       ]
     },
     "RepeatFeed": {
-      "key": "b2fefccb9652ba89a32539a6c00a0c5d2716fded343d2af3fe164ed4fddb8492",
+      "key": "f85b00d095635b1d0e8e5489d4a8450871ec4bdc96b9e177d9bbfb49b07f1802",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"
