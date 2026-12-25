@@ -7,10 +7,10 @@
       "file": "01-the-same-feed-again-within-five-seconds/final.png",
       "doc": "01-the-same-feed-again-within-five-seconds/README.md",
       "ok": true,
-      "why": "After Feed and Food were tapped again within the 5 s window, the notice read \"Food\" over \"Already logged at 8:22 PM\", the first feed's time, in place of Today. About two seconds later on the phone's stepped clock (0.85 s a step) the notice was gone, and Today is back showing \"1 feed\" (screen reader: \"Today: 1 feed, 0 pee, 0 poop\").",
+      "why": "After Food was logged at 2:01 AM and Feed then Food were tapped again within five seconds, the notice read \"Food\" over \"Already logged at 2:01 AM\", the first feed's time. About two seconds later (stepped clock, 0.85 s a step) the notice is gone and Today is back in its place, still counting 1 feed, with the last feed at 2:01 AM · Food.",
       "data": [
-        "a Food feed logged from the Feed sheet at 8:22 PM",
-        "a second Food tapped from the Feed sheet within five seconds of the first, refused as a repeat"
+        "one Food feed logged from the Feed sheet at 2:01 AM on a fresh US install",
+        "a repeat Food feed from the Feed sheet within five seconds of the first, refused as already logged"
       ],
       "steps": [
         {
@@ -26,59 +26,24 @@
           "file": "01-the-same-feed-again-within-five-seconds/step-03.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-04.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-06.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "01-the-same-feed-again-within-five-seconds/step-07.png"
         },
         {
-          "action": "click at 160,576",
-          "file": "01-the-same-feed-again-within-five-seconds/step-08.png"
-        },
-        {
-          "action": "0.6 s after click at 160,576",
-          "file": "01-the-same-feed-again-within-five-seconds/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,576",
-          "file": "01-the-same-feed-again-within-five-seconds/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 160,576",
-          "file": "01-the-same-feed-again-within-five-seconds/step-11.png",
-          "watched": true
-        },
-        {
           "action": "click at 830,712",
-          "file": "01-the-same-feed-again-within-five-seconds/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 830,712",
-          "file": "01-the-same-feed-again-within-five-seconds/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 830,712",
-          "file": "01-the-same-feed-again-within-five-seconds/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 830,712",
-          "file": "01-the-same-feed-again-within-five-seconds/step-15.png",
-          "watched": true
+          "file": "01-the-same-feed-again-within-five-seconds/step-08.png"
         }
       ]
     },
@@ -88,11 +53,11 @@
       "file": "02-another-type-within-five-seconds-is-a-fe/final.png",
       "doc": "02-another-type-within-five-seconds-is-a-fe/README.md",
       "ok": true,
-      "why": "After Food, Feed was tapped again about 3.4 s (4 steps of 0.85 s) after the first tap on Feed, and Just the time was tapped. Today now shows \"2 feeds\" in its usual place, and no \"Already logged at\" notice shows on the phone or in the screen reader's list.",
+      "why": "Food was logged from the Feed sheet, then Feed was tapped again about 3.4 s (stepped clock) after the first tap and Just the time was chosen. No \"Already logged at\" notice shows: Today is in its usual place and reads \"2 feeds\", and the screen reader list says \"Today: 2 feeds, 0 pee, 0 poop\" with no notice.",
       "data": [
-        "a fresh US install with onboarding skipped, 0 feeds",
-        "a Food feed logged from the Feed sheet at 8:24 PM",
-        "a Just the time feed logged from the Feed sheet at 8:24 PM, its sheet opened about 3.4 s after the first"
+        "a fresh US install with onboarding skipped and no feeds logged",
+        "a Food feed logged from the Feed sheet at about 2:02 AM",
+        "a Just the time feed logged from the Feed sheet, opened within five seconds of the first"
       ],
       "steps": [
         {
@@ -108,28 +73,24 @@
           "file": "02-another-type-within-five-seconds-is-a-fe/step-03.png"
         },
         {
-          "action": "click at 711,712",
+          "action": "click at 710,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-04.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-06.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-07.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 830,712",
           "file": "02-another-type-within-five-seconds-is-a-fe/step-08.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-another-type-within-five-seconds-is-a-fe/step-09.png"
         }
       ]
     }

@@ -7,10 +7,10 @@
       "file": "01-the-sheet-says-the-sleep-will-end/final.png",
       "doc": "01-the-sheet-says-the-sleep-will-end/README.md",
       "ok": true,
-      "why": "With a sleep running since 8:06 PM (Asleep 20m), one tap on Feed opened the Feed sheet at 8:26 PM, and it reads \"Woke up will be logged too\" directly under the nudges −15m, −10m, −5m and +5m.",
+      "why": "With a sleep running since 1:43 AM (Home reads \"Asleep 20m\"), tapping Feed opened the Feed sheet at 2:03 AM, and it reads \"Woke up will be logged too\" directly under the nudges −15m, −10m, −5m and +5m.",
       "data": [
         "typed “sleep 20m to now”",
-        "a running sleep that started 20 minutes ago (Thu 24 Dec 20:06, now 20:26), on a fresh US install"
+        "a running sleep that started 20 minutes ago (1:43 AM, now 2:03 AM), on a fresh US install"
       ],
       "steps": [
         {
@@ -22,33 +22,28 @@
           "file": "01-the-sheet-says-the-sleep-will-end/step-02.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
+          "action": "3.6 s after click at 359,712",
           "file": "01-the-sheet-says-the-sleep-will-end/step-03.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
+          "action": "click at 85,553",
           "file": "01-the-sheet-says-the-sleep-will-end/step-04.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
+          "action": "1.1 s after click at 85,553",
           "file": "01-the-sheet-says-the-sleep-will-end/step-05.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 85,553",
+          "action": "2.1 s after click at 85,553",
           "file": "01-the-sheet-says-the-sleep-will-end/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 85,553",
-          "file": "01-the-sheet-says-the-sleep-will-end/step-07.png",
-          "watched": true
-        },
-        {
           "action": "3.1 s after click at 85,553",
-          "file": "01-the-sheet-says-the-sleep-will-end/step-08.png",
+          "file": "01-the-sheet-says-the-sleep-will-end/step-07.png",
           "watched": true
         }
       ]
@@ -59,9 +54,9 @@
       "file": "02-a-nudge-to-before-the-sleep-began-hides/final.png",
       "doc": "02-a-nudge-to-before-the-sleep-began-hides/README.md",
       "ok": true,
-      "why": "With a sleep running since 8:06 PM and the Feed sheet opened at 8:26 PM, tapping −15m and then −10m made the time read \"8:01 PM · was 8:26 PM\" (25 minutes ago, before the sleep began) and the note \"Woke up will be logged too\" was gone. After one tap on +5m the sheet reads \"8:06 PM · was 8:26 PM\" and \"Woke up will be logged too\" is shown again under the nudges.",
+      "why": "After −15m then −10m the sheet read \"1:38 AM · was 2:03 AM\" (25 minutes ago, before the sleep's 1:43 AM start) and \"Woke up will be logged too\" was gone; after a tap on +5m it reads \"1:43 AM · was 2:03 AM\" and \"Woke up will be logged too\" is shown again under the nudges.",
       "data": [
-        "a running sleep started 20 minutes ago (Thu 24 Dec 20:06, now 20:26), logged with \"sleep 20m to now\" on a new US phone"
+        "a running sleep started 20 minutes ago (logged with \"sleep 20m to now\": started 1:43 AM, now 2:03 AM)"
       ],
       "steps": [
         {
@@ -84,10 +79,10 @@
       "file": "03-a-feed-before-the-sleep-began-leaves-it/final.png",
       "doc": "03-a-feed-before-the-sleep-began-leaves-it/README.md",
       "ok": true,
-      "why": "After tapping Just the time with the sheet at 8:01 PM (25 minutes back, before the 8:06 PM sleep start), Home shows \"Last fed 26m · 8:01 PM\", the Lamp still reads \"Asleep\" 21m since 8:06 PM, and the sleep button reads \"Woke up\".",
+      "why": "After Just the time was tapped with the sheet nudged back 25 minutes to 1:38 AM, Home shows \"Last fed 26m · 1:38 AM\". The sleep is still running: the Lamp reads \"Asleep\", 21m, since 1:43 AM (its start), and the sleep button reads \"Woke up\".",
       "data": [
-        "a running sleep started 20 minutes ago, at 8:06 PM (logged with \"sleep 20m to now\")",
-        "a feed with just the time, nudged back 25 minutes to 8:01 PM"
+        "a running sleep started 20 minutes ago, at 1:43 AM (logged with \"sleep 20m to now\")",
+        "a time-only feed at 1:38 AM, nudged back 25 minutes from 2:03 AM"
       ],
       "steps": [
         {
@@ -106,10 +101,10 @@
       "file": "04-saving-the-feed-ends-the-sleep/final.png",
       "doc": "04-saving-the-feed-ends-the-sleep/README.md",
       "ok": true,
-      "why": "After tapping Food on the Feed sheet nudged back 10 minutes, Home reads \"Awake\" \"10m · 8:17 PM\", the same time as the feed (\"8:17 PM · Food\"). The sleep button reads \"Start sleep\", and Today shows \"10m\" sleep, from the 8:07 PM start to the 8:17 PM feed.",
+      "why": "After tapping Food, Home reads \"Awake\" with \"11m · 1:54 AM\", the same time as the feed (\"Last fed\", \"1:54 AM · Food\"). The sleep button reads \"Start sleep\", and Today shows \"10m\" sleep, from the 1:44 AM start to the 1:54 AM feed.",
       "data": [
-        "a running sleep started 20 minutes ago (8:07 PM, now 8:27 PM), logged with New: US",
-        "a Food feed nudged back 10 minutes, to 8:17 PM"
+        "a running sleep started 20 minutes ago, at 1:44 AM (Logs: \"sleep 20m to now\", then New: US)",
+        "a Food feed at 1:54 AM, from the Feed sheet nudged back 10 minutes"
       ],
       "steps": [
         {
@@ -117,37 +112,16 @@
           "file": "04-saving-the-feed-ends-the-sleep/step-01.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "04-saving-the-feed-ends-the-sleep/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "click at 85,553",
-          "file": "04-saving-the-feed-ends-the-sleep/step-03.png",
-          "watched": true
+          "action": "click at 86,553",
+          "file": "04-saving-the-feed-ends-the-sleep/step-02.png"
         },
         {
           "action": "click at 124,348",
+          "file": "04-saving-the-feed-ends-the-sleep/step-03.png"
+        },
+        {
+          "action": "wait 2 s",
           "file": "04-saving-the-feed-ends-the-sleep/step-04.png"
-        },
-        {
-          "action": "click at 159,576",
-          "file": "04-saving-the-feed-ends-the-sleep/step-05.png"
-        },
-        {
-          "action": "1.1 s after click at 159,576",
-          "file": "04-saving-the-feed-ends-the-sleep/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,576",
-          "file": "04-saving-the-feed-ends-the-sleep/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,576",
-          "file": "04-saving-the-feed-ends-the-sleep/step-08.png",
-          "watched": true
         }
       ]
     },
@@ -157,18 +131,18 @@
       "file": "05-a-feed-seconds-after-the-sleep-began-can/final.png",
       "doc": "05-a-feed-seconds-after-the-sleep-began-can/README.md",
       "ok": true,
-      "why": "After tapping Food on the Feed sheet nudged back 20 minutes to 8:08 PM (the sleep's own start minute), the sleep is gone: the sleep button reads \"Start sleep\", Home shows only \"Last fed 20m, 8:08 PM · Food\" with no \"Awake\" row, and Today reads 1 feed and \"<1m\" sleep.",
+      "why": "After tapping Food with the sheet nudged back 20 minutes to 1:45 AM (the sleep's own start minute), Home shows \"Last fed 20m, 1:45 AM · Food\", the sleep button reads \"Start sleep\", there is no \"Awake\" row on screen or in the screen reader list, and Today reads 1 feed and \"<1m\" sleep.",
       "data": [
-        "a fresh US install with a running sleep started 20 minutes ago (8:08 PM, now 8:28 PM)",
-        "a Food feed logged at 8:08 PM, from the Feed sheet nudged back 20 minutes with −10m twice"
+        "a running sleep started 20 minutes ago (1:45 AM, now 2:05 AM), logged with New: US and \"sleep 20m to now\"",
+        "a Food feed at 1:45 AM, nudged back 20 minutes with −10m twice"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 358,712",
           "file": "05-a-feed-seconds-after-the-sleep-began-can/step-01.png"
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 86,553",
           "file": "05-a-feed-seconds-after-the-sleep-began-can/step-02.png"
         },
         {
@@ -180,7 +154,7 @@
           "file": "05-a-feed-seconds-after-the-sleep-began-can/step-04.png"
         },
         {
-          "action": "click at 159,576",
+          "action": "wait 2 s",
           "file": "05-a-feed-seconds-after-the-sleep-began-can/step-05.png"
         }
       ]

@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · a tap outside the sheet logs nothing
 
-✅ **Holds.** After one tap on the dimmed Home above the open Feed sheet, the sheet closed: Home is fully shown again with Feed, Diaper and Start sleep. The Lamp still reads "No feeds yet", and Today still shows 0 feeds, so nothing was logged.
+✅ **Holds.** After one tap on the dimmed Home above the open Feed sheet, the sheet closed: Home is shown undimmed with Feed, Diaper and Start sleep. The Lamp still reads "No feeds yet" (the screen reader list says "Last fed, No feeds yet"), and Today shows 0 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed before the sleep began leaves it running
 
-✅ **Holds.** After tapping Just the time with the sheet at 8:01 PM (25 minutes back, before the 8:06 PM sleep start), Home shows "Last fed 26m · 8:01 PM", the Lamp still reads "Asleep" 21m since 8:06 PM, and the sleep button reads "Woke up".
+✅ **Holds.** After Just the time was tapped with the sheet nudged back 25 minutes to 1:38 AM, Home shows "Last fed 26m · 1:38 AM". The sleep is still running: the Lamp reads "Asleep", 21m, since 1:43 AM (its start), and the sleep button reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sleep keeps running: the Lamp reads "Asleep" since its start, and the s
 
 **Test data**
 
-- a running sleep started 20 minutes ago, at 8:06 PM (logged with "sleep 20m to now")
-- a feed with just the time, nudged back 25 minutes to 8:01 PM
+- a running sleep started 20 minutes ago, at 1:43 AM (logged with "sleep 20m to now")
+- a time-only feed at 1:38 AM, nudged back 25 minutes from 2:03 AM
 
 **Steps** (2)
 
