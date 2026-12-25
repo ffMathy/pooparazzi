@@ -1,6 +1,6 @@
 # WatchLogged · logged ignores taps for its first second
 
-✅ **Holds.** Within Logged's first second, a background tap (first try) and an Undo tap (second try, on a fresh watch) were each ignored: Logged stayed on "Food at" its time, with Dismiss, the time and Undo all read as disabled. The two taps were proven in separate tries, because the second tap of each pair landed after the first second. Once that second had passed, Logged still read "Food at 11:33 PM" and the screen reader listed "Food at 11:33 PM · button" and "Undo · button", no longer disabled; in the first try Undo then worked. The feed was kept: Main's Feed row afterwards reads "just now" ("Last feed, food, just now, at 11:33 PM").
+✅ **Holds.** Each early tap was tested in its own run, because only one tap fits in the first second at 0.85 s a step. While Dismiss, the time and Undo all read "button, disabled", a background tap (run 1) and an Undo tap (run 2) were each ignored and Logged stayed. After run 2's early Undo tap, Main's Feed row read "just now", so the feed was kept. In run 1 the second tap, on Undo, did undo the feed; I take it to have landed after the first second, since the clock had stepped on, but I did not confirm the exact moment. On the screen now, Logged still reads "Food at 3:34 AM", and the time and Undo read "button" without "disabled", so they can be tapped.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,58 +16,65 @@ And a second after Logged appeared, Undo and the time can be tapped
 
 **Test data**
 
-- a new watch with a food feed logged at 11:32 PM, background tapped first, then taken back with Undo after the first second
-- a new watch with a food feed logged at 11:33 PM, Undo tapped first, then the background; the feed was kept
+- a fresh watch (New watch) with one food feed logged at 3:33 AM, background tapped in the first second
+- a second food feed logged at 3:33 AM, Undo tapped in the first second, feed kept
+- a fresh watch with one food feed logged at 3:34 AM, clock at 0.85 s a step
 
-**Steps** (15)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 840,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 840,712">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
-3. after: click at 572,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 572,712">
+3. after: click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
-4. after: click at 227,271<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 227,271">
+4. after: click at 840,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 840,712">
 
-5. after: click at 840,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 840,712">
+5. after: wait 0.3 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 0.3 s">
 
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+6. after: click at 240,508<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 240,508">
 
-7. after: click at 240,510<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 240,510">
+7. 👁 watched, 0.6 s after click at 60,270<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 60,270">
 
-8. after: click at 572,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 572,712">
+8. 👁 watched, 1.1 s after click at 60,270<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 60,270">
 
-9. after: click at 227,271<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 227,271">
+9. 👁 watched, 1.6 s after click at 60,270<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click at 60,270">
 
-10. after: click at 840,712<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 840,712">
+10. 👁 watched, wait 0.3 s<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, wait 0.3 s">
 
-11. after: wait 0.5 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 0.5 s">
+11. after: click at 60,270<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 60,270">
 
-12. 👁 watched, 0.3 s after click at 240,510<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.3 s after click at 240,510">
+12. after: wait 0.3 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 0.3 s">
 
-13. 👁 watched, click at 60,270<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 60,270">
+13. after: click at 60,270<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 60,270">
 
-14. 👁 watched, 0.4 s after click at 60,270<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.4 s after click at 60,270">
+14. after: click at 840,712<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 840,712">
 
-15. 👁 watched, 0.7 s after click at 60,270<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.7 s after click at 60,270">
+15. after: click at 572,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 572,712">
 
-**The screen it ended on**, after: click at 240,510
+16. after: click at 227,271<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 227,271">
+
+17. after: click at 840,712<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 840,712">
+
+**The screen it ended on**, after: click at 60,270
 
 <img src="final.png" width="512" alt="logged ignores taps for its first second: the final screen">
