@@ -7,42 +7,30 @@
       "file": "01-the-sections-of-settings/final.png",
       "doc": "01-the-sections-of-settings/README.md",
       "ok": true,
-      "why": "After one tap on Settings from Home, the screen read \"Settings\" with a Back arrow, and scrolling down showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows \"Made with ❤️ by a father in Aarhus, Denmark\" and \"Pooparazzi is open source\", then the GitHub and LinkedIn logos, which the screen reader list reads as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
+      "why": "After tapping Settings on Home, the screen reads \"Settings\" with a Back arrow. Scrolling showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom are \"Made with ❤️ by a father in Aarhus, Denmark\", \"Pooparazzi is open source\" and the GitHub and LinkedIn logos, which the screen reader list speaks as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
       "data": [
-        "a new install (New: US) with the baby step and the introduction skipped, nothing logged"
+        "a new US install with its first run skipped and nothing logged"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 289,27",
           "file": "01-the-sections-of-settings/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "wait 1.5 s",
           "file": "01-the-sections-of-settings/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "scroll down at 160,500",
           "file": "01-the-sections-of-settings/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "scroll down at 160,500",
           "file": "01-the-sections-of-settings/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "scroll down at 640,130",
           "file": "01-the-sections-of-settings/step-05.png"
-        },
-        {
-          "action": "scroll down at 160,520",
-          "file": "01-the-sections-of-settings/step-06.png"
-        },
-        {
-          "action": "scroll down at 160,520",
-          "file": "01-the-sections-of-settings/step-07.png"
-        },
-        {
-          "action": "scroll down at 640,120",
-          "file": "01-the-sections-of-settings/step-08.png"
         }
       ]
     },
@@ -52,53 +40,42 @@
       "file": "02-back-returns-to-home/final.png",
       "doc": "02-back-returns-to-home/README.md",
       "ok": true,
-      "why": "Settings was opened from Home with the Settings icon. After one tap on its Back arrow, Home shows again: \"Baby\" with the History, Statistics and Settings icons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings remains, on the screen or in the screen reader's list.",
-      "data": [
-        "a new US install with its first run and welcome tour skipped, and nothing logged"
-      ],
+      "why": "After one tap on Back in Settings (opened from Home), Home shows again: the \"Baby\" title with History, Statistics and Settings buttons, \"Last fed – No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings remains on screen or in the screen reader list.",
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 26,27",
           "file": "02-back-returns-to-home/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 289,27",
           "file": "02-back-returns-to-home/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "wait 1.5 s",
           "file": "02-back-returns-to-home/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 26,27",
           "file": "02-back-returns-to-home/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-back-returns-to-home/step-05.png"
-        },
-        {
-          "action": "click at 26,27",
-          "file": "02-back-returns-to-home/step-06.png"
-        },
-        {
           "action": "0.6 s after click at 26,27",
+          "file": "02-back-returns-to-home/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 26,27",
+          "file": "02-back-returns-to-home/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 26,27",
           "file": "02-back-returns-to-home/step-07.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-09.png",
-          "watched": true
-        },
-        {
           "action": "2.2 s after click at 26,27",
-          "file": "02-back-returns-to-home/step-10.png",
+          "file": "02-back-returns-to-home/step-08.png",
           "watched": true
         }
       ]
