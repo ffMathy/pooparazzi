@@ -1,6 +1,6 @@
 # DanishPhone · the introduction on a danish phone
 
-✅ **Holds.** Five taps on "Næste" went through "Velkommen til Pooparazzi", "Søvn", "Måltider og bleskift", "Ret hvad som helst", "Hvad kommer nu" and "Altid ved hånden", with the dots read as "Side 1 af 6" to "Side 6 af 6". The last page offers "Kom i gang" (and "Tilbage"), and "Spring over" is gone.
+✅ **Holds.** Tapping "Næste" five times went through "Velkommen til Pooparazzi", "Søvn", "Måltider og bleskift", "Ret hvad som helst", "Hvad kommer nu" and "Altid ved hånden", with the dots read as "Side 1 af 6" to "Side 6 af 6". The last page now shows "Kom i gang" and "Tilbage", and "Spring over", which was there on page 1, is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And the last page offers "Kom i gang", and "Spring over" is gone
 
 - a new install on a phone set to Danish, with "Dit barn" skipped to reach the introduction
 
-**Steps** (10)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,26 +31,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 159,605<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,605">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
+4. after: click at 159,605<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,605">
 
-5. 👁 watched, 1.1 s after click at 159,605<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 159,605">
+5. after: click at 159,605<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,605">
 
-6. 👁 watched, click at 159,605<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 159,605">
-
-7. 👁 watched, 1.1 s after click at 159,605<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 159,605">
-
-8. 👁 watched, click at 159,605<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 159,605">
-
-9. 👁 watched, 1.1 s after click at 159,605<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 159,605">
-
-10. 👁 watched, 2.1 s after click at 159,605<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 159,605">
+6. after: click at 159,605<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,605">
 
 **The screen it ended on**, after: click at 159,605
 
