@@ -1,6 +1,6 @@
 # StatisticsScreen · Statistics before anything is logged
 
-✅ **Holds.** On a fresh install with nothing logged, tapping Statistics on Home opened a screen titled "Statistics" with a Back button and a History button (both read as buttons by the screen reader), and it reads "Statistics start as soon as something is logged."
+✅ **Holds.** On a new install with nothing logged, tapping Statistics on Home opened a screen titled "Statistics" with a Back button and a History button (both listed as buttons by the screen reader), and it reads "Statistics start as soon as something is logged."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then "Statistics" opens with Back and a History button, and reads "Statistics st
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,6 +30,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 288,23<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-**The screen it ended on**, after: click at 247,27
+4. after: click at 247,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 247,27">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="Statistics before anything is logged: the final screen">
