@@ -7,14 +7,14 @@
       "file": "01-opening-the-diaper-sheet/final.png",
       "doc": "01-opening-the-diaper-sheet/README.md",
       "ok": true,
-      "why": "After tapping Diaper on Home with nothing logged (\"No feeds yet\"), the sheet \"Diaper\" is open over 8:31 PM, the time it was tapped, with Cancel. It shows −15m, −10m, −5m and a dimmed +5m, which the screen reader list gives as \"5 minutes later · button, disabled\". Pee and Poop both have empty boxes and read \"not checked\", and Save is shown as a button.",
+      "why": "After one tap on Diaper from Home (awake, \"No feeds yet\"), the sheet \"Diaper\" is open over the time 2:09 AM, with Cancel. It offers −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader list says \"5 minutes later · button, disabled\". Pee and Poop both show empty boxes and read \"not checked\", and Save is there as a button.",
       "steps": [
         {
           "action": "click at 160,429",
           "file": "01-opening-the-diaper-sheet/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 288,23",
           "file": "01-opening-the-diaper-sheet/step-02.png"
         },
         {
@@ -22,7 +22,7 @@
           "file": "01-opening-the-diaper-sheet/step-03.png"
         },
         {
-          "action": "drag from 160,546 to 160,250",
+          "action": "wait 1.5 s",
           "file": "01-opening-the-diaper-sheet/step-04.png"
         },
         {
@@ -32,10 +32,6 @@
         {
           "action": "scroll up at 600,130",
           "file": "01-opening-the-diaper-sheet/step-06.png"
-        },
-        {
-          "action": "scroll down at 600,130",
-          "file": "01-opening-the-diaper-sheet/step-07.png"
         }
       ]
     },
@@ -45,10 +41,10 @@
       "file": "02-saving-a-pee/final.png",
       "doc": "02-saving-a-pee/README.md",
       "ok": true,
-      "why": "After Save the Diaper sheet closed and Home showed no receipt on any of the 8 screens watched over 4.1 s. Home's diaper row read \"Pee\" over \"just now · 8:32 PM\", then \"1m · 8:32 PM\" once the clock minute turned, matching the sheet's time of 8:32 PM. Today counts 1 pee and 0 poop.",
+      "why": "After ticking Pee and tapping Save, the sheet closed and no receipt appeared on any of the screens watched from 0.6 s to 4.1 s. Home's diaper row reads \"Pee\" over \"just now · 2:10 AM\", the time the sheet was opened, and Today counts 1 pee and 0 poop.",
       "data": [
-        "a fresh US install with the baby onboarding and welcome tour skipped, nothing logged",
-        "one pee diaper logged at 8:32 PM through the Diaper sheet"
+        "a fresh US install with onboarding and the intro tour skipped, the baby awake and nothing logged",
+        "one pee diaper logged at 2:10 AM through the Diaper sheet"
       ],
       "steps": [
         {
@@ -56,63 +52,69 @@
           "file": "02-saving-a-pee/step-01.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "02-saving-a-pee/step-02.png"
-        },
-        {
-          "action": "click at 288,23",
-          "file": "02-saving-a-pee/step-03.png"
-        },
-        {
-          "action": "click at 233,553",
-          "file": "02-saving-a-pee/step-04.png"
-        },
-        {
-          "action": "click at 87,565",
-          "file": "02-saving-a-pee/step-05.png"
-        },
-        {
-          "action": "click at 234,647",
-          "file": "02-saving-a-pee/step-06.png"
-        },
-        {
-          "action": "0.6 s after click at 234,647",
-          "file": "02-saving-a-pee/step-07.png",
+          "action": "3.6 s after click at 359,712",
+          "file": "02-saving-a-pee/step-02.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 234,647",
+          "action": "click at 160,429",
+          "file": "02-saving-a-pee/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "02-saving-a-pee/step-04.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "02-saving-a-pee/step-05.png"
+        },
+        {
+          "action": "click at 87,566",
+          "file": "02-saving-a-pee/step-06.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "02-saving-a-pee/step-07.png"
+        },
+        {
+          "action": "0.6 s after click at 233,647",
           "file": "02-saving-a-pee/step-08.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 234,647",
+          "action": "1.1 s after click at 233,647",
           "file": "02-saving-a-pee/step-09.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 234,647",
+          "action": "1.6 s after click at 233,647",
           "file": "02-saving-a-pee/step-10.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 234,647",
+          "action": "2.1 s after click at 233,647",
           "file": "02-saving-a-pee/step-11.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 234,647",
+          "action": "2.6 s after click at 233,647",
           "file": "02-saving-a-pee/step-12.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 234,647",
+          "action": "3.1 s after click at 233,647",
           "file": "02-saving-a-pee/step-13.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 234,647",
+          "action": "3.6 s after click at 233,647",
           "file": "02-saving-a-pee/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 233,647",
+          "file": "02-saving-a-pee/step-15.png",
           "watched": true
         }
       ]
@@ -123,10 +125,10 @@
       "file": "03-saving-pee-and-poop-nudged-earlier/final.png",
       "doc": "03-saving-pee-and-poop-nudged-earlier/README.md",
       "ok": true,
-      "why": "With the sheet opened at 8:34 PM, Pee and Poop ticked and −5m tapped twice, its time line read \"8:24 PM\" followed by \"was 8:34 PM\". After Save the sheet closed, Home's diaper row reads \"Both\" over \"10m · 8:24 PM\", and Today counts 1 pee and 1 poop. An earlier run in real time showed \"11m · 8:23 PM\" in the row, probably because a minute passed before the check; this run used the stepped clock.",
+      "why": "With Pee and Poop ticked and −5m tapped twice, the open sheet read \"2:03 AM · was 2:13 AM\", 10 minutes before the time now. After Save, Home's diaper row reads \"Both\" over \"10m · 2:03 AM\", and Today counts 1 pee and 1 poop.",
       "data": [
-        "a fresh US install with onboarding skipped and nothing logged",
-        "a diaper change with pee and poop at 8:24 PM, logged from a sheet opened at 8:34 PM"
+        "a fresh US install with the baby step and intro skipped, nothing logged and the baby awake",
+        "one diaper change with pee and poop, opened at 2:13 AM and nudged back to 2:03 AM"
       ],
       "steps": [
         {
@@ -162,31 +164,31 @@
           "file": "03-saving-pee-and-poop-nudged-earlier/step-08.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "wait 2 s",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-09.png"
         },
         {
-          "action": "click at 710,712",
+          "action": "click at 359,712",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-10.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 160,429",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-11.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 288,23",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-12.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 710,712",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-13.png"
         },
         {
-          "action": "click at 710,712",
+          "action": "click at 830,712",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-14.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 830,712",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-15.png"
         },
         {
@@ -206,8 +208,44 @@
           "file": "03-saving-pee-and-poop-nudged-earlier/step-19.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "click at 359,712",
           "file": "03-saving-pee-and-poop-nudged-earlier/step-20.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-21.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-22.png"
+        },
+        {
+          "action": "click at 710,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-23.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-24.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-25.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-26.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-27.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-28.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "03-saving-pee-and-poop-nudged-earlier/step-29.png"
         }
       ]
     },
@@ -217,10 +255,10 @@
       "file": "04-saving-with-nothing-ticked-logs-a-plain/final.png",
       "doc": "04-saving-with-nothing-ticked-logs-a-plain/README.md",
       "ok": true,
-      "why": "After tapping Save with Pee and Poop unticked, Home's diaper row reads \"Diaper\" over \"just now · 8:36 PM\", the time the sheet was opened at, and Today shows 0 pee and 0 poop.",
+      "why": "After tapping Save with nothing ticked, the sheet closed and Home's diaper row reads \"Diaper\" over \"just now · 2:14 AM\", the time the sheet was opened at. Today shows 0 pee and 0 poop.",
       "data": [
         "a fresh US install with onboarding skipped and nothing logged",
-        "a plain diaper change at 8:36 PM, with neither Pee nor Poop ticked"
+        "one plain diaper change at 2:14 AM, with neither Pee nor Poop ticked"
       ],
       "steps": [
         {
@@ -240,7 +278,7 @@
           "file": "04-saving-with-nothing-ticked-logs-a-plain/step-04.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "click at 234,648",
           "file": "04-saving-with-nothing-ticked-logs-a-plain/step-05.png"
         }
       ]
@@ -251,10 +289,10 @@
       "file": "05-cancel-logs-nothing/final.png",
       "doc": "05-cancel-logs-nothing/README.md",
       "ok": true,
-      "why": "With Pee ticked, Cancel closed the sheet and Home showed no diaper row (Today: 0 pee, 0 poop). One tap on Diaper right after opened the sheet \"Diaper\" 8:36 PM again, on screen by the 1.1 s watched frame, with the Pee and Poop checkboxes both empty.",
+      "why": "With Pee ticked, tapping Cancel closed the sheet, and Home showed no diaper row (Today still 0 pee, 0 poop). One tap on Diaper opened the \"Diaper\" sheet again at once (already open 0.6 s after the tap, at 2:15 AM), with the Pee and Poop boxes both empty.",
       "data": [
-        "a fresh US install with nothing logged, onboarding and intro skipped",
-        "a Diaper sheet with Pee ticked, then cancelled (nothing saved)"
+        "a fresh install (New: US) with onboarding skipped and nothing logged",
+        "a Diaper sheet with Pee ticked, then cancelled, so nothing was saved"
       ],
       "steps": [
         {
@@ -274,11 +312,11 @@
           "file": "05-cancel-logs-nothing/step-04.png"
         },
         {
-          "action": "click at 87,565",
+          "action": "click at 87,566",
           "file": "05-cancel-logs-nothing/step-05.png"
         },
         {
-          "action": "click at 265,441",
+          "action": "wait 1.5 s",
           "file": "05-cancel-logs-nothing/step-06.png"
         },
         {
@@ -299,6 +337,11 @@
           "action": "1.6 s after click at 233,553",
           "file": "05-cancel-logs-nothing/step-10.png",
           "watched": true
+        },
+        {
+          "action": "2.1 s after click at 233,553",
+          "file": "05-cancel-logs-nothing/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -308,41 +351,31 @@
       "file": "06-going-back-logs-nothing/final.png",
       "doc": "06-going-back-logs-nothing/README.md",
       "ok": true,
-      "why": "After going back with Pee ticked, the Diaper sheet closed and Home is showing. Home has no diaper row, on screen or in the screen reader list (only Last fed \"No feeds yet\", Today, Feed, Diaper, Start sleep), and Today reads 0 pee and 0 poop.",
-      "data": [
-        "a fresh US install with onboarding skipped and nothing logged",
-        "the Diaper sheet opened now with Pee ticked, not saved"
-      ],
+      "why": "With the Diaper sheet open and Pee ticked, pressing Back closed the sheet. Home shows no diaper row: only \"Last fed\" with \"No feeds yet\", Today at 0 feeds, 0 pee, 0 poop, and the Feed, Diaper and Start sleep buttons. The screen reader list has no \"Last diaper\" entry either.",
       "steps": [
         {
           "action": "click at 359,712",
           "file": "06-going-back-logs-nothing/step-01.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "06-going-back-logs-nothing/step-02.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "06-going-back-logs-nothing/step-03.png",
-          "watched": true
+          "file": "06-going-back-logs-nothing/step-02.png"
         },
         {
           "action": "click at 288,23",
-          "file": "06-going-back-logs-nothing/step-04.png"
+          "file": "06-going-back-logs-nothing/step-03.png"
         },
         {
           "action": "click at 233,553",
-          "file": "06-going-back-logs-nothing/step-05.png"
+          "file": "06-going-back-logs-nothing/step-04.png"
         },
         {
           "action": "click at 87,566",
-          "file": "06-going-back-logs-nothing/step-06.png"
+          "file": "06-going-back-logs-nothing/step-05.png"
         },
         {
           "action": "click at 52,712",
-          "file": "06-going-back-logs-nothing/step-07.png"
+          "file": "06-going-back-logs-nothing/step-06.png"
         }
       ]
     }
