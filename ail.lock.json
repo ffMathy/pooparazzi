@@ -579,7 +579,7 @@
       ]
     },
     "StatisticsChart": {
-      "key": "54f203251f82bb9d1564e486b8600598f9e418f15e654ee57db7d0bc7d5b7dc0",
+      "key": "78cf323de35f8544e631170086907464b94b6df0951da537a7a6bdcdfff713b5",
       "tests": [
         "the open row's chart",
         "pressing a bar shows its day, value and kinds",
@@ -589,7 +589,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "64b928038ee49b9b05512834f9c89b6c3621c557cc2ced533543b39613f9628b",
+      "key": "e94d0c101c1897d9a4d1929454a0afad02ed856f8c448e7cd5f00a736de38f0b",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",
@@ -630,7 +630,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "ef12e8123f1e619aef5a8bce230735e81af39b0a679d7a271e3747680fc95a8a",
+      "key": "da45519c0c6ea61799f45850fb74f04d09d90232b6b8819535ab6d01aa8dd736",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"
