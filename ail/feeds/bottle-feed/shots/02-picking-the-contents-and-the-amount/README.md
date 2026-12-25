@@ -16,7 +16,7 @@ And at the slider's end the amount reads "300 ml"
 
 **Test data**
 
-- an unsaved bottle on the UK phone: Formula, 120 ml, then 300 ml at the slider's end
+- an unsaved bottle on the Bottle step: Formula, 120 ml, then 300 ml at the slider's end
 
 **Steps** (4)
 
@@ -31,9 +31,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: drag from 22,592 to 130,592<br>
    <img src="step-03.png" width="512" alt="step 3: after: drag from 22,592 to 130,592">
 
-4. after: click at 132,592<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 132,592">
+4. after: click at 133,592<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 133,592">
 
-**The screen it ended on**, after: drag from 133,592 to 310,592
+**The screen it ended on**, after: drag from 133,592 to 312,592
 
 <img src="final.png" width="512" alt="picking the contents and the amount: the final screen">

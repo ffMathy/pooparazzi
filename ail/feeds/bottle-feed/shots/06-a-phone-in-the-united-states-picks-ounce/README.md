@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On a US phone's Bottle step, the slider started at "No amount" and read "3.5 fl oz" at 7 steps, then "4 fl oz" at the 8th step. With the thumb at the slider's end, the amount now reads "10 fl oz".
+✅ **Holds.** On a US phone in the Bottle step, the amount read "4 fl oz" with the slider at step 8 (seen on the earlier screen), and with the slider dragged to its end it now reads "10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,43 +15,61 @@ Then the amount reads "4 fl oz", and at the slider's end "10 fl oz"
 
 **Test data**
 
-- a freshly installed app on a United States phone, onboarding skipped, with no feeds logged
-- the Bottle step opened from Feed, with the amount slid to 4 fl oz and then to 10 fl oz (not logged)
+- a freshly installed app on a US phone, onboarding skipped, no feeds logged
+- the Bottle step opened from Feed, with the amount slid to step 8 (4 fl oz) and then to the end (10 fl oz), not logged
 
-**Steps** (10)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. 👁 watched, 3.6 s after click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.6 s after click at 359,712">
+2. 👁 watched, 2.1 s after click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 2.1 s after click at 359,712">
 
-3. 👁 watched, click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, click at 160,429">
+3. 👁 watched, 4.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 4.1 s after click at 359,712">
 
-4. after: click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 359,712">
+4. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
 
-5. after: click at 288,23<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
+5. 👁 watched, 8.1 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 8.1 s after click at 359,712">
 
-6. after: click at 86,553<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 86,553">
+6. 👁 watched, click at 160,429<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 160,429">
 
-7. after: click at 160,503<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 160,503">
+7. 👁 watched, 1.1 s after click at 160,429<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 160,429">
 
-8. after: drag from 22,592 to 132,592<br>
-   <img src="step-08.png" width="512" alt="step 8: after: drag from 22,592 to 132,592">
+8. 👁 watched, click at 288,23<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 288,23">
 
-9. after: click at 134,592<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 134,592">
+9. 👁 watched, 1.2 s after click at 288,23<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.2 s after click at 288,23">
 
-10. after: drag from 133,592 to 300,592<br>
-   <img src="step-10.png" width="512" alt="step 10: after: drag from 133,592 to 300,592">
+10. 👁 watched, click at 85,553<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 85,553">
 
-**The screen it ended on**, after: click at 296,592
+11. 👁 watched, 1.1 s after click at 85,553<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 85,553">
+
+12. 👁 watched, click at 158,503<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 158,503">
+
+13. 👁 watched, 1.1 s after click at 158,503<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 158,503">
+
+14. 👁 watched, drag from 22,592 to 131,592<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, drag from 22,592 to 131,592">
+
+15. after: click at 359,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 359,712">
+
+16. after: click at 134,592<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 134,592">
+
+**The screen it ended on**, after: drag from 133,592 to 305,592
 
 <img src="final.png" width="512" alt="a phone in the United States picks ounces: the final screen">
