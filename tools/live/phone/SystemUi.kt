@@ -621,13 +621,14 @@ internal class SystemUi(
                 runCatching { askFromAnotherPhone(address.text.toString().trim()) }.onFailure { problem("another phone's link", it) }
                 draw()
             })
-            list.addView(text("Sends the sign-in email the app on another phone would ask for (the same request, to the emulator), without this phone knowing of it. Tap the address and type to change it.", 12f, dim = true, top = 8))
+            list.addView(text("Sends the sign-in email the app on another phone would ask for (the same request, to the emulator), without this phone knowing of it. Tap the address and type another to replace it.", 12f, dim = true, top = 8))
         }
         list.addView(text("A link", 18f, top = 24))
-        val url = field("https://")
+        // Empty, with the scheme only as a hint: a link typed whole would otherwise read "https://https://…".
+        val url = field("").apply { hint = "https://…"; setHintTextColor(Color.GRAY) }
         list.addView(url)
         list.addView(button("Open it on this phone", top = 8) { openLink(url.text.toString().trim()) })
-        list.addView(text("Opens any link typed here, as tapping it in a message would: tap the field and type it.", 12f, dim = true, top = 8))
+        list.addView(text("Opens any link typed here, as tapping it in a message would: tap the field and type the whole link, https:// included.", 12f, dim = true, top = 8))
         return ScrollView(app).apply { setBackgroundColor(BACKGROUND); addView(list) }
     }
 
@@ -711,6 +712,8 @@ internal class SystemUi(
         setSingleLine()
         setTextColor(Color.WHITE)
         setSelection(initial.length)
+        // Typing replaces what it holds, as a field that comes filled in does on a phone.
+        setSelectAllOnFocus(true)
         inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_URI
     }
 
@@ -858,16 +861,21 @@ internal class SystemUi(
         private var downX = 0f
         private var downY = 0f
         private var pressing = false
-        private val longPress = Runnable { if (pressing) { pressing = false; onLongPress() } }
+        /** The long press fired: the rest of this touch is the launcher's, and the widget's own press is cancelled. */
+        private var fired = false
+        private val longPress = Runnable { if (pressing) { pressing = false; fired = true; onLongPress() } }
 
         override fun onInterceptTouchEvent(event: MotionEvent): Boolean {
             when (event.actionMasked) {
-                MotionEvent.ACTION_DOWN -> { downAt = event.eventTime; downX = event.x; downY = event.y; pressing = true; postDelayed(longPress, 500) }
+                MotionEvent.ACTION_DOWN -> { downAt = event.eventTime; downX = event.x; downY = event.y; pressing = true; fired = false; postDelayed(longPress, 500) }
                 MotionEvent.ACTION_MOVE -> if (kotlin.math.hypot(event.x - downX, event.y - downY) > 16 * resources.displayMetrics.density) { pressing = false; removeCallbacks(longPress) }
                 MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> { pressing = false; removeCallbacks(longPress) }
             }
-            return false
+            // After a long press the finger's lift must not tap the widget (it would open the app over the sizes).
+            return fired
         }
+
+        override fun onTouchEvent(event: MotionEvent): Boolean = fired
     }
 
     companion object {
