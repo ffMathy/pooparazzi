@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp counts the time since the last feed
 
-✅ **Holds.** Right after logging a breast feed at 6:30 PM (75 minutes before 7:45 PM), the Lamp read "1h 15m" over "6:30 PM · Left → Right", spoken "1 hour 15 minutes ago". Once the minute turned it reads "1h 16m" over the same line, spoken "Last feed, breast, left then right, 1 hour 16 minutes ago, at 6:30 PM".
+✅ **Holds.** Right after logging, the Lamp read "Last fed", "1h 15m" over "10:11 PM · Left → Right", spoken "Last feed, breast, left then right, 1 hour 15 minutes ago, at 10:11 PM". Once the minute turned it reads "1h 16m" over the same line, spoken "Last feed, breast, left then right, 1 hour 16 minutes ago, at 10:11 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ And it is spoken "Last feed, breast, left then right," that duration "ago, at" t
 
 **Test data**
 
-- a new US install with onboarding skipped
-- a breast feed, Left then Right, logged at 7:45 PM with its time set to 6:30 PM (75 minutes earlier)
+- a breast feed, Left then Right, logged at 11:26 PM with its time set 75 minutes back to 10:11 PM, on a new US install
 
-**Steps** (18)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -52,30 +51,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 52,372<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 52,372">
 
-11. after: click at 160,430<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 160,430">
+11. after: click at 160,431<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 160,431">
 
-12. after: click at 87,566<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 87,566">
+12. after: click at 86,566<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 86,566">
 
 13. after: click at 231,566<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 231,566">
 
-14. 👁 watched, 1.1 s after click at 233,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 233,647">
+14. 👁 watched, 1.1 s after click at 234,648<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 234,648">
 
-15. 👁 watched, 2.1 s after click at 233,647<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 233,647">
+15. 👁 watched, 2.1 s after click at 234,648<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 234,648">
 
-16. 👁 watched, 3.1 s after click at 233,647<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 233,647">
+16. 👁 watched, 3.1 s after click at 234,648<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3.1 s after click at 234,648">
 
-17. 👁 watched, wait 1 s<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, wait 1 s">
+17. 👁 watched, 4.1 s after click at 234,648<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 4.1 s after click at 234,648">
 
-18. 👁 watched, 10.1 s after wait 1 s<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 10.1 s after wait 1 s">
-
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: click at 234,648
 
 <img src="final.png" width="512" alt="the Lamp counts the time since the last feed: the final screen">

@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp before the first feed
 
-✅ **Holds.** On a new install the Lamp reads "Last fed" over "–" and "No feeds yet", and the screen reader reads "Last fed, No feeds yet" (not a button). After tapping the Lamp, Home stayed unchanged on every watched screen from 0.7 s to 2.2 s and on the screen now: no sheet or dialog opened.
+✅ **Holds.** On a new install the Lamp reads "Last fed" over "–" and "No feeds yet", and the screen reader reads "Last fed, No feeds yet" (not a button). After tapping the Lamp, all watched screens and the current one still show Home unchanged, with no sheet or page opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And tapping it opens nothing
 
 **Test data**
 
-- a new install with onboarding skipped and nothing logged
+- nothing typed or made beyond what the steps below show
 
 **Steps** (7)
 
