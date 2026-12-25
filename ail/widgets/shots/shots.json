@@ -7,23 +7,60 @@
       "file": "01-feed-on-a-widget-opens-the-feed-sheet/final.png",
       "doc": "01-feed-on-a-widget-opens-the-feed-sheet/README.md",
       "ok": true,
-      "why": "Tapping the 4×2 widget's Feed button (spoken \"Log feed\") opened the app on Home with the Feed sheet over it. The sheet's title is spoken \"Feed · 1:04 AM\", the time of the tap, and it shows Breast, Bottle, Food and Just the time.",
+      "why": "Tapping the 4×2 widget's Feed button (spoken \"Log feed\") opened the app on Home with the Feed sheet, titled \"Feed · 6:14 AM\" (the time at the tap), showing Breast, Bottle, Food and Just the time.",
+      "data": [
+        "a freshly installed US phone with no logs, onboarding skipped, with the 4×2 widget on its home screen"
+      ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 604,712",
           "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 359,712",
           "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-02.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-06.png"
+        },
+        {
           "action": "click at 160,712",
-          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-03.png"
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-07.png"
         },
         {
           "action": "click at 66,163",
-          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-04.png"
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-08.png"
+        },
+        {
+          "action": "1.1 s after click at 66,163",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 66,163",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 66,163",
+          "file": "01-feed-on-a-widget-opens-the-feed-sheet/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -33,7 +70,7 @@
       "file": "02-diaper-on-a-widget-opens-the-diaper-shee/final.png",
       "doc": "02-diaper-on-a-widget-opens-the-diaper-shee/README.md",
       "ok": true,
-      "why": "Tapping the 4×2 widget's Diaper button (spoken \"Log diaper\") opened the app on Home with the Diaper sheet over it. The sheet is titled \"Diaper · 1:04 AM\" (the window title the screen reader reads, shown as \"Diaper\" with \"1:04 AM\" beneath), matching the phone's clock of 1:04 AM, and it shows Pee, Poop and Save.",
+      "why": "Tapping the 4×2 widget's Diaper button (spoken \"Log diaper\") opened the app on Home, dimmed behind the Diaper sheet. The sheet is headed \"Diaper\" with \"6:15 AM\" under it, its window is spoken \"Diaper · 6:15 AM\" (the phone's time at the tap), and it shows Pee, Poop and Save.",
       "steps": [
         {
           "action": "click at 160,712",
@@ -51,23 +88,22 @@
       "file": "03-what-the-sheets-log-shows-on-the-widget/final.png",
       "doc": "03-what-the-sheets-log-shows-on-the-widget/README.md",
       "ok": true,
-      "why": "After logging Food and a poop from the 4×2 widget at 1:05 AM, its Feed and Diaper both read \"just now\", spoken \"Log feed, Last feed just now\" and \"Log diaper, Last diaper just now\" (seen on the earlier screen within that minute). Now that the clock has turned to 1:06 AM, both read \"1m\", spoken \"Log feed, Last feed 1 minute ago\" and \"Log diaper, Last diaper 1 minute ago\".",
+      "why": "After logging Food and a poop from the 4×2 widget's buttons at 6:15 AM, its Feed and Diaper both read \"just now\", spoken \"Log feed, Last feed just now\" and \"Log diaper, Last diaper just now\". Once the minute turned to 6:16 AM, both read \"1m\", spoken \"Log feed, Last feed 1 minute ago\" and \"Log diaper, Last diaper 1 minute ago\".",
       "data": [
-        "a fresh US install with onboarding skipped and nothing logged",
-        "a Food feed logged at 1:05 AM from the 4×2 widget's Feed button",
-        "a poop diaper logged at 1:05 AM from the 4×2 widget's Diaper button"
+        "a Food feed logged at 6:15 AM from the 4×2 widget's Feed button",
+        "a poop diaper logged at 6:15 AM from the 4×2 widget's Diaper button"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 160,712",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 66,163",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 159,576",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-03.png"
         },
         {
@@ -75,45 +111,28 @@
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-04.png"
         },
         {
-          "action": "click at 66,163",
+          "action": "click at 159,163",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-05.png"
         },
         {
-          "action": "click at 160,576",
+          "action": "click at 231,566",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-06.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 234,648",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-07.png"
         },
         {
-          "action": "click at 159,163",
+          "action": "click at 160,712",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-08.png"
         },
         {
-          "action": "click at 231,566",
+          "action": "wait 1 s",
           "file": "03-what-the-sheets-log-shows-on-the-widget/step-09.png"
         },
         {
-          "action": "click at 233,647",
-          "file": "03-what-the-sheets-log-shows-on-the-widget/step-10.png"
-        },
-        {
-          "action": "click at 160,712",
-          "file": "03-what-the-sheets-log-shows-on-the-widget/step-11.png"
-        },
-        {
-          "action": "wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "03-what-the-sheets-log-shows-on-the-widget/step-12.png"
-        },
-        {
-          "action": "5.1 s after wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "03-what-the-sheets-log-shows-on-the-widget/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "10.1 s after wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "03-what-the-sheets-log-shows-on-the-widget/step-14.png",
+          "action": "10.1 s after wait 1 s",
+          "file": "03-what-the-sheets-log-shows-on-the-widget/step-10.png",
           "watched": true
         }
       ]
@@ -124,10 +143,10 @@
       "file": "04-the-widget-s-background-opens-home/final.png",
       "doc": "04-the-widget-s-background-opens-home/README.md",
       "ok": true,
-      "why": "Tapping the 4×2 widget's background, above its buttons, opened the app on Home: it shows \"Last fed 1m\", \"Poop 1m · 1:05 AM\", the Today summary and the Feed, Diaper and Start sleep buttons. No Feed or Diaper sheet is open, and the screen reader list has only Home's own items. \"Start sleep\" confirms the baby is awake.",
+      "why": "Tapping the 4×2 widget's background, outside its buttons, opened the app on Home (\"Last fed 1m\", Poop, Today, and the Feed, Diaper and Start sleep buttons), with no Feed or Diaper sheet over it; the screen reader list also shows only Home's items.",
       "data": [
-        "a 4×2 widget on the home screen, with the baby awake",
-        "a food feed and a poop, both at 1:05 AM, already logged a minute before the tap"
+        "a 4×2 \"Log and status\" widget on the home screen",
+        "a Food feed at 6:15 AM and a poop at 6:15 AM, 1 minute before the tap, with the baby awake"
       ],
       "steps": [
         {

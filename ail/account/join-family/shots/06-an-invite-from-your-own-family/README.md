@@ -1,6 +1,6 @@
 # JoinFamily · an invite from your own family
 
-✅ **Holds.** After partner@example.com, already in parent@example.com's family, opened an invite link to that family, the "Family invite" screen says "You're already in this family." with a Done button.
+✅ **Holds.** After partner@example.com, already in parent@example.com's family, opened an invite to that family, the "Family invite" screen says "You're already in this family." with a Done button below it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the join screen says "You're already in this family.", with Done
 
 **Test data**
 
-- partner@example.com signed in and in parent@example.com's family (Settings › Family lists both)
-- a new invite to that family, made with Invite someone and sent by Mail, then opened from Mail
+- partner@example.com signed in and a member of parent@example.com's family (Settings &gt; Family listed both)
+- a new invite to that family (code starts 7jkkVhO6g9tJ), created with Invite someone, sent by Mail and opened from Mail
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,23 +28,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 159,175<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 159,175">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 289,27<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 289,27">
 
-4. after: click at 289,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 289,27">
+4. after: click at 85,300<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 85,300">
 
-5. after: click at 85,300<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 85,300">
+5. after: click at 159,147<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,147">
 
-6. after: click at 159,147<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,147">
+6. after: click at 160,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 160,712">
 
-7. after: click at 159,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,712">
-
-8. after: click at 136,390<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 136,390">
+7. after: click at 136,390<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 136,390">
 
 **The screen it ended on**, after: click at 159,317
 

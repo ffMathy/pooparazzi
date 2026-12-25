@@ -1,6 +1,6 @@
 # Widgets · Diaper on a widget opens the Diaper sheet
 
-✅ **Holds.** Tapping the 4×2 widget's Diaper button (spoken "Log diaper") opened the app on Home with the Diaper sheet over it. The sheet is titled "Diaper · 1:04 AM" (the window title the screen reader reads, shown as "Diaper" with "1:04 AM" beneath), matching the phone's clock of 1:04 AM, and it shows Pee, Poop and Save.
+✅ **Holds.** Tapping the 4×2 widget's Diaper button (spoken "Log diaper") opened the app on Home, dimmed behind the Diaper sheet. The sheet is headed "Diaper" with "6:15 AM" under it, its window is spoken "Diaper · 6:15 AM" (the phone's time at the tap), and it shows Pee, Poop and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

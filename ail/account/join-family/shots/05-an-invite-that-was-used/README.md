@@ -1,6 +1,6 @@
 # JoinFamily · an invite that was used
 
-✅ **Holds.** After partner@example.com joined with parent@example.com's invite, opening the same invite link again from Mail shows the "Family invite" screen saying "This invite has expired or was already used. Ask for a new one.", with a Done button.
+✅ **Holds.** After partner@example.com joined with parent@example.com's invite and opened the same link again from Mail, the "Family invite" screen says "This invite has expired or was already used. Ask for a new one.", with a Done button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the join screen says "This invite has expired or was already used. Ask for 
 
 **Test data**
 
-- partner@example.com, joined to parent@example.com's family with the invite
-- the invite link from parent@example.com, used once and then opened again from Mail
+- an invite link from parent@example.com, used by partner@example.com to join the family
+- partner@example.com as a member of parent@example.com's family
 
 **Steps** (6)
 
@@ -40,6 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 136,390<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 136,390">
 
-**The screen it ended on**, after: click at 159,317
+**The screen it ended on**, after: click at 159,323
 
 <img src="final.png" width="512" alt="an invite that was used: the final screen">

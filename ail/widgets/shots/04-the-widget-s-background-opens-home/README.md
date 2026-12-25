@@ -1,6 +1,6 @@
 # Widgets · the widget's background opens Home
 
-✅ **Holds.** Tapping the 4×2 widget's background, above its buttons, opened the app on Home: it shows "Last fed 1m", "Poop 1m · 1:05 AM", the Today summary and the Feed, Diaper and Start sleep buttons. No Feed or Diaper sheet is open, and the screen reader list has only Home's own items. "Start sleep" confirms the baby is awake.
+✅ **Holds.** Tapping the 4×2 widget's background, outside its buttons, opened the app on Home ("Last fed 1m", Poop, Today, and the Feed, Diaper and Start sleep buttons), with no Feed or Diaper sheet over it; the screen reader list also shows only Home's items.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the app opens on Home, with no sheet
 
 **Test data**
 
-- a 4×2 widget on the home screen, with the baby awake
-- a food feed and a poop, both at 1:05 AM, already logged a minute before the tap
+- a 4×2 "Log and status" widget on the home screen
+- a Food feed at 6:15 AM and a poop at 6:15 AM, 1 minute before the tap, with the baby awake
 
 **Steps** (1)
 
