@@ -1,6 +1,6 @@
 # SignedIn · signing out
 
-✅ **Holds.** After tapping "Sign out" the Account screen was signed out, showing the Email field and "Email me a sign-in link"; back in Settings, the Account row now reads "Not signed in" ("Your log is only on this phone. Sign in to back it up.").
+✅ **Holds.** After tapping "Sign out" once, the Account screen was signed out, showing the Email field and "Email me a sign-in link". Back in Settings, the Account row reads "Not signed in" ("Your log is only on this phone. Sign in to back it up.").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Settings › Account's row reads "Not signed in"
 
 **Test data**
 
-- an account signed in by email as parent@example.com, already signed in on the Account screen when this scenario began
+- an account signed in by email as parent@example.com on the Firebase emulators, then signed out
 
 **Steps** (3)
 

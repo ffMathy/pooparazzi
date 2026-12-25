@@ -1,6 +1,6 @@
 # JoinFamily · an invite from your own family
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After partner@example.com, already in parent@example.com's family, opened an invite link to that family, the "Family invite" screen says "You're already in this family." with a Done button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,37 @@ Then the join screen says "You're already in this family.", with Done
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- partner@example.com signed in and in parent@example.com's family (Settings › Family lists both)
+- a new invite to that family, made with Invite someone and sent by Mail, then opened from Mail
 
-**Steps** (0)
+**Steps** (8)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="an invite from your own family: the final screen">
+2. after: click at 159,175<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,175">
+
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+
+4. after: click at 289,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 289,27">
+
+5. after: click at 85,300<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 85,300">
+
+6. after: click at 159,147<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,147">
+
+7. after: click at 159,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,712">
+
+8. after: click at 136,390<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 136,390">
+
+**The screen it ended on**, after: click at 159,317
+
+<img src="final.png" width="512" alt="an invite from your own family: the final screen">

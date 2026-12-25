@@ -1,6 +1,6 @@
 # SignedIn · deleting the account asks first
 
-✅ **Holds.** Tapping "Delete account…" opened "Delete account?" in place, with the body text and "We'll email you a link to confirm. Open it on this phone." as the spec words them, plus Cancel and "Email me a link". After tapping Cancel the confirmation closed, and the Account screen again shows "Back up now", "Sign out" and "Delete account…", still signed in as parent@example.com.
+✅ **Holds.** Tapping "Delete account…" opened "Delete account?" in place on the Account screen, with the body text, "We'll email you a link to confirm. Open it on this phone.", Cancel and "Email me a link" as the spec words them. After tapping Cancel the confirmation closed, and "Delete account…" is back under "Back up now", "Sign out" and the hint, still signed in as parent@example.com.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,9 @@ Then the confirmation closes and "Delete account…" is back
 **Test data**
 
 - typed “parent@example.com”
-- an account signed in by email as parent@example.com, through the sign-in link opened from the phone's Mail
-- the backup consent agreed to, and the log backed up at 7:29 PM
+- an account signed in by emailed link as parent@example.com, agreed to the backup and backed up (12:46 AM)
 
-**Steps** (11)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -56,9 +55,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 159,116<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 159,116">
 
-11. after: click at 79,325<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 79,325">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
-**The screen it ended on**, after: click at 143,493
+12. after: click at 79,325<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 79,325">
+
+**The screen it ended on**, after: click at 143,492
 
 <img src="final.png" width="512" alt="deleting the account asks first: the final screen">

@@ -7,7 +7,75 @@
       "file": "01-an-invite-asks-first/final.png",
       "doc": "01-an-invite-asks-first/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "With partner@example.com signed in and parent@example.com's invite link opened, a screen titled \"Family invite\" asks \"Join parent@example.com's family?\" with \"Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too.\" and \"Your first baby and the family's first baby become one baby.\", followed by the Join and \"Not now\" buttons.",
+      "data": [
+        "typed “partner@example.com”",
+        "an account parent@example.com, signed in by email, that created a family invite and shared it by Mail",
+        "an account partner@example.com, signed in by email on the same phone after the parent signed out, with \"I agree\" tapped",
+        "parent@example.com's invite link, opened from Mail while signed in as partner@example.com"
+      ],
+      "steps": [
+        {
+          "action": "click at 85,290",
+          "file": "01-an-invite-asks-first/step-01.png"
+        },
+        {
+          "action": "click at 159,160",
+          "file": "01-an-invite-asks-first/step-02.png"
+        },
+        {
+          "action": "click at 159,116",
+          "file": "01-an-invite-asks-first/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-an-invite-asks-first/step-04.png"
+        },
+        {
+          "action": "click at 159,229",
+          "file": "01-an-invite-asks-first/step-05.png"
+        },
+        {
+          "action": "type “partner@example.com” at 159,331",
+          "file": "01-an-invite-asks-first/step-06.png"
+        },
+        {
+          "action": "click at 159,386",
+          "file": "01-an-invite-asks-first/step-07.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-an-invite-asks-first/step-08.png"
+        },
+        {
+          "action": "click at 135,390",
+          "file": "01-an-invite-asks-first/step-09.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "01-an-invite-asks-first/step-10.png"
+        },
+        {
+          "action": "click at 159,554",
+          "file": "01-an-invite-asks-first/step-11.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-an-invite-asks-first/step-12.png"
+        },
+        {
+          "action": "click at 135,390",
+          "file": "01-an-invite-asks-first/step-13.png"
+        },
+        {
+          "action": "scroll down at 159,450",
+          "file": "01-an-invite-asks-first/step-14.png"
+        },
+        {
+          "action": "click at 159,266",
+          "file": "01-an-invite-asks-first/step-15.png"
+        }
+      ]
     },
     {
       "test": "joining",
@@ -15,7 +83,33 @@
       "file": "02-joining/final.png",
       "doc": "02-joining/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Join, the screen said \"You're in the family. Your log and babies are being shared.\" with Done. Tapping Done led to Home, and Settings › Family now lists both partner@example.com (\"You\") and parent@example.com (\"Started the family\").",
+      "data": [
+        "a family started by parent@example.com, with an invite link from it",
+        "partner@example.com signed in on the phone and joined with that invite"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,267",
+          "file": "02-joining/step-01.png"
+        },
+        {
+          "action": "click at 159,152",
+          "file": "02-joining/step-02.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-joining/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-joining/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-joining/step-05.png"
+        }
+      ]
     },
     {
       "test": "not now",
@@ -23,7 +117,129 @@
       "file": "03-not-now/final.png",
       "doc": "03-not-now/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "On the join screen for parent@example.com's invite, tapping \"Not now\" closed it and showed Home. Settings › Family then lists only \"partner@example.com\" (\"You · Started the family\"), followed by \"Only you so far. Invite someone to share the log and the babies.\"",
+      "data": [
+        "typed “parent@example.com”",
+        "typed “partner@example.com”",
+        "an account parent@example.com, signed in by email link, consent agreed, then signed out",
+        "a family invite created by parent@example.com and shared by Mail",
+        "an account partner@example.com, signed in by email link on the same phone, consent agreed",
+        "parent@example.com's invite link opened from Mail as partner@example.com"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-not-now/step-01.png"
+        },
+        {
+          "action": "type “parent@example.com” at 159,588",
+          "file": "03-not-now/step-02.png"
+        },
+        {
+          "action": "click at 159,643",
+          "file": "03-not-now/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-not-now/step-04.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-not-now/step-05.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "03-not-now/step-06.png"
+        },
+        {
+          "action": "click at 159,554",
+          "file": "03-not-now/step-07.png"
+        },
+        {
+          "action": "click at 159,429",
+          "file": "03-not-now/step-08.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-not-now/step-09.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-not-now/step-10.png"
+        },
+        {
+          "action": "click at 85,290",
+          "file": "03-not-now/step-11.png"
+        },
+        {
+          "action": "click at 159,160",
+          "file": "03-not-now/step-12.png"
+        },
+        {
+          "action": "click at 159,116",
+          "file": "03-not-now/step-13.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-not-now/step-14.png"
+        },
+        {
+          "action": "click at 159,229",
+          "file": "03-not-now/step-15.png"
+        },
+        {
+          "action": "type “partner@example.com” at 159,331",
+          "file": "03-not-now/step-16.png"
+        },
+        {
+          "action": "click at 159,386",
+          "file": "03-not-now/step-17.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-not-now/step-18.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-not-now/step-19.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "03-not-now/step-20.png"
+        },
+        {
+          "action": "click at 159,554",
+          "file": "03-not-now/step-21.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-not-now/step-22.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-not-now/step-23.png"
+        },
+        {
+          "action": "click at 159,323",
+          "file": "03-not-now/step-24.png"
+        },
+        {
+          "action": "click at 159,323",
+          "file": "03-not-now/step-25.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-not-now/step-26.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-not-now/step-27.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-not-now/step-28.png"
+        }
+      ]
     },
     {
       "test": "an invite opened while signed out",
@@ -31,7 +247,112 @@
       "file": "04-an-invite-opened-while-signed-out/final.png",
       "doc": "04-an-invite-opened-while-signed-out/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Signed out on the Account screen, opening parent@example.com's invite link made the Account screen read \"Sign in to join the family.\" After signing in by email as partner@example.com and tapping \"I agree\", the \"Family invite\" screen asks \"Join parent@example.com's family?\", with Join and \"Not now\".",
+      "data": [
+        "typed “parent@example.com”",
+        "typed “partner@example.com”",
+        "an account parent@example.com, signed in by email link and agreed to the backup, then signed out",
+        "a family invite link created by parent@example.com and sent to Mail",
+        "an account partner@example.com, signed in by email link and agreed to the backup"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "04-an-invite-opened-while-signed-out/step-01.png"
+        },
+        {
+          "action": "type “parent@example.com” at 159,588",
+          "file": "04-an-invite-opened-while-signed-out/step-02.png"
+        },
+        {
+          "action": "click at 159,643",
+          "file": "04-an-invite-opened-while-signed-out/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "04-an-invite-opened-while-signed-out/step-04.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "04-an-invite-opened-while-signed-out/step-05.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "04-an-invite-opened-while-signed-out/step-06.png"
+        },
+        {
+          "action": "click at 160,554",
+          "file": "04-an-invite-opened-while-signed-out/step-07.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-an-invite-opened-while-signed-out/step-08.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "04-an-invite-opened-while-signed-out/step-09.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "04-an-invite-opened-while-signed-out/step-10.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-an-invite-opened-while-signed-out/step-11.png"
+        },
+        {
+          "action": "click at 85,290",
+          "file": "04-an-invite-opened-while-signed-out/step-12.png"
+        },
+        {
+          "action": "click at 159,147",
+          "file": "04-an-invite-opened-while-signed-out/step-13.png"
+        },
+        {
+          "action": "click at 159,116",
+          "file": "04-an-invite-opened-while-signed-out/step-14.png"
+        },
+        {
+          "action": "click at 159,229",
+          "file": "04-an-invite-opened-while-signed-out/step-15.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "04-an-invite-opened-while-signed-out/step-16.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "04-an-invite-opened-while-signed-out/step-17.png"
+        },
+        {
+          "action": "click at 159,217",
+          "file": "04-an-invite-opened-while-signed-out/step-18.png"
+        },
+        {
+          "action": "type “partner@example.com” at 159,357",
+          "file": "04-an-invite-opened-while-signed-out/step-19.png"
+        },
+        {
+          "action": "click at 159,412",
+          "file": "04-an-invite-opened-while-signed-out/step-20.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "04-an-invite-opened-while-signed-out/step-21.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "04-an-invite-opened-while-signed-out/step-22.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "04-an-invite-opened-while-signed-out/step-23.png"
+        },
+        {
+          "action": "click at 160,554",
+          "file": "04-an-invite-opened-while-signed-out/step-24.png"
+        }
+      ]
     },
     {
       "test": "an invite that was used",
@@ -39,7 +360,37 @@
       "file": "05-an-invite-that-was-used/final.png",
       "doc": "05-an-invite-that-was-used/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After partner@example.com joined with parent@example.com's invite, opening the same invite link again from Mail shows the \"Family invite\" screen saying \"This invite has expired or was already used. Ask for a new one.\", with a Done button.",
+      "data": [
+        "partner@example.com, joined to parent@example.com's family with the invite",
+        "the invite link from parent@example.com, used once and then opened again from Mail"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,267",
+          "file": "05-an-invite-that-was-used/step-01.png"
+        },
+        {
+          "action": "click at 159,152",
+          "file": "05-an-invite-that-was-used/step-02.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "05-an-invite-that-was-used/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "05-an-invite-that-was-used/step-04.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "05-an-invite-that-was-used/step-05.png"
+        },
+        {
+          "action": "click at 159,317",
+          "file": "05-an-invite-that-was-used/step-06.png"
+        }
+      ]
     },
     {
       "test": "an invite from your own family",
@@ -47,15 +398,146 @@
       "file": "06-an-invite-from-your-own-family/final.png",
       "doc": "06-an-invite-from-your-own-family/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After partner@example.com, already in parent@example.com's family, opened an invite link to that family, the \"Family invite\" screen says \"You're already in this family.\" with a Done button.",
+      "data": [
+        "partner@example.com signed in and in parent@example.com's family (Settings › Family lists both)",
+        "a new invite to that family, made with Invite someone and sent by Mail, then opened from Mail"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,175",
+          "file": "06-an-invite-from-your-own-family/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "06-an-invite-from-your-own-family/step-02.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "06-an-invite-from-your-own-family/step-03.png"
+        },
+        {
+          "action": "click at 85,300",
+          "file": "06-an-invite-from-your-own-family/step-04.png"
+        },
+        {
+          "action": "click at 159,147",
+          "file": "06-an-invite-from-your-own-family/step-05.png"
+        },
+        {
+          "action": "click at 159,712",
+          "file": "06-an-invite-from-your-own-family/step-06.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "06-an-invite-from-your-own-family/step-07.png"
+        },
+        {
+          "action": "click at 159,317",
+          "file": "06-an-invite-from-your-own-family/step-08.png"
+        }
+      ]
     },
     {
       "test": "a link that isn't an invite",
       "dir": "07-a-link-that-isn-t-an-invite",
       "file": "07-a-link-that-isn-t-an-invite/final.png",
       "doc": "07-a-link-that-isn-t-an-invite/README.md",
-      "ok": true,
-      "why": "it held when it was last performed"
+      "ok": false,
+      "why": "Signed in as partner@example.com, I opened https://demo-pooparazzi.web.app/join/short with 'Open it on this phone' (twice, the second time after checking the link field and watching for 4 s). The app only shows the Settings screen (Account, Family, Baby, Appearance). No 'Family invite' screen appears, and neither \"This invite link isn't valid.\" nor Done is shown; the scenario says the join screen says \"This invite link isn't valid.\", with Done.",
+      "data": [
+        "typed “https://demo-pooparazzi.web.app/join/sh…”"
+      ],
+      "steps": [
+        {
+          "action": "click at 159,123",
+          "file": "07-a-link-that-isn-t-an-invite/step-01.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "07-a-link-that-isn-t-an-invite/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "07-a-link-that-isn-t-an-invite/step-03.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "07-a-link-that-isn-t-an-invite/step-04.png"
+        },
+        {
+          "action": "scroll down at 159,500",
+          "file": "07-a-link-that-isn-t-an-invite/step-05.png"
+        },
+        {
+          "action": "type “https://demo-pooparazzi.web.app/join/sh…” at 159,583",
+          "file": "07-a-link-that-isn-t-an-invite/step-06.png"
+        },
+        {
+          "action": "click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-07.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "07-a-link-that-isn-t-an-invite/step-08.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "07-a-link-that-isn-t-an-invite/step-09.png"
+        },
+        {
+          "action": "scroll down at 159,500",
+          "file": "07-a-link-that-isn-t-an-invite/step-10.png"
+        },
+        {
+          "action": "type “https://demo-pooparazzi.web.app/join/sh…” at 159,583",
+          "file": "07-a-link-that-isn-t-an-invite/step-11.png"
+        },
+        {
+          "action": "click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-12.png"
+        },
+        {
+          "action": "0.6 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 159,627",
+          "file": "07-a-link-that-isn-t-an-invite/step-20.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

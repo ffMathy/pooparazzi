@@ -207,7 +207,7 @@
       ]
     },
     "Family": {
-      "key": "1efe08eae0fd86bc23c761e34e26f561d5026dce08357686bfdb2d587364c479",
+      "key": "83820bb811a26a2be21b584fc07cfcacda35041abf26fe0df471eaf040be2ea2",
       "tests": [
         "a family of one",
         "inviting someone",
@@ -501,7 +501,7 @@
       ]
     },
     "SignedIn": {
-      "key": "6f81a6e02be3104ce697821936165b36c6b29a491050df7e3c0b5d06a39ff484",
+      "key": "ad12df3858c32a3873fa574160a00034525bbbb7a65fa815844ab3ee1d067e04",
       "tests": [
         "the account screen signed in",
         "signing out",
