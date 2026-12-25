@@ -1,6 +1,6 @@
 # HomeLamp · the Lamp before the first feed
 
-✅ **Holds.** On a new install the Lamp reads "Last fed" over "–" and "No feeds yet"; the screen reader panel reads "Last fed, No feeds yet" (not a button). After tapping the Lamp's hero, Home stayed unchanged through 2.2 s of watched screens and now: no sheet or page opened.
+✅ **Holds.** On a new install the Lamp reads "Last fed" over "–" and "No feeds yet", and the screen reader panel reads it as "Last fed, No feeds yet" (not a button). After tapping the Lamp's hero, Home stayed unchanged on every watched screen and now: no sheet or dialog opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # SinceRows · tapping the diaper row opens the diaper
 
-✅ **Holds.** After tapping the Poop row on Home, the "Edit diaper" sheet opened, showing Time (Today, 2:34 AM), Pee (unchecked), Poop (checked), Colour (Yellow, Green, Brown, Black, Red, Pale) and Texture (Watery, Seedy, Mushy, Formed, Hard).
+✅ **Holds.** Tapping the Poop row on Home opened the "Edit diaper" sheet, showing Time (Today, 7:43 AM), Pee, Poop (ticked), Colour (Yellow, Green, Brown, Black, Red, Pale) and Texture (Watery, Seedy, Mushy, Formed, Hard).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then "Edit diaper" opens with its Time, Pee, Poop, Colour and Texture
 
 **Test data**
 
-- a poop diaper logged now (Fri 25 Dec, 2:34 AM) through the Diaper sheet, with no colour or texture chosen
+- a poop diaper logged now, at 7:43 AM on Fri 25 Dec, with no colour or texture
 
 **Steps** (4)
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 231,566<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 231,566">
 
-4. after: click at 233,647<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 233,647">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
 **The screen it ended on**, after: click at 150,356
 
