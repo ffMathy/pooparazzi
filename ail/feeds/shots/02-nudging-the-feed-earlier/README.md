@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** The sheet opened at 1:50 AM with +5m dimmed. After −15m and then −5m, the time line reads "1:30 AM · was 1:50 AM": 20 minutes earlier, followed by "was" and the time now. +5m is now drawn at full brightness like the other nudges, so it is enabled again.
+✅ **Holds.** The Feed sheet opened at 7:04 AM with +5m dimmed. After −15m and then −5m the time line reads "6:44 AM · was 7:04 AM", 20 minutes earlier followed by "was" and the time it was opened. +5m is no longer dimmed: it now looks the same as the other enabled nudges.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 265,322<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 265,322">
+2. after: wait 1.5 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
