@@ -236,7 +236,7 @@
       ]
     },
     "FirstRun": {
-      "key": "a5338166be64518521d2c4f1c784104747b537fe52a4f499e7b428e28fe5d639",
+      "key": "5548cc411450ed21f0d01b6eabfa2823dbaae7467d653314ddfacc8c4048ea8f",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -745,7 +745,7 @@
       ]
     },
     "WatchTile": {
-      "key": "fba81f3c50861157fea4e7360cf700df77f35631e01e57346dab1966f5c10c66",
+      "key": "a345d373e0c2d816fcd70bea62df6fdf4c9caee59d36bd53c84f633486423b1b",
       "tests": [
         "a fresh tile",
         "the tile shows the last feed and diaper",
@@ -879,7 +879,7 @@
       ]
     },
     "YourBaby": {
-      "key": "96590c5b9b732d581fdfaf7ca5f86c1fb68b93343df733db2d41c50415a63387",
+      "key": "4b609f4aff9e13e8922d97b5861a2213fb98cd8f300565d87c5073715b66859f",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",
