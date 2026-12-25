@@ -7,7 +7,7 @@
       "file": "01-removing-asks-first/final.png",
       "doc": "01-removing-asks-first/README.md",
       "ok": true,
-      "why": "With Noa and Ida listed in Settings, tapping the trash button on Ida's field (spoken \"Remove Ida · button\" in the screen reader list) opened a dialog titled \"Remove Ida?\" with the text \"Their log is deleted from this phone and your watch. This can't be undone.\" and the buttons Cancel and Remove.",
+      "why": "With Noa and Ida listed in Settings, tapping the trash button spoken \"Remove Ida\" opened a dialog titled \"Remove Ida?\" with the text \"Their log is deleted from this phone and your watch. This can't be undone.\" and the buttons Cancel and Remove.",
       "data": [
         "typed “Noa”",
         "typed “Ida”",
@@ -20,11 +20,11 @@
           "file": "01-removing-asks-first/step-01.png"
         },
         {
-          "action": "type “Noa” at 160,151",
+          "action": "type “Noa” at 159,151",
           "file": "01-removing-asks-first/step-02.png"
         },
         {
-          "action": "click at 160,376",
+          "action": "click at 159,376",
           "file": "01-removing-asks-first/step-03.png"
         },
         {
@@ -40,7 +40,7 @@
           "file": "01-removing-asks-first/step-06.png"
         },
         {
-          "action": "type “Ida” at 160,89",
+          "action": "type “Ida” at 159,89",
           "file": "01-removing-asks-first/step-07.png"
         },
         {
@@ -52,11 +52,11 @@
           "file": "01-removing-asks-first/step-09.png"
         },
         {
-          "action": "scroll down at 640,130",
+          "action": "scroll down at 640,120",
           "file": "01-removing-asks-first/step-10.png"
         },
         {
-          "action": "scroll up at 640,130",
+          "action": "scroll up at 640,120",
           "file": "01-removing-asks-first/step-11.png"
         }
       ]
@@ -67,9 +67,9 @@
       "file": "02-cancelling-keeps-the-baby/final.png",
       "doc": "02-cancelling-keeps-the-baby/README.md",
       "ok": true,
-      "why": "After tapping Cancel in the \"Remove Ida?\" dialog, the dialog closed and the \"Babies\" section still lists both babies: a Name field with \"Noa\" and a Name field with \"Ida\", each with its remove button.",
+      "why": "After tapping Cancel in the \"Remove Ida?\" dialog, the dialog closed and the \"Babies\" section still lists both name fields, \"Noa\" and \"Ida\", each with its remove button.",
       "data": [
-        "two babies, \"Noa\" and \"Ida\", in Settings (already there from the earlier scenario)"
+        "two babies in Settings, \"Noa\" and \"Ida\", with the \"Remove Ida?\" dialog already open from the earlier scenario"
       ],
       "steps": [
         {
@@ -84,9 +84,9 @@
       "file": "03-removing-a-baby/final.png",
       "doc": "03-removing-a-baby/README.md",
       "ok": true,
-      "why": "After tapping Remove in the \"Remove Ida?\" dialog, Settings showed the section called \"Baby\" with only Noa's field and no remove button. Home's top bar now reads \"Noa\" with no switcher: the screen reader lists \"Noa\" as plain text, not a button, and Ida appears nowhere.",
+      "why": "After tapping Remove in the \"Remove Ida?\" dialog, Settings showed the section called \"Baby\" with only Noa's field and no remove button. Home's top bar now reads \"Noa\" as plain text, with no switcher (the screen reader reads \"Noa\", not a button).",
       "data": [
-        "two babies, \"Noa\" and \"Ida\", in Settings, with Ida then removed"
+        "two babies, \"Noa\" and \"Ida\", in Settings; Ida was then removed"
       ],
       "steps": [
         {
@@ -100,6 +100,10 @@
         {
           "action": "click at 26,27",
           "file": "03-removing-a-baby/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-removing-a-baby/step-04.png"
         }
       ]
     },
@@ -109,11 +113,11 @@
       "file": "04-removing-the-current-baby/final.png",
       "doc": "04-removing-the-current-baby/README.md",
       "ok": true,
-      "why": "With Noa and Ida added and Ida current on Home, I removed Ida in Settings and confirmed Remove. Home now shows Noa: its top bar reads \"Noa\", and the screen reader list also reads \"Noa\", with no trace of Ida.",
+      "why": "With Ida current on Home, I removed her in Settings through the \"Remove Ida?\" dialog. Home now shows Noa: its top bar reads \"Noa\", and the screen reader list says \"Noa\" too.",
       "data": [
         "typed “Ida”",
         "a second baby, \"Ida\", added in Settings next to \"Noa\"",
-        "Ida picked as the current baby in Home's switcher, then removed in Settings"
+        "Ida chosen as the current baby on Home through the baby switcher, then removed in Settings"
       ],
       "steps": [
         {
@@ -121,7 +125,7 @@
           "file": "04-removing-the-current-baby/step-01.png"
         },
         {
-          "action": "click at 73,317",
+          "action": "click at 74,317",
           "file": "04-removing-the-current-baby/step-02.png"
         },
         {
@@ -145,7 +149,7 @@
           "file": "04-removing-the-current-baby/step-07.png"
         },
         {
-          "action": "click at 159,647",
+          "action": "click at 159,648",
           "file": "04-removing-the-current-baby/step-08.png"
         },
         {
@@ -165,8 +169,14 @@
           "file": "04-removing-the-current-baby/step-12.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "04-removing-the-current-baby/step-13.png"
+          "action": "1.2 s after click at 26,27",
+          "file": "04-removing-the-current-baby/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 26,27",
+          "file": "04-removing-the-current-baby/step-14.png",
+          "watched": true
         }
       ]
     }

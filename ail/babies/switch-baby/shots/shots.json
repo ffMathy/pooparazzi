@@ -7,49 +7,39 @@
       "file": "01-the-switch-baby-sheet/final.png",
       "doc": "01-the-switch-baby-sheet/README.md",
       "ok": true,
-      "why": "Tapping the top bar's button spoken \"Noa. Switch baby\" opened a bottom sheet titled \"Switch baby\" listing Noa and Ida, with Noa's radio filled (spoken \"Noa · selected · radiobutton\") and Ida's empty, and a Cancel button beside the title.",
+      "why": "After tapping the top bar's \"Noa. Switch baby\" button, a bottom sheet titled \"Switch baby\" shows, listing Noa (radio filled, read as \"Noa · selected · radiobutton\") and Ida (radio empty, \"Ida · radiobutton\"), with a \"Cancel\" button beside the title.",
       "data": [
-        "typed “Noa”",
         "typed “Ida”",
-        "a baby named Noa, entered in onboarding and current on Home",
-        "a second baby named Ida, added in Settings with Add a baby"
+        "a second baby named \"Ida\", added in Settings next to the existing baby \"Noa\", with Noa kept as the current baby"
       ],
       "steps": [
         {
-          "action": "type “Noa” at 160,151",
+          "action": "click at 289,26",
           "file": "01-the-switch-baby-sheet/step-01.png"
         },
         {
-          "action": "click at 160,376",
+          "action": "wait 1.5 s",
           "file": "01-the-switch-baby-sheet/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 73,317",
           "file": "01-the-switch-baby-sheet/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "type “Ida” at 159,89",
           "file": "01-the-switch-baby-sheet/step-04.png"
         },
         {
-          "action": "click at 73,317",
+          "action": "click at 275,288",
           "file": "01-the-switch-baby-sheet/step-05.png"
         },
         {
-          "action": "type “Ida” at 160,89",
+          "action": "click at 26,27",
           "file": "01-the-switch-baby-sheet/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "01-the-switch-baby-sheet/step-07.png"
-        },
-        {
-          "action": "click at 26,27",
-          "file": "01-the-switch-baby-sheet/step-08.png"
-        },
-        {
           "action": "click at 40,27",
-          "file": "01-the-switch-baby-sheet/step-09.png"
+          "file": "01-the-switch-baby-sheet/step-07.png"
         }
       ]
     },
@@ -59,13 +49,13 @@
       "file": "02-switching-to-the-other-baby/final.png",
       "doc": "02-switching-to-the-other-baby/README.md",
       "ok": true,
-      "why": "After tapping Ida in the Switch baby sheet (Noa was chosen), the sheet is gone, Home shows \"Ida\" in the top bar, and the screen reader list reads \"Ida. Switch baby · button\".",
+      "why": "After tapping Ida in the Switch baby sheet (Noa was chosen), the sheet is closed, Home is showing, and the top bar shows \"Ida\", spoken \"Ida. Switch baby · button\" in the screen reader list.",
       "data": [
-        "two babies, Noa and Ida, with Noa the current baby before the switch (already in the app from an earlier scenario)"
+        "two babies, Noa and Ida, with Noa the current baby (already in the app from an earlier scenario)"
       ],
       "steps": [
         {
-          "action": "click at 150,647",
+          "action": "click at 158,647",
           "file": "02-switching-to-the-other-baby/step-01.png"
         }
       ]
@@ -76,9 +66,9 @@
       "file": "03-cancelling-keeps-the-baby/final.png",
       "doc": "03-cancelling-keeps-the-baby/README.md",
       "ok": true,
-      "why": "After tapping Cancel on the Switch baby sheet with Noa chosen, the sheet is closed, Home is shown, and the top bar is still spoken \"Noa. Switch baby\" (screen reader list: \"Noa. Switch baby · button\").",
+      "why": "After one tap on Cancel, the Switch baby sheet is gone and Home shows again. The top bar still shows \"Noa\", and the screen reader list reads \"Noa. Switch baby · button\".",
       "data": [
-        "two babies, Noa and Ida (already in the app from an earlier scenario), with Noa chosen as the current baby through the Switch baby sheet"
+        "two babies, Noa and Ida (already in the app from an earlier scenario), with Noa chosen as the current baby before the sheet was reopened"
       ],
       "steps": [
         {
@@ -90,7 +80,7 @@
           "file": "03-cancelling-keeps-the-baby/step-02.png"
         },
         {
-          "action": "click at 40,27",
+          "action": "click at 37,27",
           "file": "03-cancelling-keeps-the-baby/step-03.png"
         },
         {
@@ -105,10 +95,10 @@
       "file": "04-each-baby-has-its-own-sleep/final.png",
       "doc": "04-each-baby-has-its-own-sleep/README.md",
       "ok": true,
-      "why": "After starting Ida's sleep and switching to Noa, the top bar said Noa and Home's sleep button read \"Start sleep\". After switching back, the top bar is spoken \"Ida. Switch baby\", the button reads \"Woke up\", and the dial shows \"Asleep 1m\" since 12:24 AM, so Ida's sleep is still running.",
+      "why": "After starting Ida's sleep and switching to Noa, Home's sleep button read \"Start sleep\" for Noa. After switching back, the top bar is spoken \"Ida. Switch baby\", the ring shows \"Asleep 1m\" since 5:38 AM, and the sleep button reads \"Woke up\" (spoken \"Woke up, end sleep · Asleep since 5:38 AM\"), so Ida's sleep is still running.",
       "data": [
         "two babies, Noa and Ida, with Ida chosen as the current baby",
-        "a running sleep for Ida, started at 12:24 AM",
+        "a running sleep for Ida, started at 5:38 AM",
         "no running sleep for Noa"
       ],
       "steps": [
@@ -117,7 +107,7 @@
           "file": "04-each-baby-has-its-own-sleep/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 159,647",
           "file": "04-each-baby-has-its-own-sleep/step-02.png"
         },
         {
@@ -137,7 +127,7 @@
           "file": "04-each-baby-has-its-own-sleep/step-06.png"
         },
         {
-          "action": "click at 160,600",
+          "action": "click at 159,600",
           "file": "04-each-baby-has-its-own-sleep/step-07.png"
         },
         {
@@ -156,10 +146,10 @@
       "file": "05-history-names-the-current-baby/final.png",
       "doc": "05-history-names-the-current-baby/README.md",
       "ok": true,
-      "why": "With two babies, Noa and Ida, and Ida chosen in the Switch baby sheet, opening History shows the title \"History\" with \"Ida\" directly under it.",
+      "why": "With Noa and Ida set up and Ida the current baby, opening History shows the title \"History\" with \"Ida\" directly under it; the screen reader list also reads \"Ida\".",
       "data": [
-        "two babies, Noa and Ida, with Ida the current baby",
-        "a running sleep for Ida, since 12:24 AM, already in the app"
+        "two babies, Noa and Ida, with Ida the current baby (left from the earlier scenarios, confirmed in the Switch baby sheet)",
+        "a running sleep for Ida since 5:38 AM (left from an earlier scenario)"
       ],
       "steps": [
         {
