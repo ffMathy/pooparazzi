@@ -5,6 +5,8 @@ import androidx.compose.runtime.produceState
 import com.ffmathy.pooparazzi.core.data.Clock
 import com.ffmathy.pooparazzi.core.data.ClockOverride
 import com.ffmathy.pooparazzi.wear.minuteTicks
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
 import java.util.Date
 import androidx.compose.foundation.BorderStroke
@@ -516,7 +518,12 @@ private fun rememberClockTimeSource(clock: Clock, format: String): TimeSource = 
     object : TimeSource {
         @Composable
         override fun currentTime(): String {
-            val now by produceState(clock.now(), clock) { minuteTicks(clock).collect { value = clock.now() } }
+            // On the main thread's Handler, as the app's own minute ticks (MainViewModel): Compose's own dispatcher waits
+            // by the JVM's clock, not the device's, so on the live watch the time here lagged the screen's minutes
+            // (WatchSleep: "9:03" over "7m") when the watch's clock moved on faster than real time.
+            val now by produceState(clock.now(), clock) {
+                withContext(Dispatchers.Main) { minuteTicks(clock).collect { value = clock.now() } }
+            }
             val locale = LocalConfiguration.current.locales[0]
             return remember(now, locale) { SimpleDateFormat(format, locale).format(Date(now)) }
         }
