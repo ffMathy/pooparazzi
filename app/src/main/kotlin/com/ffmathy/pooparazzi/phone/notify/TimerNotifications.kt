@@ -144,7 +144,7 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
             sleeping.sleep.entryId !in dismissed && post(tag, SLEEP_ID, state) { buildSleep(state, sleeping) }
         }
         val predicted = forecasts.render(state)
-        scheduleMinuteRefresh(shown.any { it } || predicted)
+        scheduleMinuteRefresh(shown.any { it } || predicted, state.now)
         // A breastfeed notification posted by an older version (when breastfeeds were timed) is never wanted now.
         manager.cancel(LEGACY_FEED_ID)
     }
@@ -202,14 +202,14 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
         context.hasNotificationPermission() && NotificationManagerCompat.from(context).areNotificationsEnabled()
 
     /**
-     * Re-renders at the next minute while the sleep notification or a prediction shows, so its "1h 07m" (or "in 55m")
+     * Re-renders at the minute after [now] while the sleep notification or a prediction shows, so its "1h 07m" (or "in 55m")
      * follows the clock. The alarm does not wake the phone: one that sleeps gets the update as soon as it wakes up.
      */
-    private fun scheduleMinuteRefresh(on: Boolean) {
+    private fun scheduleMinuteRefresh(on: Boolean, now: Long) {
         val alarms = context.getSystemService(AlarmManager::class.java) ?: return
         val intent = TimerActionReceiver.refreshIntent(context)
         if (on) {
-            val now = System.currentTimeMillis()
+            // The minute after the one [now] (the app's clock, the state's time) is in, as the widgets' tick does.
             alarms.set(AlarmManager.RTC, now - now.mod(MINUTE_MILLIS) + MINUTE_MILLIS, intent)
         } else {
             alarms.cancel(intent)

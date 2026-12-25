@@ -157,7 +157,7 @@ class TimerNotificationsTest : CoreTestBase() {
         TimerNotifications(app).render(asleep())
         val alarm = alarms.nextScheduledAlarm!!
         assertEquals(android.app.AlarmManager.RTC, alarm.type)
-        assertEquals(0L, alarm.triggerAtTime % 60_000L)
+        assertEquals("the minute after the state's, by the app's clock", asleep().now + 60_000L, alarm.triggerAtTime)
 
         TimerNotifications(app).render(asleep().copy(sleeping = emptyList()))
         assertNull("no sleep, no alarm", alarms.nextScheduledAlarm)
