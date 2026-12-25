@@ -1,6 +1,6 @@
 # TodayGrid · Today counts what was logged today
 
-✅ **Holds.** Today reads "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", matching the running sleep's 20m on the lamp, and the screen reader reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
+✅ **Holds.** Today reads "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", matching the running sleep's 20 m on the Lamp (since 7:33 PM, now 7:53 PM). The screen reader list reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And it is spoken "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep"
 **Test data**
 
 - typed “feed now; pee+poop now; sleep 20m to now”
-- a feed with just the time, logged now (Fri 25 Dec 13:56)
-- a diaper with Pee and Poop, logged now (Fri 25 Dec 13:56)
-- a sleep started 20 minutes ago (Fri 25 Dec 13:36), still running
+- a feed logged now (Fri 25 Dec 19:53) with just the time
+- a diaper with pee and poop logged now (19:53)
+- a sleep started 20 minutes ago (19:33), still running
 
 **Steps** (7)
 

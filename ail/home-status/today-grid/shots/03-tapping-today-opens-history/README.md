@@ -1,6 +1,6 @@
 # TodayGrid · tapping Today opens History
 
-✅ **Holds.** On a new install (Today showed all 0 and &lt;1m), one tap on Today opened the History screen: its title is "History" and its day header reads "Today · Fri 25 Dec", which is today's date.
+✅ **Holds.** After one tap on Today on a fresh install's Home, the History screen opened with its day header reading "Today · Fri 25 Dec", which is today's date (Friday 25 December 2026). The day is empty, as expected for a new install ("Nothing logged on this day.").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,17 +15,17 @@ Then History opens on "Today ·" and today's date
 
 **Test data**
 
-- a new US install with nothing logged, the baby onboarding and welcome tour skipped
+- a new US install with nothing logged, onboarding and welcome tour skipped
 
-**Steps** (14)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 957,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 957,498">
+2. after: click at 956,497<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 956,497">
 
 3. 👁 watched, 3.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
@@ -36,33 +36,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. 👁 watched, click at 160,429<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 160,429">
 
-6. 👁 watched, 1.1 s after click at 160,429<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 160,429">
+6. after: click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. 👁 watched, 2.1 s after click at 160,429<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 160,429">
+7. after: click at 288,23<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 288,23">
 
-8. 👁 watched, click at 288,23<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 288,23">
+8. 👁 watched, 1.1 s after click at 158,425<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 158,425">
 
-9. 👁 watched, 1.2 s after click at 288,23<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.2 s after click at 288,23">
+9. 👁 watched, 2.1 s after click at 158,425<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 158,425">
 
-10. 👁 watched, 2.2 s after click at 288,23<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.2 s after click at 288,23">
-
-11. 👁 watched, click at 158,430<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 158,430">
-
-12. 👁 watched, 1.1 s after click at 158,430<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 158,430">
-
-13. 👁 watched, 2.1 s after click at 158,430<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click at 158,430">
-
-14. 👁 watched, 3.1 s after click at 158,430<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click at 158,430">
-
-**The screen it ended on**, after: click at 359,712
+**The screen it ended on**, after: click at 158,425
 
 <img src="final.png" width="512" alt="tapping Today opens History: the final screen">
