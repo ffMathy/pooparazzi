@@ -7,14 +7,17 @@
       "file": "01-the-lamp-before-the-first-feed/final.png",
       "doc": "01-the-lamp-before-the-first-feed/README.md",
       "ok": true,
-      "why": "On a new install the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\", and the screen reader list reads \"Last fed, No feeds yet\" (not a button). After tapping the Lamp, Home stayed unchanged on every watched screen and no sheet opened.",
+      "why": "On a new install the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\", and the screen reader reads \"Last fed, No feeds yet\" (not a button). After tapping the Lamp, Home stayed unchanged on every watched screen from 0.7 s to 2.2 s and on the screen now: no sheet or dialog opened.",
+      "data": [
+        "a new install with onboarding skipped and nothing logged"
+      ],
       "steps": [
         {
           "action": "click at 160,429",
           "file": "01-the-lamp-before-the-first-feed/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 288,23",
           "file": "01-the-lamp-before-the-first-feed/step-02.png"
         },
         {
@@ -22,12 +25,12 @@
           "file": "01-the-lamp-before-the-first-feed/step-03.png"
         },
         {
-          "action": "0.6 s after click at 159,170",
+          "action": "0.7 s after click at 159,170",
           "file": "01-the-lamp-before-the-first-feed/step-04.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,170",
+          "action": "1.2 s after click at 159,170",
           "file": "01-the-lamp-before-the-first-feed/step-05.png",
           "watched": true
         },
@@ -37,7 +40,7 @@
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,170",
+          "action": "2.2 s after click at 159,170",
           "file": "01-the-lamp-before-the-first-feed/step-07.png",
           "watched": true
         }
@@ -49,9 +52,9 @@
       "file": "02-the-lamp-just-after-a-feed/final.png",
       "doc": "02-the-lamp-just-after-a-feed/README.md",
       "ok": true,
-      "why": "Right after logging a feed with Just the time at 1:48 PM, the Lamp reads \"Last fed\" over \"just now\" and \"1:48 PM\", and the screen reader panel reads \"Last feed, just now, at 1:48 PM\".",
+      "why": "Right after logging a feed with Just the time, the Lamp reads \"Last fed\" over \"just now\" and \"7:44 PM\", and the screen reader reads \"Last feed, just now, at 7:44 PM\".",
       "data": [
-        "a feed logged now (1:48 PM) with Just the time"
+        "a feed logged now (7:44 PM) with Just the time, from Home's Feed sheet"
       ],
       "steps": [
         {
@@ -80,6 +83,11 @@
           "action": "3.1 s after click at 159,641",
           "file": "02-the-lamp-just-after-a-feed/step-06.png",
           "watched": true
+        },
+        {
+          "action": "4.1 s after click at 159,641",
+          "file": "02-the-lamp-just-after-a-feed/step-07.png",
+          "watched": true
         }
       ]
     },
@@ -89,10 +97,10 @@
       "file": "03-the-lamp-counts-the-time-since-the-last/final.png",
       "doc": "03-the-lamp-counts-the-time-since-the-last/README.md",
       "ok": true,
-      "why": "The Lamp reads \"Last fed\", \"1h 16m\", over \"12:33 PM · Left → Right\". The feed was set to 75 minutes before 1:48 PM, and the watch sync line now says 1:49 PM, so the minute has turned and 76 clock minutes is the \"1h 16m\" the scenario expects. The \"1h 15m\" reading was not seen, because the minute turned before the first look at the Lamp after saving. TalkBack reads \"Last feed, breast, left then right, 1 hour 16 minutes ago, at 12:33 PM\", which matches the spoken form with the same duration and time.",
+      "why": "Right after logging a breast feed at 6:30 PM (75 minutes before 7:45 PM), the Lamp read \"1h 15m\" over \"6:30 PM · Left → Right\", spoken \"1 hour 15 minutes ago\". Once the minute turned it reads \"1h 16m\" over the same line, spoken \"Last feed, breast, left then right, 1 hour 16 minutes ago, at 6:30 PM\".",
       "data": [
-        "a clean US install with onboarding skipped",
-        "a breast feed, Left then Right, at 12:33 PM, set 75 minutes back from 1:48 PM with five taps on -15m"
+        "a new US install with onboarding skipped",
+        "a breast feed, Left then Right, logged at 7:45 PM with its time set to 6:30 PM (75 minutes earlier)"
       ],
       "steps": [
         {
@@ -146,6 +154,31 @@
         {
           "action": "click at 233,647",
           "file": "03-the-lamp-counts-the-time-since-the-last/step-13.png"
+        },
+        {
+          "action": "1.1 s after click at 233,647",
+          "file": "03-the-lamp-counts-the-time-since-the-last/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 233,647",
+          "file": "03-the-lamp-counts-the-time-since-the-last/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 233,647",
+          "file": "03-the-lamp-counts-the-time-since-the-last/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-the-lamp-counts-the-time-since-the-last/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 1 s",
+          "file": "03-the-lamp-counts-the-time-since-the-last/step-18.png",
+          "watched": true
         }
       ]
     },
@@ -155,14 +188,14 @@
       "file": "04-tapping-the-lamp-opens-the-last-feed/final.png",
       "doc": "04-tapping-the-lamp-opens-the-last-feed/README.md",
       "ok": true,
-      "why": "Tapping the Lamp opened \"Edit feed\" with Time at 1:35 PM, Today (the feed was logged at 13:35, 15 minutes before 13:50), and with Delete, Cancel and Save all shown.",
+      "why": "After one tap on the Lamp, the \"Edit feed\" sheet opened with Time at 7:31 PM (Today · Fri 25 Dec), the time of the feed logged at 19:31, 15 minutes before 19:46. No type is selected, as for Just the time, and Delete, Cancel and Save are all shown.",
       "data": [
         "typed “feed 15m”",
-        "a new US install with one feed logged 15 minutes ago (Fri 25 Dec 1:35 PM), just the time, no type"
+        "a feed with just the time, logged 15 minutes ago (Fri 25 Dec 19:31, now 19:46), on a new US install"
       ],
       "steps": [
         {
-          "action": "type “feed 15m” at 630,489",
+          "action": "type “feed 15m” at 630,490",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-01.png"
         },
         {
@@ -170,28 +203,33 @@
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-02.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-03.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-04.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "click at 160,183",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-05.png",
           "watched": true
         },
         {
-          "action": "8.1 s after click at 359,712",
+          "action": "1.1 s after click at 160,183",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 161,184",
+          "action": "2.1 s after click at 160,183",
           "file": "04-tapping-the-lamp-opens-the-last-feed/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,183",
+          "file": "04-tapping-the-lamp-opens-the-last-feed/step-08.png",
           "watched": true
         }
       ]
@@ -202,22 +240,22 @@
       "file": "05-tapping-the-lamp-while-asleep-opens-the/final.png",
       "doc": "05-tapping-the-lamp-while-asleep-opens-the/README.md",
       "ok": true,
-      "why": "Tapping the Lamp while asleep opened \"Edit sleep\" with Fell asleep at 1:30 PM, Today, matching the logged sleep start (Fri 25 Dec 13:30, still running), and Woke up reading \"Still asleep\" with an \"End now\" button.",
+      "why": "Tapping the Lamp while asleep opened \"Edit sleep\" with Fell asleep at 7:27 PM Today, the logged sleep's start (19:27, 20 minutes before 19:47), and Woke up reading \"Still asleep\" with an \"End now\" button.",
       "data": [
         "typed “sleep 20m to now”",
-        "a running sleep that started 20 minutes before now (Fri 25 Dec 1:30 PM), logged on a new US install"
+        "a running sleep started 20 minutes ago (Fri 25 Dec 19:27, still running) on a new US install"
       ],
       "steps": [
         {
-          "action": "type “sleep 20m to now” at 630,496",
+          "action": "type “sleep 20m to now” at 600,490",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-01.png"
         },
         {
-          "action": "click at 956,498",
+          "action": "click at 957,498",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-02.png"
         },
         {
-          "action": "type “sleep 20m to now”",
+          "action": "type “sleep 20m to now” at 600,490",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-03.png"
         },
         {
@@ -235,22 +273,22 @@
           "watched": true
         },
         {
-          "action": "click at 159,180",
+          "action": "click at 159,182",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,180",
+          "action": "1.1 s after click at 159,182",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,180",
+          "action": "2.1 s after click at 159,182",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-09.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 159,180",
+          "action": "3.1 s after click at 159,182",
           "file": "05-tapping-the-lamp-while-asleep-opens-the/step-10.png",
           "watched": true
         }
