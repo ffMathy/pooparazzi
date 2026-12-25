@@ -1,6 +1,6 @@
 # ForecastLines · the feed forecast reads soon in its last minutes
 
-✅ **Holds.** With the last feed 2 h 58 m ago (6:04 PM), Feed's second line reads "soon", and the screen reader reads it as "next feed soon".
+✅ **Holds.** With the last feed 2 h 58 m ago (11:44 PM, now 2:42 AM), Feed's second line reads "soon" and the screen reader reads the button as "next feed soon".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ Then Feed's second line reads "soon", spoken "next feed soon"
 **Test data**
 
 - typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”
-- feeds four days ago at 8:00 AM and 11:00 AM
-- feeds three days ago at 8:00 AM, 11:00 AM and 2:00 PM
-- feeds two days ago at 8:00 AM, 11:00 AM and 2:00 PM
-- a feed 2 hours 58 minutes ago (6:04 PM, phone time 9:02 PM)
+- feeds at 8:00 AM and 11:00 AM four days ago
+- feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago and two days ago
+- a feed 2 hours 58 minutes ago (11:44 PM)
 
 **Steps** (9)
 
@@ -27,14 +26,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,496">
+2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496">
 
-3. after: click at 957,497<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 957,497">
+3. after: click at 956,497<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
 
-4. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”">
+4. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496">
 
 5. 👁 watched, 2.2 s after click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2.2 s after click at 359,712">
@@ -42,11 +41,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 4.2 s after click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 4.2 s after click at 359,712">
 
-7. 👁 watched, 6.2 s after click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 6.2 s after click at 359,712">
+7. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 6.1 s after click at 359,712">
 
-8. 👁 watched, 8.2 s after click at 359,712<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 8.2 s after click at 359,712">
+8. 👁 watched, 8.1 s after click at 359,712<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 8.1 s after click at 359,712">
 
 9. 👁 watched, 10.2 s after click at 359,712<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 10.2 s after click at 359,712">
