@@ -1,6 +1,6 @@
 # WakeUp · undoing a wake-up
 
-✅ **Holds.** After tapping Undo on the "Woke up" receipt (6:59 AM · Slept 20m), the notice read "Undone", the Lamp read "Asleep" 20m since 6:39 AM (its start 20 minutes ago), and the sleep button read "Woke up". The Lamp and button still read so after the notice went away.
+✅ **Holds.** After tapping Undo on the "Woke up" receipt (1:07 PM · Slept 20m), the notice reads "Undone", the Lamp reads "Asleep" 20m since 12:47 PM (the sleep's start 20 minutes before 1:07 PM), and the sleep button reads "Woke up". The Lamp and button still read so after the notice went away.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And the sleep runs again: the Lamp reads "Asleep" since its start 20 minutes ago
 
 **Test data**
 
-- a running sleep started 20 minutes ago (6:39 AM, now 6:59 AM), logged with New: US
-- that sleep ended at 6:59 AM with Woke up, then undone
+- a running sleep that started 20 minutes ago (12:47 PM, now 1:07 PM), logged with New: US
+- that sleep ended with Woke up at 1:07 PM (Slept 20m), then undone
 
-**Steps** (15)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -61,12 +61,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 13. 👁 watched, 3.1 s after click at 264,540<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 264,540">
-
-14. 👁 watched, 3.4 s after click at 264,540<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.4 s after click at 264,540">
-
-15. 👁 watched, 3.7 s after click at 264,540<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3.7 s after click at 264,540">
 
 **The screen it ended on**, after: click at 264,540
 
