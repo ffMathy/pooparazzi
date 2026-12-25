@@ -1,6 +1,6 @@
 # WatchBottle · a second tap within half a second keeps a choice
 
-✅ **Holds.** Starting with nothing chosen, a double tap on Milk left Milk chosen. A single tap on Milk more than a second later cleared it: the Milk radio button is now empty, and neither Milk nor Formula is chosen.
+✅ **Holds.** From Bottle with nothing chosen, a double tap on Milk left Milk chosen (seen on the screen after the double tap). A single tap on Milk more than a second later cleared it: Milk and Formula both show empty radio circles now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

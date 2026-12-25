@@ -1,6 +1,6 @@
 # WatchBottle · an amount chip sets the amount
 
-✅ **Holds.** Tapping the 3 fl oz chip on a Bottle with "No amount" chose the chip and made the amount read "3 fl oz". One tap on + then made it "3.5 fl oz" (spoken "Amount, 3.5 fl oz"), and the 2, 3 and 4 fl oz chips all show unchosen, with no border or check.
+✅ **Holds.** From a fresh Bottle reading "No amount", one tap on the 3 fl oz chip chose that chip and the amount read "3 fl oz". One tap on + then made the amount "3.5 fl oz" (spoken "Amount, 3.5 fl oz"), and the 2, 3 and 4 fl oz chips all show unchosen, with no border or check.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # WatchDiaper · logging pee and poop with a colour and texture
 
-✅ **Holds.** After choosing Yellow and Seedy with Pee and Poop ticked and tapping Save once, Logged reads "Pee + poop at 11:14 PM", the time of the Diaper tap. The screen reader reads "Pee and poop at 11:14 PM". There is no second line of text, only the synced-with-phone icon and Undo.
+✅ **Holds.** After choosing Yellow and Seedy and tapping Save, Logged reads "Pee + poop at 4:48 AM", the time of the Diaper tap (the title read 4:48 AM). The screen reader list says "Pee and poop at 4:48 AM". There is no second line of text: only the synced-with-phone icon and Undo follow it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then Logged reads "Pee + poop at" the time of the Diaper tap, spoken "Pee and po
 
 **Test data**
 
-- a diaper logged on the watch at 11:14 PM with Pee and Poop ticked, colour Yellow, texture Seedy
+- a pee and poop diaper logged on the watch at 4:48 AM, with colour Yellow and texture Seedy
 
-**Steps** (26)
+**Steps** (18)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,72 +33,48 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 950,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 950,712">
 
-5. after: click at 132,254<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 132,254">
+5. after: click at 133,254<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 133,254">
 
-6. after: click at 950,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 950,712">
+6. after: click at 321,254<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 321,254">
 
-7. after: click at 100,408<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 100,408">
+7. after: click at 950,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 950,712">
 
-8. 👁 watched, 0.6 s after scroll down at 227,345<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after scroll down at 227,345">
+8. after: click at 103,408<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 103,408">
 
-9. 👁 watched, 1.1 s after scroll down at 227,345<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after scroll down at 227,345">
+9. after: scroll down at 227,340<br>
+   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 227,340">
 
-10. 👁 watched, click at 345,408<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 345,408">
+10. after: scroll down at 227,340<br>
+   <img src="step-10.png" width="512" alt="step 10: after: scroll down at 227,340">
 
-11. 👁 watched, 0.6 s after click at 345,408<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 345,408">
+11. after: click at 321,384<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 321,384">
 
-12. 👁 watched, 1.1 s after click at 345,408<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 345,408">
+12. after: click at 321,406<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 321,406">
 
-13. 👁 watched, click at 321,405<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 321,405">
+13. 👁 watched, 0.6 s after click at 227,505<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 227,505">
 
-14. 👁 watched, 0.6 s after click at 321,405<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.6 s after click at 321,405">
+14. 👁 watched, 1.1 s after click at 227,505<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 227,505">
 
-15. 👁 watched, 1.1 s after click at 321,405<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click at 321,405">
+15. 👁 watched, 1.6 s after click at 227,505<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click at 227,505">
 
-16. 👁 watched, 1.6 s after click at 321,405<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.6 s after click at 321,405">
+16. 👁 watched, 2.1 s after click at 227,505<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.1 s after click at 227,505">
 
-17. after: scroll down at 227,345<br>
-   <img src="step-17.png" width="512" alt="step 17: after: scroll down at 227,345">
+17. 👁 watched, 2.6 s after click at 227,505<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.6 s after click at 227,505">
 
-18. 👁 watched, 0.6 s after click at 227,500<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.6 s after click at 227,500">
+18. 👁 watched, 3.1 s after click at 227,505<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 3.1 s after click at 227,505">
 
-19. 👁 watched, 1.1 s after click at 227,500<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.1 s after click at 227,500">
-
-20. 👁 watched, 1.6 s after click at 227,500<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.6 s after click at 227,500">
-
-21. 👁 watched, 2.1 s after click at 227,500<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.1 s after click at 227,500">
-
-22. 👁 watched, 2.6 s after click at 227,500<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.6 s after click at 227,500">
-
-23. 👁 watched, click at 950,712<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, click at 950,712">
-
-24. 👁 watched, 0.6 s after click at 950,712<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 0.6 s after click at 950,712">
-
-25. 👁 watched, 1.1 s after click at 950,712<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.1 s after click at 950,712">
-
-26. 👁 watched, 1.6 s after click at 950,712<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 1.6 s after click at 950,712">
-
-**The screen it ended on**, after: click at 227,500
+**The screen it ended on**, after: click at 227,505
 
 <img src="final.png" width="512" alt="logging pee and poop with a colour and texture: the final screen">
