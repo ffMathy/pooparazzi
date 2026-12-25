@@ -1,6 +1,6 @@
 # Feeds · logging food
 
-✅ **Holds.** After tapping Food the sheet closed to Home and no receipt appeared in the 3 seconds watched or on the screen now. The Lamp reads "Last fed", "15 m", "7:59 PM · Food" (8:14 PM nudged back 15 minutes), and Today shows "1 feed".
+✅ **Holds.** After tapping Food the sheet closed to Home and no receipt appeared on any of the watched screens or now. The Lamp reads "Last fed" 15 m with "1:36 AM · Food" (the sheet opened at 1:51 AM, nudged −15m), and Today shows 1 feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And Today counts 1 feed
 
 **Test data**
 
-- a fresh US install with onboarding and the intro tour skipped, 0 feeds logged
-- a Feed sheet opened at 8:14 PM and nudged to 7:59 PM with −15m, then logged as Food
+- a fresh US install with nothing logged, baby onboarding and tour skipped
+- one food feed at 1:36 AM, logged from the Feed sheet opened at 1:51 AM and nudged −15m
 
 **Steps** (12)
 
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 85,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 85,553">
 
-6. after: click at 52,371<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 52,371">
+6. after: click at 52,372<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 52,372">
 
 7. 👁 watched, 0.6 s after click at 160,576<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 160,576">

@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with nothing picked
 
-✅ **Holds.** After tapping Log feed with nothing picked, the Lamp reads "Last fed", "just now", "20:20 · Bottle", and TalkBack reads "Last feed, bottle, just now, at 20:20", with no milk or formula mentioned.
+✅ **Holds.** After tapping Log feed with nothing picked, the Lamp reads "Last fed", "just now" and "01:59 · Bottle", and it is spoken as "Last feed, bottle, just now, at 01:59", with neither milk nor formula mentioned.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the Lamp reads "Last fed" with the feed's time and "Bottle", spoken without
 
 **Test data**
 
-- a fresh install on a phone in the United Kingdom, with no feeds logged before
-- one bottle feed at 20:20 with no contents and no amount picked
+- a fresh UK install with no earlier feeds
+- one bottle feed logged at 01:59 with no contents and no amount
 
 **Steps** (6)
 

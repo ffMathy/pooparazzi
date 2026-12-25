@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On a phone set to the US, in the Bottle step, the amount read "4 fl oz" with the slider at step 8 (seen on the earlier screen), and with the slider dragged to its end it now reads "10 fl oz".
+✅ **Holds.** On a phone set to the United States, in the Bottle step, sliding the amount to 8 steps read "4 fl oz" (seen on the earlier screen), and with the slider at its end the amount now reads "10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the amount reads "4 fl oz", and at the slider's end "10 fl oz"
 
 **Test data**
 
-- a freshly installed app on a US phone, with onboarding skipped and no feeds logged
-- an open Bottle step with the amount slid to 4 fl oz, then to 10 fl oz (not logged)
+- a freshly installed US phone with onboarding and intro skipped and no feeds logged
+- the Bottle step opened from Feed, with the amount slid to 4 fl oz and then to the end at 10 fl oz, not logged
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,12 +40,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 160,503<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 160,503">
 
-7. after: drag from 22,592 to 130,592<br>
-   <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 130,592">
+7. after: drag from 22,592 to 132,592<br>
+   <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 132,592">
 
 8. after: click at 133,592<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 133,592">
 
-**The screen it ended on**, after: drag from 133,592 to 310,592
+9. after: drag from 133,592 to 298,592<br>
+   <img src="step-09.png" width="512" alt="step 9: after: drag from 133,592 to 298,592">
+
+**The screen it ended on**, after: click at 297,592
 
 <img src="final.png" width="512" alt="a phone in the United States picks ounces: the final screen">

@@ -1,6 +1,6 @@
 # BottleFeed · the Bottle step
 
-✅ **Holds.** After tapping Bottle, the sheet's title reads "Bottle" over "20:18", and the nudges −15m, −10m, −5m and +5m (dimmed, as before) are still there. "Contents · Optional" stands over Milk and Formula, both only outlined with no fill or check, so neither is picked. "Amount · Optional" stands over "No amount" and the slider at its start, followed by the Log feed button.
+✅ **Holds.** After tapping Bottle in the Feed sheet on a new UK phone, the sheet's title reads "Bottle" over "01:57", and the nudges -15m, -10m, -5m and +5m (dimmed) are still there. "Contents · Optional" is over Milk and Formula, both only outlined with no fill or check, so neither is picked. "Amount · Optional" is over "No amount" and the slider with its thumb at the start, then Log feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And "Amount · Optional" over the amount slider, which reads "No amount", then L
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a newly installed app on a United Kingdom phone, onboarding skipped, with no feeds logged
 
 **Steps** (5)
 
