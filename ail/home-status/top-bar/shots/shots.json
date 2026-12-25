@@ -7,9 +7,9 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "On a new install with the first run skipped without a name, the top bar reads \"Baby\" with the History, Statistics and Settings icon buttons on its line (the screen reader lists \"History · button\", \"Statistics · button\", \"Settings · button\"), and the watch icon under the name is spoken \"Synced with watch · 7:59 PM\".",
+      "why": "On Home of a fresh install, with the name step skipped, the top bar reads \"Baby\" with three icon buttons the screen reader names \"History\", \"Statistics\" and \"Settings\". The watch icon under the name is spoken \"Synced with watch · 11:40 PM\".",
       "data": [
-        "a fresh US install with no logs, the baby name step and the welcome tour skipped"
+        "a new install (New: US, no logs), with the baby's name skipped and the welcome tour skipped"
       ],
       "steps": [
         {
@@ -36,22 +36,22 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\", and tapping Settings opened \"Settings\". The back arrow returned to Home each time; the screen now shows Home again, with \"Baby\", the three top bar buttons, Last fed, Today, Feed, Diaper and Start sleep.",
+      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\", and tapping Settings opened \"Settings\". Back returned to Home each time, and the screen now shows Home with \"Baby\", the three top bar buttons, Feed, Diaper and Start sleep.",
       "steps": [
         {
           "action": "click at 204,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-02.png"
         },
         {
-          "action": "click at 27,27",
+          "action": "click at 247,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-03.png"
         },
         {
-          "action": "click at 247,27",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
         },
         {
@@ -59,44 +59,12 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
-          "action": "click at 27,27",
+          "action": "click at 290,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
-        },
-        {
-          "action": "click at 290,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
-        },
-        {
-          "action": "click at 27,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-10.png"
-        },
-        {
-          "action": "0.6 s after click at 27,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 27,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click at 27,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 27,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-14.png",
-          "watched": true
         }
       ]
     }

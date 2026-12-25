@@ -1,6 +1,6 @@
 # TopBar · the top bar of a new install
 
-✅ **Holds.** On a new install with the first run skipped without a name, the top bar reads "Baby" with the History, Statistics and Settings icon buttons on its line (the screen reader lists "History · button", "Statistics · button", "Settings · button"), and the watch icon under the name is spoken "Synced with watch · 7:59 PM".
+✅ **Holds.** On Home of a fresh install, with the name step skipped, the top bar reads "Baby" with three icon buttons the screen reader names "History", "Statistics" and "Settings". The watch icon under the name is spoken "Synced with watch · 11:40 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And the watch icon is spoken "Synced with watch ·" and a time, once the watch h
 
 **Test data**
 
-- a fresh US install with no logs, the baby name step and the welcome tour skipped
+- a new install (New: US, no logs), with the baby's name skipped and the welcome tour skipped
 
 **Steps** (4)
 

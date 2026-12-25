@@ -7,7 +7,7 @@
       "file": "01-today-before-anything-is-logged/final.png",
       "doc": "01-today-before-anything-is-logged/README.md",
       "ok": true,
-      "why": "On a new install with nothing logged (Last fed says \"No feeds yet\"), Today reads \"0\" feeds, \"0\" pee, \"0\" poop and \"<1m\" sleep, and the screen reader panel reads \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep\" (as a button).",
+      "why": "On a new install with nothing logged (\"No feeds yet\"), Today reads \"0\" feeds, \"0\" pee, \"0\" poop and \"<1m\" sleep, and the screen reader panel reads \"Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep\" (as a button).",
       "steps": [
         {
           "action": "click at 160,429",
@@ -16,6 +16,10 @@
         {
           "action": "click at 288,23",
           "file": "01-today-before-anything-is-logged/step-02.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-today-before-anything-is-logged/step-03.png"
         }
       ]
     },
@@ -25,12 +29,12 @@
       "file": "02-today-counts-what-was-logged-today/final.png",
       "doc": "02-today-counts-what-was-logged-today/README.md",
       "ok": true,
-      "why": "Today reads \"1\" \"feed\", \"1\" \"pee\", \"1\" \"poop\" and \"20m\" \"sleep\", matching the running sleep's 20 m on the Lamp (since 7:33 PM, now 7:53 PM). The screen reader list reads \"Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep\".",
+      "why": "With the feed, the Pee and Poop diaper and the running sleep (since 11:14 PM, now 11:34 PM) logged, Today reads \"1 feed\", \"1 pee\", \"1 poop\" and \"20m sleep\", matching the Lamp's 20m. The screen reader list says \"Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep\". A minute later both moved on to 21 minutes, as a running sleep should.",
       "data": [
         "typed “feed now; pee+poop now; sleep 20m to now”",
-        "a feed logged now (Fri 25 Dec 19:53) with just the time",
-        "a diaper with pee and poop logged now (19:53)",
-        "a sleep started 20 minutes ago (19:33), still running"
+        "a feed logged now (11:34 PM) with just the time",
+        "a diaper with Pee and Poop logged now (11:34 PM)",
+        "a sleep started 20 minutes ago (11:14 PM), still running"
       ],
       "steps": [
         {
@@ -42,7 +46,7 @@
           "file": "02-today-counts-what-was-logged-today/step-02.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
+          "action": "2.2 s after click at 359,712",
           "file": "02-today-counts-what-was-logged-today/step-03.png",
           "watched": true
         },
@@ -74,13 +78,13 @@
       "file": "03-tapping-today-opens-history/final.png",
       "doc": "03-tapping-today-opens-history/README.md",
       "ok": true,
-      "why": "After one tap on Today on a fresh install's Home, the History screen opened with its day header reading \"Today · Fri 25 Dec\", which is today's date (Friday 25 December 2026). The day is empty, as expected for a new install (\"Nothing logged on this day.\").",
+      "why": "On a new install, tapping Today on Home opened the History screen, whose day header reads \"Today · Fri 25 Dec\": \"Today ·\" followed by today's date (Friday 25 December). The screen reader list also reads \"Today · Fri 25 Dec\".",
       "data": [
-        "a new US install with nothing logged, onboarding and welcome tour skipped"
+        "a new US install with nothing logged, with the baby onboarding and the welcome tour skipped"
       ],
       "steps": [
         {
-          "action": "click at 956,497",
+          "action": "click at 956,498",
           "file": "03-tapping-today-opens-history/step-01.png"
         },
         {
@@ -103,21 +107,48 @@
           "watched": true
         },
         {
+          "action": "1.1 s after click at 160,429",
+          "file": "03-tapping-today-opens-history/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,429",
+          "file": "03-tapping-today-opens-history/step-07.png",
+          "watched": true
+        },
+        {
           "action": "click at 288,23",
-          "file": "03-tapping-today-opens-history/step-06.png"
-        },
-        {
-          "action": "click at 158,425",
-          "file": "03-tapping-today-opens-history/step-07.png"
-        },
-        {
-          "action": "1.1 s after click at 158,425",
           "file": "03-tapping-today-opens-history/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 158,425",
+          "action": "1.2 s after click at 288,23",
           "file": "03-tapping-today-opens-history/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 288,23",
+          "file": "03-tapping-today-opens-history/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-tapping-today-opens-history/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "03-tapping-today-opens-history/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,429",
+          "file": "03-tapping-today-opens-history/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,429",
+          "file": "03-tapping-today-opens-history/step-14.png",
           "watched": true
         }
       ]
