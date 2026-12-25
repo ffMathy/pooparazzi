@@ -125,19 +125,10 @@
       "key": "3ec2a099fb4b33906c65798f4856c16f708fcc61da772042df48fb412526d5c0"
     },
     "CoverWidget": {
-      "key": "c6952693db583896f05a318ed158c06b206734d7d39523498270700508a31c7c",
-      "elsewhere": [
-        {
-          "test": "the cover widget shows the three buttons",
-          "needs": "A Samsung Galaxy Z Flip with the app installed, its \"Cover screen\" widget added to the cover display"
-        },
-        {
-          "test": "Start sleep on the cover widget logs at once",
-          "needs": "a Samsung Galaxy Z Flip (cover screen) with the app installed and its \"Cover screen\" widget placed on the cover"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "7caf195ed3b86825a40a9c08e1fae90239c292b03425766dcffa52f353f397c5",
+      "tests": [
+        "the cover widget shows the three buttons",
+        "Start sleep on the cover widget logs at once"
       ]
     },
     "DanishPhone": {
@@ -417,31 +408,13 @@
       ]
     },
     "QuickWidget": {
-      "key": "349e3c7da98c2f5d859de18c68add90632d0c66b4503bd74fc209dd9d1f1fb65",
-      "elsewhere": [
-        {
-          "test": "the quick widget shows three labelled buttons",
-          "needs": "An Android phone with a home-screen launcher, to place the \"Feed, diaper and sleep\" 3×1 widget at 260 × 100 and use TalkBack"
-        },
-        {
-          "test": "the sleep button logs in place",
-          "needs": "An Android phone (or emulator) with a home-screen launcher, where the Pooparazzi \"Feed, diaper and sleep\" 3×1 widget can be placed and resized to 260 × 100"
-        },
-        {
-          "test": "the quick widget's background moves a running sleep's start",
-          "needs": "An Android phone or emulator with a launcher's home screen, to place the 3×1 \"Feed, diaper and sleep\" widget at 260 × 100"
-        },
-        {
-          "test": "a narrow quick widget shows icons only",
-          "needs": "An Android phone (or emulator) with a home screen launcher, where the Pooparazzi 3×1 widget can be placed and resized to 180 × 100"
-        },
-        {
-          "test": "Feed on the quick widget opens the Feed sheet",
-          "needs": "an Android phone (or emulator) with a home-screen launcher, to place the 3×1 \"Feed, diaper and sleep\" widget at 260 × 100"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "bdee6054b863c9627677c0f827999b5aa1f9a5672141b21f365d7f7b68c49b74",
+      "tests": [
+        "the quick widget shows three labelled buttons",
+        "the sleep button logs in place",
+        "the quick widget's background moves a running sleep's start",
+        "a narrow quick widget shows icons only",
+        "Feed on the quick widget opens the Feed sheet"
       ]
     },
     "RemoveBaby": {
@@ -497,7 +470,7 @@
       ]
     },
     "SignInLink": {
-      "key": "f4080e1ba13a9f02de81c91143c725b98527d00909af3d1b528a093e70f1a57d",
+      "key": "10f9b8a675068d325a8a100b48a908226cb3208d184dd466241609239307017f",
       "tests": [
         "the link in the email signs in",
         "a link opened on a phone that didn't ask for it",

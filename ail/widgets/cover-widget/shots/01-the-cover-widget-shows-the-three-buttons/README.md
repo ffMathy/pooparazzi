@@ -1,6 +1,6 @@
 # CoverWidget · the cover widget shows the three buttons
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** The widget captioned "Cover screen widget · 352 × 339" shows three stacked rows, Feed, Diaper and Start sleep, and the screen reader list under that same caption reads "Log feed · button", "Log diaper · button" and "Start sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,12 +14,21 @@ Then it shows Feed, Diaper and Start sleep, spoken "Log feed", "Log diaper" and 
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- nothing typed or made beyond what the steps below show
 
-**Steps** (0)
+**Steps** (3)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="585" alt="the cover widget shows the three buttons: the final screen">
+2. after: click at 160,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,712">
+
+3. after: scroll down at 160,560<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,560">
+
+**The screen it ended on**, after: scroll down at 600,120
+
+<img src="final.png" width="512" alt="the cover widget shows the three buttons: the final screen">

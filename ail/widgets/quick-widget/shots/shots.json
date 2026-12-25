@@ -3,11 +3,25 @@
   "shots": [
     {
       "test": "the quick widget shows three labelled buttons",
-      "dir": "01-the-quick-widget-shows-three-labelled-buttons",
-      "file": "01-the-quick-widget-shows-three-labelled-buttons/final.png",
-      "doc": "01-the-quick-widget-shows-three-labelled-buttons/README.md",
+      "dir": "01-the-quick-widget-shows-three-labelled-bu",
+      "file": "01-the-quick-widget-shows-three-labelled-bu/final.png",
+      "doc": "01-the-quick-widget-shows-three-labelled-bu/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "The 3×1 widget, captioned \"Feed, diaper and sleep widget · 260 × 100\", shows three buttons labelled \"Feed\", \"Diaper\" and \"Start sleep\", with no times on it. The screen reader list reads its buttons as \"Log feed\", \"Log diaper\" and \"Start sleep\", followed directly by the Pooparazzi icon, with no time or other text between.",
+      "steps": [
+        {
+          "action": "click at 160,712",
+          "file": "01-the-quick-widget-shows-three-labelled-bu/step-01.png"
+        },
+        {
+          "action": "scroll down at 600,130",
+          "file": "01-the-quick-widget-shows-three-labelled-bu/step-02.png"
+        },
+        {
+          "action": "scroll up at 600,130",
+          "file": "01-the-quick-widget-shows-three-labelled-bu/step-03.png"
+        }
+      ]
     },
     {
       "test": "the sleep button logs in place",
@@ -15,23 +29,167 @@
       "file": "02-the-sleep-button-logs-in-place/final.png",
       "doc": "02-the-sleep-button-logs-in-place/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After one tap on Start sleep, the 3×1 widget's sleep button read \"Woke up\", was spoken \"Woke up, end sleep\", and the widget showed no receipt. The app's Home now reads \"Asleep\", 1 m, since 12:12 PM.",
+      "data": [
+        "a running sleep started at 12:12 PM by tapping Start sleep on the 3×1 widget"
+      ],
+      "steps": [
+        {
+          "action": "wait 2 s",
+          "file": "02-the-sleep-button-logs-in-place/step-01.png"
+        },
+        {
+          "action": "scroll down at 600,130",
+          "file": "02-the-sleep-button-logs-in-place/step-02.png"
+        },
+        {
+          "action": "click at 72,390",
+          "file": "02-the-sleep-button-logs-in-place/step-03.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "02-the-sleep-button-logs-in-place/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-sleep-button-logs-in-place/step-05.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "02-the-sleep-button-logs-in-place/step-06.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-sleep-button-logs-in-place/step-07.png"
+        }
+      ]
+    },
+    {
+      "test": "the quick widget's background moves a running sleep's start",
+      "dir": "03-the-quick-widget-s-background-moves-a-ru",
+      "file": "03-the-quick-widget-s-background-moves-a-ru/final.png",
+      "doc": "03-the-quick-widget-s-background-moves-a-ru/README.md",
+      "ok": true,
+      "why": "Tapping the 3×1 widget outside its buttons opened the app on the \"Edit sleep\" sheet: Fell asleep reads 11:58 AM, Today, the start of the running sleep logged 15 minutes before (Fri 25 Dec 11:58), and Woke up reads \"Still asleep\".",
+      "data": [
+        "typed “sleep 15m to now”",
+        "a running sleep that started 15 minutes ago (Fri 25 Dec 11:58 AM), logged on a fresh US install"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 15m to now” at 630,490",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-02.png"
+        },
+        {
+          "action": "3.6 s after click at 359,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 604,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-05.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 126,339",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-07.png"
+        },
+        {
+          "action": "1.1 s after click at 126,339",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 126,339",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 126,339",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-10.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "a narrow quick widget shows icons only",
-      "dir": "03-a-narrow-quick-widget-shows-icons-only",
-      "file": "03-a-narrow-quick-widget-shows-icons-only/final.png",
-      "doc": "03-a-narrow-quick-widget-shows-icons-only/README.md",
+      "dir": "04-a-narrow-quick-widget-shows-icons-only",
+      "file": "04-a-narrow-quick-widget-shows-icons-only/final.png",
+      "doc": "04-a-narrow-quick-widget-shows-icons-only/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "The widget labelled \"Feed, diaper and sleep widget · 180 × 100\" shows three buttons with only their icons (bottle, diaper, moon) and no labels, and the screen reader list under it reads \"Log feed · button\", \"Log diaper · button\" and \"Start sleep · button\".",
+      "data": [
+        "a fresh US install with onboarding skipped, baby awake and nothing logged",
+        "the 3×1 Feed, diaper and sleep widget resized from 260 × 100 to 180 × 100 on the home screen"
+      ],
+      "steps": [
+        {
+          "action": "click at 956,498",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-02.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-03.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-04.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-05.png"
+        },
+        {
+          "action": "right-click at 160,268",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-06.png"
+        },
+        {
+          "action": "click at 160,381",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-07.png"
+        }
+      ]
     },
     {
       "test": "Feed on the quick widget opens the Feed sheet",
-      "dir": "04-feed-on-the-quick-widget-opens-the-feed-sheet",
-      "file": "04-feed-on-the-quick-widget-opens-the-feed-sheet/final.png",
-      "doc": "04-feed-on-the-quick-widget-opens-the-feed-sheet/README.md",
+      "dir": "05-feed-on-the-quick-widget-opens-the-feed",
+      "file": "05-feed-on-the-quick-widget-opens-the-feed/final.png",
+      "doc": "05-feed-on-the-quick-widget-opens-the-feed/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Tapping Feed on the 260 × 100 widget opened the app on Home (\"Baby\", \"Last fed\", \"No feeds yet\" behind) with the Feed sheet up. Its title shows \"Feed\" over \"12:15 PM\", and the screen reader names it \"Feed · 12:15 PM\". The phone read 12:14 PM just before the tap, so that is the time now.",
+      "data": [
+        "a 3×1 quick widget set to 260 × 100 on the home screen, for a baby with no feeds logged"
+      ],
+      "steps": [
+        {
+          "action": "right-click at 159,268",
+          "file": "05-feed-on-the-quick-widget-opens-the-feed/step-01.png"
+        },
+        {
+          "action": "click at 159,292",
+          "file": "05-feed-on-the-quick-widget-opens-the-feed/step-02.png"
+        },
+        {
+          "action": "click at 93,303",
+          "file": "05-feed-on-the-quick-widget-opens-the-feed/step-03.png"
+        }
+      ]
     }
   ]
 }
