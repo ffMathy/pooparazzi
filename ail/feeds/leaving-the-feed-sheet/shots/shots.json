@@ -7,13 +7,13 @@
       "file": "01-cancel-logs-nothing/final.png",
       "doc": "01-cancel-logs-nothing/README.md",
       "ok": true,
-      "why": "Tapping Cancel closed the Feed sheet and the Lamp still read \"No feeds yet\" with 0 feeds today. Tapping Feed right after opened the sheet again (Feed, 1:28 PM, Cancel, Breast/Bottle/Food/Just the time), and the Lamp behind it still reads \"No feeds yet\".",
+      "why": "Tapping Cancel closed the Feed sheet and Home's Lamp still read \"No feeds yet\". Tapping Feed again opened the sheet at once: it was up on the first screen watched, 0.6 s after the tap, and now shows \"Feed 7:22 PM\" with Breast, Bottle, Food and Just the time, while the dimmed Lamp behind it still reads \"No feeds yet\".",
       "data": [
-        "a fresh US install with no logs, onboarding skipped"
+        "a freshly installed app (US) with onboarding and the welcome tour skipped, and no feeds logged"
       ],
       "steps": [
         {
-          "action": "click at 956,497",
+          "action": "click at 957,498",
           "file": "01-cancel-logs-nothing/step-01.png"
         },
         {
@@ -21,68 +21,78 @@
           "file": "01-cancel-logs-nothing/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "2.1 s after click at 359,712",
           "file": "01-cancel-logs-nothing/step-03.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "4.1 s after click at 359,712",
           "file": "01-cancel-logs-nothing/step-04.png",
           "watched": true
         },
         {
-          "action": "click at 160,429",
+          "action": "6.1 s after click at 359,712",
           "file": "01-cancel-logs-nothing/step-05.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,429",
+          "action": "8.1 s after click at 359,712",
           "file": "01-cancel-logs-nothing/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 160,429",
           "file": "01-cancel-logs-nothing/step-07.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 288,23",
+          "action": "1.1 s after click at 160,429",
           "file": "01-cancel-logs-nothing/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 288,23",
           "file": "01-cancel-logs-nothing/step-09.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 85,553",
+          "action": "1.1 s after click at 288,23",
           "file": "01-cancel-logs-nothing/step-10.png",
           "watched": true
         },
         {
-          "action": "click at 265,322",
+          "action": "click at 85,553",
           "file": "01-cancel-logs-nothing/step-11.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 265,322",
+          "action": "1.1 s after click at 85,553",
           "file": "01-cancel-logs-nothing/step-12.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 265,323",
           "file": "01-cancel-logs-nothing/step-13.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 85,553",
+          "action": "0.6 s after click at 265,323",
           "file": "01-cancel-logs-nothing/step-14.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 85,553",
+          "action": "click at 85,553",
           "file": "01-cancel-logs-nothing/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-17.png",
           "watched": true
         }
       ]
@@ -93,7 +103,7 @@
       "file": "02-going-back-logs-nothing/final.png",
       "doc": "02-going-back-logs-nothing/README.md",
       "ok": true,
-      "why": "After going back from the open Feed sheet, the sheet is closed and Home shows; the Lamp still reads \"No feeds yet\" and Today shows 0 feeds.",
+      "why": "With the Feed sheet open, tapping Back once closed it: Home shows again with Feed, Diaper and Start sleep, the Lamp still reads \"No feeds yet\", and Today still counts 0 feeds.",
       "steps": [
         {
           "action": "click at 359,712",
@@ -112,7 +122,7 @@
           "file": "02-going-back-logs-nothing/step-04.png"
         },
         {
-          "action": "click at 52,712",
+          "action": "click at 53,712",
           "file": "02-going-back-logs-nothing/step-05.png"
         }
       ]
@@ -123,10 +133,10 @@
       "file": "03-a-tap-outside-the-sheet-logs-nothing/final.png",
       "doc": "03-a-tap-outside-the-sheet-logs-nothing/README.md",
       "ok": true,
-      "why": "After one tap on the dimmed Home above the open Feed sheet, the sheet closed: only Home is shown, undimmed, and the screen reader lists only Home's items. The Lamp still reads \"No feeds yet\" and Today shows 0 feeds, so nothing was logged.",
+      "why": "With the Feed sheet open, one tap on the dimmed Home above it closed the sheet. Home is showing again, the Lamp still reads \"No feeds yet\" and Today still shows 0 feeds, so nothing was logged.",
       "steps": [
         {
-          "action": "click at 86,553",
+          "action": "click at 85,553",
           "file": "03-a-tap-outside-the-sheet-logs-nothing/step-01.png"
         },
         {
@@ -141,9 +151,9 @@
       "file": "04-home-rests-a-moment-after-a-feed-is-logg/final.png",
       "doc": "04-home-rests-a-moment-after-a-feed-is-logg/README.md",
       "ok": true,
-      "why": "After Food was logged and the sheet had closed, tapping Feed at once opened nothing: Home stayed shown with \"Last fed just now\" through four 0.3 s steps. Tapping Feed again about 1.2 s later opened the Feed sheet, which now shows \"Feed 1:30 PM\", Cancel, and the Breast, Bottle, Food and Just the time rows.",
+      "why": "After Food was logged and the sheet had closed, tapping Feed at once opened nothing: Home stayed showing through four further 0.3 s steps, with still 1 feed logged. Tapping Feed again about 1.2 s later opened the Feed sheet, which now shows \"Feed 7:24 PM\" with Breast, Bottle, Food and Just the time, above a Lamp reading \"Last fed 1 m, 7:23 PM · Food\".",
       "data": [
-        "a feed logged with Food at 1:30 PM, just before the early Feed tap"
+        "one Food feed logged at 7:23 PM through the Feed sheet"
       ],
       "steps": [
         {
@@ -169,6 +179,10 @@
         {
           "action": "click at 830,712",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-06.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-07.png"
         }
       ]
     }
