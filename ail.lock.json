@@ -141,7 +141,7 @@
       ]
     },
     "DanishPhone": {
-      "key": "b2a1ef3ba32d9eb3d4c0b168072b1b13155a9039824228155b6071daeac2d4fe",
+      "key": "7bec1693d66f802c3612eea4729442e3c3f6920ee5afccb7ea446888dcb0de74",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -347,7 +347,7 @@
       ]
     },
     "Language": {
-      "key": "788f546c012f9b44dd8384257f59d4c1d67df8580e865f871a09cc1c661f2768",
+      "key": "61d311497e4bea42e892669c1291f763cd840f7dadd4537602e9c3d412e1592a",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -719,18 +719,10 @@
       ]
     },
     "WatchSettings": {
-      "key": "2bde4745ae7120cc544d7407e38a47fb0010cc1a97038e15ef3e6c24a28181a8",
+      "key": "e32eba39dd3817cdef2db31a3e1cabe4dc697161f5406803eaadd9333a3348ed",
       "tests": [
+        "a phone with its watch",
         "what the watch face shows"
-      ],
-      "elsewhere": [
-        {
-          "test": "a phone with its watch",
-          "needs": "An Android phone (or emulator) with Google Play services, paired with a Wear OS watch that has Pooparazzi installed"
-        }
-      ],
-      "on": [
-        "linux"
       ]
     },
     "WatchSide": {

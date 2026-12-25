@@ -1,6 +1,6 @@
 # WatchSettings · a phone with its watch
 
-✅ **Holds.** On a fresh install with the first run skipped, the Watch section in Settings reads "Synced with watch · 6:52 PM" with a "Sync now" button under it, and "No watch yet" does not appear in the section.
+✅ **Holds.** On a new US install with the first run skipped, Settings' Watch section reads "Synced with watch · 5:22 AM" with a "Sync now" button, and "No watch yet" is not shown in the section.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then once the watch has answered, Watch reads "Synced with watch ·" and a time,
 
 **Test data**
 
-- a new US install with its first run skipped, on a phone whose watch is in reach with the app installed
+- a new US install with its first run and intro tour skipped, on a phone joined to its watch
 
 **Steps** (9)
 
@@ -48,6 +48,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: scroll up at 160,400<br>
    <img src="step-09.png" width="512" alt="step 9: after: scroll up at 160,400">
 
-**The screen it ended on**, after: scroll up at 160,300
+**The screen it ended on**, after: scroll up at 160,400
 
 <img src="final.png" width="512" alt="a phone with its watch: the final screen">

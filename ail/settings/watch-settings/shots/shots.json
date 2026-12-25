@@ -7,9 +7,9 @@
       "file": "01-a-phone-with-its-watch/final.png",
       "doc": "01-a-phone-with-its-watch/README.md",
       "ok": true,
-      "why": "On a fresh install with the first run skipped, the Watch section in Settings reads \"Synced with watch · 6:52 PM\" with a \"Sync now\" button under it, and \"No watch yet\" does not appear in the section.",
+      "why": "On a new US install with the first run skipped, Settings' Watch section reads \"Synced with watch · 5:22 AM\" with a \"Sync now\" button, and \"No watch yet\" is not shown in the section.",
       "data": [
-        "a new US install with its first run skipped, on a phone whose watch is in reach with the app installed"
+        "a new US install with its first run and intro tour skipped, on a phone joined to its watch"
       ],
       "steps": [
         {
@@ -45,7 +45,7 @@
           "file": "01-a-phone-with-its-watch/step-08.png"
         },
         {
-          "action": "scroll up at 160,300",
+          "action": "scroll up at 160,400",
           "file": "01-a-phone-with-its-watch/step-09.png"
         }
       ]
@@ -56,13 +56,13 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "On a new install, Settings showed \"On the watch face\" with \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" all ticked, and under them \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After one tap on \"Next poop\", its checkbox is empty and the other two are still ticked.",
+      "why": "On a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\" its checkbox is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
       "data": [
-        "a new install (New: US) with its first run skipped"
+        "a new install (US region) with its first run skipped, no logs"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 358,712",
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
@@ -78,15 +78,15 @@
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,450",
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "scroll up at 160,400",
+          "action": "scroll up at 160,350",
           "file": "02-what-the-watch-face-shows/step-06.png"
         },
         {
-          "action": "click at 160,217",
+          "action": "click at 280,213",
           "file": "02-what-the-watch-face-shows/step-07.png"
         }
       ]

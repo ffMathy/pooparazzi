@@ -1,6 +1,6 @@
 # DanishPhone · your baby on a danish phone
 
-✅ **Holds.** On a new install on a Danish phone, the first screen read "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn.", and offered "Navn", "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After tapping "Tilføj fødselsdato", picking today and tapping OK, the pill reads "Født 25. dec. 2026", today's date in the Danish format.
+✅ **Holds.** On a fresh Danish install the first screen read "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn." and offered "Navn", "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After tapping "Tilføj fødselsdato", picking today and tapping OK, the pill reads "Født 25. dec. 2026", today's date in the form the spec gives.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,10 +18,10 @@ Then the pill reads "Født" and today's date, as "Født 27. nov. 2026"
 
 **Test data**
 
-- a new install on a phone set to Danish (Denmark)
+- a new install on a phone set to Danish, with no logs and no backup
 - a birth date of today, 25 Dec 2026, picked in the date picker
 
-**Steps** (8)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,11 +43,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, click at 91,222<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 91,222">
 
-7. after: click at 464,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 464,712">
+7. 👁 watched, 1.1 s after click at 91,222<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 91,222">
 
-8. after: click at 198,320<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 198,320">
+8. 👁 watched, click at 198,321<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 198,321">
+
+9. after: click at 464,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 464,712">
+
+10. 👁 watched, 1.1 s after click at 278,438<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 278,438">
+
+11. 👁 watched, 2.1 s after click at 278,438<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 278,438">
 
 **The screen it ended on**, after: click at 278,438
 
