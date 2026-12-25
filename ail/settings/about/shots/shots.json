@@ -7,9 +7,9 @@
       "file": "01-what-about-offers/final.png",
       "doc": "01-what-about-offers/README.md",
       "ok": true,
-      "why": "On a new install, Settings › About reads \"Pooparazzi\" and \"Version 0.1.0\", followed in order by \"Introduction\" (\"How to use Pooparazzi, step by step\"), \"Privacy policy\" (\"What is stored, where, and your rights\"), \"Download my data\" (\"The whole log and the babies' names as a ZIP file\"), \"Import data\" (\"Merge a downloaded ZIP file into the log\") and \"Font licences\" (\"Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1\").",
+      "why": "On a new install, Settings › About reads \"Pooparazzi\" and \"Version 0.1.0\". Its rows follow in the stated order: \"Introduction\" (\"How to use Pooparazzi, step by step\"), \"Privacy policy\" (\"What is stored, where, and your rights\"), \"Download my data\" (\"The whole log and the babies' names as a ZIP file\"), \"Import data\" (\"Merge a downloaded ZIP file into the log\") and \"Font licences\" (\"Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1\").",
       "data": [
-        "a new install of the app (New: US), with the introduction skipped and nothing logged"
+        "a fresh US install with onboarding skipped and nothing logged"
       ],
       "steps": [
         {
@@ -17,31 +17,20 @@
           "file": "01-what-about-offers/step-01.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-what-about-offers/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-what-about-offers/step-03.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "01-what-about-offers/step-04.png",
-          "watched": true
+          "file": "01-what-about-offers/step-02.png"
         },
         {
           "action": "click at 288,23",
+          "file": "01-what-about-offers/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-what-about-offers/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,450",
           "file": "01-what-about-offers/step-05.png"
-        },
-        {
-          "action": "click at 289,26",
-          "file": "01-what-about-offers/step-06.png"
-        },
-        {
-          "action": "scroll down at 160,500",
-          "file": "01-what-about-offers/step-07.png"
         }
       ]
     },
@@ -51,31 +40,27 @@
       "file": "02-the-font-licences/final.png",
       "doc": "02-the-font-licences/README.md",
       "ok": true,
-      "why": "Tapping \"Font licences\" opened a screen titled \"Font licences\" with \"Google Sans Flex\" and its licence starting \"Copyright 2015 The Google Sans Flex Authors\"; further down came \"Atkinson Hyperlegible Next\" with its own licence (\"Copyright 2020-2024 The Atkinson Hyperlegible Next...\"). After tapping Back, the screen titled \"Settings\" shows again, at its About section with the \"Font licences\" row.",
+      "why": "Tapping \"Font licences\" opened a screen titled \"Font licences\" showing \"Google Sans Flex\" with its licence starting \"Copyright 2015 The Google Sans Flex Authors\", and further down \"Atkinson Hyperlegible Next\" with its own licence (Copyright 2020-2024). After tapping Back, the screen is titled \"Settings\" again and shows the About section with its rows, including \"Font licences\".",
       "steps": [
         {
-          "action": "click at 150,531",
+          "action": "wait 2 s",
           "file": "02-the-font-licences/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "scroll down at 160,450",
           "file": "02-the-font-licences/step-02.png"
         },
         {
-          "action": "scroll down at 150,450",
+          "action": "scroll down at 160,450",
           "file": "02-the-font-licences/step-03.png"
         },
         {
-          "action": "scroll down at 150,450",
+          "action": "click at 26,27",
           "file": "02-the-font-licences/step-04.png"
         },
         {
-          "action": "click at 26,27",
+          "action": "wait 2 s",
           "file": "02-the-font-licences/step-05.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-the-font-licences/step-06.png"
         }
       ]
     }
