@@ -1,6 +1,6 @@
 # WatchSettings · what the watch face shows
 
-✅ **Holds.** On a new install, "On the watch face" listed "Next feed", "Next poop" and "Next sleep and wake-up", all ticked, with "The watch face shows the earliest of these, while the baby sleeps and while awake." under them. After one tap on "Next poop" its checkbox is empty, and "Next feed" and "Next sleep and wake-up" are still ticked.
+✅ **Holds.** On a new install, "On the watch face" listed "Next feed", "Next poop" and "Next sleep and wake-up", all ticked before the tap, with "The watch face shows the earliest of these, while the baby sleeps and while awake." under them. After one tap on "Next poop" its checkbox is empty, and "Next feed" and "Next sleep and wake-up" are still ticked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then "Next poop" is no longer ticked, and the other two still are
 
 **Test data**
 
-- a new install (US region) with its first run skipped, no logs
+- nothing typed or made beyond what the steps below show
 
 **Steps** (7)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 358,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 358,712">
+2. after: click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -35,15 +35,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+5. after: click at 289,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
 
 6. after: scroll down at 160,450<br>
    <img src="step-06.png" width="512" alt="step 6: after: scroll down at 160,450">
 
-7. after: scroll up at 160,350<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll up at 160,350">
+7. after: scroll up at 160,400<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll up at 160,400">
 
-**The screen it ended on**, after: click at 280,213
+**The screen it ended on**, after: click at 160,198
 
 <img src="final.png" width="512" alt="what the watch face shows: the final screen">

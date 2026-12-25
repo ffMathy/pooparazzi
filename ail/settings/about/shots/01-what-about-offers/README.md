@@ -1,6 +1,6 @@
 # About · what about offers
 
-✅ **Holds.** On a new install, Settings › About reads "Pooparazzi" and "Version 0.1.0". Its rows follow in the stated order: "Introduction" ("How to use Pooparazzi, step by step"), "Privacy policy" ("What is stored, where, and your rights"), "Download my data" ("The whole log and the babies' names as a ZIP file"), "Import data" ("Merge a downloaded ZIP file into the log") and "Font licences" ("Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1").
+✅ **Holds.** On a new install, Settings › About reads "Pooparazzi" and "Version 0.1.0". Its rows then read, in order: "Introduction" ("How to use Pooparazzi, step by step"), "Privacy policy" ("What is stored, where, and your rights"), "Download my data" ("The whole log and the babies' names as a ZIP file"), "Import data" ("Merge a downloaded ZIP file into the log") and "Font licences" ("Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And its rows read "Introduction" ("How to use Pooparazzi, step by step"), "Priva
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged
+- a fresh US install with nothing logged, the baby setup and introduction skipped
 
 **Steps** (5)
 
