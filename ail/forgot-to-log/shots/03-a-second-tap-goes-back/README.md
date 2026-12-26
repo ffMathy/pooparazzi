@@ -1,6 +1,6 @@
 # ForgotToLog · a second tap goes back
 
-✅ **Holds.** After tapping Expected twice, the Feed sheet's time reads "4:29 AM" (the time now) with no "was", and the "Expected 4:00 AM" chip is outlined with its clock icon, not filled or checked, so it is not picked.
+✅ **Holds.** After the second tap on Expected, the Feed sheet's time reads "9:55 AM" (the time now) with no "was", and the "Expected 9:25 AM" chip is outlined with its clock icon, with no fill or check, so it is not picked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ Then the sheet's time is the time now again, with no "was", and Expected is not 
 
 **Test data**
 
-- food logged 3 days ago at 03:00 and 03:30
-- food logged 2 days ago at 03:00, 03:30 and 04:00
-- food logged 1 day ago at 03:00, 03:30 and 04:00
-- food logged 60 minutes ago (3:29 AM, with the time now 4:29 AM)
+- Food logged at 8:30, 9:00 and 9:30 on each of the two days before today (Fri 25 and Thu 24 Dec)
+- Food logged at 8:30 and 9:00 on the day before those (Wed 23 Dec)
+- Food logged an hour ago today (8:55 AM, with the phone's time at 9:55 AM)
 
 **Steps** (4)
 

@@ -7,10 +7,10 @@
       "file": "01-the-same-diaper-again-within-five-second/final.png",
       "doc": "01-the-same-diaper-again-within-five-second/README.md",
       "ok": true,
-      "why": "After the second pee was saved (second Diaper tap about 4.25 s after the first), the notice read \"Pee\" over \"Already logged at 4:26 AM\", the first change's time, in place of Today. About two seconds later, on the stepped clock, the notice is gone and Today is back in its place, still counting 1 pee; the last diaper still reads Pee, 4:26 AM.",
+      "why": "Saving a second pee, with Diaper tapped again within five seconds of the first tap, showed the notice \"Pee\" over \"Already logged at 9:51 AM\" (the first change's time) in Today's place. It was still there about 1.7 s later and gone by about 2.55 s (the clock steps 0.85 s at a time). Today is now back in its place, still counting 1 pee, with the last diaper Pee at 9:51 AM.",
       "data": [
-        "a pee saved from the Diaper sheet at 4:26 AM",
-        "a second pee saved from the Diaper sheet, with Diaper tapped again about 4.25 s after the first tap, refused as a repeat"
+        "a pee saved from the Diaper sheet at 9:51 AM",
+        "a second pee saved from the Diaper sheet, opened again within five seconds of the first tap (its sheet read 9:52 AM), refused as a repeat"
       ],
       "steps": [
         {
@@ -26,27 +26,27 @@
           "file": "01-the-same-diaper-again-within-five-second/step-03.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-the-same-diaper-again-within-five-second/step-04.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "wait 1 s",
           "file": "01-the-same-diaper-again-within-five-second/step-05.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-the-same-diaper-again-within-five-second/step-06.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-the-same-diaper-again-within-five-second/step-07.png"
         },
         {
-          "action": "click at 234,647",
+          "action": "wait 1 s",
           "file": "01-the-same-diaper-again-within-five-second/step-08.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "wait 1 s",
           "file": "01-the-same-diaper-again-within-five-second/step-09.png"
         },
         {

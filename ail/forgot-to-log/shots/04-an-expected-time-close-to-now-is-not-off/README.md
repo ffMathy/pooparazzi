@@ -1,6 +1,6 @@
 # ForgotToLog · an expected time close to now is not offered
 
-✅ **Holds.** With the same week logged and Food logged 30 minutes ago ("4:00 AM · Food", now 4:30 AM), the Feed sheet shows 4:30 AM, the nudges −15m, −10m, −5m and +5m, and directly below them Breast, Bottle, Food and Just the time. There is no "Expected" chip anywhere on the sheet.
+✅ **Holds.** With the same week logged and Food logged 30 minutes ago (Lamp: "Last fed 30m, 9:26 AM · Food", now 9:56 AM), the Feed sheet shows the time 9:56 AM, the nudges −15m, −10m, −5m and +5m, and directly under them Breast, Bottle, Food and Just the time. No "Expected" chip is offered.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,11 +15,10 @@ Then the sheet offers no Expected
 
 **Test data**
 
-- typed “food 3d 03:00; food 3d 03:30; food 2d 0…”
-- Feeds (Food) three days ago at 03:00 and 03:30
-- Feeds (Food) two days ago at 03:00, 03:30 and 04:00
-- Feeds (Food) yesterday at 03:00, 03:30 and 04:00
-- Food logged 30 minutes ago, at 4:00 AM with the phone's time at 4:30 AM
+- typed “food 1d 08:30; food 1d 09:00; food 1d 0…”
+- Food feeds at 08:30, 09:00 and 09:30 on each of the two days before today (Fri 25 and Thu 24 Dec)
+- Food feeds at 08:30 and 09:00 three days ago (Wed 23 Dec)
+- Food logged 30 minutes ago, at 9:26 AM today (Sat 26 Dec, now 9:56 AM)
 
 **Steps** (5)
 
@@ -28,14 +27,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “food 3d 03:00; food 3d 03:30; food 2d 0…” at 620,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “food 3d 03:00; food 3d 03:30; food 2d 0…” at 620,496">
+2. after: type “food 1d 08:30; food 1d 09:00; food 1d 0…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “food 1d 08:30; food 1d 09:00; food 1d 0…” at 630,496">
 
-3. after: click at 957,498<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 957,498">
+3. after: click at 957,497<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 957,497">
 
-4. after: type “food 3d 03:00; food 3d 03:30; food 2d 0…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “food 3d 03:00; food 3d 03:30; food 2d 0…”">
+4. after: type “food 1d 08:30; food 1d 09:00; food 1d 0…” at 630,496<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “food 1d 08:30; food 1d 09:00; food 1d 0…” at 630,496">
 
 5. after: click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">

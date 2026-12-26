@@ -1,6 +1,6 @@
 # ForgotToLog · without a week to go on there is no Expected
 
-✅ **Holds.** On a fresh install with only Food logged an hour ago (3:30 AM, now 4:30 AM), tapping Feed opened the sheet "Feed 4:30 AM" with the nudges −15m, −10m, −5m, +5m followed directly by Breast, Bottle, Food and Just the time. No "Expected" chip is shown under the nudges or anywhere else on the sheet, and none appeared in the 3 seconds watched.
+✅ **Holds.** On a fresh install with only Food logged an hour ago (Logged: food Sat 26 Dec 08:56, Lamp 1h 00m), tapping Feed opened the Feed sheet at 9:56 AM. Under the nudges −15m, −10m, −5m, +5m come Breast, Bottle, Food and Just the time directly; no "Expected" chip is shown, and none appeared over the 3 seconds watched.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the sheet offers no Expected
 **Test data**
 
 - typed “food 1h”
-- a fresh US install with no week of logs, and one Food logged an hour ago (Sat 26 Dec 03:30, now 04:30)
+- a fresh US install with a single log: Food an hour ago (8:56 AM, now 9:56 AM), no sample week
 
 **Steps** (10)
 
@@ -31,8 +31,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 956,497<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,497">
 
-4. after: type “food 1h” at 630,496<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “food 1h” at 630,496">
+4. after: type “food 1h”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “food 1h”">
 
 5. 👁 watched, 3.1 s after click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.1 s after click at 359,712">
