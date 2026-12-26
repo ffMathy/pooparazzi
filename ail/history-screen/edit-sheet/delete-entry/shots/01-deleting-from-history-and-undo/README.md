@@ -1,6 +1,6 @@
 # DeleteEntry · deleting from History, and Undo
 
-✅ **Holds.** Tapping Delete closed the edit sheet, removed the sleep row from History and showed the note "Sleep deleted" with Undo. After tapping Undo, History lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM, under Yesterday again, and the day's sleep total reads 1h 00m.
+✅ **Holds.** After tapping Delete the edit sheet closed, the sleep row was gone from Yesterday, and the note at the bottom read "Sleep deleted" with Undo. After tapping Undo, History lists "Sleep · 1h 00m", 1:00 PM – 2:00 PM, under Yesterday again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And tapping Undo lists "Sleep · 1h 00m" again
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install
+- a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged through the Logs box on a fresh US phone
 
 **Steps** (18)
 
@@ -26,23 +26,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 1d 13:00 to 1d 14:00” at 600,489<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 600,489">
+2. after: type “sleep 1d 13:00 to 1d 14:00” at 620,489<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 620,489">
 
 3. after: click at 956,498<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
 
-4. after: type “sleep 1d 13:00 to 1d 14:00” at 600,489<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 1d 13:00 to 1d 14:00” at 600,489">
+4. after: type “sleep 1d 13:00 to 1d 14:00” at 620,489<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 1d 13:00 to 1d 14:00” at 620,489">
 
 5. after: click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
 
-6. after: click at 204,27<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
+6. after: click at 204,26<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
 
-7. after: click at 36,79<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 36,79">
+7. after: click at 36,78<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 36,78">
 
 8. after: click at 159,298<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 159,298">
