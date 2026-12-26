@@ -1,6 +1,6 @@
 # WatchLogged · undo takes a watch log back
 
-✅ **Holds.** After tapping Undo on Logged for the food feed ("Food at 5:32 AM", past its first second), the watch showed Undone reading "Undone". With the clock held at 0.85 s a step, Undone was still up until the next step carried it past about a second and a half, then Main came back by itself, its Feed row reading "No feeds yet" (spoken "Feed. No feeds yet").
+✅ **Holds.** Tapping Undo on the food feed's Logged, after its first second, showed Undone reading "Undone". It still showed 0.85 s later, and by the second step (1.7 s, the first step past 1.5 s) Main was back with the Feed row reading "No feeds yet".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And a second and a half later Main is back, the Feed row reading "No feeds yet"
 
 **Test data**
 
-- a watch reset with New watch, so it had no logs
-- a food feed logged on the watch at 5:32 AM, then taken back with Undo
+- a new watch with no logs
+- a food feed logged on the watch at 11:17 AM, then undone
 
-**Steps** (20)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,57 +32,39 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
-4. after: click at 840,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 840,712">
+4. 👁 watched, 0.5 s after click at 227,484<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.5 s after click at 227,484">
 
-5. after: click at 950,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 950,712">
+5. 👁 watched, 0.9 s after click at 227,484<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.9 s after click at 227,484">
 
-6. 👁 watched, 0.4 s after click at 227,508<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.4 s after click at 227,508">
+6. 👁 watched, 1.3 s after click at 227,484<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.3 s after click at 227,484">
 
-7. 👁 watched, 0.7 s after click at 227,508<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.7 s after click at 227,508">
+7. after: click at 227,484<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 227,484">
 
-8. 👁 watched, 1 s after click at 227,508<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click at 227,508">
+8. after: click at 841,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 841,712">
 
-9. 👁 watched, 1.2 s after click at 227,508<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.2 s after click at 227,508">
+9. after: click at 572,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 572,712">
 
-10. 👁 watched, 1.5 s after click at 227,508<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click at 227,508">
+10. after: click at 841,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 841,712">
 
-11. 👁 watched, 1.8 s after click at 227,508<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.8 s after click at 227,508">
+11. after: click at 952,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 952,712">
 
-12. 👁 watched, 2.1 s after click at 227,508<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 227,508">
+12. after: click at 952,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 952,712">
 
-13. 👁 watched, 2.5 s after click at 227,508<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.5 s after click at 227,508">
+13. after: click at 952,712<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 952,712">
 
-14. 👁 watched, 2.8 s after click at 227,508<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.8 s after click at 227,508">
+14. after: click at 240,508<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 240,508">
 
-15. 👁 watched, click at 950,712<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, click at 950,712">
-
-16. 👁 watched, 0.4 s after click at 950,712<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.4 s after click at 950,712">
-
-17. 👁 watched, 0.6 s after click at 950,712<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.6 s after click at 950,712">
-
-18. 👁 watched, 1 s after click at 950,712<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1 s after click at 950,712">
-
-19. 👁 watched, 1.3 s after click at 950,712<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.3 s after click at 950,712">
-
-20. 👁 watched, 1.6 s after click at 950,712<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.6 s after click at 950,712">
-
-**The screen it ended on**, after: click at 227,508
+**The screen it ended on**, after: click at 952,712
 
 <img src="final.png" width="512" alt="undo takes a watch log back: the final screen">

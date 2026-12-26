@@ -1,6 +1,6 @@
 # WatchLogged · logged says the log is kept on the watch
 
-✅ **Holds.** After the plain diaper was saved with the phone out of reach, Logged read "Diaper at 5:41 AM" and the screen reader list spoke its sync icon as "Saved on watch · will sync" (image).
+✅ **Holds.** After the plain diaper change was saved with the phone out of reach, Logged read "Diaper at 11:26 AM" and the screen reader panel listed its sync icon as "Saved on watch · will sync" (image), as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ Then Logged's sync icon is spoken "Saved on watch · will sync"
 **Test data**
 
 - a new watch with the phone set out of reach
-- a food feed logged on the watch at 5:41 AM, about ten seconds before the diaper
-- a plain diaper change logged on the watch at 5:41 AM
+- a food feed logged on the watch at 11:25 AM, about ten seconds before the diaper
+- a plain diaper change (nothing checked) logged on the watch at 11:26 AM
 
 **Steps** (13)
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 572,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
-3. after: click at 690,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 690,712">
+3. after: click at 689,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 689,712">
 
 4. after: click at 227,271<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,271">
