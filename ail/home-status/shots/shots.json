@@ -7,13 +7,13 @@
       "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
       "ok": true,
-      "why": "On a fresh install with the first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.",
+      "why": "On a new install with the first run skipped, Home's top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.",
       "data": [
-        "a new US install with no logs, its first-run setup and welcome tour skipped"
+        "a new US install with no logs, its baby page and welcome tour skipped"
       ],
       "steps": [
         {
-          "action": "click at 956,498",
+          "action": "click at 957,498",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
         },
         {
@@ -46,8 +46,34 @@
           "watched": true
         },
         {
+          "action": "1.1 s after click at 160,429",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,429",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-09.png",
+          "watched": true
+        },
+        {
           "action": "click at 288,23",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-08.png"
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 288,23",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 288,23",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 288,23",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-13.png",
+          "watched": true
         }
       ]
     }

@@ -1,6 +1,6 @@
 # HomeStatus · a new install has nothing to show yet
 
-✅ **Holds.** On a fresh install with the first run skipped, the top bar reads "Baby" with History, Statistics and Settings; the Lamp reads "Last fed" over "–" and "No feeds yet"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.
+✅ **Holds.** On a new install with the first run skipped, Home's top bar reads "Baby" with History, Statistics and Settings; the Lamp reads "Last fed" over "–" and "No feeds yet"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,17 +18,17 @@ And Feed, Diaper and Start sleep have no forecast line
 
 **Test data**
 
-- a new US install with no logs, its first-run setup and welcome tour skipped
+- a new US install with no logs, its baby page and welcome tour skipped
 
-**Steps** (8)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 956,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 956,498">
+2. after: click at 957,498<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 957,498">
 
 3. 👁 watched, 2.1 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
@@ -45,9 +45,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, click at 160,429<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 160,429">
 
-8. after: click at 359,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
+8. 👁 watched, 1.1 s after click at 160,429<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 160,429">
 
-**The screen it ended on**, after: click at 288,23
+9. 👁 watched, 2.1 s after click at 160,429<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 160,429">
+
+10. 👁 watched, click at 288,23<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 288,23">
+
+11. 👁 watched, 1.1 s after click at 288,23<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 288,23">
+
+12. 👁 watched, 2.1 s after click at 288,23<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 288,23">
+
+13. 👁 watched, 3.1 s after click at 288,23<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after click at 288,23">
+
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="a new install has nothing to show yet: the final screen">
