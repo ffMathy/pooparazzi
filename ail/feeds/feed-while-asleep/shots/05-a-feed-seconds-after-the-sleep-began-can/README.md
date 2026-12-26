@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed seconds after the sleep began cancels it
 
-✅ **Holds.** After tapping Food on the Feed sheet nudged back 20 minutes to 10:43 PM (the sleep's own start minute), Home's sleep button reads "Start sleep", there is no "Awake" row (only "Last fed 21m, 10:43 PM · Food"; the screen reader list has none either), and Today shows 1 feed with sleep "&lt;1m".
+✅ **Holds.** After Food was tapped on the Feed sheet nudged back 20 minutes to 3:52 AM (the sleep's start minute), Home shows the sleep button "Start sleep", no "Awake" row (only "Last fed 20m, 3:52 AM · Food"), and Today reads 1 feed, 0 pee, 0 poop and "&lt;1m" sleep. The screen reader list agrees: "less than a minute sleep" and "Start sleep · button", with no Awake entry.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sleep is gone: the sleep button reads "Start sleep", Home shows no "Awa
 
 **Test data**
 
-- a running sleep started 20 minutes ago (Fri 25 Dec 22:43), logged through the New: US box as 'sleep 20m to now'
-- a Food feed at 10:43 PM, from the Feed sheet opened at 11:03 PM and nudged -15m and -5m
+- a running sleep started 20 minutes ago, at 3:52 AM (logged with "sleep 20m to now" on a new US install)
+- a Food feed at 3:52 AM, from the Feed sheet opened at 4:12 AM and nudged back 15 and then 5 minutes
 
 **Steps** (6)
 

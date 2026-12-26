@@ -1,6 +1,6 @@
 # FeedWhileAsleep · saving the feed ends the sleep
 
-✅ **Holds.** After tapping Food with the sheet nudged back 10 minutes, Home reads "Awake" 11m · 10:52 PM, the same time as the feed ("10:52 PM · Food"). The sleep button reads "Start sleep", and Today counts "10m" sleep, from the 10:42 PM start to the 10:52 PM feed.
+✅ **Holds.** After tapping Food at the nudged time 4:01 AM, Home reads "Awake" with "10m · 4:01 AM", the same time as the feed ("4:01 AM · Food"). The sleep button reads "Start sleep", and Today shows "10m" sleep, from 3:51 to 4:01 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And Today counts the sleep from its start to the feed in clock minutes ("10m", o
 
 **Test data**
 
-- a running sleep started 20 minutes ago, at 10:42 PM (logged with "sleep 20m to now")
-- a Food feed at 10:52 PM, nudged back 10 minutes on the Feed sheet
+- a running sleep started 20 minutes ago, at 3:51 AM (now 4:11 AM)
+- a Food feed nudged back 10 minutes, logged at 4:01 AM
 
 **Steps** (3)
 
@@ -26,12 +26,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 85,553<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 85,553">
+2. after: click at 85,552<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 85,552">
 
 3. after: click at 124,348<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 124,348">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click at 159,576
 
 <img src="final.png" width="512" alt="saving the feed ends the sleep: the final screen">

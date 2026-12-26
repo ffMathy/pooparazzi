@@ -1,6 +1,6 @@
 # RepeatFeed · the same feed again within five seconds
 
-✅ **Holds.** After the second Feed and Food taps, made within 5 s of the first on the stepped clock, the notice read "Food" over "Already logged at 10:59 PM", the first feed's time. It still showed one 0.85 s step later and was gone after the next step, about two seconds after it appeared. Today is back and reads 1 feed, with the last feed at 10:59 PM, Food.
+✅ **Holds.** Tapping Feed again about 3.4-4.3 s of phone time after the first Feed tap, then Food, showed the notice "Food" over "Already logged at 4:07 AM" (the first feed's time) in place of Today. After stepping the clock about 2 s the notice is gone, and Today is back and still counts 1 feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a Food feed logged from the Feed sheet at 10:59 PM on a fresh app
-- a second Food logged from a Feed sheet opened about 4 steps (3.4 s) after the first tap on Feed, refused as a repeat
+- one Food feed logged from the Feed sheet at 4:07 AM
+- a repeat Food feed from a sheet opened within 5 s of the first, refused as already logged
 
 **Steps** (8)
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 160,429<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: wait 2 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 2 s">
 
 4. after: click at 710,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
