@@ -1,6 +1,6 @@
 # RepeatDiaper · the same diaper again within five seconds
 
-✅ **Holds.** After the second pee was saved (second Diaper tap about 3 steps of 0.85 s after the first, within 5 s), the notice in Today's place read "Pee" over "Already logged at 5:18 PM", the first change's time. About two seconds of phone time later the notice is gone and Today is back in its place, still counting 1 pee (0 feeds, 1 pee, 0 poop).
+✅ **Holds.** Saving a second pee about 3.3 s of phone time after the first tap on Diaper showed the notice "Pee" over "Already logged at 10:02 PM" (the first change's time) in Today's place. About 2 s later the notice is gone and Today is back in its place, reading 0 feeds, 1 pee, 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And two seconds later the notice is gone, and Today is back in its place, still 
 
 **Test data**
 
-- a pee saved from the Diaper sheet at 5:18 PM on a fresh install with no other logs
-- a second pee saved from the Diaper sheet, with Diaper tapped again within 5 s of the first tap (phone clock stepped 0.85 s per action), refused as a repeat
+- a pee saved from the Diaper sheet at 10:02 PM
+- a second pee saved from the Diaper sheet within five seconds of the first tap on Diaper, refused as a repeat
 
-**Steps** (16)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,41 +35,29 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 710,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
 
-5. after: wait 1 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
+5. after: click at 710,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 710,712">
 
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+6. after: click at 830,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+7. after: click at 87,566<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 87,566">
 
-8. after: wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
+8. after: click at 233,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 233,647">
 
-9. after: wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
+9. after: click at 830,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 830,712">
 
-10. after: wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+10. after: click at 830,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
 
-11. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click at 830,712">
+11. after: click at 830,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 830,712">
 
-12. 👁 watched, 1.1 s after click at 830,712<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 830,712">
-
-13. 👁 watched, click at 830,712<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 830,712">
-
-14. 👁 watched, 0.6 s after click at 830,712<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.6 s after click at 830,712">
-
-15. 👁 watched, 1.2 s after click at 830,712<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.2 s after click at 830,712">
-
-16. 👁 watched, 1.6 s after click at 830,712<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.6 s after click at 830,712">
+12. after: click at 830,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 830,712">
 
 **The screen it ended on**, after: click at 830,712
 
