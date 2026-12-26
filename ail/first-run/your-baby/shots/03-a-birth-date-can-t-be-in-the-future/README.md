@@ -1,6 +1,6 @@
 # YourBaby · a birth date can't be in the future
 
-✅ **Holds.** The picker opened from Your baby was titled "Birth date" and showed the current month, December 2026, with today (26) circled and later days greyed. Tapping tomorrow (27) selected nothing: it still said "Current selection: None". After Cancel the picker closed and the pill still reads "Add birth date".
+✅ **Holds.** The picker opened from Your baby was titled "Birth date" and showed the current month, December 2026, with today (26) circled. Tapping tomorrow (27) selected nothing. After Cancel, the pill on Your baby still reads "Add birth date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the pill still reads "Add birth date"
 
 **Test data**
 
-- a new install (US) on Your baby, with no name typed and no birth date picked
+- nothing typed or made beyond what the steps below show
 
 **Steps** (3)
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 359,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
-3. after: click at 83,204<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 83,204">
+3. after: click at 84,204<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 84,204">
 
 **The screen it ended on**, after: click at 216,438
 

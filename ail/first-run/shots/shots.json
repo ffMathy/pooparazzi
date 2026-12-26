@@ -7,63 +7,67 @@
       "file": "01-a-new-install-starts-with-your-baby/final.png",
       "doc": "01-a-new-install-starts-with-your-baby/README.md",
       "ok": true,
-      "why": "After a fresh install with nothing logged, the app opened on \"Your baby\" (Name, Add birth date, Continue, Skip for now), not Home. It was the first screen seen, from 1.1 s after the install through 10.1 s, and no account or backup question showed before it or on it.",
+      "why": "After New: US (a fresh install with nothing logged), the app shows \"Your baby\" with the Name field, \"Add birth date\", \"Continue\" and \"Skip for now\", not Home. It was the only screen seen from 1.1 s to 10.1 s after the click, and no account, sign-in or backup question appeared before it or on it.",
       "data": [
-        "a fresh install on a US phone with nothing logged"
+        "a fresh US install with nothing logged (New: US, Logs box empty, \"+ a week\" and \"+ backup\" off)"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 494,712",
           "file": "01-a-new-install-starts-with-your-baby/step-01.png"
         },
         {
-          "action": "1.1 s after click at 359,712",
-          "file": "01-a-new-install-starts-with-your-baby/step-02.png",
-          "watched": true
+          "action": "click at 359,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-02.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
+          "action": "1.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-03.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "2.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-04.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 359,712",
+          "action": "3.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-05.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click at 359,712",
+          "action": "4.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-06.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "5.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-07.png",
           "watched": true
         },
         {
-          "action": "7.1 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-08.png",
           "watched": true
         },
         {
-          "action": "8.1 s after click at 359,712",
+          "action": "7.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-09.png",
           "watched": true
         },
         {
-          "action": "9.1 s after click at 359,712",
+          "action": "8.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-10.png",
           "watched": true
         },
         {
-          "action": "10.1 s after click at 359,712",
+          "action": "9.1 s after click at 359,712",
           "file": "01-a-new-install-starts-with-your-baby/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after click at 359,712",
+          "file": "01-a-new-install-starts-with-your-baby/step-12.png",
           "watched": true
         }
       ]
@@ -74,14 +78,15 @@
       "file": "02-deleting-the-last-entry-doesn-t-start-ov/final.png",
       "doc": "02-deleting-the-last-entry-doesn-t-start-ov/README.md",
       "ok": true,
-      "why": "After deleting the only entry (yesterday's 1:00 PM – 2:00 PM sleep), History stays on \"Yesterday · Fri 25 Dec\" with \"Nothing logged on this day.\", and the receipt \"Sleep deleted\" with \"Undo\" shows. Neither \"Your baby\" nor the introduction appeared on any of the 8 watched screens or on the screen now.",
+      "why": "After deleting yesterday's only sleep, History stays open on \"Yesterday · Fri 25 Dec\" with \"Nothing logged on this day.\", and the message \"Sleep deleted\" with Undo shows. Neither \"Your baby\" nor the introduction appeared on any of the screens watched for 5 s after the delete, nor on the screen now.",
       "data": [
         "typed “sleep 1d 13:00 to 1d 14:00”",
-        "a new US install with an unnamed baby and one sleep logged yesterday, Fri 25 Dec 13:00 to 14:00, as its only entry (then deleted from History)"
+        "a new US install with an unnamed baby, never asked about the baby",
+        "one sleep logged yesterday, Fri 25 Dec 13:00 to 14:00, then deleted from History"
       ],
       "steps": [
         {
-          "action": "type “sleep 1d 13:00 to 1d 14:00” at 630,490",
+          "action": "type “sleep 1d 13:00 to 1d 14:00” at 630,496",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-01.png"
         },
         {
@@ -89,90 +94,75 @@
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "2.2 s after click at 359,712",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-03.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "4.1 s after click at 359,712",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-04.png",
           "watched": true
         },
         {
-          "action": "click at 204,27",
+          "action": "6.1 s after click at 359,712",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-05.png",
           "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-06.png"
+          "action": "8.1 s after click at 359,712",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 36,78",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-07.png"
+          "action": "click at 204,27",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-07.png",
+          "watched": true
         },
         {
-          "action": "click at 160,298",
+          "action": "click at 36,79",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-08.png"
         },
         {
-          "action": "0.6 s after click at 160,298",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-09.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-09.png"
         },
         {
-          "action": "1.1 s after click at 160,298",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-10.png",
-          "watched": true
+          "action": "click at 263,59",
+          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-10.png"
         },
         {
-          "action": "1.6 s after click at 160,298",
+          "action": "0.8 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 263,59",
+          "action": "1.5 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-12.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 263,59",
+          "action": "2.2 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-13.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 263,59",
+          "action": "2.9 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-14.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 263,59",
+          "action": "3.6 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-15.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 263,59",
+          "action": "4.3 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-16.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 263,59",
+          "action": "5 s after click at 263,59",
           "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 263,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 263,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 263,59",
-          "file": "02-deleting-the-last-entry-doesn-t-start-ov/step-20.png",
           "watched": true
         }
       ]
@@ -183,9 +173,9 @@
       "file": "03-skipping-both-ends-on-home/final.png",
       "doc": "03-skipping-both-ends-on-home/README.md",
       "ok": true,
-      "why": "After \"Skip for now\" on Your baby and Skip on the introduction, Home shows with its top bar reading \"Baby\" (unnamed), and Last fed shows \"–\" with \"No feeds yet\"; Today counts 0 feeds, 0 pee, 0 poop, and no sleep is running (the button reads \"Start sleep\"). Today's sleep total reads \"<1m\" rather than 0, which the scenario doesn't mention.",
+      "why": "After \"Skip for now\" on Your baby and Skip on the introduction, Home shows with its top bar reading \"Baby\" (unnamed). Last fed shows \"–\" and \"No feeds yet\"; Today shows 0 feeds, 0 pee, 0 poop and \"<1m\" sleep, with the button still offering \"Start sleep\", so no entry appears as logged.",
       "data": [
-        "a new US install with nothing logged and an unnamed baby"
+        "a new US install with an empty Logs box: nothing logged, baby unnamed"
       ],
       "steps": [
         {
@@ -193,53 +183,27 @@
           "file": "03-skipping-both-ends-on-home/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 358,712",
           "file": "03-skipping-both-ends-on-home/step-02.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
+          "action": "3.1 s after click at 358,712",
           "file": "03-skipping-both-ends-on-home/step-03.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 359,712",
+          "action": "6.1 s after click at 358,712",
           "file": "03-skipping-both-ends-on-home/step-04.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "click at 160,429",
           "file": "03-skipping-both-ends-on-home/step-05.png",
           "watched": true
         },
         {
-          "action": "8.1 s after click at 359,712",
-          "file": "03-skipping-both-ends-on-home/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,429",
-          "file": "03-skipping-both-ends-on-home/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "03-skipping-both-ends-on-home/step-08.png",
-          "watched": true
-        },
-        {
           "action": "click at 288,23",
-          "file": "03-skipping-both-ends-on-home/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "03-skipping-both-ends-on-home/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 288,23",
-          "file": "03-skipping-both-ends-on-home/step-11.png",
-          "watched": true
+          "file": "03-skipping-both-ends-on-home/step-06.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # WatchOngoing · tapping the ongoing activity opens main
 
-✅ **Holds.** With a sleep running and the app left on Diaper, tapping the Ongoing Activity on the watch face opened the app on Main (title "Asleep 1m", the Feed row "No feeds yet", the Diaper row "No diapers yet"), not Diaper, and its sleep edge button reads "Woke up" with 1m below it.
+✅ **Holds.** With a sleep running and the app left on Diaper, tapping the Ongoing Activity on the watch face opened Main, not Diaper: it shows "Asleep &lt;1m", the Feed row ("No feeds yet"), the Diaper row ("No diapers yet") and the sleep edge button reading "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Main, its sleep edge button reading "Woke up"
 
 **Test data**
 
-- a sleep started on the watch at 6:51 AM, still running, with no feeds or diapers logged
+- a sleep started on the watch at 12:29 PM, still running
 
 **Steps** (7)
 
@@ -33,14 +33,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 227,250<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,250">
 
-5. after: click at 76,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 76,712">
+5. after: click at 75,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 75,712">
 
 6. after: click at 227,376<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 227,376">
 
-7. after: click at 225,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 225,712">
+7. after: click at 227,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 227,712">
 
 **The screen it ended on**, after: click at 227,456
 
