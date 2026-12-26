@@ -6,11 +6,11 @@
       "dir": "01-starting-a-sleep",
       "file": "01-starting-a-sleep/final.png",
       "doc": "01-starting-a-sleep/README.md",
-      "ok": true,
-      "why": "After one tap on Start sleep, the receipt reads \"Sleep started\" over \"4:37 PM\" with Undo beside it. It offers −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and tapping it changed nothing: the time stayed 4:37 PM with no \"was\". The sleep button, covered by the receipt, is read by the screen reader list as \"Woke up, end sleep · Asleep since 4:37 PM\". The Lamp reads \"Asleep\", \"just now\", 4:37 PM.",
+      "ok": false,
+      "why": "Start sleep worked in only 1 of 3 tries. Twice, with the baby awake on Home (once after a fresh install, once after going to History and back), one tap on Start sleep showed the button's ripple, but no receipt opened and the button still read \"Start sleep\"; the second time I watched 10 screens after the tap. The spec says the receipt reads \"Sleep started\" and the button now reads \"Woke up\". On the third try, after another fresh install, every Then held: \"Sleep started\" over 9:20 PM with Undo, −15m, −10m, −5m and +5m (dimmed, read as \"5 minutes later, button, disabled\"), Edit and Done, the button read as \"Woke up\", and the Lamp showing \"Asleep\", \"just now\", 9:20 PM. That time Android's notification permission prompt opened over the receipt and I tapped Allow. I don't know why the first two taps did nothing.",
       "data": [
-        "a freshly installed app (New: US) with onboarding skipped and no logs, so the baby was awake on Home",
-        "one sleep started at 4:37 PM by tapping Start sleep"
+        "a fresh US install with the onboarding and tour skipped, no logs added, baby awake: two taps on Start sleep that started nothing",
+        "a second fresh US install set up the same way: a sleep started at 9:20 PM, still running"
       ],
       "steps": [
         {
@@ -18,55 +18,220 @@
           "file": "01-starting-a-sleep/step-01.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "01-starting-a-sleep/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-starting-a-sleep/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 160,429",
-          "file": "01-starting-a-sleep/step-02.png"
+          "file": "01-starting-a-sleep/step-04.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "01-starting-a-sleep/step-03.png"
+          "file": "01-starting-a-sleep/step-05.png"
         },
         {
           "action": "click at 160,641",
-          "file": "01-starting-a-sleep/step-04.png"
+          "file": "01-starting-a-sleep/step-06.png"
         },
         {
           "action": "1.1 s after click at 160,641",
-          "file": "01-starting-a-sleep/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,641",
-          "file": "01-starting-a-sleep/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,378",
           "file": "01-starting-a-sleep/step-07.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 159,378",
+          "action": "2.1 s after click at 160,641",
           "file": "01-starting-a-sleep/step-08.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,378",
+          "action": "click at 204,27",
           "file": "01-starting-a-sleep/step-09.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 159,378",
+          "action": "1.1 s after click at 204,27",
           "file": "01-starting-a-sleep/step-10.png",
           "watched": true
         },
         {
-          "action": "scroll down at 600,130",
+          "action": "click at 26,27",
           "file": "01-starting-a-sleep/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 267,592",
-          "file": "01-starting-a-sleep/step-12.png"
+          "action": "1.2 s after click at 26,27",
+          "file": "01-starting-a-sleep/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,641",
+          "file": "01-starting-a-sleep/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.9 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "3.7 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-starting-a-sleep/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 359,712",
+          "file": "01-starting-a-sleep/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-starting-a-sleep/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-starting-a-sleep/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-starting-a-sleep/step-27.png"
+        },
+        {
+          "action": "1.2 s after click at 288,23",
+          "file": "01-starting-a-sleep/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 288,23",
+          "file": "01-starting-a-sleep/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,641",
+          "file": "01-starting-a-sleep/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "4.6 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,378",
+          "file": "01-starting-a-sleep/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 159,378",
+          "file": "01-starting-a-sleep/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,378",
+          "file": "01-starting-a-sleep/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 159,378",
+          "file": "01-starting-a-sleep/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 620,120",
+          "file": "01-starting-a-sleep/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "scroll up at 620,120",
+          "file": "01-starting-a-sleep/step-45.png"
         }
       ]
     },
@@ -76,18 +241,39 @@
       "file": "02-nudging-the-start-earlier/final.png",
       "doc": "02-nudging-the-start-earlier/README.md",
       "ok": true,
-      "why": "After tapping −15m and then −5m, the receipt \"Sleep started\" reads \"4:17 PM · was 4:37 PM\", which is 20 minutes earlier followed by \"was\" and the time now. The Lamp reads \"Asleep\", \"20m\", since 4:17 PM.",
+      "why": "After tapping −15m and then −5m on a sleep started at 9:21 PM, the receipt's time line reads \"9:01 PM · was 9:21 PM\" (20 minutes earlier, then \"was\" and the original time), and the Lamp reads \"Asleep\", \"20m\", since 9:01 PM.",
       "data": [
-        "a sleep started at 4:37 PM, moved back to 4:17 PM with the −15m and −5m nudges"
+        "a fresh install (US region) with onboarding skipped and the baby awake",
+        "a sleep started at 9:21 PM, nudged to 9:01 PM with −15m and −5m"
       ],
       "steps": [
         {
-          "action": "click at 52,592",
+          "action": "click at 359,712",
           "file": "02-nudging-the-start-earlier/step-01.png"
         },
         {
-          "action": "click at 195,592",
+          "action": "click at 160,429",
           "file": "02-nudging-the-start-earlier/step-02.png"
+        },
+        {
+          "action": "click at 289,23",
+          "file": "02-nudging-the-start-earlier/step-03.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "02-nudging-the-start-earlier/step-04.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "02-nudging-the-start-earlier/step-05.png"
+        },
+        {
+          "action": "click at 52,592",
+          "file": "02-nudging-the-start-earlier/step-06.png"
+        },
+        {
+          "action": "click at 195,592",
+          "file": "02-nudging-the-start-earlier/step-07.png"
         }
       ]
     },
@@ -97,10 +283,10 @@
       "file": "03-done-keeps-the-sleep-running/final.png",
       "doc": "03-done-keeps-the-sleep-running/README.md",
       "ok": true,
-      "why": "After tapping Done on the \"Sleep started\" receipt (4:38 PM), the receipt closed and Home shows with no sheet or scrim. The sleep button still reads \"Woke up\", and the Lamp reads \"Asleep\", \"just now\", 4:38 PM.",
+      "why": "After one tap on Done the receipt is gone and Home shows with no sheet or scrim. The sleep button still reads \"Woke up\" (TalkBack: \"Woke up, end sleep · Asleep since 9:22 PM\"), and the Lamp reads \"Asleep\", \"just now\", 9:22 PM.",
       "data": [
-        "a fresh US install with no logs, onboarding skipped",
-        "a sleep started now (4:38 PM) by tapping Start sleep on Home"
+        "a fresh US install with onboarding skipped and no earlier logs",
+        "a sleep started now (9:22 PM) with Start sleep on Home"
       ],
       "steps": [
         {
@@ -108,24 +294,69 @@
           "file": "03-done-keeps-the-sleep-running/step-01.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "03-done-keeps-the-sleep-running/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "03-done-keeps-the-sleep-running/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 160,429",
-          "file": "03-done-keeps-the-sleep-running/step-02.png"
+          "file": "03-done-keeps-the-sleep-running/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "03-done-keeps-the-sleep-running/step-05.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "03-done-keeps-the-sleep-running/step-03.png"
+          "file": "03-done-keeps-the-sleep-running/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 288,23",
+          "file": "03-done-keeps-the-sleep-running/step-07.png",
+          "watched": true
         },
         {
           "action": "click at 160,641",
-          "file": "03-done-keeps-the-sleep-running/step-04.png"
+          "file": "03-done-keeps-the-sleep-running/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "03-done-keeps-the-sleep-running/step-09.png",
+          "watched": true
         },
         {
           "action": "click at 159,378",
-          "file": "03-done-keeps-the-sleep-running/step-05.png"
+          "file": "03-done-keeps-the-sleep-running/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,378",
+          "file": "03-done-keeps-the-sleep-running/step-11.png",
+          "watched": true
         },
         {
           "action": "click at 234,647",
-          "file": "03-done-keeps-the-sleep-running/step-06.png"
+          "file": "03-done-keeps-the-sleep-running/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 234,647",
+          "file": "03-done-keeps-the-sleep-running/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 234,647",
+          "file": "03-done-keeps-the-sleep-running/step-14.png",
+          "watched": true
         }
       ]
     },
@@ -135,10 +366,10 @@
       "file": "04-undoing-a-sleep-start/final.png",
       "doc": "04-undoing-a-sleep-start/README.md",
       "ok": true,
-      "why": "After tapping Undo on the \"Sleep started\" receipt, the receipt closed, the notice read \"Undone\" and the sleep button read \"Start sleep\" again. The notice was still there 2.1 s after the tap and gone at 2.6 s, with Today back in its place.",
+      "why": "After tapping Undo on the receipt \"Sleep started\" (9:22 PM), the receipt closed, the notice \"Undone\" showed in place of Today, and the sleep button read \"Start sleep\" again. The notice was still shown 2.1 s after the tap and was gone by 2.5 s, with Today back in its place.",
       "data": [
-        "a freshly installed US app with onboarding skipped and no logs",
-        "a sleep started now (4:38 PM) with Start sleep, then undone"
+        "a fresh install (New: US), onboarding skipped, with no logs",
+        "a sleep started at 9:22 PM with Start sleep, then undone from its receipt"
       ],
       "steps": [
         {
@@ -154,7 +385,7 @@
           "file": "04-undoing-a-sleep-start/step-03.png"
         },
         {
-          "action": "click at 160,641",
+          "action": "wait 1.5 s",
           "file": "04-undoing-a-sleep-start/step-04.png"
         },
         {
@@ -191,7 +422,7 @@
           "watched": true
         },
         {
-          "action": "2.6 s after click at 264,540",
+          "action": "2.5 s after click at 264,540",
           "file": "04-undoing-a-sleep-start/step-12.png",
           "watched": true
         },
@@ -223,9 +454,9 @@
       "file": "05-edit-opens-the-sleep/final.png",
       "doc": "05-edit-opens-the-sleep/README.md",
       "ok": true,
-      "why": "After tapping Edit, the receipt closed and the \"Edit sleep\" sheet opened. Fell asleep shows Today, 4:39 PM, the time the sleep was started, with Duration <1m, and Woke up reads \"Still asleep\".",
+      "why": "After one tap on Edit the receipt is gone and the \"Edit sleep\" sheet is open: Fell asleep reads Today 9:23 PM, the time the sleep was started (Duration <1m), and Woke up reads \"Still asleep\".",
       "data": [
-        "a running sleep started now (4:39 PM) by tapping Start sleep on Home"
+        "a running sleep started now (9:23 PM) by tapping Start sleep on Home"
       ],
       "steps": [
         {

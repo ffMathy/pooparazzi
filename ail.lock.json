@@ -359,7 +359,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "600c79e731c087a7812d99a7ca6dbca6c593c5b448efa55b3239d2e209fecff1"
+      "key": "e0e11d0e834d6fb471e58d7ec1ebd9e2db36916d814a9600c3c88c01b6b6eb53"
     },
     "PoopDetails": {
       "key": "4cf77765be6cb9d1c059260171be81071a8aab91b765ad5eb103f3966636285f",
@@ -452,7 +452,7 @@
       ]
     },
     "Sleep": {
-      "key": "a93c8ff84073df9d9d6cd58a3a6da544ee44f744c8bff6286bbd52abdc4e2363",
+      "key": "866720149a9815bcca7438786203fdcf976a3b111aa46c12eb16a8b043da19b9",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]

@@ -1,6 +1,6 @@
 # StartSleep · edit opens the sleep
 
-✅ **Holds.** After tapping Edit, the receipt closed and the "Edit sleep" sheet opened. Fell asleep shows Today, 4:39 PM, the time the sleep was started, with Duration &lt;1m, and Woke up reads "Still asleep".
+✅ **Holds.** After one tap on Edit the receipt is gone and the "Edit sleep" sheet is open: Fell asleep reads Today 9:23 PM, the time the sleep was started (Duration &lt;1m), and Woke up reads "Still asleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the receipt closes and "Edit sleep" opens, with Fell asleep at the time now
 
 **Test data**
 
-- a running sleep started now (4:39 PM) by tapping Start sleep on Home
+- a running sleep started now (9:23 PM) by tapping Start sleep on Home
 
 **Steps** (2)
 
