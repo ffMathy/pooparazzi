@@ -1,6 +1,6 @@
 # EditSheet · Cancel keeps the entry as it was
 
-✅ **Holds.** After Fell asleep was nudged −5m and Cancel was tapped once, the edit sheet closed and yesterday's row in History still reads "Sleep · 1h 00m" over "1:00 PM – 2:00 PM".
+✅ **Holds.** With Fell asleep nudged to 12:55 PM (was 1:00 PM), tapping Cancel closed the Edit sleep sheet. History on yesterday (Fri 25 Dec) shows the row still reading "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", and the sleep total is still 1h 00m.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sheet closes and the row still reads "Sleep · 1h 00m" over "1:00 PM �
 
 **Test data**
 
-- a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install
-- Fell asleep nudged −5m in the edit sheet, not saved
+- a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged with New: US
+- an unsaved −5m nudge on Fell asleep (12:55 PM), discarded with Cancel
 
 **Steps** (6)
 
