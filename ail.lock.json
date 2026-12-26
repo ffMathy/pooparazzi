@@ -112,7 +112,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "2680ccbba3e8bfa452411717e9935797f3c456210196eee2d149c34dfebea8d2",
+      "key": "64d349682030f4950f21b0f460102d073999f5de50b1af5647ae591c98fdb1a2",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -525,7 +525,7 @@
       ]
     },
     "TimeShift": {
-      "key": "9050c79208522fc7f663bbe04b0d6b2bf4ad61bb59d62261aaeeb09ce75c9b77"
+      "key": "603fa0bc96edb5c737093d702b4a062083f0bd09a57eb14ce91e3ba04a2b6557"
     },
     "Timing": {
       "key": "92eee4e9a1870c923dee8249ea6e3aac08dbbebabf068371a3fa46195e0aa4d7"
@@ -563,7 +563,7 @@
       ]
     },
     "Watch": {
-      "key": "e142930de9a8595606d8f2aef487fbd4bafd5b28ed5acc1036ccd8d508d28d55",
+      "key": "5573c69b08cbda3ca55a355f17be26262f221d4a567241eb6c20f44385062ef3",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",

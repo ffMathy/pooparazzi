@@ -1,6 +1,6 @@
 # Watch · main shows how long since the last feed and diaper
 
-✅ **Holds.** Back on Main at 8:40, the Feed row reads "1m" after the history icon, spoken "Feed. Last feed, food, 1 minute ago, at 8:39 PM"; the Diaper row reads "just now" after the history icon, spoken "Diaper. Last diaper, pee, just now, at 8:40 PM"; the title line reads "Pee just now", spoken "Last diaper, pee, just now".
+✅ **Holds.** Back on Main at 12:25, the Feed row reads "just now" after the history icon, spoken "Feed. Last feed, food, just now, at 12:25 AM". The Diaper row reads "just now" after the history icon, spoken "Diaper. Last diaper, pee, just now, at 12:25 AM". The title line reads "Pee just now", spoken "Last diaper, pee, just now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And the title line is the last diaper, spoken "Last diaper, pee, just now"
 
 **Test data**
 
-- a food feed logged on the watch at 8:39 PM
-- a pee diaper logged on the watch at 8:40 PM
+- a food feed logged on the watch at 12:25 AM
+- a pee diaper logged on the watch at 12:25 AM, after the feed
 
 **Steps** (12)
 
@@ -27,20 +27,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1.5 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
+2. after: click at 227,271<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 227,271">
 
 3. after: click at 227,484<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,484">
 
-4. after: wait 3 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 3 s">
+4. after: click at 227,250<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,250">
 
-5. after: click at 227,376<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,376">
+5. after: click at 75,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 75,712">
 
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+6. after: click at 227,376<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 227,376">
 
 7. after: click at 133,254<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 133,254">
