@@ -1,6 +1,6 @@
 # BackupConsent · agreeing starts the backup
 
-✅ **Holds.** After tapping "I agree" once on the consent screen and finishing the first run, Settings › Family lists "parent@example.com" with "You · Started the family". Settings › Account reads "parent@example.com, Backed up · 2:54 AM", so the app reports a completed backup for the family on the Firebase emulators, which were emptied at the new install. The backend's documents were not viewed directly; the family there is judged from what the app shows.
+✅ **Holds.** After tapping "I agree" on the consent screen and finishing the first run, Settings › Family lists "parent@example.com" with "You · Started the family". Settings › Account reads "parent@example.com", "Backed up · 7:46 AM", so the app reports a completed backup for that account and its family. The backend's documents themselves were not viewed; this is judged from what the app shows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then the backend holds a family for parent@example.com, and after the first run 
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with + backup on (Firebase emulators emptied)
-- an account parent@example.com, signed in on the Welcome through the emailed sign-in link
-- the first run finished with "Skip for now" on Your baby and Skip on the tour
+- a new US install with the backup build on the emptied Firebase emulators
+- an account parent@example.com, signed in on the Welcome through the emailed link
+- the family created for parent@example.com by tapping "I agree", with no baby details given (Your baby and the tour skipped)
 
 **Steps** (11)
 
@@ -45,17 +45,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 159,118<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,118">
 
-8. after: click at 160,554<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,554">
+8. after: click at 159,554<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,554">
 
-9. after: click at 160,429<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 160,429">
+9. after: click at 159,429<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 159,429">
 
 10. after: click at 288,23<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 288,23">
 
-11. after: click at 289,27<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 289,27">
+11. after: click at 289,26<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 289,26">
 
 **The screen it ended on**, after: wait 1.5 s
 
