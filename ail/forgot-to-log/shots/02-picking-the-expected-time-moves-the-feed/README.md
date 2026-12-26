@@ -1,6 +1,6 @@
 # ForgotToLog · picking the expected time moves the feed there
 
-✅ **Holds.** After tapping Expected, the Feed sheet's time read "3:05 PM · was 3:34 PM" and the "Expected 3:05 PM" chip was picked (filled, with a check). After tapping Food, the Lamp reads "Last fed", 29 m, "3:05 PM · Food", which is the expected time, 30 minutes after the 2:35 PM feed.
+✅ **Holds.** After tapping Expected, the sheet's time read "4:50 PM · was 5:21 PM" and the Expected 4:50 PM chip was filled with a check. After tapping Food, the sheet closed and the Lamp reads "Last fed", 31 m, "4:50 PM · Food", which is the expected time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,36 +16,21 @@ And the Lamp reads "Last fed" at the expected time, with "Food"
 
 **Test data**
 
-- Food logged at 14:30, 15:00 and 15:30 on each of the two days before today
-- Food logged at 14:30 and 15:00 three days ago
-- Food logged today at 14:35, about an hour before the phone's time of 3:34 PM
-- Food logged through the Feed sheet at the expected time, 3:05 PM
+- Food logged at 16:00 and 16:30 three days ago
+- Food logged at 16:00, 16:30 and 17:00 on each of the two days before today
+- Food logged an hour ago today (4:20 PM)
+- Food logged through the Feed sheet at the expected time, 4:50 PM
 
-**Steps** (7)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 265,441<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 265,441">
+2. after: click at 98,372<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 98,372">
 
-3. after: click at 85,552<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 85,552">
-
-4. after: click at 98,372<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 98,372">
-
-5. 👁 watched, 1.1 s after click at 160,576<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 160,576">
-
-6. 👁 watched, 2.1 s after click at 160,576<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after click at 160,576">
-
-7. 👁 watched, 3.1 s after click at 160,576<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click at 160,576">
-
-**The screen it ended on**, after: click at 160,576
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="picking the expected time moves the feed there: the final screen">

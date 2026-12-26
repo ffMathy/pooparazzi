@@ -1,6 +1,6 @@
 # HomeStatus · a new install has nothing to show yet
 
-✅ **Holds.** On a new install with the first run skipped, the top bar reads "Baby" with History, Statistics and Settings; the Lamp reads "Last fed" over "–" and "No feeds yet"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep; and Feed, Diaper and Start sleep show only their labels, with no forecast line.
+✅ **Holds.** On a new install with the first run skipped, the top bar reads "Baby" with History, Statistics and Settings; the Lamp reads "Last fed" over "–" and "No feeds yet"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line (the screen reader list confirms the same).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
