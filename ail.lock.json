@@ -637,7 +637,7 @@
       ]
     },
     "WatchSleep": {
-      "key": "0b40d82448d418438ee335f0fc090c055431e775939b593190b63f4171291441",
+      "key": "8e152159bf55250bfc9c83631b0b335e8747e71154ddff7737df1760a8a47ddf",
       "tests": [
         "starting a sleep on the watch",
         "a second tap within two seconds changes nothing on the watch",
@@ -657,7 +657,7 @@
       ]
     },
     "WatchTime": {
-      "key": "762a54a4965a271e9045dd59a9b0f03493499c6d5e2abc1b8f7556757f696391",
+      "key": "e99c725d1482f40c606f36d55841b8453095c346e827699e39ca54862a363c3f",
       "tests": [
         "moving a feed's time",
         "moving a feed's time back ten minutes",
