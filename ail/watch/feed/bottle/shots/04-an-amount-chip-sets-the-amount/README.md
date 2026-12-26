@@ -1,6 +1,6 @@
 # WatchBottle · an amount chip sets the amount
 
-✅ **Holds.** From Bottle with "No amount", tapping the 3 fl oz chip chose it and the amount read "3 fl oz". One tap on + then made the amount read "3.5 fl oz" (spoken "Amount, 3.5 fl oz"), and none of the chips 2, 3 and 4 fl oz is chosen: all are plain dark, with no border or check.
+✅ **Holds.** From "No amount", one tap on the 3 fl oz chip chose it and the amount read "3 fl oz" (seen on the screen before the step up). After one tap on +, the amount reads "3.5 fl oz" (spoken "Amount, 3.5 fl oz") and none of the 2, 3 and 4 fl oz chips is chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 75,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 75,712">
+2. after: click at 76,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
 
 3. after: click at 227,376<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,376">
@@ -37,8 +37,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: scroll down at 227,300<br>
    <img src="step-05.png" width="512" alt="step 5: after: scroll down at 227,300">
 
-6. after: click at 227,378<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 227,378">
+6. after: click at 227,380<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 227,380">
 
 **The screen it ended on**, after: click at 361,286
 

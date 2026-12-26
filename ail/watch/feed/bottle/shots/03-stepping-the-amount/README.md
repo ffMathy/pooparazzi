@@ -1,6 +1,6 @@
 # WatchBottle · stepping the amount
 
-✅ **Holds.** From "No amount", one tap on + made the amount read "0.5 fl oz", spoken "Amount, 0.5 fl oz". Stepped up to "10 fl oz", the screen reader lists "0.5 fl oz more · button, disabled", and a further tap on + left the amount at "10 fl oz".
+✅ **Holds.** From "No amount", one tap on + made the amount read "0.5 fl oz", spoken "Amount, 0.5 fl oz". Stepped up to "10 fl oz", the screen reader lists "0.5 fl oz more · button, disabled", and another tap on + left the amount at "10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
