@@ -1,6 +1,6 @@
 # RepeatFeed · another type within five seconds is a feed of its own
 
-✅ **Holds.** With Food logged (Today counted 1 feed), Feed was tapped again about 3.4 s of phone time after the first Feed tap, then Just the time. On every watched screen after the sheet closed, and on the screen now, Today is in its place with no "Already logged at" notice, and it counts "2 feeds"; the screen reader list also says "Today: 2 feeds" and has no notice.
+✅ **Holds.** After Food was logged, Feed was tapped again about 3.4 s of phone time after the first Feed tap, and Just the time was tapped. No notice shows: the Today row is in its place, and the screen reader list has no "Already logged at" line. Today reads "2 feeds" ("Today: 2 feeds, 0 pee, 0 poop").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,11 +15,11 @@ Then no notice shows, and Today counts 2 feeds
 
 **Test data**
 
-- a fresh install (New: US) with onboarding skipped and the clock stepped at 0.85 s per action
-- a Food feed logged from the Feed sheet at 9:35 AM
-- a Just the time feed logged at 9:35 AM, from a Feed sheet opened about 3.4 s after the first
+- a fresh US install with onboarding and the welcome tour skipped, and no feeds logged
+- a Food feed logged from the Feed sheet at 3:11 PM
+- a Just the time feed logged from a Feed sheet opened about 3.4 s of phone time after the first Feed tap, with the clock stepped at 0.85 s per action
 
-**Steps** (18)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,45 +38,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 710,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 710,712">
 
-6. after: wait 1 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
+6. after: wait 0.7 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 0.7 s">
 
-7. after: wait 1 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
+7. after: wait 0.7 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 0.7 s">
 
-8. after: wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
+8. after: wait 0.7 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 0.7 s">
 
-9. 👁 watched, 0.6 s after click at 85,553<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 85,553">
+9. after: wait 0.7 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 0.7 s">
 
-10. 👁 watched, 1.1 s after click at 85,553<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 85,553">
-
-11. 👁 watched, 1.6 s after click at 85,553<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click at 85,553">
-
-12. 👁 watched, click at 159,641<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 159,641">
-
-13. 👁 watched, 0.6 s after click at 159,641<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 159,641">
-
-14. 👁 watched, 1.1 s after click at 159,641<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 159,641">
-
-15. 👁 watched, 1.6 s after click at 159,641<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click at 159,641">
-
-16. 👁 watched, 2.1 s after click at 159,641<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.1 s after click at 159,641">
-
-17. 👁 watched, 2.6 s after click at 159,641<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.6 s after click at 159,641">
-
-18. 👁 watched, 3.1 s after click at 159,641<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 3.1 s after click at 159,641">
-
-**The screen it ended on**, after: click at 85,553
+**The screen it ended on**, after: wait 0.7 s
 
 <img src="final.png" width="512" alt="another type within five seconds is a feed of its own: the final screen">

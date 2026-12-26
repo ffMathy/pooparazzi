@@ -1,6 +1,6 @@
 # RepeatFeed · the same feed again within five seconds
 
-✅ **Holds.** After Feed was tapped again within five seconds of the first tap and Food was chosen, the notice read "Food" over "Already logged at 9:33 AM", the first feed's time, in place of Today. It was still shown about 1.7 s later and gone on the next step, at about 2.55 s of phone time. Today is back and still counts 1 feed.
+✅ **Holds.** After the second Food tap, made within five seconds of the first tap on Feed, the notice in place of Today read "Food" over "Already logged at 3:09 PM", the first feed's time. It was still there one 0.85 s step later. After the next step, about two seconds after it appeared, the notice is gone and Today is back, counting 1 feed (the screen reader also says "Today: 1 feed"), with the last feed still 3:09 PM · Food.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a Food feed logged from the Feed sheet at 9:33 AM
-- a second Food tapped on a Feed sheet opened about 3.4 s of phone time after the first tap on Feed, refused as a repeat
+- a Food feed logged from the Feed sheet at 3:09 PM on a newly installed app with no earlier feeds
+- a second Food tap from the Feed sheet, opened within five seconds of the first, which was refused as a repeat
 
 **Steps** (9)
 
@@ -36,20 +36,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 710,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: wait 1 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click at 830,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click at 830,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
 
-8. after: wait 1.5 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
+8. after: click at 160,576<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 160,576">
 
-9. after: wait 1.5 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
+9. after: click at 830,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 830,712">
 
 **The screen it ended on**, after: click at 830,712
 

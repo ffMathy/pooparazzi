@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · going back logs nothing
 
-✅ **Holds.** With the Feed sheet open, pressing Back closed it: Home is shown with no sheet, the Lamp still reads "No feeds yet", and Today shows 0 feeds.
+✅ **Holds.** After pressing Back once with the Feed sheet open, the sheet closed and Home is shown. The Lamp still reads "No feeds yet" and Today shows 0 feeds, so nothing was logged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,6 +24,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: click at 54,712
+**The screen it ended on**, after: click at 53,712
 
 <img src="final.png" width="512" alt="going back logs nothing: the final screen">
