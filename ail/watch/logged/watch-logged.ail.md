@@ -80,7 +80,7 @@ node WatchLogged : flow   level: 2-experience
       pee and for pee + poop on its split circle, poop.strong), not diaper.strong; the title in wear.titleLarge color.text with the time
       in the event's colour (feed.strong, diaper.text, sleep.text) on a pill of watch.surface.container, radius.watch.pill,
       after the clock icon; a second line in wear.bodyMedium color.text.dim; the sync icon in color.text.dim, centred under the
-      pill, where the top edge of Undo covers its lower part, so only its top shows; Undo as a
+      pill, clear above Undo; under a second line it sits lower, where the top edge of Undo may cover its lower part; Undo as a
       size.edge.small edge button in watch.surface.container with the undo icon and "Undo" in wear.labelMedium color.text;
       where the time can be changed (every receipt but "Sleep cancelled"), a crown hint at 3 o'clock, beside the crown, just inside the bezel: a short 2dp track in color.outline
       at 55 % opacity (full in ambient) along the edge with a small chevron at each end in the same, and a 4dp thumb in the time's colour that swings up and down
