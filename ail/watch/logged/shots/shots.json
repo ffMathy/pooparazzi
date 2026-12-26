@@ -7,195 +7,177 @@
       "file": "01-logged-closes-after-five-seconds/final.png",
       "doc": "01-logged-closes-after-five-seconds/README.md",
       "ok": true,
-      "why": "With nothing touched after logging, Logged still read \"Food at 8:46 PM\" on the watched screens at 4.6 s and 5.1 s after the tap, its bezel arc nearly drained. At 5.6 s Main was back with the Feed row reading \"just now\" at 8:46, and it turned to \"1m\" when the clock reached 8:47.",
+      "why": "With nothing tapped on the watch after logging, Logged still read \"Food at 12:41 AM\" about 4.2 s after it appeared (app clock stepped 0.85 s at a time, about 45° of the bezel arc left). At about 5.1 s the arc was gone and Logged was closing, and on the next step Main was back alone with the Feed row reading \"just now\" at 12:41, the feed's own minute.",
       "data": [
-        "an earlier food feed logged on the watch at 8:44 PM",
-        "a food feed logged on the watch at 8:46 PM, with the clock in real time and the phone in reach"
+        "a food feed logged on the watch at 12:41 AM, with no diapers or sleep logged and the phone in reach"
       ],
       "steps": [
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "01-logged-closes-after-five-seconds/step-01.png"
         },
         {
-          "action": "click at 840,712",
+          "action": "click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-02.png"
         },
         {
-          "action": "click at 227,484",
-          "file": "01-logged-closes-after-five-seconds/step-03.png"
+          "action": "0.6 s after click at 200,484",
+          "file": "01-logged-closes-after-five-seconds/step-03.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 227,484",
+          "action": "1.1 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-04.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,484",
+          "action": "1.6 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-05.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,484",
+          "action": "2.1 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,484",
+          "action": "2.6 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-07.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,484",
+          "action": "3.1 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-08.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,484",
+          "action": "3.6 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-09.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 227,484",
+          "action": "4.1 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-10.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 227,484",
+          "action": "4.6 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-11.png",
           "watched": true
         },
         {
-          "action": "4.6 s after click at 227,484",
+          "action": "5.1 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-12.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click at 227,484",
+          "action": "5.6 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-13.png",
           "watched": true
         },
         {
-          "action": "5.6 s after click at 227,484",
+          "action": "6.1 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-14.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 227,484",
+          "action": "6.6 s after click at 200,484",
           "file": "01-logged-closes-after-five-seconds/step-15.png",
           "watched": true
         },
         {
-          "action": "6.6 s after click at 227,484",
+          "action": "click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-16.png",
           "watched": true
         },
         {
-          "action": "7.1 s after click at 227,484",
+          "action": "0.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-17.png",
           "watched": true
         },
         {
-          "action": "7.6 s after click at 227,484",
+          "action": "1.1 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-18.png",
           "watched": true
         },
         {
-          "action": "click at 952,712",
+          "action": "click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-19.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click at 952,712",
+          "action": "0.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-20.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
+          "action": "1.1 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-21.png",
           "watched": true
         },
         {
-          "action": "click at 227,271",
-          "file": "01-logged-closes-after-five-seconds/step-22.png"
+          "action": "click at 950,712",
+          "file": "01-logged-closes-after-five-seconds/step-22.png",
+          "watched": true
         },
         {
-          "action": "click at 227,484",
-          "file": "01-logged-closes-after-five-seconds/step-23.png"
+          "action": "0.6 s after click at 950,712",
+          "file": "01-logged-closes-after-five-seconds/step-23.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 227,484",
+          "action": "1.1 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-24.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,484",
+          "action": "1.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-25.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,484",
+          "action": "click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-26.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,484",
+          "action": "0.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-27.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,484",
+          "action": "1.1 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-28.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,484",
+          "action": "1.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-29.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 227,484",
+          "action": "click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-30.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 227,484",
+          "action": "0.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-31.png",
           "watched": true
         },
         {
-          "action": "4.6 s after click at 227,484",
+          "action": "1.1 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-32.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click at 227,484",
+          "action": "1.6 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-33.png",
           "watched": true
         },
         {
-          "action": "5.6 s after click at 227,484",
+          "action": "2.1 s after click at 950,712",
           "file": "01-logged-closes-after-five-seconds/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 227,484",
-          "file": "01-logged-closes-after-five-seconds/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "6.6 s after click at 227,484",
-          "file": "01-logged-closes-after-five-seconds/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "7.1 s after click at 227,484",
-          "file": "01-logged-closes-after-five-seconds/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "7.6 s after click at 227,484",
-          "file": "01-logged-closes-after-five-seconds/step-38.png",
           "watched": true
         }
       ]
@@ -206,26 +188,22 @@
       "file": "02-logged-ignores-taps-for-its-first-second/final.png",
       "doc": "02-logged-ignores-taps-for-its-first-second/README.md",
       "ok": true,
-      "why": "In Logged's first second the reader panel marked Dismiss, the time and Undo as disabled. Tapping the background and then Undo did nothing: Logged stayed, still reading \"Food at 8:47 PM\" with \"Synced with phone · 8:47 PM\", and no \"Undone\" appeared, so the feed is kept. Now that the first second has passed, the reader panel lists \"Food at 8:47 PM · button\" and \"Undo · button\" without disabled, so both can be tapped.",
+      "why": "In Logged's first second, Dismiss, \"Food at 12:41 AM\" and Undo were all read as \"button, disabled\". Tapping the background and then Undo at once changed nothing: Logged stayed, still reading \"Food at 12:41 AM\" and \"Synced with phone · 12:41 AM\", with no \"Undone\", so the feed is kept. Now that the first second is over, the time and Undo are read as plain \"button\", no longer disabled, so they can be tapped.",
       "data": [
-        "a food feed logged on the watch at 8:47 PM, with the test clock set to 0.85 s a step"
+        "a food feed logged on the watch at 12:41 AM, with the phone in reach"
       ],
       "steps": [
         {
-          "action": "click at 227,271",
+          "action": "wait 0.5 s",
           "file": "02-logged-ignores-taps-for-its-first-second/step-01.png"
         },
         {
-          "action": "click at 840,712",
+          "action": "wait 0.1 s",
           "file": "02-logged-ignores-taps-for-its-first-second/step-02.png"
         },
         {
-          "action": "wait 0.3 s",
-          "file": "02-logged-ignores-taps-for-its-first-second/step-03.png"
-        },
-        {
           "action": "click at 227,508",
-          "file": "02-logged-ignores-taps-for-its-first-second/step-04.png"
+          "file": "02-logged-ignores-taps-for-its-first-second/step-03.png"
         }
       ]
     },
@@ -235,26 +213,126 @@
       "file": "03-tapping-the-background-closes-logged/final.png",
       "doc": "03-tapping-the-background-closes-logged/README.md",
       "ok": true,
-      "why": "After one tap on the background of Logged (\"Food at 8:47 PM\"), past its first second and before its five-second timeout, Main is back: the Feed row reads \"just now\" (spoken \"Last feed, food, just now, at 8:47 PM\") with the clock at 8:47, above the Diaper row and the Start sleep button.",
+      "why": "With Logged (\"Food at 12:46 AM\") past its first second (Dismiss and Undo enabled, bezel arc still mostly full), tapping the background at the top closed it. Main is back with the title 12:46, and the Feed row reads \"just now\" (spoken \"Feed. Last feed, food, just now, at 12:46 AM\"), above \"No diapers yet\" and \"Start sleep\".",
       "data": [
-        "a food feed logged on the watch at 8:47 PM"
+        "a new watch with no earlier logs",
+        "a food feed logged on the watch at 12:46 AM"
       ],
       "steps": [
         {
-          "action": "click at 950,712",
+          "action": "click at 572,712",
           "file": "03-tapping-the-background-closes-logged/step-01.png"
         },
         {
-          "action": "click at 950,712",
+          "action": "click at 227,271",
           "file": "03-tapping-the-background-closes-logged/step-02.png"
         },
         {
-          "action": "click at 950,712",
+          "action": "click at 227,484",
           "file": "03-tapping-the-background-closes-logged/step-03.png"
         },
         {
-          "action": "click at 335,225",
+          "action": "click at 340,235",
           "file": "03-tapping-the-background-closes-logged/step-04.png"
+        },
+        {
+          "action": "0.6 s after click at 340,235",
+          "file": "03-tapping-the-background-closes-logged/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 340,235",
+          "file": "03-tapping-the-background-closes-logged/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 340,235",
+          "file": "03-tapping-the-background-closes-logged/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 75,712",
+          "file": "03-tapping-the-background-closes-logged/step-08.png"
+        },
+        {
+          "action": "click at 572,712",
+          "file": "03-tapping-the-background-closes-logged/step-09.png"
+        },
+        {
+          "action": "click at 227,271",
+          "file": "03-tapping-the-background-closes-logged/step-10.png"
+        },
+        {
+          "action": "click at 227,484",
+          "file": "03-tapping-the-background-closes-logged/step-11.png"
+        },
+        {
+          "action": "0.5 s after click at 227,484",
+          "file": "03-tapping-the-background-closes-logged/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click at 227,484",
+          "file": "03-tapping-the-background-closes-logged/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 227,484",
+          "file": "03-tapping-the-background-closes-logged/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 840,712",
+          "file": "03-tapping-the-background-closes-logged/step-15.png"
+        },
+        {
+          "action": "click at 572,712",
+          "file": "03-tapping-the-background-closes-logged/step-16.png"
+        },
+        {
+          "action": "click at 840,712",
+          "file": "03-tapping-the-background-closes-logged/step-17.png"
+        },
+        {
+          "action": "click at 227,271",
+          "file": "03-tapping-the-background-closes-logged/step-18.png"
+        },
+        {
+          "action": "click at 227,484",
+          "file": "03-tapping-the-background-closes-logged/step-19.png"
+        },
+        {
+          "action": "click at 950,712",
+          "file": "03-tapping-the-background-closes-logged/step-20.png"
+        },
+        {
+          "action": "click at 227,150",
+          "file": "03-tapping-the-background-closes-logged/step-21.png"
+        },
+        {
+          "action": "0.4 s after click at 227,150",
+          "file": "03-tapping-the-background-closes-logged/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 227,150",
+          "file": "03-tapping-the-background-closes-logged/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 227,150",
+          "file": "03-tapping-the-background-closes-logged/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 227,150",
+          "file": "03-tapping-the-background-closes-logged/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 227,150",
+          "file": "03-tapping-the-background-closes-logged/step-26.png",
+          "watched": true
         }
       ]
     },
@@ -264,11 +342,10 @@
       "file": "04-undo-takes-a-watch-log-back/final.png",
       "doc": "04-undo-takes-a-watch-log-back/README.md",
       "ok": true,
-      "why": "After Undo was tapped once on Logged (Food at 8:49 PM, Undo enabled after its first second), the screen showed the undo icon over \"Undone\", and the screen reader read \"Undone\". With the app's clock stepped on past a second and a half, Main came back by itself, its Feed row reading \"No feeds yet\" (spoken \"Feed. No feeds yet\").",
+      "why": "After tapping Undo on the food feed's Logged (past its first second, Undo enabled), Undone showed the undo icon and read \"Undone\". After stepping the app clock on (0.85 s a step, consistent with about a second and a half), Main came back by itself with the Feed row reading \"No feeds yet\".",
       "data": [
-        "a new watch with no feeds, made with New watch",
-        "a food feed logged on the watch at 8:49 PM, then undone",
-        "the preview's clock set to 0.85 s a step, to hold Logged and Undone long enough to act on and see"
+        "a new watch with no logs",
+        "a food feed logged on the watch, then taken back with Undo"
       ],
       "steps": [
         {
@@ -284,22 +361,22 @@
           "file": "04-undo-takes-a-watch-log-back/step-03.png"
         },
         {
-          "action": "0.5 s after click at 227,484",
+          "action": "0.6 s after click at 227,484",
           "file": "04-undo-takes-a-watch-log-back/step-04.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click at 227,484",
+          "action": "1.1 s after click at 227,484",
           "file": "04-undo-takes-a-watch-log-back/step-05.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 227,484",
+          "action": "1.6 s after click at 227,484",
           "file": "04-undo-takes-a-watch-log-back/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
+          "action": "click at 841,712",
           "file": "04-undo-takes-a-watch-log-back/step-07.png"
         },
         {
@@ -307,15 +384,15 @@
           "file": "04-undo-takes-a-watch-log-back/step-08.png"
         },
         {
-          "action": "click at 227,271",
+          "action": "click at 841,712",
           "file": "04-undo-takes-a-watch-log-back/step-09.png"
         },
         {
-          "action": "click at 840,712",
+          "action": "click at 227,271",
           "file": "04-undo-takes-a-watch-log-back/step-10.png"
         },
         {
-          "action": "wait 0.5 s",
+          "action": "click at 227,484",
           "file": "04-undo-takes-a-watch-log-back/step-11.png"
         },
         {
@@ -323,82 +400,108 @@
           "file": "04-undo-takes-a-watch-log-back/step-12.png"
         },
         {
-          "action": "click at 227,508",
+          "action": "click at 950,712",
           "file": "04-undo-takes-a-watch-log-back/step-13.png"
         },
         {
-          "action": "0.4 s after click at 227,508",
-          "file": "04-undo-takes-a-watch-log-back/step-14.png",
-          "watched": true
+          "action": "wait 0.5 s",
+          "file": "04-undo-takes-a-watch-log-back/step-14.png"
         },
         {
-          "action": "0.7 s after click at 227,508",
-          "file": "04-undo-takes-a-watch-log-back/step-15.png",
-          "watched": true
+          "action": "wait 0.5 s",
+          "file": "04-undo-takes-a-watch-log-back/step-15.png"
         },
         {
-          "action": "1 s after click at 227,508",
-          "file": "04-undo-takes-a-watch-log-back/step-16.png",
-          "watched": true
+          "action": "click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-16.png"
         },
         {
-          "action": "1.3 s after click at 227,508",
+          "action": "0.4 s after click at 950,712",
           "file": "04-undo-takes-a-watch-log-back/step-17.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click at 227,508",
+          "action": "0.7 s after click at 950,712",
           "file": "04-undo-takes-a-watch-log-back/step-18.png",
           "watched": true
         },
         {
-          "action": "1.8 s after click at 227,508",
-          "file": "04-undo-takes-a-watch-log-back/step-19.png",
-          "watched": true
+          "action": "click at 227,508",
+          "file": "04-undo-takes-a-watch-log-back/step-19.png"
         },
         {
-          "action": "2.1 s after click at 227,508",
+          "action": "0.4 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-20.png",
           "watched": true
         },
         {
-          "action": "2.4 s after click at 227,508",
+          "action": "0.7 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-21.png",
           "watched": true
         },
         {
-          "action": "2.8 s after click at 227,508",
+          "action": "1 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-22.png",
           "watched": true
         },
         {
-          "action": "click at 950,712",
+          "action": "1.3 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-23.png",
           "watched": true
         },
         {
-          "action": "0.4 s after click at 950,712",
+          "action": "1.6 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-24.png",
           "watched": true
         },
         {
-          "action": "0.8 s after click at 950,712",
+          "action": "1.9 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-25.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 950,712",
+          "action": "2.2 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-26.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 950,712",
+          "action": "2.5 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-27.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 950,712",
+          "action": "2.7 s after click at 227,508",
           "file": "04-undo-takes-a-watch-log-back/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "0.4 s after click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-undo-takes-a-watch-log-back/step-34.png",
           "watched": true
         }
       ]
@@ -409,217 +512,59 @@
       "file": "05-undoing-a-wake-up-resumes-the-sleep/final.png",
       "doc": "05-undoing-a-wake-up-resumes-the-sleep/README.md",
       "ok": true,
-      "why": "After Undo on Logged (\"Woke up at 8:51 PM\", slept 10m), Undone showed and then Main shows the sleep running again: the title reads \"Asleep 13m\", spoken \"since 8:41 PM\", which matches the clock at 8:54 (the original start is kept; 3 minutes passed while the test clock was stepped). The sleep edge button reads \"Woke up\".",
+      "why": "After one tap on Undo on the Logged that read \"Woke up at 12:48 AM / Slept 10m\", Undone showed and then Main came back with the sleep running again: the title reads \"Asleep 10m\" (spoken \"Asleep, 10 minutes, since 12:38 AM\") at 12:48, and the sleep edge button reads \"Woke up\" with 10m.",
       "data": [
-        "a sleep started on the watch at 8:51 PM, its start moved back to 8:41 PM on Time so it was 10 minutes old",
-        "that sleep ended with Woke up at 8:51 PM, then taken back with Undo"
+        "a sleep started on the watch at 12:48 AM, its start moved back 10 minutes to 12:38 AM on Time",
+        "that sleep ended with Woke up at 12:48 AM (slept 10m), then taken back with Undo"
       ],
       "steps": [
         {
-          "action": "wait 0.5 s",
+          "action": "wait 1 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-02.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-03.png"
         },
         {
-          "action": "drag from 900,712 to 560,712",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-04.png"
         },
         {
-          "action": "click at 840,712",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-05.png"
         },
         {
-          "action": "click at 227,494",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-06.png"
         },
         {
-          "action": "click at 227,382",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-07.png"
         },
         {
-          "action": "click at 155,324",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-08.png"
         },
         {
-          "action": "click at 155,324",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-09.png"
         },
         {
-          "action": "click at 227,508",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-10.png"
         },
         {
-          "action": "click at 227,215",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-11.png"
         },
         {
-          "action": "click at 227,494",
+          "action": "wait 0.3 s",
           "file": "05-undoing-a-wake-up-resumes-the-sleep/step-12.png"
-        },
-        {
-          "action": "click at 227,508",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-13.png"
-        },
-        {
-          "action": "hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-14.png"
-        },
-        {
-          "action": "0.6 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "3.5 s after hover over at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click at 716,300",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 840,712",
-          "file": "05-undoing-a-wake-up-resumes-the-sleep/step-44.png",
-          "watched": true
         }
       ]
     },
@@ -629,10 +574,10 @@
       "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/final.png",
       "doc": "06-a-feed-during-a-sleep-wakes-the-baby-too/README.md",
       "ok": true,
-      "why": "With a sleep running since 8:50 PM (Main read \"Asleep 5m\" at 8:55), logging a food feed showed Logged reading \"Food at 8:55 PM\" over \"Woke up too\". After Logged closed, Main's sleep edge button reads \"Start sleep\" (with \"just now\" under it) and is spoken \"Start sleep · Awake since 8:55 PM\", the feed's time.",
+      "why": "With a sleep running since 12:49 AM (Main said \"Asleep 5m\"), logging a food feed showed Logged reading \"Food at 12:54 AM\", the time then, over \"Woke up too\". After Logged closed, Main's sleep edge button reads \"Start sleep\" with the state \"Awake since 12:54 AM\", the same time as the feed (\"Last feed, food, just now, at 12:54 AM\").",
       "data": [
-        "a sleep started on the watch at 8:55 PM, its start moved back 5 minutes to 8:50 PM",
-        "a food feed logged on the watch at 8:55 PM during that sleep"
+        "a sleep started on the watch, its start moved 5 minutes back to 12:49 AM on Time",
+        "a food feed logged on the watch at 12:54 AM during that sleep"
       ],
       "steps": [
         {
@@ -644,170 +589,98 @@
           "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-02.png"
         },
         {
+          "action": "click at 227,381",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-03.png"
+        },
+        {
+          "action": "click at 75,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-04.png"
+        },
+        {
+          "action": "click at 840,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-05.png"
+        },
+        {
+          "action": "click at 572,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-06.png"
+        },
+        {
+          "action": "click at 227,494",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-07.png"
+        },
+        {
           "action": "0.6 s after click at 227,494",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-03.png",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-08.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 227,494",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-04.png",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-09.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,494",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "click at 841,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-06.png"
-        },
-        {
-          "action": "drag from 900,712 to 560,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-07.png"
-        },
-        {
-          "action": "click at 841,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-08.png"
-        },
-        {
-          "action": "click at 227,494",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-09.png"
-        },
-        {
-          "action": "click at 950,712",
+          "action": "click at 840,712",
           "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-10.png"
         },
         {
-          "action": "click at 227,382",
+          "action": "click at 572,712",
           "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-11.png"
         },
         {
-          "action": "click at 155,324",
+          "action": "click at 840,712",
           "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-12.png"
         },
         {
-          "action": "click at 227,508",
+          "action": "click at 950,712",
           "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-13.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 227,381",
           "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-14.png"
         },
         {
-          "action": "2.1 s after wait 1 s",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-15.png",
-          "watched": true
+          "action": "click at 155,324",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-15.png"
         },
         {
-          "action": "4.1 s after wait 1 s",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after wait 1 s",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-17.png",
-          "watched": true
+          "action": "click at 227,508",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-16.png"
         },
         {
           "action": "click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-18.png",
-          "watched": true
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-17.png"
         },
         {
-          "action": "1.1 s after click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-19.png",
-          "watched": true
+          "action": "click at 950,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-18.png"
         },
         {
-          "action": "2.1 s after click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-20.png",
-          "watched": true
+          "action": "click at 950,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-19.png"
         },
         {
-          "action": "click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-21.png",
-          "watched": true
+          "action": "click at 950,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-20.png"
         },
         {
-          "action": "1.1 s after click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-22.png",
-          "watched": true
+          "action": "click at 60,270",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-21.png"
         },
         {
           "action": "click at 227,271",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,271",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-24.png",
-          "watched": true
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-22.png"
         },
         {
           "action": "click at 227,484",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 227,484",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,484",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,484",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-28.png",
-          "watched": true
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-23.png"
         },
         {
           "action": "click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-29.png",
-          "watched": true
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-24.png"
         },
         {
-          "action": "0.6 s after click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 950,712",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,250",
-          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-37.png",
-          "watched": true
+          "action": "click at 950,712",
+          "file": "06-a-feed-during-a-sleep-wakes-the-baby-too/step-25.png"
         }
       ]
     },
@@ -817,10 +690,11 @@
       "file": "07-undoing-a-feed-during-a-sleep-leaves-the/final.png",
       "doc": "07-undoing-a-feed-during-a-sleep-leaves-the/README.md",
       "ok": true,
-      "why": "After Undo on the \"Food at 8:58 PM\" / \"Woke up too\" Logged, Undone showed and then Main came back: the title reads \"Asleep 5m\" (spoken \"Asleep, 5 minutes, since 8:53 PM\", watch at 8:58), the sleep edge button reads \"Woke up\", and the Feed row reads \"No feeds yet\".",
+      "why": "After Undo on Logged (\"Food at 12:57 AM\", \"Woke up too\"), Main's title reads \"Asleep 6m\", which is right for a sleep running since 12:51 AM with the watch at 12:57 (setup took it from 5 to 6 clock minutes). The sleep edge button reads \"Woke up\" (spoken \"Asleep since 12:51 AM\"), and the Feed row reads \"No feeds yet\".",
       "data": [
-        "a running sleep started at 8:53 PM, 5 minutes before the watch's 8:58 PM (started with Start sleep, its start then edited)",
-        "a food feed logged at 8:58 PM during that sleep, taken back with Undo"
+        "typed “sleep 5m to now”",
+        "a running sleep started 5 minutes before the setup (since 12:51 AM), made with the phone's Logs box \"sleep 5m to now\" and New: US",
+        "a food feed logged on the watch at 12:57 AM during that sleep, then undone"
       ],
       "steps": [
         {
@@ -828,64 +702,135 @@
           "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "type “sleep 5m to now” at 640,496",
           "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-02.png"
         },
         {
-          "action": "click at 912,712",
+          "action": "click at 359,712",
           "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-03.png"
         },
         {
-          "action": "click at 227,494",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-04.png"
+          "action": "2.1 s after click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 227,382",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-05.png"
+          "action": "4.1 s after click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-05.png",
+          "watched": true
         },
         {
-          "action": "click at 75,712",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-06.png"
+          "action": "6.1 s after click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 840,712",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-07.png"
+          "action": "8.1 s after click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-07.png",
+          "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-08.png"
+          "action": "click at 912,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-08.png",
+          "watched": true
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 227,271",
           "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-09.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 227,484",
           "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-10.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 227,508",
           "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-11.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-12.png"
+          "action": "0.6 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-12.png",
+          "watched": true
         },
         {
-          "action": "wait 1.2 s",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-13.png"
+          "action": "1.1 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-13.png",
+          "watched": true
         },
         {
-          "action": "wait 0.5 s",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-14.png"
+          "action": "1.6 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-14.png",
+          "watched": true
         },
         {
-          "action": "wait 0.5 s",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-15.png"
+          "action": "2.1 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 227,508",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click at 841,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-20.png"
+        },
+        {
+          "action": "click at 494,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-21.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-22.png"
+        },
+        {
+          "action": "3.6 s after click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "7.1 s after click at 359,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 912,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-25.png"
+        },
+        {
+          "action": "click at 841,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-26.png"
         },
         {
           "action": "click at 950,712",
-          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-16.png"
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-27.png"
+        },
+        {
+          "action": "click at 950,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-28.png"
+        },
+        {
+          "action": "click at 950,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-29.png"
+        },
+        {
+          "action": "click at 950,712",
+          "file": "07-undoing-a-feed-during-a-sleep-leaves-the/step-30.png"
         }
       ]
     },
@@ -895,107 +840,102 @@
       "file": "08-a-log-within-a-minute-of-falling-asleep/final.png",
       "doc": "08-a-log-within-a-minute-of-falling-asleep/README.md",
       "ok": true,
-      "why": "After saving a plain diaper less than a minute after the sleep began, Logged read \"Diaper at 9:00 PM\" (the time now, 9:00 on Main's clock) over \"Sleep cancelled too\". Once Logged closed by itself, Main's sleep edge button reads \"Start sleep\" with no state, and the screen reader reads only \"Start sleep · button\".",
+      "why": "After saving a plain diaper within a minute of the sleep start, Logged read \"Diaper at 12:58 AM\" (the time now, Main's clock shows 12:58) over \"Sleep cancelled too\". Once Logged closed, Main's sleep edge button reads \"Start sleep\" with no state, and the screen reader says only \"Start sleep · button\".",
       "data": [
-        "a new watch with nothing logged",
-        "a sleep started on the watch a few seconds before the diaper, its Logged left to close",
-        "a plain diaper change logged at 9:00 PM, nothing else chosen"
+        "a sleep started on the watch at 12:58 AM, its Logged left to close by itself",
+        "a plain diaper change (neither pee nor poop) logged on the watch at 12:58 AM, within a minute of the sleep start"
       ],
       "steps": [
         {
-          "action": "click at 571,712",
+          "action": "click at 572,712",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-01.png"
         },
         {
-          "action": "click at 227,494",
+          "action": "click at 494,712",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-02.png"
         },
         {
+          "action": "click at 956,498",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-03.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-04.png"
+        },
+        {
+          "action": "click at 912,712",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-05.png"
+        },
+        {
+          "action": "click at 227,494",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-06.png"
+        },
+        {
           "action": "1.1 s after click at 227,494",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,494",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,494",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 227,494",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 227,494",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-07.png",
           "watched": true
         },
         {
-          "action": "click at 227,376",
+          "action": "2.1 s after click at 227,494",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 227,496",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-09.png"
+          "action": "3.1 s after click at 227,494",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-09.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 227,496",
+          "action": "4.1 s after click at 227,494",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-10.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,496",
+          "action": "5.1 s after click at 227,494",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,496",
+          "action": "click at 227,376",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-12.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,496",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-13.png",
-          "watched": true
+          "action": "click at 227,496",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-13.png"
         },
         {
-          "action": "2.6 s after click at 227,496",
+          "action": "0.8 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-14.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,496",
+          "action": "1.6 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-15.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 227,496",
+          "action": "2.3 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-16.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 227,496",
+          "action": "3.1 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-17.png",
           "watched": true
         },
         {
-          "action": "4.6 s after click at 227,496",
+          "action": "3.8 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-18.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click at 227,496",
+          "action": "4.6 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-19.png",
           "watched": true
         },
         {
-          "action": "5.6 s after click at 227,496",
+          "action": "5.3 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-20.png",
           "watched": true
         },
@@ -1005,18 +945,13 @@
           "watched": true
         },
         {
-          "action": "6.6 s after click at 227,496",
+          "action": "6.8 s after click at 227,496",
           "file": "08-a-log-within-a-minute-of-falling-asleep/step-22.png",
           "watched": true
         },
         {
-          "action": "7.1 s after click at 227,496",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-23.png",
-          "watched": true
-        },
-        {
           "action": "7.6 s after click at 227,496",
-          "file": "08-a-log-within-a-minute-of-falling-asleep/step-24.png",
+          "file": "08-a-log-within-a-minute-of-falling-asleep/step-23.png",
           "watched": true
         }
       ]
@@ -1027,11 +962,11 @@
       "file": "09-logged-says-the-log-is-kept-on-the-watch/final.png",
       "doc": "09-logged-says-the-log-is-kept-on-the-watch/README.md",
       "ok": true,
-      "why": "With the phone out of reach and a food feed logged about ten seconds earlier, logging a plain diaper change showed Logged with \"Diaper at 9:01 PM\", and its sync icon was spoken \"Saved on watch · will sync\" (image) in the screen reader list.",
+      "why": "With the phone out of reach and a food feed logged about ten seconds earlier, saving a plain diaper showed Logged (\"Diaper at 12:59 AM\"), and the screen reader panel read its sync icon as \"Saved on watch · will sync\" (image).",
       "data": [
         "a new watch with the phone set out of reach",
-        "a food feed logged on the watch at 9:01 PM",
-        "a plain diaper change (nothing checked) logged on the watch about ten seconds later, at 9:01 PM"
+        "a food feed logged on the watch at 12:59 AM",
+        "a plain diaper change logged on the watch at 12:59 AM, about ten seconds after the feed"
       ],
       "steps": [
         {
@@ -1051,7 +986,7 @@
           "file": "09-logged-says-the-log-is-kept-on-the-watch/step-04.png"
         },
         {
-          "action": "wait 9 s",
+          "action": "wait 8 s",
           "file": "09-logged-says-the-log-is-kept-on-the-watch/step-05.png"
         },
         {

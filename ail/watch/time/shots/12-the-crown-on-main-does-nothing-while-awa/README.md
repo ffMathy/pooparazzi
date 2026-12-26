@@ -1,6 +1,6 @@
 # WatchTime · the crown on main does nothing while awake
 
-✅ **Holds.** With the baby awake on Main ("No feeds yet", "No diapers yet", edge button "Start sleep"), turning the crown changed nothing: all four watched screens and the screen now show the same Main, with no Time screen. Only the clock moved on, from 9:46 to 9:47, as real time passed.
+✅ **Holds.** With the baby awake (edge button "Start sleep", no "Asleep" title), turning the crown 3 notches on Main changed nothing: all watched screens and the current one still show 1:28, "No feeds yet", "No diapers yet" and "Start sleep" in the same places, and Time did not open.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Main stays as it was
 
 **Test data**
 
-- a freshly installed watch (New watch) with nothing logged and no sleep running, so the baby is awake
+- a freshly reset watch (New watch) with no feeds, diapers or sleeps logged, so the baby is awake
 
 **Steps** (6)
 
