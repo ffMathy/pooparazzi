@@ -1,6 +1,6 @@
 # WatchSide · the side screen
 
-✅ **Holds.** Tapping Breast on Feed type opened Side with "Which side?" over "Breast · 1:39 AM" (the time of the Feed tap), spoken "Breast, 1:39 AM". Left and Right are both unticked ("not checked"), and Save is there. At rest the order line was hidden behind Save; after scrolling the list it reads "No side" under Right.
+✅ **Holds.** After tapping Breast on Feed type (Feed tapped at 6:26 AM), Side showed "Which side?" over "Breast · 6:26 AM", spoken "Breast, 6:26 AM". Left and Right are both unticked ("not checked" checkboxes), with Save below. At rest the order line was not visible, hidden behind Save; once the list was scrolled, "No side" shows under Right, above Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,20 +16,23 @@ And Left and Right are unticked, with Save; the order line under them reads "No 
 
 **Test data**
 
-- a feed started from Main at 1:39 AM with Breast chosen, not saved
+- nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 227,271<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 227,271">
+2. after: click at 912,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 912,712">
 
-3. after: click at 227,264<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,264">
+3. after: click at 227,271<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
+
+4. after: click at 227,264<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 227,264">
 
 **The screen it ended on**, after: scroll down at 227,330
 

@@ -1,6 +1,6 @@
 # WatchDiaper · the diaper screen
 
-✅ **Holds.** Tapping the Diaper row on Main at 1:48 opened Diaper, which reads "Diaper · 1:48 AM" over the Pee and Poop tiles, both "not checked", with Save below and no Colour or Texture. Right after it opened, all controls were disabled and a tap on Pee left it unticked. With the clock at 0.3 s a step, one further step later the controls are no longer read as disabled, which fits the half-second hold, and Pee and Poop are still unticked.
+✅ **Holds.** Tapping the Diaper row on Main at 6:36 opened Diaper, reading "Diaper · 6:36 AM" over the Pee and Poop tiles, both "not checked", and Save, with no Colour or Texture. In the watched screens at 0.5 s and 0.7 s after the tap, Pee, Poop and Save were all dimmed and read as "disabled"; by 0.9 s all were enabled, which fits the half-second hold after the screen appears.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,25 +18,40 @@ And there is no colour or texture yet, and for half a second nothing can be tapp
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 912,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 912,712">
+2. after: click at 76,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 76,712">
 
-3. after: click at 840,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 840,712">
+3. after: click at 76,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 76,712">
 
-4. after: click at 840,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 840,712">
+4. 👁 watched, 0.3 s after click at 227,376<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.3 s after click at 227,376">
 
-5. after: click at 227,376<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,376">
+5. 👁 watched, 0.5 s after click at 227,376<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click at 227,376">
 
-**The screen it ended on**, after: click at 950,712
+6. 👁 watched, 0.7 s after click at 227,376<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.7 s after click at 227,376">
+
+7. 👁 watched, 0.9 s after click at 227,376<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.9 s after click at 227,376">
+
+8. 👁 watched, 1.1 s after click at 227,376<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 227,376">
+
+9. 👁 watched, 1.3 s after click at 227,376<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.3 s after click at 227,376">
+
+10. 👁 watched, 1.5 s after click at 227,376<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click at 227,376">
+
+**The screen it ended on**, after: click at 227,376
 
 <img src="final.png" width="512" alt="the diaper screen: the final screen">
