@@ -1,6 +1,6 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** After tapping History on a fresh install's Home, "History" shows with Back and a Statistics button, on "Today · Fri 25 Dec". Previous day and Next day are dimmed and read as "button, disabled". The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day.", with "Add entry" at the bottom end.
+✅ **Holds.** After tapping History on a new install's Home, "History" shows with Back and a Statistics button, on "Today · Fri 25 Dec". Previous day and Next day are dimmed and read as "button, disabled". The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day.", with "Add entry" at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And the list reads "Nothing logged on this day.", with "Add entry"
 
 **Test data**
 
-- a new install (US phone) with onboarding skipped and nothing logged
+- a new install (US region) with onboarding skipped and nothing logged
 
 **Steps** (4)
 

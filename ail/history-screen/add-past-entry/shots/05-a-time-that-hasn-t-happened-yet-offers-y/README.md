@@ -1,6 +1,6 @@
 # AddPastEntry · a time that hasn't happened yet offers yesterday
 
-✅ **Holds.** With the feed's time set to 11:54 PM today (phone time about 8:09 PM), the sheet read "11:54 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday", and Save was disabled. Tapping Use yesterday moved the day chip to "Yesterday", cleared the error and enabled Save. After Save, History's "Yesterday · Thu 24 Dec" shows 1 feed and lists "Breast" at 11:54 PM.
+✅ **Holds.** With the feed's time set to 11:55 PM today (phone time about 11:50 PM), the sheet read "11:55 PM hasn't happened yet. Log it for yesterday?" with "Use yesterday". Tapping it moved the day chip to "Yesterday" and cleared the message. After Save, History's "Yesterday · Thu 24 Dec" shows 1 feed and lists "Breast" at 11:55 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And tapping Use yesterday moves the day chip to "Yesterday", and Save lists the 
 
 **Test data**
 
-- a new US install with onboarding skipped and nothing logged
-- a past Breast feed set to 11:54 PM today, moved to yesterday (Thu 24 Dec) with Use yesterday and saved
+- a new US install with nothing logged, phone time about 11:50 PM on Fri 25 Dec
+- a past Breast feed set to 11:55 PM today, moved to yesterday (Thu 24 Dec) with Use yesterday and saved
 
-**Steps** (13)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,33 +35,39 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 204,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
+5. after: click at 710,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 710,712">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click at 830,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
 
-7. after: click at 243,654<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 243,654">
+7. after: click at 830,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
 
-8. after: click at 146,309<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 146,309">
+8. after: click at 830,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 830,712">
 
-9. after: click at 118,162<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 118,162">
+9. after: click at 830,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 830,712">
 
-10. after: click at 250,377<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 250,377">
+10. after: click at 830,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
 
-11. after: scroll down at 160,480<br>
-   <img src="step-11.png" width="512" alt="step 11: after: scroll down at 160,480">
+11. after: click at 830,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 830,712">
 
-12. after: click at 244,552<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 244,552">
+12. after: click at 830,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 830,712">
 
-13. after: click at 234,615<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 234,615">
+13. after: click at 830,712<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 830,712">
 
-**The screen it ended on**, after: click at 36,78
+14. after: click at 830,712<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 830,712">
+
+15. after: click at 830,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 830,712">
+
+**The screen it ended on**, after: click at 830,712
 
 <img src="final.png" width="512" alt="a time that hasn't happened yet offers yesterday: the final screen">
