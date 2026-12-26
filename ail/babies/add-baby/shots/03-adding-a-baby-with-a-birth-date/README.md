@@ -1,6 +1,6 @@
 # AddBaby · adding a baby with a birth date
 
-✅ **Holds.** After tapping Add birth date, picking today, OK and Add, Settings shows a new third baby (empty Name field) whose pill reads "Born Dec 25, 2026", which is today's date; Noa and Ida still show "Add birth date".
+✅ **Holds.** After picking today in the date picker, tapping OK and then Add, the new third baby's pill in Settings reads "Born Dec 26, 2026", which is today's date; Noa and Ida still show "Add birth date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the new baby's pill in Settings reads "Born" and today's date
 
 **Test data**
 
-- an unnamed third baby with birth date Dec 25, 2026 (today), added next to the existing Noa and Ida
+- a third, unnamed baby with birth date Dec 26, 2026 (today), added next to Noa and Ida left by an earlier scenario
 
 **Steps** (6)
 
@@ -27,14 +27,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: click at 73,424<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 73,424">
+3. after: click at 73,423<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 73,423">
 
 4. after: click at 87,139<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 87,139">
 
-5. after: click at 237,320<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 237,320">
+5. after: click at 277,321<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 277,321">
 
 6. after: click at 278,438<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 278,438">
