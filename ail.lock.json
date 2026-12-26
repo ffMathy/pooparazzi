@@ -101,7 +101,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "882a507cd73fa27a6af9fb9552fc7f3b5631a8858c52ecce8ec629189644c646",
+      "key": "0113a44bd2d4135ee073655ac488f489e83a270fe1ebd2b98633e3cd543b5889",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -510,7 +510,7 @@
       ]
     },
     "TimeShift": {
-      "key": "92be3fd687f7cd53b22fbd55bfe75f1b90b5b5771e9673ae994f420dd51c5544"
+      "key": "87c7af4b24079dc8f67d8d428bf2fc4b059104dddd75d4800f5a822e33c6190f"
     },
     "Timing": {
       "key": "d61348262234f93be464da6e07934dc6dbee5e0842092eb362254e5d2463ddb8"
@@ -548,7 +548,7 @@
       ]
     },
     "Watch": {
-      "key": "8a60ff709b3865c114a4e8aceec0fdc8e57a7d5e0d805231936b8cc92784a2a9",
+      "key": "d5b20f7db7810081154d4d96cec375c5702c5db2e4b1a36d701f9bace9bf8e13",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",

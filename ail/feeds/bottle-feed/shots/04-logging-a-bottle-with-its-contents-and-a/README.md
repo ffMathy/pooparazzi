@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with its contents and amount
 
-✅ **Holds.** After Log feed was tapped once, the sheet closed and no receipt appeared on the watched screens. The Lamp read "Last fed" over the clock minutes since the feed (1 m, then 2 m) with "04:03 · Bottle", and its spoken line included "bottle, formula". History now lists "Bottle · Formula" over "04:03 · 120 ml".
+✅ **Holds.** After Log feed the sheet closed and no receipt appeared in the 8 watched screens. The Lamp read "Last fed" over "2 m" with "10:54 · Bottle", and its spoken text included "bottle, formula". History now lists "Bottle · Formula" over "10:54 · 120 ml".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And History lists it as "Bottle · Formula" over the feed's time and "120 ml"
 
 **Test data**
 
-- a bottle feed logged at 04:03 with Formula and 120 ml, on a phone in the United Kingdom
+- a bottle feed logged at 10:54 with Formula and 120 ml, on a phone in the United Kingdom
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -50,9 +50,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 3.1 s after click at 233,648<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3.1 s after click at 233,648">
 
-10. after: click at 233,648<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 233,648">
+10. 👁 watched, 3.6 s after click at 233,648<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.6 s after click at 233,648">
 
-**The screen it ended on**, after: click at 204,26
+11. 👁 watched, click at 204,26<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 204,26">
+
+**The screen it ended on**, after: click at 233,648
 
 <img src="final.png" width="512" alt="logging a bottle with its contents and amount: the final screen">
