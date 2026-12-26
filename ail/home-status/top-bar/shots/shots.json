@@ -7,9 +7,9 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "After a new install with the first run skipped without a name, Home's top bar reads \"Baby\" with the buttons History, Statistics and Settings (the screen reader lists each as a button), and the watch icon under the name is spoken \"Synced with watch · 5:41 PM\".",
+      "why": "On a new install with its first run skipped without a name, the top bar reads \"Baby\" with the History, Statistics and Settings buttons (all three spoken as buttons), and the watch icon under the name is spoken \"Synced with watch · 10:24 PM\".",
       "data": [
-        "a new US install with no logs, the name step skipped with no name and the welcome tour skipped"
+        "a new US install with no logs, its first run skipped without a baby name"
       ],
       "steps": [
         {
@@ -61,33 +61,43 @@
           "watched": true
         },
         {
-          "action": "click at 288,23",
+          "action": "4.1 s after click at 160,429",
           "file": "01-the-top-bar-of-a-new-install/step-11.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 288,23",
+          "action": "5.1 s after click at 160,429",
           "file": "01-the-top-bar-of-a-new-install/step-12.png",
           "watched": true
         },
         {
-          "action": "2.2 s after click at 288,23",
+          "action": "click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-13.png",
           "watched": true
         },
         {
-          "action": "3.2 s after click at 288,23",
+          "action": "1.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-14.png",
           "watched": true
         },
         {
-          "action": "4.2 s after click at 288,23",
+          "action": "2.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-15.png",
           "watched": true
         },
         {
-          "action": "5.2 s after click at 288,23",
+          "action": "3.1 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-18.png",
           "watched": true
         }
       ]
@@ -98,9 +108,9 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\" and tapping Settings opened \"Settings\". Back returned to Home each time; the screen now shows Home again after Settings, with \"Baby\" and the three buttons in the top bar.",
+      "why": "On a new install, tapping History opened the screen titled \"History\", Statistics opened \"Statistics\" and Settings opened \"Settings\". Back returned to Home after each one; the screen now shows Home with \"Baby\", the three top bar buttons, Last fed, Today, Feed, Diaper and Start sleep.",
       "data": [
-        "a new install (US), first run skipped without a name, no logs"
+        "a new install (New: US) with the first run and the welcome tour skipped, no baby name and no logs"
       ],
       "steps": [
         {
@@ -108,19 +118,19 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 204,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 160,429",
           "file": "02-the-top-bar-opens-history-statistics-and/step-03.png"
         },
         {
-          "action": "click at 204,26",
+          "action": "click at 288,23",
           "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 204,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
@@ -132,28 +142,40 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
         },
         {
-          "action": "click at 52,712",
+          "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 290,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-10.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-11.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-12.png"
+          "action": "0.6 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-12.png",
+          "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png"
+          "action": "1.1 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-15.png",
+          "watched": true
         }
       ]
     }

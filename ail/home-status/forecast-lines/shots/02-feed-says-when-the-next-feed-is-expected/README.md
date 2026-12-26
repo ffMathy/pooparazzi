@@ -1,6 +1,6 @@
 # ForecastLines · Feed says when the next feed is expected
 
-✅ **Holds.** Feed's second line reads "3h 00m", and the screen reader reads "next feed in about 3 hours, around 8:37 PM", exactly 3 hours after the feed logged now at 5:37 PM.
+✅ **Holds.** After logging a feed now (10:21 PM) with Just the time, Feed's second line reads "3h 00m", and the screen reader list reads "next feed in about 3 hours, around 1:21 AM", which is exactly 3 hours after 10:21 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ And it is spoken "next feed in about 3 hours, around" the time 3 hours from now
 - feeds four days ago (Tue 22 Dec) at 8:00 AM and 11:00 AM
 - feeds three days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM
 - feeds two days ago (Thu 24 Dec) at 8:00 AM, 11:00 AM and 2:00 PM
-- a feed logged now (Sat 26 Dec, 5:37 PM) with Just the time
+- a feed logged now (Sat 26 Dec, 10:21 PM) with Just the time
 
 **Steps** (11)
 
@@ -32,11 +32,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,490<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,490">
 
-3. 👁 watched, 2.2 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.2 s after click at 359,712">
+3. 👁 watched, 2.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
 
-4. 👁 watched, 4.2 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.2 s after click at 359,712">
+4. 👁 watched, 4.1 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.1 s after click at 359,712">
 
 5. 👁 watched, 6.2 s after click at 359,712<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.2 s after click at 359,712">
@@ -56,8 +56,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 2.1 s after click at 159,641<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 159,641">
 
-11. 👁 watched, 3.2 s after click at 159,641<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.2 s after click at 159,641">
+11. 👁 watched, 3.1 s after click at 159,641<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click at 159,641">
 
 **The screen it ended on**, after: click at 159,641
 
