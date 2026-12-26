@@ -1,6 +1,6 @@
 # WatchComplications · complications after a feed and a pee
 
-✅ **Holds.** At 2:01 AM, after a food feed and then a pee logged at 2:00 AM, the face shows "Since last feed" as "1m", spoken "Last feed 1 minute ago", and "Last diaper" as "1m" with the title "Pee", spoken "Last diaper, pee, 1 minute ago".
+✅ **Holds.** The face reads "&lt;1m" for "Since last feed", spoken "Last feed just now", and "&lt;1m" with the title "Pee" for "Last diaper", spoken "Last diaper, pee, just now". Both match the spec within the first minute after logging.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And "Last diaper" reads the time since the pee with the title "Pee", spoken "Las
 
 **Test data**
 
-- a food feed logged on the watch at 2:00 AM
-- a pee diaper logged on the watch at 2:00 AM, after the feed
+- a food feed logged on the watch at 6:49 AM
+- a pee diaper logged on the watch at 6:49 AM, after the feed
 
 **Steps** (9)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 226,430<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 226,430">
+2. after: click at 227,430<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 227,430">
 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
@@ -38,8 +38,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 227,250<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 227,250">
 
-6. after: click at 75,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">
+6. after: click at 76,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 76,712">
 
 7. after: click at 227,376<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 227,376">
@@ -50,6 +50,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 227,496<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 227,496">
 
-**The screen it ended on**, after: click at 226,712
+**The screen it ended on**, after: click at 227,712
 
 <img src="final.png" width="512" alt="complications after a feed and a pee: the final screen">

@@ -7,33 +7,34 @@
       "file": "01-a-running-sleep-shows-on-the-watch-face/final.png",
       "doc": "01-a-running-sleep-shows-on-the-watch-face/README.md",
       "ok": true,
-      "why": "After Start sleep was tapped on the watch at 2:02, the watch face's Ongoing Activity read \"Asleep <1m\" within the start's minute. After Woke up was tapped once at 2:03, the face shows only the time, the four complications and the Pooparazzi button: the Ongoing Activity is gone, and the screen reader list has no entry for it.",
+      "why": "After starting a sleep on the watch at 6:50 AM, the watch face's Ongoing Activity read \"Asleep <1m\" within the start's minute. After tapping Woke up once, the face at 6:51 AM shows only the time, the four complications and the Pooparazzi button, and the screen reader list has no Asleep entry: the Ongoing Activity is gone.",
       "data": [
-        "a sleep started on the watch at 2:02 AM with nothing else logged, ended with Woke up at 2:03 AM (the watch showed \"Sleep cancelled, Slept 1m\")"
+        "a new watch with nothing logged, so no week of logs to predict from",
+        "a sleep started on the watch at 6:50 AM and ended with Woke up about a minute later (shown as \"Sleep cancelled, Slept 1m\")"
       ],
       "steps": [
         {
-          "action": "click at 912,712",
+          "action": "click at 572,712",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 227,494",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 226,712",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-03.png"
         },
         {
-          "action": "click at 227,516",
+          "action": "click at 227,456",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-04.png"
         },
         {
-          "action": "click at 227,480",
+          "action": "click at 227,490",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-05.png"
         },
         {
-          "action": "click at 225,712",
+          "action": "click at 226,712",
           "file": "01-a-running-sleep-shows-on-the-watch-face/step-06.png"
         }
       ]
@@ -44,7 +45,10 @@
       "file": "02-no-ongoing-activity-while-awake-with-not/final.png",
       "doc": "02-no-ongoing-activity-while-awake-with-not/README.md",
       "ok": true,
-      "why": "On a new install with nothing logged, the watch face shows only the time (2:03 AM), four empty complications (Last diaper \"--\", Since last feed \"--\", Asleep or awake \"--\", Sleep and last feed \"No sleep yet\") and the Pooparazzi app button. No Ongoing Activity is shown, and the screen reader list has no entry for one either.",
+      "why": "On a freshly installed watch with nothing logged, the watch face shows only the time (6:51 AM), the four complications (\"--\" for Last diaper, Since last feed and Asleep or awake, and \"No sleep yet\") and the Pooparazzi launcher button. There is no Ongoing Activity on the face, and the screen reader list has no entry for one.",
+      "data": [
+        "a new watch install (New watch), with no feeds, diapers or sleeps logged"
+      ],
       "steps": [
         {
           "action": "click at 572,712",
@@ -62,35 +66,38 @@
       "file": "03-tapping-the-ongoing-activity-opens-main/final.png",
       "doc": "03-tapping-the-ongoing-activity-opens-main/README.md",
       "ok": true,
-      "why": "With a sleep running since 2:03 AM and the app left on Diaper, tapping the Ongoing Activity on the watch face opened the app on Main: the title line \"Asleep 1m\", the Feed row, the Diaper row, and the sleep edge button reading \"Woke up\" (1m).",
+      "why": "With a sleep running and the app left on Diaper, tapping the Ongoing Activity on the watch face opened the app on Main (title \"Asleep 1m\", the Feed row \"No feeds yet\", the Diaper row \"No diapers yet\"), not Diaper, and its sleep edge button reads \"Woke up\" with 1m below it.",
       "data": [
-        "a sleep started on the watch at 2:03 AM, still running",
-        "no feeds or diapers logged; the app was left on the Diaper screen before going to the face"
+        "a sleep started on the watch at 6:51 AM, still running, with no feeds or diapers logged"
       ],
       "steps": [
         {
-          "action": "click at 226,430",
+          "action": "click at 227,430",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-01.png"
         },
         {
-          "action": "click at 226,494",
+          "action": "click at 227,494",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-02.png"
         },
         {
-          "action": "wait 4 s",
+          "action": "click at 227,250",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-03.png"
         },
         {
-          "action": "click at 226,376",
+          "action": "click at 76,712",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-04.png"
         },
         {
-          "action": "click at 226,712",
+          "action": "click at 227,376",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-05.png"
         },
         {
-          "action": "click at 227,456",
+          "action": "click at 225,712",
           "file": "03-tapping-the-ongoing-activity-opens-main/step-06.png"
+        },
+        {
+          "action": "click at 227,456",
+          "file": "03-tapping-the-ongoing-activity-opens-main/step-07.png"
         }
       ]
     }

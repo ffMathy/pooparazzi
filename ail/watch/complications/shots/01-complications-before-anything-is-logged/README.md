@@ -16,7 +16,7 @@ And "Asleep or awake" reads "--", spoken "No sleep yet"; "Sleep and last feed" r
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a new watch install made with New watch, with nothing logged
 
 **Steps** (2)
 
