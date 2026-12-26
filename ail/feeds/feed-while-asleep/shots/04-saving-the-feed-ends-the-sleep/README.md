@@ -1,6 +1,6 @@
 # FeedWhileAsleep · saving the feed ends the sleep
 
-✅ **Holds.** After one tap on Food, Home reads "Last fed 10m, 4:53 PM · Food" and "Awake 10m · 4:53 PM", the feed's own time. The sleep button reads "Start sleep". Today shows 1 feed and "10m" sleep, which matches the sleep's start at 4:43 PM to the feed at 4:53 PM.
+✅ **Holds.** After tapping Food with the feed nudged back to 9:37 PM, Home reads "Awake" with "10m · 9:37 PM" (the feed's time, also shown as "9:37 PM · Food"), the sleep button reads "Start sleep", and Today shows "10m" sleep, from the 9:27 PM start to the 9:37 PM feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And Today counts the sleep from its start to the feed in clock minutes ("10m", o
 
 **Test data**
 
-- a running sleep started 20 minutes ago (4:43 PM, with the phone's time at 5:03 PM), logged through the New: US setup
-- a Food feed nudged back 10 minutes to 4:53 PM, saved from the Feed sheet
+- a running sleep started 20 minutes ago (9:27 PM, now 9:47 PM), logged on a fresh US install
+- a Food feed nudged back 10 minutes, to 9:37 PM
 
 **Steps** (4)
 
@@ -35,6 +35,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 124,348<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 124,348">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click at 159,576
 
 <img src="final.png" width="512" alt="saving the feed ends the sleep: the final screen">
