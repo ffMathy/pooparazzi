@@ -1,6 +1,6 @@
 # JoinFamily · joining
 
-✅ **Holds.** After tapping Join the screen said "You're in the family. Your log and babies are being shared." with Done; tapping Done showed Home; and Settings › Family now lists both "partner@example.com" (You) and "parent@example.com" (Started the family).
+✅ **Holds.** After Join the screen said "You're in the family. Your log and babies are being shared." with Done; tapping Done led to Home; and Settings › Family now lists both "partner@example.com" (You) and "parent@example.com" (Started the family).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ Then Home, and Settings › Family lists both
 
 **Test data**
 
-- partner@example.com signed in on the phone, with the join screen open for an invite from parent@example.com (left open by an earlier scenario)
-- partner@example.com joined parent@example.com's family with that invite
+- a phone signed in as partner@example.com with the join screen open for an invite from parent@example.com
+- partner@example.com joined parent@example.com's family
 
 **Steps** (4)
 

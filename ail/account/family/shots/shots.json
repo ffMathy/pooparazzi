@@ -7,148 +7,39 @@
       "file": "01-a-family-of-one/final.png",
       "doc": "01-a-family-of-one/README.md",
       "ok": true,
-      "why": "In Settings, under Account, the Family section lists one row, \"parent@example.com\" with \"You · Started the family\". Below it are \"Only you so far. Invite someone to share the log and the babies.\" and the \"Invite someone\" button. The Baby section follows directly, with no \"Leave family\" on the screen or in the screen reader's list between them.",
+      "why": "In Settings, the Family section under Account lists only \"parent@example.com\" with \"You · Started the family\". Below it are \"Only you so far. Invite someone to share the log and the babies.\" and the \"Invite someone\" button. The Baby section follows directly, on screen and in the screen reader list, with no \"Leave family\".",
       "data": [
         "typed “parent@example.com”",
-        "a fresh US install with backup on, signed in as parent@example.com through the emailed sign-in link, with backup agreed to and no baby added",
-        "a new family with parent@example.com as its only member"
+        "parent@example.com signed in through the emailed sign-in link, with backup agreed to, alone in its own new family"
       ],
       "steps": [
         {
-          "action": "click at 605,712",
+          "action": "type “parent@example.com” at 159,331",
           "file": "01-a-family-of-one/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 159,386",
           "file": "01-a-family-of-one/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-a-family-of-one/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-a-family-of-one/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "type “parent@example.com” at 159,588",
-          "file": "01-a-family-of-one/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,643",
-          "file": "01-a-family-of-one/step-06.png"
-        },
-        {
-          "action": "1.1 s after click at 159,643",
-          "file": "01-a-family-of-one/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "01-a-family-of-one/step-08.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,712",
-          "file": "01-a-family-of-one/step-09.png",
-          "watched": true
+          "file": "01-a-family-of-one/step-03.png"
         },
         {
           "action": "click at 136,390",
-          "file": "01-a-family-of-one/step-10.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "01-a-family-of-one/step-11.png",
-          "watched": true
+          "file": "01-a-family-of-one/step-04.png"
         },
         {
           "action": "click at 159,118",
-          "file": "01-a-family-of-one/step-12.png",
-          "watched": true
+          "file": "01-a-family-of-one/step-05.png"
         },
         {
-          "action": "1.1 s after click at 159,118",
-          "file": "01-a-family-of-one/step-13.png",
-          "watched": true
+          "action": "click at 159,553",
+          "file": "01-a-family-of-one/step-06.png"
         },
         {
-          "action": "2.1 s after click at 159,118",
-          "file": "01-a-family-of-one/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "01-a-family-of-one/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,554",
-          "file": "01-a-family-of-one/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "01-a-family-of-one/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "01-a-family-of-one/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "01-a-family-of-one/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,429",
-          "file": "01-a-family-of-one/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,429",
-          "file": "01-a-family-of-one/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,429",
-          "file": "01-a-family-of-one/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "click at 288,23",
-          "file": "01-a-family-of-one/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-a-family-of-one/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "click at 289,26",
-          "file": "01-a-family-of-one/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,26",
-          "file": "01-a-family-of-one/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 289,26",
-          "file": "01-a-family-of-one/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 289,26",
-          "file": "01-a-family-of-one/step-28.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "01-a-family-of-one/step-07.png"
         }
       ]
     },
@@ -158,13 +49,13 @@
       "file": "02-inviting-someone/final.png",
       "doc": "02-inviting-someone/README.md",
       "ok": true,
-      "why": "Tapping \"Invite someone\" opened the share sheet. It reads \"Join my family on Pooparazzi to share our baby log: https://demo-pooparazzi.web.app/join/EemkFCvitHYXzHHOf6z8cQ (works once, for 6 days)\". The link is on the project's website and its code has 22 characters.",
+      "why": "After tapping \"Invite someone\", the Share sheet opened with \"Join my family on Pooparazzi to share our baby log: https://demo-pooparazzi.web.app/join/6zmbVLaysoacTNEsSgaeIg (works once, for 6 days)\". The link is on the project's website and its code is 22 characters long.",
       "data": [
-        "an open invite to parent@example.com's family, code EemkFCvitHYXzHHOf6z8cQ"
+        "an open invite made from the Family section of parent@example.com"
       ],
       "steps": [
         {
-          "action": "click at 85,290",
+          "action": "click at 86,290",
           "file": "02-inviting-someone/step-01.png"
         }
       ]
@@ -175,12 +66,11 @@
       "file": "03-a-family-of-two/final.png",
       "doc": "03-a-family-of-two/README.md",
       "ok": true,
-      "why": "In the partner's Settings, Family lists \"partner@example.com\" with \"You\", then \"parent@example.com\" with \"Started the family\", followed by \"Invite someone\" and \"Leave family\". Neither row shows a Remove, and the screen reader list has none in the Family section.",
+      "why": "In the partner's Settings, Family lists \"partner@example.com\" with \"You\", then \"parent@example.com\" with \"Started the family\". \"Invite someone\" and \"Leave family\" are shown below, and there is no Remove on either row or in the screen reader's list.",
       "data": [
         "typed “partner@example.com”",
-        "parent@example.com signed in, with a family it started",
-        "an invite link made by parent@example.com and shared by Mail",
-        "partner@example.com signed in on the same phone after the parent signed out, and joined the family through that invite link"
+        "a family started by parent@example.com, with an invite sent by Mail to partner@example.com",
+        "partner@example.com signed in on the same phone after the parent signed out, and joined through that invite"
       ],
       "steps": [
         {
@@ -192,60 +82,64 @@
           "file": "03-a-family-of-two/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 159,229",
           "file": "03-a-family-of-two/step-03.png"
         },
         {
-          "action": "click at 159,229",
+          "action": "type “partner@example.com” at 159,331",
           "file": "03-a-family-of-two/step-04.png"
         },
         {
-          "action": "type “partner@example.com” at 159,331",
+          "action": "click at 159,386",
           "file": "03-a-family-of-two/step-05.png"
         },
         {
-          "action": "click at 159,386",
+          "action": "click at 160,712",
           "file": "03-a-family-of-two/step-06.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 136,390",
           "file": "03-a-family-of-two/step-07.png"
         },
         {
-          "action": "click at 136,390",
+          "action": "click at 159,118",
           "file": "03-a-family-of-two/step-08.png"
         },
         {
-          "action": "click at 159,118",
+          "action": "click at 159,554",
           "file": "03-a-family-of-two/step-09.png"
         },
         {
-          "action": "click at 159,554",
+          "action": "click at 160,712",
           "file": "03-a-family-of-two/step-10.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 136,390",
           "file": "03-a-family-of-two/step-11.png"
         },
         {
-          "action": "click at 136,390",
+          "action": "click at 159,622",
           "file": "03-a-family-of-two/step-12.png"
         },
         {
-          "action": "click at 159,323",
+          "action": "click at 159,267",
           "file": "03-a-family-of-two/step-13.png"
         },
         {
-          "action": "click at 159,267",
+          "action": "click at 159,152",
           "file": "03-a-family-of-two/step-14.png"
         },
         {
-          "action": "click at 159,152",
+          "action": "wait 1.5 s",
           "file": "03-a-family-of-two/step-15.png"
         },
         {
           "action": "click at 289,27",
           "file": "03-a-family-of-two/step-16.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-family-of-two/step-17.png"
         }
       ]
     },
@@ -255,7 +149,7 @@
       "file": "04-leaving-the-family/final.png",
       "doc": "04-leaving-the-family/README.md",
       "ok": true,
-      "why": "Tapping \"Leave family\" asked \"Leave the family?\" with the specified body, Cancel and Leave. Cancel kept the family of two. After \"Leave family\" again and Leave, Family lists only \"partner@example.com\" with \"You · Started the family\" and \"Only you so far. Invite someone to share the log and the babies.\"",
+      "why": "\"Leave family\" asked \"Leave the family?\" with the specified body, Cancel and Leave; Cancel kept the family of two. After \"Leave family\" again and Leave, Family lists only \"partner@example.com\" with \"You · Started the family\" and \"Only you so far. Invite someone to share the log and the babies.\"",
       "data": [
         "a family of two: partner@example.com, signed in on the phone, in the family parent@example.com started"
       ],
@@ -275,26 +169,6 @@
         {
           "action": "click at 270,152",
           "file": "04-leaving-the-family/step-04.png"
-        },
-        {
-          "action": "1.1 s after click at 270,152",
-          "file": "04-leaving-the-family/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 270,152",
-          "file": "04-leaving-the-family/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 270,152",
-          "file": "04-leaving-the-family/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 270,152",
-          "file": "04-leaving-the-family/step-08.png",
-          "watched": true
         }
       ]
     },
@@ -304,14 +178,13 @@
       "file": "05-removing-a-member/final.png",
       "doc": "05-removing-a-member/README.md",
       "ok": true,
-      "why": "In the parent's Settings, partner@example.com's row had Remove, spoken \"Remove partner@example.com\". Tapping it asked \"Remove partner@example.com?\" with the specified text, Cancel and Remove. After tapping Remove, Family lists only \"parent@example.com\" (\"You · Started the family\") with \"Only you so far. Invite someone to share the log and the babies.\"",
+      "why": "In Settings as the parent, partner@example.com's row had Remove, spoken \"Remove partner@example.com\". Tapping it asked \"Remove partner@example.com?\" with the specified body text, Cancel and Remove. After tapping Remove, Family lists only \"parent@example.com\" (\"You · Started the family\") with \"Only you so far. Invite someone to share the log and the babies.\"",
       "data": [
         "typed “parent@example.com”",
         "typed “partner@example.com”",
-        "parent@example.com signed in with backup on a fresh install and started the family",
-        "an invite link from parent@example.com, shared to Mail",
-        "partner@example.com signed in on the same phone and joined the family through the invite link, then signed out",
-        "parent@example.com signed in again on the phone"
+        "parent@example.com: account signed in by email link, started the family and made an invite",
+        "partner@example.com: account signed in by email link on the same phone, joined the family by the parent's invite, then signed out",
+        "parent@example.com signed in again on the phone with a new email link"
       ],
       "steps": [
         {
@@ -319,484 +192,156 @@
           "file": "05-removing-a-member/step-01.png"
         },
         {
-          "action": "4.1 s after click at 359,712",
-          "file": "05-removing-a-member/step-02.png",
-          "watched": true
-        },
-        {
           "action": "type “parent@example.com” at 159,588",
-          "file": "05-removing-a-member/step-03.png",
-          "watched": true
+          "file": "05-removing-a-member/step-02.png"
         },
         {
           "action": "click at 159,643",
+          "file": "05-removing-a-member/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
           "file": "05-removing-a-member/step-04.png"
         },
         {
-          "action": "1.1 s after click at 159,643",
-          "file": "05-removing-a-member/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "05-removing-a-member/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "05-removing-a-member/step-07.png",
-          "watched": true
-        },
-        {
           "action": "click at 136,390",
-          "file": "05-removing-a-member/step-08.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "05-removing-a-member/step-09.png",
-          "watched": true
+          "file": "05-removing-a-member/step-05.png"
         },
         {
           "action": "click at 159,118",
-          "file": "05-removing-a-member/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-13.png",
-          "watched": true
+          "file": "05-removing-a-member/step-06.png"
         },
         {
           "action": "click at 159,554",
-          "file": "05-removing-a-member/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-17.png",
-          "watched": true
+          "file": "05-removing-a-member/step-07.png"
         },
         {
           "action": "click at 159,429",
-          "file": "05-removing-a-member/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,429",
-          "file": "05-removing-a-member/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,429",
-          "file": "05-removing-a-member/step-20.png",
-          "watched": true
+          "file": "05-removing-a-member/step-08.png"
         },
         {
           "action": "click at 288,23",
-          "file": "05-removing-a-member/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 288,23",
-          "file": "05-removing-a-member/step-22.png",
-          "watched": true
+          "file": "05-removing-a-member/step-09.png"
         },
         {
           "action": "click at 289,27",
-          "file": "05-removing-a-member/step-23.png",
-          "watched": true
+          "file": "05-removing-a-member/step-10.png"
         },
         {
-          "action": "1.1 s after click at 289,27",
-          "file": "05-removing-a-member/step-24.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "05-removing-a-member/step-11.png"
         },
         {
           "action": "click at 85,290",
-          "file": "05-removing-a-member/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 85,290",
-          "file": "05-removing-a-member/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 85,290",
-          "file": "05-removing-a-member/step-27.png",
-          "watched": true
+          "file": "05-removing-a-member/step-12.png"
         },
         {
           "action": "click at 159,147",
-          "file": "05-removing-a-member/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,147",
-          "file": "05-removing-a-member/step-29.png",
-          "watched": true
+          "file": "05-removing-a-member/step-13.png"
         },
         {
           "action": "click at 159,116",
-          "file": "05-removing-a-member/step-30.png",
-          "watched": true
+          "file": "05-removing-a-member/step-14.png"
         },
         {
-          "action": "1.1 s after click at 159,116",
-          "file": "05-removing-a-member/step-31.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "05-removing-a-member/step-15.png"
         },
         {
           "action": "click at 159,229",
-          "file": "05-removing-a-member/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,229",
-          "file": "05-removing-a-member/step-33.png",
-          "watched": true
+          "file": "05-removing-a-member/step-16.png"
         },
         {
           "action": "type “partner@example.com” at 159,331",
-          "file": "05-removing-a-member/step-34.png",
-          "watched": true
+          "file": "05-removing-a-member/step-17.png"
         },
         {
           "action": "click at 159,386",
-          "file": "05-removing-a-member/step-35.png"
-        },
-        {
-          "action": "1.1 s after click at 159,386",
-          "file": "05-removing-a-member/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,386",
-          "file": "05-removing-a-member/step-37.png",
-          "watched": true
+          "file": "05-removing-a-member/step-18.png"
         },
         {
           "action": "click at 160,712",
-          "file": "05-removing-a-member/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "05-removing-a-member/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "05-removing-a-member/step-40.png",
-          "watched": true
+          "file": "05-removing-a-member/step-19.png"
         },
         {
           "action": "click at 136,390",
-          "file": "05-removing-a-member/step-41.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "05-removing-a-member/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 136,390",
-          "file": "05-removing-a-member/step-43.png",
-          "watched": true
+          "file": "05-removing-a-member/step-20.png"
         },
         {
           "action": "click at 159,118",
-          "file": "05-removing-a-member/step-44.png"
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-47.png",
-          "watched": true
+          "file": "05-removing-a-member/step-21.png"
         },
         {
           "action": "click at 159,554",
-          "file": "05-removing-a-member/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-51.png",
-          "watched": true
+          "file": "05-removing-a-member/step-22.png"
         },
         {
           "action": "click at 160,712",
-          "file": "05-removing-a-member/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "05-removing-a-member/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "05-removing-a-member/step-54.png",
-          "watched": true
+          "file": "05-removing-a-member/step-23.png"
         },
         {
           "action": "click at 136,390",
-          "file": "05-removing-a-member/step-55.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "05-removing-a-member/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 136,390",
-          "file": "05-removing-a-member/step-57.png",
-          "watched": true
+          "file": "05-removing-a-member/step-24.png"
         },
         {
           "action": "click at 159,317",
-          "file": "05-removing-a-member/step-58.png"
-        },
-        {
-          "action": "1.1 s after click at 159,317",
-          "file": "05-removing-a-member/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,317",
-          "file": "05-removing-a-member/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,317",
-          "file": "05-removing-a-member/step-61.png",
-          "watched": true
+          "file": "05-removing-a-member/step-25.png"
         },
         {
           "action": "click at 159,267",
-          "file": "05-removing-a-member/step-62.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,267",
-          "file": "05-removing-a-member/step-63.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,267",
-          "file": "05-removing-a-member/step-64.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,267",
-          "file": "05-removing-a-member/step-65.png",
-          "watched": true
+          "file": "05-removing-a-member/step-26.png"
         },
         {
           "action": "click at 159,152",
-          "file": "05-removing-a-member/step-66.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 159,152",
-          "file": "05-removing-a-member/step-67.png",
-          "watched": true
+          "file": "05-removing-a-member/step-27.png"
         },
         {
           "action": "click at 289,27",
-          "file": "05-removing-a-member/step-68.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "05-removing-a-member/step-69.png",
-          "watched": true
+          "file": "05-removing-a-member/step-28.png"
         },
         {
           "action": "click at 159,116",
-          "file": "05-removing-a-member/step-70.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,116",
-          "file": "05-removing-a-member/step-71.png",
-          "watched": true
+          "file": "05-removing-a-member/step-29.png"
         },
         {
           "action": "click at 159,229",
-          "file": "05-removing-a-member/step-72.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,229",
-          "file": "05-removing-a-member/step-73.png",
-          "watched": true
+          "file": "05-removing-a-member/step-30.png"
         },
         {
           "action": "type “parent@example.com” at 159,331",
-          "file": "05-removing-a-member/step-74.png",
-          "watched": true
+          "file": "05-removing-a-member/step-31.png"
         },
         {
           "action": "click at 159,386",
-          "file": "05-removing-a-member/step-75.png"
-        },
-        {
-          "action": "1.1 s after click at 159,386",
-          "file": "05-removing-a-member/step-76.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,386",
-          "file": "05-removing-a-member/step-77.png",
-          "watched": true
+          "file": "05-removing-a-member/step-32.png"
         },
         {
           "action": "click at 160,712",
-          "file": "05-removing-a-member/step-78.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after click at 160,712",
-          "file": "05-removing-a-member/step-79.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click at 160,712",
-          "file": "05-removing-a-member/step-80.png",
-          "watched": true
+          "file": "05-removing-a-member/step-33.png"
         },
         {
           "action": "click at 136,390",
-          "file": "05-removing-a-member/step-81.png"
-        },
-        {
-          "action": "0.8 s after click at 136,390",
-          "file": "05-removing-a-member/step-82.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click at 136,390",
-          "file": "05-removing-a-member/step-83.png",
-          "watched": true
+          "file": "05-removing-a-member/step-34.png"
         },
         {
           "action": "click at 159,118",
-          "file": "05-removing-a-member/step-84.png"
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-85.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-86.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "05-removing-a-member/step-87.png",
-          "watched": true
+          "file": "05-removing-a-member/step-35.png"
         },
         {
           "action": "click at 159,554",
-          "file": "05-removing-a-member/step-88.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-89.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-90.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "05-removing-a-member/step-91.png",
-          "watched": true
+          "file": "05-removing-a-member/step-36.png"
         },
         {
           "action": "click at 289,27",
-          "file": "05-removing-a-member/step-92.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "05-removing-a-member/step-93.png",
-          "watched": true
+          "file": "05-removing-a-member/step-37.png"
         },
         {
           "action": "click at 264,254",
-          "file": "05-removing-a-member/step-94.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 264,254",
-          "file": "05-removing-a-member/step-95.png",
-          "watched": true
+          "file": "05-removing-a-member/step-38.png"
         },
         {
           "action": "click at 264,160",
-          "file": "05-removing-a-member/step-96.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 264,160",
-          "file": "05-removing-a-member/step-97.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 264,160",
-          "file": "05-removing-a-member/step-98.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 264,160",
-          "file": "05-removing-a-member/step-99.png",
-          "watched": true
+          "file": "05-removing-a-member/step-39.png"
         }
       ]
     }

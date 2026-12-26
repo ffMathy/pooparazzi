@@ -1,6 +1,6 @@
 # JoinFamily · an invite asks first
 
-✅ **Holds.** The screen titled "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too." and "Your first baby and the family's first baby become one baby.", with the buttons Join and "Not now".
+✅ **Holds.** With the phone signed in as partner@example.com and parent@example.com's invite link opened from Mail, a screen titled "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too." and "Your first baby and the family's first baby become one baby.", and shows the Join and "Not now" buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,8 @@ And "Your first baby and the family's first baby become one baby.", with Join an
 **Test data**
 
 - typed “partner@example.com”
-- an account parent@example.com, signed in by email link, which created a family invite and shared it by Mail
-- an account partner@example.com, signed in by email link on the same phone, with "I agree" tapped
-- parent@example.com's invite link, opened from Mail while signed in as partner@example.com
+- an account parent@example.com, signed in with the backup on, that created a family invite link and shared it by Mail
+- an account partner@example.com, signed in by email link on the same phone after parent signed out, and agreed to the backup
 
 **Steps** (13)
 
@@ -30,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 85,290<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 85,290">
 
-3. after: click at 159,147<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,147">
+3. after: click at 159,160<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,160">
 
 4. after: click at 159,116<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 159,116">

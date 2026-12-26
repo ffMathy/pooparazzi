@@ -1,6 +1,6 @@
 # SignedIn · deleting the account with the emailed link
 
-✅ **Holds.** After "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account.", with Cancel and "Send again". After opening the emailed link in Mail on this phone, the backend's Authentication › Users said "No users.", and the Account screen is signed out: it shows "Continue with Google", the Email field and "Email me a sign-in link". Outside what this scenario states: a bare families document (families/ft2ErLJ9h2R9Q3xJkb3M, with only createdBy and createdAt) was still in the backend after the deletion, which may be worth checking against the spec's decision that deleting leaves the family and removes what the backend holds for the account.
+✅ **Holds.** After tapping "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account." with Cancel and "Send again". After opening the emailed link in Mail on this phone, the backend's Authentication › Users read "No users.", and the Account screen is signed out, showing the Email field and "Email me a sign-in link".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ Then the account is deleted from the backend, and the Account screen is signed o
 
 **Test data**
 
-- an account signed in by email as parent@example.com, on the build with a backup (Firebase emulators), deleted by this scenario
-- a deletion email sent to parent@example.com, its link opened in the phone's Mail
+- an account signed in by email as parent@example.com on the local Firebase emulators, with the backup on
+- the deletion link emailed to parent@example.com, opened in Mail on the phone
 
 **Steps** (9)
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 79,325<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 79,325">
 
-3. after: click at 231,493<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 231,493">
+3. after: click at 231,492<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 231,492">
 
 4. after: click at 160,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,712">
