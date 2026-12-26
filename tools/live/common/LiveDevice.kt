@@ -232,6 +232,15 @@ abstract class LiveDevice {
                 canvas.drawColor(Color.argb((layout.dimAmount.coerceIn(0f, 1f) * 255).toInt(), 0, 0, 0))
             }
             val v = view.invoke(window) as View
+            // On the step clock no frame comes between actions, so a screen rebuilt since the last one (the home screen
+            // redrawn for a widget's update) would wait unlaid, and show as an empty window: lay it out where it is.
+            if (stepMillis() != null && v.isLayoutRequested && v.width > 0 && v.height > 0) runCatching {
+                v.measure(
+                    View.MeasureSpec.makeMeasureSpec(v.width, View.MeasureSpec.EXACTLY),
+                    View.MeasureSpec.makeMeasureSpec(v.height, View.MeasureSpec.EXACTLY),
+                )
+                v.layout(v.left, v.top, v.right, v.bottom)
+            }.onFailure { problem("layout of ${v.javaClass.simpleName}", it) }
             // A window that can't be drawn (a text selection's magnifier or toolbar, which Robolectric can't draw) is
             // left out of the shot; the app goes on.
             val drawn = Bitmap.createBitmap(v.width.coerceAtLeast(1), v.height.coerceAtLeast(1), Bitmap.Config.ARGB_8888)
