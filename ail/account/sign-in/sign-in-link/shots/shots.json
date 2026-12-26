@@ -7,334 +7,105 @@
       "file": "01-the-link-in-the-email-signs-in/final.png",
       "doc": "01-the-link-in-the-email-signs-in/README.md",
       "ok": true,
-      "why": "With the Account screen reading \"Check your email\" for parent@example.com, opening the link in Mail showed the consent \"Back up to Google Firebase?\" for parent@example.com. After \"I agree\", Home appeared with its cloud icon spoken \"Backed up · 7:35 AM\", and the Settings › Account row now reads \"parent@example.com\" over \"Backed up · 7:35 AM\" (the time of the backup, in the US phone's 12-hour format).",
+      "why": "Opening the emailed link showed the consent \"Back up to Google Firebase?\" for parent@example.com. After \"I agree\", Home appeared with its cloud icon spoken \"Backed up · 1:13 PM\", and Settings › Account's row now reads \"parent@example.com\" over \"Backed up · 1:13 PM\" (the time of the backup, in the US phone's 12-hour format).",
       "data": [
         "typed “parent@example.com”",
-        "a new US install with the backup build, continued without an account, with no baby added",
-        "a sign-in link sent to parent@example.com from Settings › Account and opened from the phone's Mail"
+        "a fresh US install with the backup build, not signed in, with no baby added",
+        "a sign-in link sent to parent@example.com from Settings › Account and opened from Mail on the same phone",
+        "the account parent@example.com, already created by an earlier sign-in from the Welcome in this session, before the phone was reinstalled"
       ],
       "steps": [
         {
-          "action": "click at 605,712",
+          "action": "click at 160,429",
           "file": "01-the-link-in-the-email-signs-in/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 288,23",
           "file": "01-the-link-in-the-email-signs-in/step-02.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "type “parent@example.com” at 159,588",
-          "file": "01-the-link-in-the-email-signs-in/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,643",
-          "file": "01-the-link-in-the-email-signs-in/step-08.png"
-        },
-        {
-          "action": "click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-09.png"
-        },
-        {
-          "action": "click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-10.png"
-        },
-        {
-          "action": "click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-11.png"
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "7.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-24.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "01-the-link-in-the-email-signs-in/step-03.png"
         },
         {
           "action": "click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-25.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-04.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-26.png",
-          "watched": true
+          "action": "type “parent@example.com” at 159,588",
+          "file": "01-the-link-in-the-email-signs-in/step-05.png"
         },
         {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,337",
-          "file": "01-the-link-in-the-email-signs-in/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,337",
-          "file": "01-the-link-in-the-email-signs-in/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,337",
-          "file": "01-the-link-in-the-email-signs-in/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,429",
-          "file": "01-the-link-in-the-email-signs-in/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,429",
-          "file": "01-the-link-in-the-email-signs-in/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,429",
-          "file": "01-the-link-in-the-email-signs-in/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "click at 288,23",
-          "file": "01-the-link-in-the-email-signs-in/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-the-link-in-the-email-signs-in/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 288,23",
-          "file": "01-the-link-in-the-email-signs-in/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "click at 289,27",
-          "file": "01-the-link-in-the-email-signs-in/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "01-the-link-in-the-email-signs-in/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,125",
-          "file": "01-the-link-in-the-email-signs-in/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,125",
-          "file": "01-the-link-in-the-email-signs-in/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "type “parent@example.com” at 159,331",
-          "file": "01-the-link-in-the-email-signs-in/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-42.png"
-        },
-        {
-          "action": "1.1 s after click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-44.png",
-          "watched": true
+          "action": "click at 159,643",
+          "file": "01-the-link-in-the-email-signs-in/step-06.png"
         },
         {
           "action": "click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-47.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-07.png"
         },
         {
           "action": "click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-48.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-49.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-08.png"
         },
         {
           "action": "click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-50.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-09.png"
         },
         {
-          "action": "1.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-51.png",
-          "watched": true
+          "action": "click at 160,554",
+          "file": "01-the-link-in-the-email-signs-in/step-10.png"
         },
         {
-          "action": "2.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-52.png",
-          "watched": true
+          "action": "click at 359,712",
+          "file": "01-the-link-in-the-email-signs-in/step-11.png"
         },
         {
-          "action": "3.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-53.png",
-          "watched": true
+          "action": "click at 160,337",
+          "file": "01-the-link-in-the-email-signs-in/step-12.png"
         },
         {
-          "action": "4.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-54.png",
-          "watched": true
+          "action": "click at 160,429",
+          "file": "01-the-link-in-the-email-signs-in/step-13.png"
         },
         {
-          "action": "5.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-55.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-57.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-61.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-62.png",
-          "watched": true
-        },
-        {
-          "action": "7.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-63.png",
-          "watched": true
+          "action": "click at 288,23",
+          "file": "01-the-link-in-the-email-signs-in/step-14.png"
         },
         {
           "action": "click at 289,27",
-          "file": "01-the-link-in-the-email-signs-in/step-64.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-15.png"
         },
         {
-          "action": "1.1 s after click at 289,27",
-          "file": "01-the-link-in-the-email-signs-in/step-65.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-the-link-in-the-email-signs-in/step-16.png"
         },
         {
-          "action": "2.1 s after click at 289,27",
-          "file": "01-the-link-in-the-email-signs-in/step-66.png",
-          "watched": true
+          "action": "type “parent@example.com” at 159,331",
+          "file": "01-the-link-in-the-email-signs-in/step-17.png"
+        },
+        {
+          "action": "click at 159,386",
+          "file": "01-the-link-in-the-email-signs-in/step-18.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-link-in-the-email-signs-in/step-19.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "01-the-link-in-the-email-signs-in/step-20.png"
+        },
+        {
+          "action": "click at 159,118",
+          "file": "01-the-link-in-the-email-signs-in/step-21.png"
+        },
+        {
+          "action": "click at 160,554",
+          "file": "01-the-link-in-the-email-signs-in/step-22.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-the-link-in-the-email-signs-in/step-23.png"
         }
       ]
     },
@@ -344,11 +115,11 @@
       "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/final.png",
       "doc": "02-a-link-opened-on-a-phone-that-didn-t-ask/README.md",
       "ok": true,
-      "why": "Opening the link another phone asked for showed the card \"To finish signing in, enter the email address the link was sent to.\" with the Email field and \"Sign in\". After typing parent@example.com and tapping \"Sign in\", the consent asks \"Back up to Google Firebase?\" and reads \"You're signed in as parent@example.com.\"",
+      "why": "On a fresh install at the Welcome, opening the link another phone asked for showed the card \"To finish signing in, enter the email address the link was sent to.\" with the Email field and \"Sign in\". After typing parent@example.com and tapping \"Sign in\", the consent asks \"Back up to Google Firebase?\" and says \"You're signed in as parent@example.com.\"",
       "data": [
         "typed “parent@example.com”",
-        "a new install (New: US, with + backup) showing the Welcome",
-        "a sign-in link to parent@example.com asked for by another phone, from the phone's Mail"
+        "a new US install with backup on, showing the Welcome, not signed in",
+        "a sign-in link to parent@example.com asked for by another phone, made from the phone's Mail with \"Ask for a sign-in link there\""
       ],
       "steps": [
         {
@@ -356,128 +127,28 @@
           "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-02.png",
-          "watched": true
+          "action": "click at 160,712",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-02.png"
         },
         {
-          "action": "4.1 s after click at 359,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "click at 161,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 161,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 161,712",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "click at 136,395",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 136,395",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 136,395",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-11.png",
-          "watched": true
+          "action": "click at 136,390",
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-03.png"
         },
         {
           "action": "click at 159,247",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,247",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,247",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-14.png",
-          "watched": true
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-04.png"
         },
         {
           "action": "click at 159,118",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,118",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-19.png",
-          "watched": true
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-05.png"
         },
         {
           "action": "type “parent@example.com” at 159,548",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-20.png",
-          "watched": true
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-06.png"
         },
         {
           "action": "click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-21.png"
-        },
-        {
-          "action": "1.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-26.png",
-          "watched": true
+          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-07.png"
         }
       ]
     },
@@ -487,12 +158,12 @@
       "file": "03-a-link-that-was-used/final.png",
       "doc": "03-a-link-that-was-used/README.md",
       "ok": true,
-      "why": "After signing in with the link and signing out, reopening the same link showed the Account screen asking \"To finish signing in, enter the email address the link was sent to.\" After typing parent@example.com and tapping \"Sign in\", it says \"That link has expired or was already used. Send a new one.\" under the Email field.",
+      "why": "After signing in with the link and signing out, opening the same link again showed the Account screen asking \"To finish signing in, enter the email address the link was sent to.\" After typing parent@example.com and tapping \"Sign in\", it says \"That link has expired or was already used. Send a new one.\" under the Email field.",
       "data": [
         "typed “parent@example.com”",
-        "a new US install with backup on",
-        "an account for parent@example.com, signed in with an emailed link, consent agreed, then signed out",
-        "the same, already used sign-in link reopened from Mail"
+        "a new US install with backup on, on the Firebase emulators",
+        "an account for parent@example.com, signed in with the emailed link (consent agreed), then signed out in Settings › Account",
+        "the same, already used sign-in link opened again from Mail"
       ],
       "steps": [
         {

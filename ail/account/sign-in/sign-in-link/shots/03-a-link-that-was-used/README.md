@@ -1,6 +1,6 @@
 # SignInLink · a link that was used
 
-✅ **Holds.** After signing in with the link and signing out, reopening the same link showed the Account screen asking "To finish signing in, enter the email address the link was sent to." After typing parent@example.com and tapping "Sign in", it says "That link has expired or was already used. Send a new one." under the Email field.
+✅ **Holds.** After signing in with the link and signing out, opening the same link again showed the Account screen asking "To finish signing in, enter the email address the link was sent to." After typing parent@example.com and tapping "Sign in", it says "That link has expired or was already used. Send a new one." under the Email field.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then it says "That link has expired or was already used. Send a new one."
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with backup on
-- an account for parent@example.com, signed in with an emailed link, consent agreed, then signed out
-- the same, already used sign-in link reopened from Mail
+- a new US install with backup on, on the Firebase emulators
+- an account for parent@example.com, signed in with the emailed link (consent agreed), then signed out in Settings › Account
+- the same, already used sign-in link opened again from Mail
 
 **Steps** (21)
 

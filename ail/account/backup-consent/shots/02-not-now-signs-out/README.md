@@ -1,6 +1,6 @@
 # BackupConsent · not now signs out
 
-✅ **Holds.** After tapping "Not now, sign out", Your baby followed with the hint "Names and birth dates stay on this phone and your watch." After the first run, Settings › Account read "Not signed in" ("Your log is only on this phone"). The Backend screen now shows Firestore with "No documents.", so nothing was uploaded; only the sign-in itself is listed under Authentication › Users.
+✅ **Holds.** After tapping "Not now, sign out", Your baby followed with the hint "Names and birth dates stay on this phone and your watch." After the first run, Settings › Account read "Not signed in". The Backend screen now shows Firestore with "No documents.", so nothing was uploaded; only the sign-in's own Authentication user is listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,11 +17,10 @@ And after the first run, Settings › Account reads "Not signed in", and nothing
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with the backup build, on emptied Firebase emulators
-- an account for parent@example.com, signed in on the Welcome through the emailed sign-in link
-- the first run finished with "Skip for now" on Your baby and Skip on the tour
+- a new install (US, with backup, emulators emptied) signed in on the Welcome as parent@example.com through the emailed link
+- the first run finished with the baby skipped ("Skip for now") and the intro skipped
 
-**Steps** (14)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -58,14 +57,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click at 289,27<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 289,27">
 
-12. after: wait 1.5 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 1.5 s">
+12. after: scroll down at 640,120<br>
+   <img src="step-12.png" width="512" alt="step 12: after: scroll down at 640,120">
 
-13. after: scroll down at 630,620<br>
-   <img src="step-13.png" width="512" alt="step 13: after: scroll down at 630,620">
-
-14. after: click at 160,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 160,712">
+13. after: click at 160,712<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 160,712">
 
 **The screen it ended on**, after: click at 194,390
 

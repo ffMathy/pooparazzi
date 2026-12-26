@@ -1,6 +1,6 @@
 # BackupConsent · agreeing starts the backup
 
-✅ **Holds.** After tapping "I agree" on the consent screen and finishing the first run, Settings › Family lists "parent@example.com" with "You · Started the family". Settings › Account reads "parent@example.com", "Backed up · 7:46 AM", so the app reports a completed backup for that account and its family. The backend's documents themselves were not viewed; this is judged from what the app shows.
+✅ **Holds.** After tapping "I agree" once on the consent screen and finishing the first run, Settings › Family lists "parent@example.com" with "You · Started the family", and Account reads "parent@example.com", "Backed up · 1:19 PM". The backend's documents can't be viewed directly here. That it holds the family is inferred from the app's completed backup and the family it shows, on a + backup build whose Firebase emulators were emptied at New.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then the backend holds a family for parent@example.com, and after the first run 
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with the backup build on the emptied Firebase emulators
-- an account parent@example.com, signed in on the Welcome through the emailed link
-- the family created for parent@example.com by tapping "I agree", with no baby details given (Your baby and the tour skipped)
+- a new US install with + backup on, the Firebase emulators emptied at New
+- an account signed in on the Welcome as parent@example.com, through the sign-in link opened from Mail
+- first run finished with Your baby and the tour skipped, so no baby was named
 
 **Steps** (11)
 
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 159,118<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,118">
 
-8. after: click at 159,554<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,554">
+8. after: click at 159,553<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,553">
 
 9. after: click at 159,429<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 159,429">
@@ -54,9 +54,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 288,23<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 288,23">
 
-11. after: click at 289,26<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 289,26">
+11. after: click at 289,27<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 289,27">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: scroll down at 630,620
 
 <img src="final.png" width="512" alt="agreeing starts the backup: the final screen">
