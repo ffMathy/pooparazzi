@@ -1,6 +1,6 @@
 # WatchFeed · swiping back from feed type logs nothing
 
-✅ **Holds.** From Feed type, a swipe right (made with the stand-in's Back control, which its help defines as "Back: a swipe right") brought Main back, and the Feed row still reads "No feeds yet" (screen reader: "Feed. No feeds yet"). Note: an earlier literal mouse drag from 60,345 to 420,345 on Feed type did not go back but opened Bottle; I left it with Back to Feed type, then used Back from there. The drag gesture itself is therefore not proven here.
+✅ **Holds.** From Feed type, opened by tapping the Feed row, a swipe right brought Main back with the Feed row still reading "No feeds yet" (screen reader: "Feed. No feeds yet"), so nothing was logged. The swipe was performed with the emulator's Back control, which its help text defines as "a swipe right"; an earlier mouse drag from 60,320 to 420,320 did not register as a swipe.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then Main is back, and the Feed row still reads "No feeds yet"
 
 **Test data**
 
-- a watch reset with New watch, with no feeds logged
+- a new watch, just installed, with no feeds or diapers logged
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,11 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
 
-4. after: drag from 60,345 to 420,345<br>
-   <img src="step-04.png" width="512" alt="step 4: after: drag from 60,345 to 420,345">
-
-5. after: click at 76,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 76,712">
+4. after: drag from 60,320 to 420,320<br>
+   <img src="step-04.png" width="512" alt="step 4: after: drag from 60,320 to 420,320">
 
 **The screen it ended on**, after: click at 76,712
 

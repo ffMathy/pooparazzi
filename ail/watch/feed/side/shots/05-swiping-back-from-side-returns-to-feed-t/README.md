@@ -1,6 +1,6 @@
 # WatchSide · swiping back from side returns to feed type
 
-✅ **Holds.** From Side, opened just now with nothing ticked, the first swipe right brought back Feed type ("Feed · 6:29 AM") with nothing logged. The second returned to Main, whose Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet"). Both swipes were made with the app's Back control, which its on-screen help describes as "a swipe right"; a mouse drag across the watch had left Side open.
+✅ **Holds.** From Side, just opened, the first swipe right (done with the app's Back control, which its help text defines as "a swipe right"; a mouse drag across the watch had no effect) brought Feed type back, reading "Feed · 12:06 PM", with no Logged screen. The second returned to Main, where the Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet"), so nothing was logged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And a second swipe right returns to Main, its Feed row still reading "No feeds y
 
 **Test data**
 
-- a new watch with no feeds, diapers or sleep logged (New watch)
-- a Feed tap at 6:29 AM, then Breast, left unsaved
+- a new watch with no feeds or diapers logged, from New watch
+- a feed opened at 12:06 PM with Breast chosen, left without saving
 
 **Steps** (6)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 571,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 571,712">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
 3. after: click at 227,271<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,271">
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 227,264<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,264">
 
-5. after: drag from 60,345 to 420,345<br>
-   <img src="step-05.png" width="512" alt="step 5: after: drag from 60,345 to 420,345">
+5. after: drag from 60,200 to 420,200<br>
+   <img src="step-05.png" width="512" alt="step 5: after: drag from 60,200 to 420,200">
 
 6. after: click at 75,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">

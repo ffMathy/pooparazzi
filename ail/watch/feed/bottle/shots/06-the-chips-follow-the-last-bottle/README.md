@@ -1,6 +1,6 @@
 # WatchBottle · the chips follow the last bottle
 
-✅ **Holds.** After a 4.5 fl oz bottle was logged and Bottle was opened again a minute later, the chips read 3.5, 4.5 and 5.5 fl oz. The middle one is spoken "4.5 fl oz, as last time", none is chosen (no highlight, border or check), and the amount reads "No amount".
+✅ **Holds.** About a minute after a 4.5 fl oz bottle was saved, the reopened Bottle shows the chips 3.5, 4.5 and 5.5 fl oz. The screen reader panel reads the middle one as "4.5 fl oz, as last time · radiobutton". No chip is highlighted, bordered or checked, and the amount reads "No amount".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the chips read 3.5, 4.5 and 5.5 fl oz, the middle one spoken "4.5 fl oz, as
 
 **Test data**
 
-- a bottle of 4.5 fl oz with no contents chosen, logged on the watch at 6:34 AM, about a minute before Bottle was opened again
+- a bottle of 4.5 fl oz with no contents chosen, logged on the watch at 12:11 PM, about a minute before Bottle was reopened
 
 **Steps** (10)
 
@@ -42,14 +42,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">
 
-8. after: click at 227,271<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 227,271">
+8. after: wait 15 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 15 s">
 
-9. after: click at 227,376<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 227,376">
+9. after: click at 227,271<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 227,271">
 
-10. after: scroll down at 227,330<br>
-   <img src="step-10.png" width="512" alt="step 10: after: scroll down at 227,330">
+10. after: click at 227,376<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 227,376">
 
 **The screen it ended on**, after: scroll down at 227,330
 
