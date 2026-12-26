@@ -1,6 +1,6 @@
 # StatisticsScreen · averages per day over the last 30 days
 
-✅ **Holds.** Statistics opened with the range "Last 30 days", spoken with 26 November to 25 December and "3 of 30 days logged". Feeds read "2.0", Pee "1.0", Poop "0.3" and Sleep "1h 30m", spoken in the form "Feeds. Last 30 days: 2.0 a day.", with Sleep as "Sleep. Last 30 days: 1 hour 30 minutes a day." The footnote begins "Averages count whole days up to yesterday."
+✅ **Holds.** With the four days logged, Statistics showed the range "Last 30 days", spoken with its first and last day and "3 of 30 days logged". Feeds read "2.0", Pee "1.0", Poop "0.3" and Sleep "1h 30m", with spoken lines in the form "Feeds. Last 30 days: 2.0 a day."; Sleep is spoken "Sleep. Last 30 days: 1 hour 30 minutes a day." The footnote on screen begins "Averages count whole days up to yesterday." The range, Feeds and Pee were seen on the earlier screens, before scrolling down; Poop, Sleep and the footnote are on the screen now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,11 @@ And the footnote begins "Averages count whole days up to yesterday."
 
 **Test data**
 
-- typed “food 4d 08:00; bottle 4d 11:00; pee+poo…”
-- a new US install with the phone's time at Sat 26 Dec 00:10
-- on each of 22, 23, 24 and 25 Dec: a feed at 8:00 AM, a Bottle at 11:00 AM and a sleep from 12:00 PM to 1:30 PM
-- a pee and poop diaper at 9:00 AM four and two days ago (22 and 24 Dec), and a pee diaper at 9:00 AM three days and one day ago (23 and 25 Dec)
+- typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”
+- 22 Dec (four days ago): feed 8:00 AM, pee + poop diaper 9:00 AM, Bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
+- 23 Dec (three days ago): feed 8:00 AM, pee diaper 9:00 AM, Bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
+- 24 Dec (two days ago): feed 8:00 AM, pee + poop diaper 9:00 AM, Bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
+- 25 Dec (yesterday): feed 8:00 AM, pee diaper 9:00 AM, Bottle 11:00 AM, sleep 12:00 PM to 1:30 PM
 
 **Steps** (7)
 
@@ -29,23 +30,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “food 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “food 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496">
+2. after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; bottle 4d 11:00; pee+poo…” at 630,496">
 
-3. 👁 watched, 3.1 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
+3. 👁 watched, 3.6 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.6 s after click at 359,712">
 
-4. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
+4. 👁 watched, click at 247,27<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 247,27">
 
-5. 👁 watched, click at 247,27<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 247,27">
+5. 👁 watched, 1.1 s after click at 247,27<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 247,27">
 
-6. after: click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
+6. 👁 watched, scroll down at 160,500<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, scroll down at 160,500">
 
-7. after: scroll down at 160,500<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,500">
+7. after: click at 359,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 359,712">
 
 **The screen it ended on**, after: scroll down at 640,120
 
