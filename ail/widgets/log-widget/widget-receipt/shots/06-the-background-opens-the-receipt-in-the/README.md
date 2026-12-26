@@ -1,6 +1,6 @@
 # WidgetReceipt · the background opens the receipt in the app
 
-✅ **Holds.** Tapping the 4×2 widget outside its buttons opened the app on Home (Awake, &lt;1m · 6:15 PM) with the receipt sheet: "Woke up" with "6:15 PM · Slept 15m" (window title read as "Woke up · 6:15 PM"), the time now being 18:15 and the sleep started at 18:00. It shows Undo, the nudges −15m, −10m, −5m and +5m (+5m disabled), Edit and Done.
+✅ **Holds.** Tapping the widget's background opened the app on Home (Awake, &lt;1m · 3:27 AM) with the receipt sheet over it: window title "Woke up · 3:27 AM" (the time now), reading "3:27 AM · Slept 15m", with Undo, the nudges −15m, −10m, −5m and +5m, and Edit and Done.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the app opens on Home with the receipt titled "Woke up ·" the time now, re
 
 **Test data**
 
-- a sleep started 15 minutes ago (Fri 25 Dec 18:00), logged with New: US and "sleep 15m to now"
-- that sleep ended at 6:15 PM with the 4×2 widget's Woke up
+- a fresh US install with a sleep started 15 minutes ago (3:12 AM), still running
+- that sleep ended at 3:27 AM with Woke up on the 4×2 widget
 
 **Steps** (10)
 

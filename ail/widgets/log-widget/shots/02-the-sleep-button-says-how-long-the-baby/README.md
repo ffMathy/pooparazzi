@@ -1,6 +1,6 @@
 # LogWidget · the sleep button says how long the baby has slept
 
-✅ **Holds.** With the sleep running since 5:22 PM and the phone's clock at 5:37 PM, the 4×2 widget's sleep button reads "Woke up" over "15m", the clock minutes slept, and the screen reader list says "Woke up, end sleep, Asleep 15m" for it.
+✅ **Holds.** The 4×2 widget (358 × 208) shows its sleep button as "Woke up" over "15m" at 3:16 AM, for a sleep started on Home at 3:16 AM and nudged 15 minutes back to 3:01 AM, which is 15 clock minutes. The screen reader list speaks it as "Woke up, end sleep, Asleep 15m".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And it is spoken "Woke up, end sleep, Asleep" and that duration
 
 **Test data**
 
-- a sleep started on Home at 5:37 PM and nudged 15 minutes back to 5:22 PM, still running
+- a running sleep started on Home at 3:16 AM and nudged 15 minutes back to 3:01 AM
 
 **Steps** (6)
 

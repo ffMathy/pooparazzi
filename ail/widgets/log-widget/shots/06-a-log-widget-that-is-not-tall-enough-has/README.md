@@ -1,6 +1,6 @@
 # LogWidget · a log widget that is not tall enough has no status row
 
-✅ **Holds.** The Log and status widget, labelled 240 × 130, shows only three buttons after its Start sleep was tapped: "Feed", "Diaper" and "Woke up" (with 1m under it). It has no receipt or Undo row; the screen reader list also gives only the three buttons for it. The "Sleep started at 5:39 PM / Undo" receipt on screen belongs to the separate Cover screen widget.
+✅ **Holds.** After tapping Start sleep on the Log and status widget at 240 × 130, its buttons read "Feed", "Diaper" and "Woke up" (over "&lt;1m"), and they fill the panel with no receipt row or Undo in that widget. The "Sleep started at 3:19 AM" receipt shows only on the separate cover screen widget.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the buttons read Feed, Diaper and Woke up, and there is no receipt row
 
 **Test data**
 
-- the Log and status widget resized to 240 × 130
-- a running sleep started at 5:39 PM from that widget's Start sleep
+- the Log and status (4×2) widget resized to 240 × 130
+- a sleep started at 3:19 AM from that widget's Start sleep button, still running
 
 **Steps** (3)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: right-click at 159,67<br>
-   <img src="step-02.png" width="512" alt="step 2: after: right-click at 159,67">
+2. after: right-click at 159,68<br>
+   <img src="step-02.png" width="512" alt="step 2: after: right-click at 159,68">
 
 3. after: click at 159,425<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,425">
