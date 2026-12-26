@@ -1,6 +1,6 @@
 # Family · a family of one
 
-✅ **Holds.** In Settings, the Family section under Account lists only "parent@example.com" with "You · Started the family", then says "Only you so far. Invite someone to share the log and the babies." with an "Invite someone" button. No "Leave family" is shown: the Baby section follows directly, and the screen reader list also goes from "Invite someone" to "Baby".
+✅ **Holds.** In Settings, under Account, the Family section lists one row, "parent@example.com" with "You · Started the family". Below it are "Only you so far. Invite someone to share the log and the babies." and the "Invite someone" button. The Baby section follows directly, with no "Leave family" on the screen or in the screen reader's list between them.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,36 +17,97 @@ And it says "Only you so far. Invite someone to share the log and the babies.", 
 **Test data**
 
 - typed “parent@example.com”
-- parent@example.com signed in on the phone through the emailed sign-in link, with backup agreed to, alone in its family
+- a fresh US install with backup on, signed in as parent@example.com through the emailed sign-in link, with backup agreed to and no baby added
+- a new family with parent@example.com as its only member
 
-**Steps** (8)
+**Steps** (28)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “parent@example.com” at 159,331<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “parent@example.com” at 159,331">
+2. after: click at 605,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 605,712">
 
-3. after: click at 159,386<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,386">
+3. 👁 watched, 3.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.1 s after click at 359,712">
 
-4. after: click at 161,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 161,712">
+4. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
 
-5. after: click at 136,390<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 136,390">
+5. 👁 watched, type “parent@example.com” at 159,588<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, type “parent@example.com” at 159,588">
 
-6. after: click at 159,118<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 159,118">
+6. after: click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. after: click at 159,554<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,554">
+7. 👁 watched, 1.1 s after click at 159,643<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 159,643">
 
-8. after: click at 289,27<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 289,27">
+8. 👁 watched, 2.1 s after click at 159,643<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click at 159,643">
 
-**The screen it ended on**, after: wait 1.5 s
+9. 👁 watched, click at 160,712<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 160,712">
+
+10. after: click at 159,643<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 159,643">
+
+11. 👁 watched, 1.1 s after click at 136,390<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 136,390">
+
+12. 👁 watched, click at 159,118<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 159,118">
+
+13. 👁 watched, 1.1 s after click at 159,118<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 159,118">
+
+14. 👁 watched, 2.1 s after click at 159,118<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click at 159,118">
+
+15. 👁 watched, 3.1 s after click at 159,118<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3.1 s after click at 159,118">
+
+16. 👁 watched, click at 159,554<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, click at 159,554">
+
+17. 👁 watched, 1.1 s after click at 159,554<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.1 s after click at 159,554">
+
+18. 👁 watched, 2.1 s after click at 159,554<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.1 s after click at 159,554">
+
+19. 👁 watched, 3.1 s after click at 159,554<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.1 s after click at 159,554">
+
+20. 👁 watched, click at 159,429<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, click at 159,429">
+
+21. 👁 watched, 1.1 s after click at 159,429<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.1 s after click at 159,429">
+
+22. 👁 watched, 2.1 s after click at 159,429<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.1 s after click at 159,429">
+
+23. 👁 watched, click at 288,23<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, click at 288,23">
+
+24. 👁 watched, 1.1 s after click at 288,23<br>
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1.1 s after click at 288,23">
+
+25. 👁 watched, click at 289,26<br>
+   <img src="step-25.png" width="512" alt="step 25: 👁 watched, click at 289,26">
+
+26. 👁 watched, 1.1 s after click at 289,26<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 1.1 s after click at 289,26">
+
+27. 👁 watched, 2.1 s after click at 289,26<br>
+   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 2.1 s after click at 289,26">
+
+28. 👁 watched, 3.1 s after click at 289,26<br>
+   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 3.1 s after click at 289,26">
+
+**The screen it ended on**, after: click at 136,390
 
 <img src="final.png" width="512" alt="a family of one: the final screen">

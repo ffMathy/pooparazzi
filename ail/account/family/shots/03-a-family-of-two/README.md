@@ -1,6 +1,6 @@
 # Family · a family of two
 
-✅ **Holds.** In the partner's Settings, Family lists "partner@example.com" with "You", then "parent@example.com" with "Started the family", followed by "Invite someone" and "Leave family". Neither row has a Remove button, and the screen reader list shows none in the Family section either.
+✅ **Holds.** In the partner's Settings, Family lists "partner@example.com" with "You", then "parent@example.com" with "Started the family", followed by "Invite someone" and "Leave family". Neither row shows a Remove, and the screen reader list has none in the Family section.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,18 +16,19 @@ Then Family lists "partner@example.com" with "You", then "parent@example.com" wi
 **Test data**
 
 - typed “partner@example.com”
-- parent@example.com signed in, started the family and sent an invite by Mail
-- partner@example.com signed in on the same phone after the parent signed out, agreed to the backup and joined the family through the invite link
+- parent@example.com signed in, with a family it started
+- an invite link made by parent@example.com and shared by Mail
+- partner@example.com signed in on the same phone after the parent signed out, and joined the family through that invite link
 
-**Steps** (18)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,147<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,147">
+2. after: click at 159,160<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,160">
 
 3. after: click at 159,116<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,116">
@@ -62,8 +63,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. after: click at 136,390<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 136,390">
 
-14. after: click at 159,616<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 159,616">
+14. after: click at 159,323<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 159,323">
 
 15. after: click at 159,267<br>
    <img src="step-15.png" width="512" alt="step 15: after: click at 159,267">
@@ -71,12 +72,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: click at 159,152<br>
    <img src="step-16.png" width="512" alt="step 16: after: click at 159,152">
 
-17. after: wait 1.5 s<br>
-   <img src="step-17.png" width="512" alt="step 17: after: wait 1.5 s">
-
-18. after: click at 289,27<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 289,27">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 289,27
 
 <img src="final.png" width="512" alt="a family of two: the final screen">

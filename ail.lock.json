@@ -198,7 +198,7 @@
       ]
     },
     "Family": {
-      "key": "d24a44279ecf3d3ecb04df747361ab0888ca47abdd8d77aa64733b76740617eb",
+      "key": "8944426a1dd1a0e8654c5e8ee7378c66e00c3ec3b65d46b7313c0e28413c135e",
       "tests": [
         "a family of one",
         "inviting someone",
@@ -305,7 +305,7 @@
       ]
     },
     "JoinFamily": {
-      "key": "19d099b0079094a3becd378d45f4cec32064fe8dfa46ea116f6330ff17c46403",
+      "key": "4597cbdc7490ce10cb8088009f91c35354954007861be8fb7c22af9065512c61",
       "tests": [
         "an invite asks first",
         "joining",
@@ -697,7 +697,7 @@
       ]
     },
     "Widgets": {
-      "key": "8632815344d1f74bc5ef79fae8a10ba4e66aa50e936bd5c168b9ecdfd4f20f0d",
+      "key": "aaa992cc20688274560ca4e7132e4c2df28f167b0cc5186ac4818e87c2bd37ec",
       "tests": [
         "Feed on a widget opens the Feed sheet",
         "Diaper on a widget opens the Diaper sheet",

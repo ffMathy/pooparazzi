@@ -1,6 +1,6 @@
 # JoinFamily · an invite opened while signed out
 
-✅ **Holds.** With the phone signed out on the Account screen, opening parent@example.com's invite link made the Account screen read "Sign in to join the family." After signing in by email as partner@example.com and tapping "I agree", the "Family invite" screen asks "Join parent@example.com's family?", with Join and "Not now".
+✅ **Holds.** With the phone signed out on the Account screen, opening parent@example.com's invite made the Account screen read "Sign in to join the family." After signing in by email as partner@example.com and tapping "I agree", the "Family invite" screen asks "Join parent@example.com's family?", with Join and "Not now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,8 @@ Then the join screen asks "Join parent@example.com's family?"
 
 - typed “parent@example.com”
 - typed “partner@example.com”
-- a fresh install with the backup build (New: US, + backup)
 - an account parent@example.com, signed in by email link and agreed to the backup, then signed out
-- a family invite link from parent@example.com, sent by Mail
+- a family invite from parent@example.com, sent by Mail
 - an account partner@example.com, signed in by email link and agreed to the backup
 
 **Steps** (23)
@@ -30,17 +29,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. 👁 watched, type “parent@example.com” at 159,588<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, type “parent@example.com” at 159,588">
 
-3. after: type “parent@example.com” at 159,588<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “parent@example.com” at 159,588">
+3. after: click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
 4. after: click at 159,643<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 159,643">
 
-5. after: click at 161,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 161,712">
+5. after: click at 160,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 160,712">
 
 6. after: click at 136,390<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 136,390">
@@ -48,8 +47,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 159,118<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,118">
 
-8. after: click at 160,554<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,554">
+8. after: click at 159,554<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,554">
 
 9. after: click at 159,429<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 159,429">
@@ -72,8 +71,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. after: click at 159,229<br>
    <img src="step-15.png" width="512" alt="step 15: after: click at 159,229">
 
-16. after: click at 161,712<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 161,712">
+16. after: click at 160,712<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 160,712">
 
 17. after: click at 136,390<br>
    <img src="step-17.png" width="512" alt="step 17: after: click at 136,390">
@@ -87,8 +86,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 20. after: click at 159,412<br>
    <img src="step-20.png" width="512" alt="step 20: after: click at 159,412">
 
-21. after: click at 161,712<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click at 161,712">
+21. after: click at 160,712<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click at 160,712">
 
 22. after: click at 136,390<br>
    <img src="step-22.png" width="512" alt="step 22: after: click at 136,390">
@@ -96,6 +95,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 23. after: click at 159,118<br>
    <img src="step-23.png" width="512" alt="step 23: after: click at 159,118">
 
-**The screen it ended on**, after: click at 160,554
+**The screen it ended on**, after: click at 159,554
 
 <img src="final.png" width="512" alt="an invite opened while signed out: the final screen">
