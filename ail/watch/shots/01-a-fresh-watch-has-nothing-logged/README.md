@@ -1,6 +1,6 @@
 # Watch · a fresh watch has nothing logged
 
-✅ **Holds.** On a fresh watch with nothing logged, Main shows the Feed row reading "No feeds yet", the Diaper row reading "No diapers yet" and the sleep edge button reading only "Start sleep" with no time under it. The title line between the system time 12:25 and the Feed row is empty, and the screen reader list has no title entry either.
+✅ **Holds.** After New watch (a fresh install, the app started again), Main shows the Feed row reading "No feeds yet" and the Diaper row reading "No diapers yet"; the sleep edge button reads "Start sleep" with no time under it; and the title line between the system time 5:25 and the Feed row is empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And the title line says nothing
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,15 +29,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 912,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 912,712">
 
-3. after: click at 572,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 572,712">
-
-4. after: click at 494,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 494,712">
-
-5. after: click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
-
-**The screen it ended on**, after: click at 912,712
+**The screen it ended on**, after: click at 572,712
 
 <img src="final.png" width="512" alt="a fresh watch has nothing logged: the final screen">

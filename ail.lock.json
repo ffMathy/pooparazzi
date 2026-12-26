@@ -510,7 +510,7 @@
       ]
     },
     "TimeShift": {
-      "key": "603fa0bc96edb5c737093d702b4a062083f0bd09a57eb14ce91e3ba04a2b6557"
+      "key": "92be3fd687f7cd53b22fbd55bfe75f1b90b5b5771e9673ae994f420dd51c5544"
     },
     "Timing": {
       "key": "92eee4e9a1870c923dee8249ea6e3aac08dbbebabf068371a3fa46195e0aa4d7"
@@ -548,7 +548,7 @@
       ]
     },
     "Watch": {
-      "key": "5573c69b08cbda3ca55a355f17be26262f221d4a567241eb6c20f44385062ef3",
+      "key": "8a60ff709b3865c114a4e8aceec0fdc8e57a7d5e0d805231936b8cc92784a2a9",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",
@@ -598,7 +598,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "a172385ea1e4d110a7c7f3ebb01f26f42b91a51cebc1d67784307ea42c85276f",
+      "key": "221ec6406b01f89b353b7b4ba935dd61eb0f3811ea55278ab22fa4c354b0884a",
       "tests": [
         "logged closes after five seconds",
         "logged ignores taps for its first second",
