@@ -235,7 +235,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "1cc52fca4d1199b8c93e2b05f57fea20f9c3a03b265688870569ceb5f2d4688d",
+      "key": "95c58991c772ec8b748752078bf62f080f4dccbe6e062a6eb9562cb8f1296f9a",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -516,7 +516,7 @@
       "key": "92eee4e9a1870c923dee8249ea6e3aac08dbbebabf068371a3fa46195e0aa4d7"
     },
     "TodayGrid": {
-      "key": "cc2b88d97708d38055148f4431fdd2ae303fb3e3d8920ab040e4d4091b4ca96f",
+      "key": "e2723363b49dad56ae7b9fc59f900b76e03d1c4cc84011a2056d3c2ad4e7d486",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
@@ -524,7 +524,7 @@
       ]
     },
     "TopBar": {
-      "key": "7e1612d9a452318d324b27d198eb447f1ece0ffc468962c8292ef40277f26e66",
+      "key": "19ea354e3fb66944359292fbb22a8e71afa6c68c9d9054ead8b112e160d21392",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"

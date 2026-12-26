@@ -1,6 +1,6 @@
 # TodayGrid · Today counts what was logged today
 
-✅ **Holds.** With the feed, the Pee and Poop diaper and the running sleep (since 11:14 PM, now 11:34 PM) logged, Today reads "1 feed", "1 pee", "1 poop" and "20m sleep", matching the Lamp's 20m. The screen reader list says "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep". A minute later both moved on to 21 minutes, as a running sleep should.
+✅ **Holds.** Today shows "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", matching the running sleep's clock (Asleep 20m, since 4:21 AM). The screen reader list reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And it is spoken "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep"
 **Test data**
 
 - typed “feed now; pee+poop now; sleep 20m to now”
-- a feed logged now (11:34 PM) with just the time
-- a diaper with Pee and Poop logged now (11:34 PM)
-- a sleep started 20 minutes ago (11:14 PM), still running
+- a feed logged now (4:41 AM) with just the time
+- a diaper with pee and poop logged now (4:41 AM)
+- a sleep started 20 minutes ago (4:21 AM), still running
 
 **Steps** (7)
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “feed now; pee+poop now; sleep 20m to now” at 630,496<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “feed now; pee+poop now; sleep 20m to now” at 630,496">
 
-3. 👁 watched, 2.2 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.2 s after click at 359,712">
+3. 👁 watched, 2.1 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
 
 4. 👁 watched, 4.1 s after click at 359,712<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.1 s after click at 359,712">
