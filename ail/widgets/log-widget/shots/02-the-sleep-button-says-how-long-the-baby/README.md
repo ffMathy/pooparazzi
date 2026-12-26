@@ -1,6 +1,6 @@
 # LogWidget · the sleep button says how long the baby has slept
 
-✅ **Holds.** The 4×2 widget's sleep button reads "Woke up" over "15m", which matches the clock minutes from the nudged start at 7:54 AM to 8:09 AM now, and the screen reader list says "Woke up, end sleep, Asleep 15m · button".
+✅ **Holds.** The 4×2 widget (358 × 208) shows its sleep button as "Woke up" over "15m", which is the clock minutes from the nudged start at 1:28 PM to the phone's 1:43 PM. The screen reader list reads it as "Woke up, end sleep, Asleep 15m", the same duration.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ And it is spoken "Woke up, end sleep, Asleep" and that duration
 
 **Test data**
 
-- a running sleep started on Home at 8:09 AM and nudged 15 minutes back to 7:54 AM
+- a running sleep started on Home at 1:43 PM and nudged 15 minutes back to 1:28 PM
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,17 +30,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: wait 1.5 s<br>
    <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: wait 1.5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
+4. after: click at 159,378<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,378">
 
-5. after: click at 159,378<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,378">
+5. after: click at 52,592<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 52,592">
 
-6. after: click at 52,592<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 52,592">
-
-7. after: click at 234,647<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 234,647">
+6. after: click at 234,647<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 234,647">
 
 **The screen it ended on**, after: click at 160,712
 
