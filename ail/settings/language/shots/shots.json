@@ -7,30 +7,34 @@
       "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
       "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
       "ok": true,
-      "why": "On a fresh US (English) install with the first run skipped, Settings shows Language with three radio rows, \"System default\", \"English\" and \"Dansk\"; the radio for \"System default\" is filled and the other two are empty.",
-      "data": [
-        "a new install on a phone set to English (New: US), with the first run and the welcome tour skipped"
-      ],
+      "why": "On a new US (English) install with the first run skipped, Settings shows a Language section with three radio rows, \"System default\", \"English\" and \"Dansk\"; the radio for \"System default\" is filled and the other two are empty.",
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 160,429",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 288,23",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-02.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 860,308",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
         },
         {
-          "action": "click at 289,27",
-          "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
+          "action": "1.1 s after click at 860,308",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png",
+          "watched": true
         },
         {
-          "action": "scroll down at 160,450",
-          "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
+          "action": "2.1 s after click at 860,308",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-06.png",
+          "watched": true
         }
       ]
     },
@@ -40,10 +44,10 @@
       "file": "02-choosing-dansk/final.png",
       "doc": "02-choosing-dansk/README.md",
       "ok": true,
-      "why": "Settings had \"System default\" chosen; after tapping Dansk once, the Dansk row is highlighted with its radio button filled, while \"System default\" and \"English\" show empty radio buttons.",
+      "why": "Settings was open with \"System default\" chosen; after one tap on Dansk, the Dansk row's radio is filled, and the radios of \"System default\" and \"English\" are empty.",
       "steps": [
         {
-          "action": "click at 159,409",
+          "action": "click at 159,430",
           "file": "02-choosing-dansk/step-01.png"
         }
       ]

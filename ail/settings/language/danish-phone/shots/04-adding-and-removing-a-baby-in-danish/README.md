@@ -18,7 +18,7 @@ Then a dialog asks "Fjern Ida?" with "Barnets log bliver slettet fra telefonen o
 **Test data**
 
 - typed “Ida”
-- a second baby named Ida, added beside the one unnamed baby on a phone set to Danish
+- a second baby named Ida, added in Indstillinger beside the one unnamed baby
 
 **Steps** (6)
 
@@ -30,14 +30,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: scroll up at 160,300<br>
    <img src="step-02.png" width="512" alt="step 2: after: scroll up at 160,300">
 
-3. after: click at 77,319<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 77,319">
+3. after: click at 78,319<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 78,319">
 
 4. after: type “Ida” at 159,89<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “Ida” at 159,89">
 
-5. after: click at 273,271<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 273,271">
+5. after: click at 274,272<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 274,272">
 
 6. after: scroll down at 600,120<br>
    <img src="step-06.png" width="512" alt="step 6: after: scroll down at 600,120">

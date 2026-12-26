@@ -7,9 +7,9 @@
       "file": "01-a-phone-with-its-watch/final.png",
       "doc": "01-a-phone-with-its-watch/README.md",
       "ok": true,
-      "why": "In Settings on the new install, the Watch section reads \"Synced with watch · 4:37 PM\" with a \"Sync now\" button under it, and \"No watch yet\" is not shown in the section.",
+      "why": "On a new install (New: US) with the first run skipped and the watch joined, Settings' Watch section reads \"Synced with watch · 7:08 AM\" with a \"Sync now\" button, and \"No watch yet\" is not shown there.",
       "data": [
-        "a new install (New: US) on a phone with its watch paired and in reach, the first run and the welcome tour skipped"
+        "a new US install with its first run skipped, on a phone with its watch in reach"
       ],
       "steps": [
         {
@@ -25,50 +25,28 @@
           "file": "01-a-phone-with-its-watch/step-03.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-a-phone-with-its-watch/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-a-phone-with-its-watch/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "01-a-phone-with-its-watch/step-06.png",
-          "watched": true
+          "file": "01-a-phone-with-its-watch/step-04.png"
         },
         {
           "action": "click at 288,23",
-          "file": "01-a-phone-with-its-watch/step-07.png"
+          "file": "01-a-phone-with-its-watch/step-05.png"
         },
         {
           "action": "click at 289,27",
-          "file": "01-a-phone-with-its-watch/step-08.png"
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "01-a-phone-with-its-watch/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 289,27",
-          "file": "01-a-phone-with-its-watch/step-10.png",
-          "watched": true
+          "file": "01-a-phone-with-its-watch/step-06.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "01-a-phone-with-its-watch/step-11.png",
-          "watched": true
+          "file": "01-a-phone-with-its-watch/step-07.png"
         },
         {
           "action": "scroll up at 160,400",
-          "file": "01-a-phone-with-its-watch/step-12.png"
+          "file": "01-a-phone-with-its-watch/step-08.png"
         },
         {
           "action": "scroll up at 160,400",
-          "file": "01-a-phone-with-its-watch/step-13.png"
+          "file": "01-a-phone-with-its-watch/step-09.png"
         }
       ]
     },
@@ -78,9 +56,9 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "On a new install's Settings, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\" its checkbox is empty, while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "On a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\" its checkbox is empty, while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
       "data": [
-        "a new install (US) with its first run skipped, nothing logged"
+        "a new install (New: US) with its first run skipped, nothing logged"
       ],
       "steps": [
         {
@@ -100,7 +78,7 @@
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,450",
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
@@ -108,7 +86,7 @@
           "file": "02-what-the-watch-face-shows/step-06.png"
         },
         {
-          "action": "click at 160,207",
+          "action": "click at 160,197",
           "file": "02-what-the-watch-face-shows/step-07.png"
         }
       ]
