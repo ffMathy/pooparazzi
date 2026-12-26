@@ -1,6 +1,6 @@
 # LogWidget · a log widget that is not tall enough has no status row
 
-✅ **Holds.** After tapping Start sleep on the Log and status widget at 240 × 130, its buttons read "Feed", "Diaper" and "Woke up" (over "&lt;1m"), and they fill the panel with no receipt row or Undo in that widget. The "Sleep started at 3:19 AM" receipt shows only on the separate cover screen widget.
+✅ **Holds.** The Log and status widget, resized to 240 × 130, shows only its three buttons after one tap on Start sleep: "Feed", "Diaper" and "Woke up" (over "&lt;1m"). It has no receipt or status row above or below them; the "Sleep started at 8:12 AM" receipt with Undo is on the separate Cover screen widget only.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then the buttons read Feed, Diaper and Woke up, and there is no receipt row
 **Test data**
 
 - the Log and status (4×2) widget resized to 240 × 130
-- a sleep started at 3:19 AM from that widget's Start sleep button, still running
+- a sleep started at 8:12 AM from that widget, still running
 
-**Steps** (3)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,6 +30,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 3. after: click at 159,425<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,425">
+
+4. 👁 watched, 0.6 s after click at 220,115<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click at 220,115">
+
+5. 👁 watched, 1.1 s after click at 220,115<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 220,115">
+
+6. 👁 watched, 1.6 s after click at 220,115<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.6 s after click at 220,115">
+
+7. 👁 watched, 2.1 s after click at 220,115<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 220,115">
+
+8. 👁 watched, 2.6 s after click at 220,115<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.6 s after click at 220,115">
+
+9. 👁 watched, 3.1 s after click at 220,115<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3.1 s after click at 220,115">
 
 **The screen it ended on**, after: click at 220,115
 

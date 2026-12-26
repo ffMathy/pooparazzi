@@ -1,6 +1,6 @@
 # LogWidget · Feed says when the next feed is expected
 
-✅ **Holds.** At 3:17 AM the 4×2 widget (358 × 208) shows Feed with "just now" over "3h 00m", and the screen reader list reads "Log feed, Last feed just now, next feed expected around 6:20 AM": 3 hours from now is 6:17 AM, rounded up to 5 minutes as the node's estimate rule says.
+✅ **Holds.** At 8:10 AM, right after logging a feed with Just the time, the 4×2 widget (358 × 208) shows Feed with "just now" over "3h 00m", and the screen reader list reads "Log feed, Last feed just now, next feed expected around 11:10 AM", which is 3 hours from now on a 5-minute mark.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,29 +20,38 @@ And it is spoken "Log feed, Last feed just now, next feed expected around" the t
 - feeds four days ago (Tue 22 Dec) at 8:00 AM and 11:00 AM
 - feeds three days ago (Wed 23 Dec) at 8:00 AM, 11:00 AM and 2:00 PM
 - feeds two days ago (Thu 24 Dec) at 8:00 AM, 11:00 AM and 2:00 PM
-- a feed logged now (Sat 26 Dec, 3:17 AM) with Just the time
+- a feed logged now (Sat 26 Dec, 8:10 AM) with Just the time
 
-**Steps** (6)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,490">
+2. after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,496">
 
-3. 👁 watched, 3.6 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.6 s after click at 359,712">
+3. 👁 watched, 2.2 s after click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.2 s after click at 359,712">
 
-4. 👁 watched, click at 85,553<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 85,553">
+4. 👁 watched, 4.1 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.1 s after click at 359,712">
 
-5. after: click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
+5. 👁 watched, 6.2 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.2 s after click at 359,712">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. 👁 watched, 8.2 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.2 s after click at 359,712">
+
+7. 👁 watched, click at 85,553<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 85,553">
+
+8. after: click at 359,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
+
+9. after: wait 1 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
 
 **The screen it ended on**, after: click at 160,712
 

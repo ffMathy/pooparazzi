@@ -333,7 +333,7 @@
       ]
     },
     "LogWidget": {
-      "key": "008871a1bac3fc4314af8212ce87802725df7de58d0f4d92ad880389a2f5a3b7",
+      "key": "638cb6b81d24f9a395f194a2925f663dccab94829f06044622b82523dc3c6bfe",
       "tests": [
         "a new widget has nothing to show yet",
         "the sleep button says how long the baby has slept",
@@ -372,7 +372,7 @@
       ]
     },
     "QuickWidget": {
-      "key": "16b7bcb3be67f88b4ae2df65d0e370128fa0002c3418f0f22780f46f1910da87",
+      "key": "baeb47a1961611e32d971541f7f4af40ab0e8ac69c1c1e75e36cb4cf41d84036",
       "tests": [
         "the quick widget shows three labelled buttons",
         "the sleep button logs in place",
@@ -683,7 +683,7 @@
       ]
     },
     "WidgetReceipt": {
-      "key": "64c63916f8711327d696d316e50dc372059d1b92e8c42fb6619433be9dc1c046",
+      "key": "e1cbf3c565ba141f2620ac1666f68c966b3497fd2e794193e52a8f320c4a07f5",
       "tests": [
         "Start sleep on the widget logs at once",
         "Undo on the widget takes the sleep back",
