@@ -1,6 +1,6 @@
 # StatisticsScreen · a row opens its chart
 
-✅ **Holds.** On opening Statistics, Poop's chart was the one open, with Feeds, Pee and Sleep closed. After one tap on Feeds, Feeds' chart shows (bars from 25 Nov to 24 Dec, legend, average line; spoken "Feeds. Last 30 days: 2.0 a day. · selected"), and Poop is closed, showing only "0.3" and a chevron.
+✅ **Holds.** Statistics opened with Poop's chart showing first. After one tap on Feeds, the Feeds card shows its chart (bars for the last three days, 26 Nov – 25 Dec, with its legend) and is read as selected, while Poop is closed: only "0.3" and a down chevron, no chart.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Poop's chart shows first, and after the tap Feeds' chart shows and Poop's i
 
 **Test data**
 
-- Four days logged, Mon 21 to Thu 24 Dec: each with a feed at 8:00, a pee diaper at 9:00 (with poop four and two days ago), a bottle at 11:00 and a sleep from 12:00 to 13:30
+- Four days logged (4, 3, 2 and 1 days ago), each with a feed at 8:00 AM, a pee diaper at 9:00 AM (with poop four and two days ago), a bottle at 11:00 AM and a sleep from 12:00 PM to 1:30 PM
 
 **Steps** (3)
 
