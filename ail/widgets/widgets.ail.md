@@ -18,7 +18,7 @@ cover-widget/cover-widget.ail.md        CoverWidget: the 4×2 on a Samsung flip'
 ```
 
 ```ail
-node Widgets : flow   level: experience
+node Widgets : flow   level: 2-experience
   why   With the phone locked in one hand at 3am, opening the app is one step too
         many: the sleep button and the way into Feed and Diaper belong on the home
         screen, where the parent already is.   <- Pooparazzi

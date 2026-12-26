@@ -3,19 +3,436 @@
   "shots": [
     {
       "test": "the notification of a running sleep",
-      "file": "01-the-notification-of-a-running-sleep.png"
+      "dir": "01-the-notification-of-a-running-sleep",
+      "file": "01-the-notification-of-a-running-sleep/final.png",
+      "doc": "01-the-notification-of-a-running-sleep/README.md",
+      "ok": true,
+      "why": "At 8:32 AM the shade shows \"Asleep\" over \"21m · since 8:11 AM\". Expanded, it adds \"Today · 0 feeds · 0 pee · 0 poop · 21m sleep\". Its only action button is Woke up (drawn \"WOKE UP\"), and after a sideways swipe the notification is still there.",
+      "data": [
+        "a fresh US install with one unnamed baby and notifications allowed",
+        "a running sleep started on Home at 8:31 AM and nudged 20 minutes back to 8:11 AM (-15m, then -5m)"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-the-notification-of-a-running-sleep/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-the-notification-of-a-running-sleep/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-notification-of-a-running-sleep/step-03.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "01-the-notification-of-a-running-sleep/step-04.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "01-the-notification-of-a-running-sleep/step-05.png"
+        },
+        {
+          "action": "click at 52,592",
+          "file": "01-the-notification-of-a-running-sleep/step-06.png"
+        },
+        {
+          "action": "click at 195,592",
+          "file": "01-the-notification-of-a-running-sleep/step-07.png"
+        },
+        {
+          "action": "click at 234,647",
+          "file": "01-the-notification-of-a-running-sleep/step-08.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-the-notification-of-a-running-sleep/step-09.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "01-the-notification-of-a-running-sleep/step-10.png"
+        },
+        {
+          "action": "drag from 80,140 to 300,140",
+          "file": "01-the-notification-of-a-running-sleep/step-11.png"
+        }
+      ]
     },
     {
       "test": "the last feed shows in the expanded notification",
-      "file": "02-the-last-feed-shows-in-the-expanded-notification.png"
+      "dir": "02-the-last-feed-shows-in-the-expanded-noti",
+      "file": "02-the-last-feed-shows-in-the-expanded-noti/final.png",
+      "doc": "02-the-last-feed-shows-in-the-expanded-noti/README.md",
+      "ok": true,
+      "why": "With notifications allowed and a sleep running since 8:22 AM, the expanded \"Asleep\" notification shows \"Fed 17m ago · 8:17 AM · Food\" at 8:34 AM (17 clock minutes since the 8:17 feed, which was logged as 15 minutes ago at 8:32), and \"Today · 1 feed · 0 pee · 0 poop · 12m sleep\" counts 1 feed.",
+      "data": [
+        "typed “food 15m; sleep 10m to now”",
+        "a Food feed logged at 8:17 AM, 15 minutes before the app was set up at 8:32 AM",
+        "a running sleep started at 8:22 AM, after the feed",
+        "notifications allowed for Pooparazzi through Settings"
+      ],
+      "steps": [
+        {
+          "action": "type “food 15m; sleep 10m to now” at 630,496",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-02.png"
+        },
+        {
+          "action": "2.2 s after click at 359,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after click at 359,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "8.2 s after click at 359,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "10.2 s after click at 359,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-08.png"
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 258,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 289,27",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,207",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-16.png"
+        },
+        {
+          "action": "1.1 s after click at 159,207",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,207",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 286,114",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 286,114",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 286,114",
+          "file": "02-the-last-feed-shows-in-the-expanded-noti/step-27.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "Woke up on the notification ends the sleep",
-      "file": "03-woke-up-on-the-notification-ends-the-sleep.png"
+      "dir": "03-woke-up-on-the-notification-ends-the-sle",
+      "file": "03-woke-up-on-the-notification-ends-the-sle/final.png",
+      "doc": "03-woke-up-on-the-notification-ends-the-sle/README.md",
+      "ok": true,
+      "why": "After one tap on WOKE UP in the expanded \"Asleep\" notification (21m, since 8:14 AM), the \"Asleep\" notification went and the shade showed \"Woke up at 8:35 AM\", the time then. With the shade closed, Home reads \"Awake\", \"1m · 8:35 AM\", with the button \"Start sleep\".",
+      "data": [
+        "typed “sleep 20m to now”",
+        "a new US install with a sleep started 20 minutes ago (8:14 AM), still running",
+        "notifications allowed through the app's Settings (\"Notifications are off\" > Allow notifications)"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 20m to now” at 630,489",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-01.png"
+        },
+        {
+          "action": "click at 957,498",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-02.png"
+        },
+        {
+          "action": "type “sleep 20m to now” at 630,489",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-03.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-04.png"
+        },
+        {
+          "action": "3.7 s after click at 359,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 258,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 289,27",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click at 158,190",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-14.png"
+        },
+        {
+          "action": "1.1 s after click at 158,190",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click at 26,27",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 26,27",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 258,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 286,114",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 286,114",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click at 77,201",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 77,201",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 77,201",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 53,712",
+          "file": "03-woke-up-on-the-notification-ends-the-sle/step-32.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "Woke up within a minute cancels the sleep",
-      "file": "04-woke-up-within-a-minute-cancels-the-sleep.png"
+      "dir": "04-woke-up-within-a-minute-cancels-the-slee",
+      "file": "04-woke-up-within-a-minute-cancels-the-slee/final.png",
+      "doc": "04-woke-up-within-a-minute-cancels-the-slee/README.md",
+      "ok": true,
+      "why": "Woke up was tapped on the \"Asleep\" notification while it still read <1m. The shade then showed \"No notifications\", and Home's sleep button now reads \"Start sleep\".",
+      "data": [
+        "a fresh US app with notifications allowed",
+        "a sleep started on Home at 8:36 AM, cancelled within a minute by Woke up on its notification"
+      ],
+      "steps": [
+        {
+          "action": "click at 956,498",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-02.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-03.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-04.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-05.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-06.png"
+        },
+        {
+          "action": "click at 257,712",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-07.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-08.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-09.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-10.png"
+        },
+        {
+          "action": "click at 234,648",
+          "file": "04-woke-up-within-a-minute-cancels-the-slee/step-11.png"
+        }
+      ]
     }
   ]
 }

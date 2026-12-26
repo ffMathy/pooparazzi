@@ -3,11 +3,70 @@
   "shots": [
     {
       "test": "the sections of settings",
-      "file": "01-the-sections-of-settings.png"
+      "dir": "01-the-sections-of-settings",
+      "file": "01-the-sections-of-settings/final.png",
+      "doc": "01-the-sections-of-settings/README.md",
+      "ok": true,
+      "why": "After tapping Settings from a fresh Home, the screen reads \"Settings\" with a Back arrow. Scrolling down showed the sections in order: Account, Baby, Appearance, Language, Watch, Notifications, About. At the very bottom it shows \"Made with ❤️ by a father in Aarhus, Denmark\" and \"Pooparazzi is open source\", then the GitHub and LinkedIn logos, which the screen reader list reads as \"Source code on GitHub · button\" and \"The maker on LinkedIn · button\".",
+      "steps": [
+        {
+          "action": "click at 289,27",
+          "file": "01-the-sections-of-settings/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-the-sections-of-settings/step-02.png"
+        },
+        {
+          "action": "scroll down at 160,520",
+          "file": "01-the-sections-of-settings/step-03.png"
+        },
+        {
+          "action": "scroll down at 160,520",
+          "file": "01-the-sections-of-settings/step-04.png"
+        },
+        {
+          "action": "scroll down at 620,120",
+          "file": "01-the-sections-of-settings/step-05.png"
+        }
+      ]
     },
     {
       "test": "back returns to home",
-      "file": "02-back-returns-to-home.png"
+      "dir": "02-back-returns-to-home",
+      "file": "02-back-returns-to-home/final.png",
+      "doc": "02-back-returns-to-home/README.md",
+      "ok": true,
+      "why": "With Settings fully open from Home, one tap on its Back arrow brought Home back: the screen shows \"Baby\" with the History, Statistics and Settings buttons, \"Last fed\" with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings remains, and the screen reader list reads Home's items.",
+      "data": [
+        "a new US install with the first run skipped and nothing logged"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-back-returns-to-home/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-back-returns-to-home/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "02-back-returns-to-home/step-03.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "02-back-returns-to-home/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-back-returns-to-home/step-05.png"
+        },
+        {
+          "action": "click at 26,26",
+          "file": "02-back-returns-to-home/step-06.png"
+        }
+      ]
     }
   ]
 }

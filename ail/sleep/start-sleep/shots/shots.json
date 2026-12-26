@@ -3,23 +3,240 @@
   "shots": [
     {
       "test": "starting a sleep",
-      "file": "01-starting-a-sleep.png"
+      "dir": "01-starting-a-sleep",
+      "file": "01-starting-a-sleep/final.png",
+      "doc": "01-starting-a-sleep/README.md",
+      "ok": true,
+      "why": "After one tap on Start sleep, the receipt reads \"Sleep started\" over \"4:37 PM\" with Undo beside it. It offers −15m, −10m, −5m and +5m, then Edit and Done. +5m is dimmed, and tapping it changed nothing: the time stayed 4:37 PM with no \"was\". The sleep button, covered by the receipt, is read by the screen reader list as \"Woke up, end sleep · Asleep since 4:37 PM\". The Lamp reads \"Asleep\", \"just now\", 4:37 PM.",
+      "data": [
+        "a freshly installed app (New: US) with onboarding skipped and no logs, so the baby was awake on Home",
+        "one sleep started at 4:37 PM by tapping Start sleep"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-starting-a-sleep/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-starting-a-sleep/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-starting-a-sleep/step-03.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "01-starting-a-sleep/step-04.png"
+        },
+        {
+          "action": "1.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,641",
+          "file": "01-starting-a-sleep/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,378",
+          "file": "01-starting-a-sleep/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 159,378",
+          "file": "01-starting-a-sleep/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,378",
+          "file": "01-starting-a-sleep/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 159,378",
+          "file": "01-starting-a-sleep/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 600,130",
+          "file": "01-starting-a-sleep/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 267,592",
+          "file": "01-starting-a-sleep/step-12.png"
+        }
+      ]
     },
     {
       "test": "nudging the start earlier",
-      "file": "02-nudging-the-start-earlier.png"
+      "dir": "02-nudging-the-start-earlier",
+      "file": "02-nudging-the-start-earlier/final.png",
+      "doc": "02-nudging-the-start-earlier/README.md",
+      "ok": true,
+      "why": "After tapping −15m and then −5m, the receipt \"Sleep started\" reads \"4:17 PM · was 4:37 PM\", which is 20 minutes earlier followed by \"was\" and the time now. The Lamp reads \"Asleep\", \"20m\", since 4:17 PM.",
+      "data": [
+        "a sleep started at 4:37 PM, moved back to 4:17 PM with the −15m and −5m nudges"
+      ],
+      "steps": [
+        {
+          "action": "click at 52,592",
+          "file": "02-nudging-the-start-earlier/step-01.png"
+        },
+        {
+          "action": "click at 195,592",
+          "file": "02-nudging-the-start-earlier/step-02.png"
+        }
+      ]
     },
     {
       "test": "done keeps the sleep running",
-      "file": "03-done-keeps-the-sleep-running.png"
+      "dir": "03-done-keeps-the-sleep-running",
+      "file": "03-done-keeps-the-sleep-running/final.png",
+      "doc": "03-done-keeps-the-sleep-running/README.md",
+      "ok": true,
+      "why": "After tapping Done on the \"Sleep started\" receipt (4:38 PM), the receipt closed and Home shows with no sheet or scrim. The sleep button still reads \"Woke up\", and the Lamp reads \"Asleep\", \"just now\", 4:38 PM.",
+      "data": [
+        "a fresh US install with no logs, onboarding skipped",
+        "a sleep started now (4:38 PM) by tapping Start sleep on Home"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-done-keeps-the-sleep-running/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "03-done-keeps-the-sleep-running/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-done-keeps-the-sleep-running/step-03.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "03-done-keeps-the-sleep-running/step-04.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "03-done-keeps-the-sleep-running/step-05.png"
+        },
+        {
+          "action": "click at 234,647",
+          "file": "03-done-keeps-the-sleep-running/step-06.png"
+        }
+      ]
     },
     {
       "test": "undoing a sleep start",
-      "file": "04-undoing-a-sleep-start.png"
+      "dir": "04-undoing-a-sleep-start",
+      "file": "04-undoing-a-sleep-start/final.png",
+      "doc": "04-undoing-a-sleep-start/README.md",
+      "ok": true,
+      "why": "After tapping Undo on the \"Sleep started\" receipt, the receipt closed, the notice read \"Undone\" and the sleep button read \"Start sleep\" again. The notice was still there 2.1 s after the tap and gone at 2.6 s, with Today back in its place.",
+      "data": [
+        "a freshly installed US app with onboarding skipped and no logs",
+        "a sleep started now (4:38 PM) with Start sleep, then undone"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "04-undoing-a-sleep-start/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-undoing-a-sleep-start/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "04-undoing-a-sleep-start/step-03.png"
+        },
+        {
+          "action": "click at 160,641",
+          "file": "04-undoing-a-sleep-start/step-04.png"
+        },
+        {
+          "action": "click at 159,378",
+          "file": "04-undoing-a-sleep-start/step-05.png"
+        },
+        {
+          "action": "click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-06.png"
+        },
+        {
+          "action": "0.5 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.9 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "3.7 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 264,540",
+          "file": "04-undoing-a-sleep-start/step-16.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "edit opens the sleep",
-      "file": "05-edit-opens-the-sleep.png"
+      "dir": "05-edit-opens-the-sleep",
+      "file": "05-edit-opens-the-sleep/final.png",
+      "doc": "05-edit-opens-the-sleep/README.md",
+      "ok": true,
+      "why": "After tapping Edit, the receipt closed and the \"Edit sleep\" sheet opened. Fell asleep shows Today, 4:39 PM, the time the sleep was started, with Duration <1m, and Woke up reads \"Still asleep\".",
+      "data": [
+        "a running sleep started now (4:39 PM) by tapping Start sleep on Home"
+      ],
+      "steps": [
+        {
+          "action": "click at 160,641",
+          "file": "05-edit-opens-the-sleep/step-01.png"
+        },
+        {
+          "action": "click at 63,647",
+          "file": "05-edit-opens-the-sleep/step-02.png"
+        }
+      ]
     }
   ]
 }

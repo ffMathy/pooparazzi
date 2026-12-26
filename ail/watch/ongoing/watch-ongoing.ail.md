@@ -4,7 +4,7 @@ While a sleep runs, its Ongoing Activity puts a sleep icon and one short phrase
 on the watch face: what comes next, or how long the sleep has run.
 
 ```ail
-node WatchOngoing : flow   level: experience
+node WatchOngoing : flow   level: 2-experience
   why   A running sleep should be visible on the face at a glance, and one tap away
         from Woke up.   <- Watch
   what

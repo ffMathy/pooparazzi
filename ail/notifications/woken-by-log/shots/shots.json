@@ -1,0 +1,499 @@
+{
+  "node": "WokenByLog",
+  "shots": [
+    {
+      "test": "a diaper ends the sleep",
+      "dir": "01-a-diaper-ends-the-sleep",
+      "file": "01-a-diaper-ends-the-sleep/final.png",
+      "doc": "01-a-diaper-ends-the-sleep/README.md",
+      "ok": false,
+      "why": "The expanded notification reads \"Pee just now · 8:46 AM\" while the shade's clock says 8:47 AM, and it stayed that way over several looks, more than 10 seconds in all. The spec counts in clock minutes: \"just now\" only within the change's own minute, \"1m ago\" once it turns, so it should read \"Pee 1m ago · 8:46 AM\". The rest matched: collapsed, it showed \"Woke up at 8:46 AM\" over \"The diaper change ended the sleep · Slept 21m\"; expanded, it shows the reason, \"Slept 21m · 8:25 AM – 8:46 AM\", the Today line and the buttons −5m, −10m and −15m.",
+      "data": [
+        "typed “sleep 20m to now”",
+        "a new US phone with a sleep started 20 minutes ago (8:25 AM), still running",
+        "notifications allowed for Pooparazzi through the shade's Manage screen",
+        "a pee logged on Home's Diaper sheet at 8:46 AM, which ended the sleep at 21m"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 20m to now” at 630,490",
+          "file": "01-a-diaper-ends-the-sleep/step-01.png"
+        },
+        {
+          "action": "click at 956,498",
+          "file": "01-a-diaper-ends-the-sleep/step-02.png"
+        },
+        {
+          "action": "type “sleep 20m to now” at 630,497",
+          "file": "01-a-diaper-ends-the-sleep/step-03.png"
+        },
+        {
+          "action": "click at 358,712",
+          "file": "01-a-diaper-ends-the-sleep/step-04.png"
+        },
+        {
+          "action": "3.6 s after click at 358,712",
+          "file": "01-a-diaper-ends-the-sleep/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 233,553",
+          "file": "01-a-diaper-ends-the-sleep/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 87,566",
+          "file": "01-a-diaper-ends-the-sleep/step-07.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-a-diaper-ends-the-sleep/step-08.png"
+        },
+        {
+          "action": "1.1 s after click at 233,647",
+          "file": "01-a-diaper-ends-the-sleep/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-a-diaper-ends-the-sleep/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "01-a-diaper-ends-the-sleep/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,143",
+          "file": "01-a-diaper-ends-the-sleep/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,143",
+          "file": "01-a-diaper-ends-the-sleep/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "01-a-diaper-ends-the-sleep/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "01-a-diaper-ends-the-sleep/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 358,712",
+          "file": "01-a-diaper-ends-the-sleep/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-a-diaper-ends-the-sleep/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "01-a-diaper-ends-the-sleep/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,143",
+          "file": "01-a-diaper-ends-the-sleep/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,143",
+          "file": "01-a-diaper-ends-the-sleep/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "01-a-diaper-ends-the-sleep/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "01-a-diaper-ends-the-sleep/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "01-a-diaper-ends-the-sleep/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "01-a-diaper-ends-the-sleep/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "01-a-diaper-ends-the-sleep/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 53,712",
+          "file": "01-a-diaper-ends-the-sleep/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click at 233,553",
+          "file": "01-a-diaper-ends-the-sleep/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "click at 87,566",
+          "file": "01-a-diaper-ends-the-sleep/step-28.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "01-a-diaper-ends-the-sleep/step-29.png"
+        },
+        {
+          "action": "1.1 s after click at 233,647",
+          "file": "01-a-diaper-ends-the-sleep/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-a-diaper-ends-the-sleep/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "01-a-diaper-ends-the-sleep/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click at 286,114",
+          "file": "01-a-diaper-ends-the-sleep/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 286,114",
+          "file": "01-a-diaper-ends-the-sleep/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-diaper-ends-the-sleep/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 3 s",
+          "file": "01-a-diaper-ends-the-sleep/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 3 s",
+          "file": "01-a-diaper-ends-the-sleep/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 3 s",
+          "file": "01-a-diaper-ends-the-sleep/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after wait 3 s",
+          "file": "01-a-diaper-ends-the-sleep/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-diaper-ends-the-sleep/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-a-diaper-ends-the-sleep/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 1 s",
+          "file": "01-a-diaper-ends-the-sleep/step-42.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a feed ends the sleep",
+      "dir": "02-a-feed-ends-the-sleep",
+      "file": "02-a-feed-ends-the-sleep/final.png",
+      "doc": "02-a-feed-ends-the-sleep/README.md",
+      "ok": true,
+      "why": "After logging Food at 8:50 AM, the shade shows \"Woke up at 8:50 AM\" over \"The feed ended the sleep · Slept 21m\", which matches the sleep's length from 8:29 to 8:50 AM.",
+      "data": [
+        "a fresh US install with a running sleep started 20 minutes before (8:29 AM)",
+        "notifications turned on in the phone's system settings",
+        "a Food feed logged at 8:50 AM on Home's Feed sheet, which ended the sleep at 21m"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-a-feed-ends-the-sleep/step-01.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "02-a-feed-ends-the-sleep/step-02.png"
+        },
+        {
+          "action": "click at 159,576",
+          "file": "02-a-feed-ends-the-sleep/step-03.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-a-feed-ends-the-sleep/step-04.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-a-feed-ends-the-sleep/step-05.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-a-feed-ends-the-sleep/step-06.png"
+        },
+        {
+          "action": "scroll down at 159,500",
+          "file": "02-a-feed-ends-the-sleep/step-07.png"
+        },
+        {
+          "action": "click at 159,205",
+          "file": "02-a-feed-ends-the-sleep/step-08.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "02-a-feed-ends-the-sleep/step-09.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-a-feed-ends-the-sleep/step-10.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "02-a-feed-ends-the-sleep/step-11.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-a-feed-ends-the-sleep/step-12.png"
+        },
+        {
+          "action": "scroll down at 159,500",
+          "file": "02-a-feed-ends-the-sleep/step-13.png"
+        },
+        {
+          "action": "click at 159,183",
+          "file": "02-a-feed-ends-the-sleep/step-14.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "02-a-feed-ends-the-sleep/step-15.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-a-feed-ends-the-sleep/step-16.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "02-a-feed-ends-the-sleep/step-17.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-a-feed-ends-the-sleep/step-18.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "02-a-feed-ends-the-sleep/step-19.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-a-feed-ends-the-sleep/step-20.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-a-feed-ends-the-sleep/step-21.png"
+        }
+      ]
+    },
+    {
+      "test": "a log that ended the sleep over half an hour ago says nothing",
+      "dir": "03-a-log-that-ended-the-sleep-over-half-an",
+      "file": "03-a-log-that-ended-the-sleep-over-half-an/final.png",
+      "doc": "03-a-log-that-ended-the-sleep-over-half-an/README.md",
+      "ok": true,
+      "why": "With notifications allowed and a sleep running since 8:02 AM (50 minutes ago), logging Food nudged 35 minutes back (8:52 to 8:17 AM) ended the sleep at 8:17 AM, the feed's time, as Home showed (15m sleep). The shade then says \"No notifications\", with no \"Woke up at\" notification, and stayed so while watched for 3 seconds.",
+      "data": [
+        "typed “sleep 50m to now”",
+        "a running sleep started 50 minutes ago (Sat 26 Dec 08:02)",
+        "notifications allowed for the app through the shade's Manage screen",
+        "a Food feed logged at 8:17 AM, nudged 35 minutes back from 8:52 AM"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 50m to now” at 600,489",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-01.png"
+        },
+        {
+          "action": "click at 956,498",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-02.png"
+        },
+        {
+          "action": "type “sleep 50m to now” at 600,489",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-03.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-04.png"
+        },
+        {
+          "action": "3.1 s after click at 359,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 85,553",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 52,348",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-08.png"
+        },
+        {
+          "action": "click at 52,348",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-09.png"
+        },
+        {
+          "action": "click at 195,348",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-10.png"
+        },
+        {
+          "action": "click at 160,576",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-11.png"
+        },
+        {
+          "action": "1.1 s after click at 160,576",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,576",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,143",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-18.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-19.png"
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,143",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-22.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-23.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-24.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-25.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-26.png"
+        },
+        {
+          "action": "click at 52,348",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-27.png"
+        },
+        {
+          "action": "click at 52,348",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-28.png"
+        },
+        {
+          "action": "click at 195,348",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-29.png"
+        },
+        {
+          "action": "click at 160,576",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-30.png"
+        },
+        {
+          "action": "1.1 s after click at 160,576",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,576",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 258,712",
+          "file": "03-a-log-that-ended-the-sleep-over-half-an/step-36.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

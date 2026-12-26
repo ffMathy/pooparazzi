@@ -3,23 +3,221 @@
   "shots": [
     {
       "test": "a History row opens its entry",
-      "file": "01-a-history-row-opens-its-entry.png"
+      "dir": "01-a-history-row-opens-its-entry",
+      "file": "01-a-history-row-opens-its-entry/final.png",
+      "doc": "01-a-history-row-opens-its-entry/README.md",
+      "ok": true,
+      "why": "Tapping the 1:00 PM – 2:00 PM sleep row on yesterday opened a sheet titled \"Edit sleep\" with Delete, and \"Yesterday · Fri 25 Dec\" under it (the phone's date is Sat 26 Dec). Fell asleep reads \"Yesterday\" and 1:00 PM, Woke up reads \"Yesterday\" and 2:00 PM, and each has −5m, −1m, +1m and +5m. Below them it reads \"Duration 1h 00m\", then Cancel and Save.",
+      "data": [
+        "typed “sleep 1d 13:00 to 1d 14:00”",
+        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged on a new US phone whose time is Sat 26 Dec 18:00"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 1d 13:00 to 1d 14:00” at 630,490",
+          "file": "01-a-history-row-opens-its-entry/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-a-history-row-opens-its-entry/step-02.png"
+        },
+        {
+          "action": "3.2 s after click at 359,712",
+          "file": "01-a-history-row-opens-its-entry/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.2 s after click at 359,712",
+          "file": "01-a-history-row-opens-its-entry/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 204,27",
+          "file": "01-a-history-row-opens-its-entry/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 36,78",
+          "file": "01-a-history-row-opens-its-entry/step-06.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "01-a-history-row-opens-its-entry/step-07.png"
+        },
+        {
+          "action": "1.1 s after click at 160,298",
+          "file": "01-a-history-row-opens-its-entry/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,298",
+          "file": "01-a-history-row-opens-its-entry/step-09.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "a nudge shows what the time was",
-      "file": "02-a-nudge-shows-what-the-time-was.png"
+      "dir": "02-a-nudge-shows-what-the-time-was",
+      "file": "02-a-nudge-shows-what-the-time-was/final.png",
+      "doc": "02-a-nudge-shows-what-the-time-was/README.md",
+      "ok": true,
+      "why": "After one tap on −5m under Fell asleep, the sheet read 12:55 PM with \"was 1:00 PM\" and \"Duration 1h 05m · was 1h 00m\". After Save, the sheet closed and yesterday's row in History reads \"Sleep · 1h 05m\" over \"12:55 PM – 2:00 PM\".",
+      "data": [
+        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged with \"sleep 1d 13:00 to 1d 14:00\""
+      ],
+      "steps": [
+        {
+          "action": "click at 52,234",
+          "file": "02-a-nudge-shows-what-the-time-was/step-01.png"
+        },
+        {
+          "action": "click at 234,615",
+          "file": "02-a-nudge-shows-what-the-time-was/step-02.png"
+        }
+      ]
     },
     {
       "test": "nudges add up and back",
-      "file": "03-nudges-add-up-and-back.png"
+      "dir": "03-nudges-add-up-and-back",
+      "file": "03-nudges-add-up-and-back/final.png",
+      "doc": "03-nudges-add-up-and-back/README.md",
+      "ok": true,
+      "why": "After tapping −5m once and +1m five times under Fell asleep, Fell asleep reads \"1:00 PM\" with no \"was\" beside it, and the duration row reads \"Duration 1h 00m\" with no \"was\".",
+      "data": [
+        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-nudges-add-up-and-back/step-01.png"
+        },
+        {
+          "action": "3.2 s after click at 359,712",
+          "file": "03-nudges-add-up-and-back/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.2 s after click at 359,712",
+          "file": "03-nudges-add-up-and-back/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 204,27",
+          "file": "03-nudges-add-up-and-back/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 36,79",
+          "file": "03-nudges-add-up-and-back/step-05.png"
+        },
+        {
+          "action": "click at 159,298",
+          "file": "03-nudges-add-up-and-back/step-06.png"
+        },
+        {
+          "action": "click at 52,235",
+          "file": "03-nudges-add-up-and-back/step-07.png"
+        },
+        {
+          "action": "click at 195,235",
+          "file": "03-nudges-add-up-and-back/step-08.png"
+        },
+        {
+          "action": "click at 195,235",
+          "file": "03-nudges-add-up-and-back/step-09.png"
+        },
+        {
+          "action": "click at 195,235",
+          "file": "03-nudges-add-up-and-back/step-10.png"
+        },
+        {
+          "action": "click at 195,235",
+          "file": "03-nudges-add-up-and-back/step-11.png"
+        },
+        {
+          "action": "click at 195,235",
+          "file": "03-nudges-add-up-and-back/step-12.png"
+        }
+      ]
     },
     {
       "test": "waking up before falling asleep can't be saved",
-      "file": "04-waking-up-before-falling-asleep-can-t-be-saved.png"
+      "dir": "04-waking-up-before-falling-asleep-can-t-be",
+      "file": "04-waking-up-before-falling-asleep-can-t-be/final.png",
+      "doc": "04-waking-up-before-falling-asleep-can-t-be/README.md",
+      "ok": true,
+      "why": "With Woke up set to 12:00 PM (\"was 2:00 PM\") and Fell asleep at 1:00 PM, the sheet reads \"Waking up must come after falling asleep.\" and \"Duration <1m · was 1h 00m\". Save is dimmed, and tapping it did nothing: the sheet stayed open and unchanged.",
+      "data": [
+        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged with \"sleep 1d 13:00 to 1d 14:00\""
+      ],
+      "steps": [
+        {
+          "action": "click at 160,335",
+          "file": "04-waking-up-before-falling-asleep-can-t-be/step-01.png"
+        },
+        {
+          "action": "click at 159,152",
+          "file": "04-waking-up-before-falling-asleep-can-t-be/step-02.png"
+        },
+        {
+          "action": "click at 250,377",
+          "file": "04-waking-up-before-falling-asleep-can-t-be/step-03.png"
+        },
+        {
+          "action": "click at 234,615",
+          "file": "04-waking-up-before-falling-asleep-can-t-be/step-04.png"
+        }
+      ]
     },
     {
       "test": "Cancel keeps the entry as it was",
-      "file": "05-cancel-keeps-the-entry-as-it-was.png"
+      "dir": "05-cancel-keeps-the-entry-as-it-was",
+      "file": "05-cancel-keeps-the-entry-as-it-was/final.png",
+      "doc": "05-cancel-keeps-the-entry-as-it-was/README.md",
+      "ok": true,
+      "why": "With Fell asleep nudged to 12:55 PM (\"was 1:00 PM\"), tapping Cancel closed the sheet; History on \"Yesterday · Fri 25 Dec\" still shows the row \"Sleep · 1h 00m\" over \"1:00 PM – 2:00 PM\".",
+      "data": [
+        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, on a fresh US phone",
+        "Fell asleep nudged −5m to 12:55 PM in the edit sheet, not saved"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-01.png"
+        },
+        {
+          "action": "3.2 s after click at 359,712",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.2 s after click at 359,712",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 204,27",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 36,79",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-05.png"
+        },
+        {
+          "action": "click at 160,298",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-06.png"
+        },
+        {
+          "action": "click at 52,234",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-07.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "05-cancel-keeps-the-entry-as-it-was/step-08.png"
+        }
+      ]
     }
   ]
 }

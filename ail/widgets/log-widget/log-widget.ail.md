@@ -5,7 +5,7 @@ sleep button, each with how long since the last one and what the week expects
 next.
 
 ```ail
-node LogWidget : flow   level: experience
+node LogWidget : flow   level: 2-experience
   why   A glance at the home screen should say how long since the last feed and
         diaper, and how long the baby has slept, without opening the app.   <- Widgets
   what

@@ -5,7 +5,7 @@ optional, with why a birth date helps. Continue saves what was given; "Skip
 for now" and Back save nothing.
 
 ```ail
-node YourBaby : flow   level: experience
+node YourBaby : flow   level: 2-experience
   why   The baby's name makes every screen and notification read naturally, and a
         birth date makes the predictions fit the baby's age; but a tired parent must
         be able to skip both and add them later.   <- FirstRun
@@ -52,7 +52,8 @@ node YourBaby : flow   level: experience
       type.headlineSmall color.text, the optional line in type.bodyMedium color.text.dim, 28dp above the Name field (a 4dp spacer between the column's 12dp gaps), the Name field (outlined,
       16dp corners, color.outline, label "Name", placeholder "Baby", the text in type.titleMedium), the birth date pill
       (outlined, the plus icon, or the edit icon once a date is picked), the why line in type.bodyMedium color.text,
-      the hint in type.bodySmall color.text.dim; then Continue, filled color.primary.container, full width, and
+      the hint in type.bodySmall color.text.dim; then, 32dp below the hint (an 8dp spacer between the column's 12dp
+      gaps), Continue, filled color.primary.container, full width, and
       "Skip for now" as a full-width text button in type.labelLarge color.text
   copy
     title          "Your baby"                      ; da "Dit barn"

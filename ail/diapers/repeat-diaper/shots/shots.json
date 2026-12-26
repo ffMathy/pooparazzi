@@ -3,7 +3,87 @@
   "shots": [
     {
       "test": "the same diaper again within five seconds",
-      "file": "01-the-same-diaper-again-within-five-seconds.png"
+      "dir": "01-the-same-diaper-again-within-five-second",
+      "file": "01-the-same-diaper-again-within-five-second/final.png",
+      "doc": "01-the-same-diaper-again-within-five-second/README.md",
+      "ok": true,
+      "why": "After the second pee was saved (second Diaper tap about 3 steps of 0.85 s after the first, within 5 s), the notice in Today's place read \"Pee\" over \"Already logged at 5:18 PM\", the first change's time. About two seconds of phone time later the notice is gone and Today is back in its place, still counting 1 pee (0 feeds, 1 pee, 0 poop).",
+      "data": [
+        "a pee saved from the Diaper sheet at 5:18 PM on a fresh install with no other logs",
+        "a second pee saved from the Diaper sheet, with Diaper tapped again within 5 s of the first tap (phone clock stepped 0.85 s per action), refused as a repeat"
+      ],
+      "steps": [
+        {
+          "action": "click at 160,429",
+          "file": "01-the-same-diaper-again-within-five-second/step-01.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-same-diaper-again-within-five-second/step-02.png"
+        },
+        {
+          "action": "click at 710,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-03.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-same-diaper-again-within-five-second/step-04.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-same-diaper-again-within-five-second/step-05.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-same-diaper-again-within-five-second/step-06.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-same-diaper-again-within-five-second/step-07.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-same-diaper-again-within-five-second/step-08.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-same-diaper-again-within-five-second/step-09.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-10.png"
+        },
+        {
+          "action": "0.6 s after click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 830,712",
+          "file": "01-the-same-diaper-again-within-five-second/step-16.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

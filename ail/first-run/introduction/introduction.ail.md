@@ -4,7 +4,7 @@ A six-page tour of how to use the app, shown once after Your baby, and again
 from Settings › About › Introduction.
 
 ```ail
-node Introduction : flow   level: experience
+node Introduction : flow   level: 2-experience
   why   A parent new to the app should learn in a minute what one tap does, how to
         fix a log and where to look next, and be able to skip it at once.   <- FirstRun
   what

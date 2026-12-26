@@ -49,6 +49,10 @@ android {
     // picture each watch node (checks/derived/watch) drive the real watch app on Robolectric, like these tests.
     sourceSets.getByName("test").kotlin.directories.add(rootProject.file("checks/e2e/watch").path)
     sourceSets.getByName("test").kotlin.directories.add(rootProject.file("checks/derived/watch").path)
+    // The live watch (tools/live/watch/LiveWatch.kt): the app on Robolectric, kept running for a window to use, joined
+    // to the live phone (scripts/ail/run-live.sh). Only that script runs it, with -Plive.dir.
+    sourceSets.getByName("test").kotlin.directories.add(rootProject.file("tools/live/common").path)
+    sourceSets.getByName("test").kotlin.directories.add(rootProject.file("tools/live/watch").path)
     testOptions {
         unitTests.isIncludeAndroidResources = true
         // Where an AIL derived check saves each scenario's last screen (scripts/ail/check.sh); empty: nowhere.
@@ -64,6 +68,18 @@ android {
         // The plain test task, CI's, and the screenshot recording that runs it, leave them out.
         val ailChecks = ailDerived || providers.gradleProperty("ail.checks").isPresent
         unitTests.all { if (!ailChecks) it.exclude("com/ffmathy/pooparazzi/checks/**") }
+        // The watch's own folder and port (the phone's are live.dir and live.port, in the same Gradle run).
+        val liveDir = providers.gradleProperty("live.watch.dir").orElse("").get()
+        unitTests.all {
+            if (liveDir.isEmpty()) {
+                it.exclude("com/ffmathy/pooparazzi/live/**")
+            } else {
+                it.systemProperty("live.dir", liveDir)
+                it.systemProperty("live.port", providers.gradleProperty("live.watch.port").orElse("47812").get())
+                it.systemProperty("live.link", providers.gradleProperty("live.link").orElse("").get())
+                it.outputs.upToDateWhen { false }
+            }
+        }
     }
 }
 

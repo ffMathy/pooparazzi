@@ -2,6 +2,9 @@ package com.ffmathy.pooparazzi.core.format
 
 import android.content.Context
 import com.ffmathy.pooparazzi.core.R
+import com.ffmathy.pooparazzi.core.ail.timing.durationtext.DurationUnit
+import com.ffmathy.pooparazzi.core.ail.timing.durationtext.durationParts
+import com.ffmathy.pooparazzi.core.ail.timing.durationtext.spokenParts
 import com.ffmathy.pooparazzi.core.model.clockDurationMillis
 
 /**
@@ -52,40 +55,32 @@ class DurationFormatter(private val units: DurationUnits) {
      * The number/unit pairs: 130 min → ("2","h"), ("10","m"); 48 min → ("48","m"); under a minute → ("<1","m").
      * Callers that show "just now" under a minute check [isUnderAMinute] first.
      */
-    fun parts(millis: Long): List<DurationPart> {
-        val minutes = wholeMinutes(millis)
-        return when {
-            minutes < 1 -> listOf(DurationPart("<1", units.minute))
-            minutes < MINUTES_PER_HOUR -> listOf(DurationPart(minutes.toString(), units.minute))
-            minutes < MINUTES_PER_DAY -> listOf(
-                DurationPart((minutes / MINUTES_PER_HOUR).toString(), units.hour),
-                DurationPart((minutes % MINUTES_PER_HOUR).toString().padStart(2, '0'), units.minute),
-            )
-            else -> listOf(
-                DurationPart((minutes / MINUTES_PER_DAY).toString(), units.day),
-                DurationPart(((minutes % MINUTES_PER_DAY) / MINUTES_PER_HOUR).toString(), units.hour),
-            )
-        }
-    }
+    // Which numbers and units: the spec's rule (ail/timing/duration-text), generated and checked by its examples;
+    // the letters and words are the string resources'.
+    fun parts(millis: Long): List<DurationPart> =
+        durationParts(minutesOf(millis)).map { DurationPart(it.number, letter(it.unit)) }
 
     /** The TalkBack form: "2 hours 10 minutes", "48 minutes", "1 day 3 hours", "less than a minute". */
     fun spoken(millis: Long): String {
-        val minutes = wholeMinutes(millis)
-        return when {
-            minutes < 1 -> units.spokenLessThanMinute
-            minutes < MINUTES_PER_HOUR -> units.spokenMinutes(minutes)
-            minutes < MINUTES_PER_DAY -> {
-                val h = minutes / MINUTES_PER_HOUR
-                val m = minutes % MINUTES_PER_HOUR
-                if (m == 0L) units.spokenHours(h) else units.spokenHours(h) + " " + units.spokenMinutes(m)
-            }
-            else -> {
-                val d = minutes / MINUTES_PER_DAY
-                val h = (minutes % MINUTES_PER_DAY) / MINUTES_PER_HOUR
-                if (h == 0L) units.spokenDays(d) else units.spokenDays(d) + " " + units.spokenHours(h)
+        val parts = spokenParts(minutesOf(millis))
+        if (parts.isEmpty()) return units.spokenLessThanMinute
+        return parts.joinToString(" ") { part ->
+            val n = part.count.toLong()
+            when (part.unit) {
+                DurationUnit.DAY -> units.spokenDays(n)
+                DurationUnit.HOUR -> units.spokenHours(n)
+                DurationUnit.MINUTE -> units.spokenMinutes(n)
             }
         }
     }
+
+    private fun letter(unit: DurationUnit): String = when (unit) {
+        DurationUnit.DAY -> units.day
+        DurationUnit.HOUR -> units.hour
+        DurationUnit.MINUTE -> units.minute
+    }
+
+    private fun minutesOf(millis: Long): Int = wholeMinutes(millis).coerceAtMost(Int.MAX_VALUE.toLong()).toInt()
 
     /**
      * The displayed duration between two instants, in whole clock minutes ([clockDurationMillis]): use it for
@@ -106,8 +101,6 @@ class DurationFormatter(private val units: DurationUnits) {
     companion object {
         /** The minus sign used in offsets (U+2212). */
         const val MINUS = "−"
-        private const val MINUTES_PER_HOUR = 60L
-        private const val MINUTES_PER_DAY = 24 * 60L
 
         fun wholeMinutes(millis: Long): Long = millis.coerceAtLeast(0L) / 60_000L
 

@@ -3,11 +3,159 @@
   "shots": [
     {
       "test": "the top bar of a new install",
-      "file": "01-the-top-bar-of-a-new-install.png"
+      "dir": "01-the-top-bar-of-a-new-install",
+      "file": "01-the-top-bar-of-a-new-install/final.png",
+      "doc": "01-the-top-bar-of-a-new-install/README.md",
+      "ok": true,
+      "why": "After a new install with the first run skipped without a name, Home's top bar reads \"Baby\" with the buttons History, Statistics and Settings (the screen reader lists each as a button), and the watch icon under the name is spoken \"Synced with watch · 5:41 PM\".",
+      "data": [
+        "a new US install with no logs, the name step skipped with no name and the welcome tour skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 956,497",
+          "file": "01-the-top-bar-of-a-new-install/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-the-top-bar-of-a-new-install/step-02.png"
+        },
+        {
+          "action": "2.1 s after click at 359,712",
+          "file": "01-the-top-bar-of-a-new-install/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "01-the-top-bar-of-a-new-install/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-the-top-bar-of-a-new-install/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "01-the-top-bar-of-a-new-install/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-the-top-bar-of-a-new-install/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "01-the-top-bar-of-a-new-install/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,429",
+          "file": "01-the-top-bar-of-a-new-install/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,429",
+          "file": "01-the-top-bar-of-a-new-install/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3.2 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "5.2 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-16.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "the top bar opens History, Statistics and Settings",
-      "file": "02-the-top-bar-opens-history-statistics-and-settings.png"
+      "dir": "02-the-top-bar-opens-history-statistics-and",
+      "file": "02-the-top-bar-opens-history-statistics-and/final.png",
+      "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
+      "ok": true,
+      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\" and tapping Settings opened \"Settings\". Back returned to Home each time; the screen now shows Home again after Settings, with \"Baby\" and the three buttons in the top bar.",
+      "data": [
+        "a new install (US), first run skipped without a name, no logs"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-03.png"
+        },
+        {
+          "action": "click at 204,26",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
+        },
+        {
+          "action": "click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
+        },
+        {
+          "action": "click at 247,26",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
+        },
+        {
+          "action": "click at 52,712",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-10.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-11.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-12.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png"
+        }
+      ]
     }
   ]
 }

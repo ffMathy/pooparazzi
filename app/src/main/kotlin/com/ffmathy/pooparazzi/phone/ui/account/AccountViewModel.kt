@@ -285,10 +285,10 @@ class AccountViewModel(
     }
 
     fun onSignOut() {
-        viewModelScope.launch {
-            accounts.signOut()
-            form.value = Form()
-        }
+        // The form starts over before signing out, not after: signing out also clears the Google sign-in's memory,
+        // which can take until its timeout, and a link opened meanwhile (its address being typed) must stay.
+        form.value = Form()
+        viewModelScope.launch { accounts.signOut() }
     }
 
     fun onDeleteStart() {

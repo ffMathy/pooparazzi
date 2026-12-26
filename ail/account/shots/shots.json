@@ -3,7 +3,62 @@
   "shots": [
     {
       "test": "a build without a backup",
-      "file": "01-a-build-without-a-backup.png"
+      "dir": "01-a-build-without-a-backup",
+      "file": "01-a-build-without-a-backup/final.png",
+      "doc": "01-a-build-without-a-backup/README.md",
+      "ok": true,
+      "why": "On a new install without a backup, the app opened on Your baby with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run, Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\"; TalkBack lists it without \"button\" and tapping it did nothing. Scrolled to the end, Settings has only Account, Baby, Appearance, Language, Watch, Notifications and About: no Family section.",
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-a-build-without-a-backup/step-01.png"
+        },
+        {
+          "action": "2.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "01-a-build-without-a-backup/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-build-without-a-backup/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-build-without-a-backup/step-07.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-a-build-without-a-backup/step-08.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-build-without-a-backup/step-09.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-build-without-a-backup/step-10.png"
+        },
+        {
+          "action": "scroll up at 160,400",
+          "file": "01-a-build-without-a-backup/step-11.png"
+        }
+      ]
     }
   ]
 }

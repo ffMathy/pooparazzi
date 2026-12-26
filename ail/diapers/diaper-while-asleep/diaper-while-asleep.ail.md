@@ -5,7 +5,7 @@ sleep's start ends that sleep there first, and the Diaper sheet says so before
 it is saved, as the Feed sheet does.
 
 ```ail
-node DiaperWhileAsleep : flow   level: experience
+node DiaperWhileAsleep : flow   level: 2-experience
   why   A parent who changes a waking baby should not need a second tap for Woke up,
         and must see that the change will end the sleep before saving it.   <- Diapers
   what

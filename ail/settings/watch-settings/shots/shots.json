@@ -2,12 +2,94 @@
   "node": "WatchSettings",
   "shots": [
     {
-      "test": "a phone that can't reach the watch service",
-      "file": "01-a-phone-that-can-t-reach-the-watch-service.png"
+      "test": "a phone with its watch",
+      "dir": "01-a-phone-with-its-watch",
+      "file": "01-a-phone-with-its-watch/final.png",
+      "doc": "01-a-phone-with-its-watch/README.md",
+      "ok": true,
+      "why": "In Settings, opened on a new install with its first run skipped and the watch joined, the Watch section reads \"Synced with watch · 12:47 PM\" with a \"Sync now\" button under it, and no \"No watch yet\" appears in the section.",
+      "data": [
+        "a new US install with a watch joined and in reach, its first run skipped (Skip for now, then Skip on the intro)"
+      ],
+      "steps": [
+        {
+          "action": "click at 912,712",
+          "file": "01-a-phone-with-its-watch/step-01.png"
+        },
+        {
+          "action": "click at 494,712",
+          "file": "01-a-phone-with-its-watch/step-02.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-a-phone-with-its-watch/step-03.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-phone-with-its-watch/step-04.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-phone-with-its-watch/step-05.png"
+        },
+        {
+          "action": "click at 289,26",
+          "file": "01-a-phone-with-its-watch/step-06.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-phone-with-its-watch/step-07.png"
+        },
+        {
+          "action": "scroll up at 160,300",
+          "file": "01-a-phone-with-its-watch/step-08.png"
+        },
+        {
+          "action": "scroll up at 160,300",
+          "file": "01-a-phone-with-its-watch/step-09.png"
+        }
+      ]
     },
     {
       "test": "what the watch face shows",
-      "file": "02-what-the-watch-face-shows.png"
+      "dir": "02-what-the-watch-face-shows",
+      "file": "02-what-the-watch-face-shows/final.png",
+      "doc": "02-what-the-watch-face-shows/README.md",
+      "ok": true,
+      "why": "On a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\", its checkbox is empty and the other two are still ticked.",
+      "data": [
+        "a new install (New: US), with the first run and the welcome tour skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-what-the-watch-face-shows/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-what-the-watch-face-shows/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "02-what-the-watch-face-shows/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-what-the-watch-face-shows/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "02-what-the-watch-face-shows/step-05.png"
+        },
+        {
+          "action": "scroll up at 160,400",
+          "file": "02-what-the-watch-face-shows/step-06.png"
+        },
+        {
+          "action": "click at 160,199",
+          "file": "02-what-the-watch-face-shows/step-07.png"
+        }
+      ]
     }
   ]
 }

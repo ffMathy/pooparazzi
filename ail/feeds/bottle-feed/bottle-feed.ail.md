@@ -5,7 +5,7 @@ Formula, and how much, both optional, then Log feed. The amount is picked in
 millilitres, or in fluid ounces where the region measures a bottle in them.
 
 ```ail
-node BottleFeed : flow   level: experience
+node BottleFeed : flow   level: 2-experience
   why   A bottle's contents and amount help to see how much the baby takes, but at
         night the time must be enough.   <- Feeds
   what

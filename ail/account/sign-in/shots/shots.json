@@ -3,15 +3,245 @@
   "shots": [
     {
       "test": "the account screen signed out",
-      "file": "01-the-account-screen-signed-out.png"
+      "dir": "01-the-account-screen-signed-out",
+      "file": "01-the-account-screen-signed-out/final.png",
+      "doc": "01-the-account-screen-signed-out/README.md",
+      "ok": true,
+      "why": "Settings' Account row read \"Not signed in\" and \"Your log is only on this phone. Sign in to back it up.\" The Account screen it opened shows both explaining paragraphs word for word, then \"Continue with Google\", \"or use email\", an Email field, \"Email me a sign-in link\" and \"By continuing you agree to the privacy policy.\" The screen and the screen reader list, which ends at the privacy line, show no password field, no \"Forgot password?\" and no \"Create account\".",
+      "data": [
+        "a fresh US install of the build with a backup, nobody signed in, Welcome answered with \"Continue without an account\", the baby step and the tour skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 604,712",
+          "file": "01-the-account-screen-signed-out/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-the-account-screen-signed-out/step-02.png"
+        },
+        {
+          "action": "3.6 s after click at 359,712",
+          "file": "01-the-account-screen-signed-out/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,337",
+          "file": "01-the-account-screen-signed-out/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-the-account-screen-signed-out/step-05.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-the-account-screen-signed-out/step-06.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-the-account-screen-signed-out/step-07.png"
+        },
+        {
+          "action": "click at 159,124",
+          "file": "01-the-account-screen-signed-out/step-08.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-the-account-screen-signed-out/step-09.png"
+        }
+      ]
     },
     {
       "test": "asking for a sign-in link",
-      "file": "02-asking-for-a-sign-in-link.png"
+      "dir": "02-asking-for-a-sign-in-link",
+      "file": "02-asking-for-a-sign-in-link/final.png",
+      "doc": "02-asking-for-a-sign-in-link/README.md",
+      "ok": true,
+      "why": "After tapping \"Email me a sign-in link\", Mail showed one sign-in email to parent@example.com, and the screen read \"Check your email\" and \"We sent a sign-in link to parent@example.com. Tap the link in it on this phone.\", with \"Send again\" and \"Use another email\". After \"Send again\", Mail showed two emails and the screen still read \"Check your email\". After \"Use another email\", the Email field and \"Email me a sign-in link\" are back, as the screen shows now.",
+      "data": [
+        "typed “parent@example.com”",
+        "two sign-in link emails sent to parent@example.com on the Firebase emulators (first send and Send again)"
+      ],
+      "steps": [
+        {
+          "action": "type “parent@example.com” at 159,331",
+          "file": "02-asking-for-a-sign-in-link/step-01.png"
+        },
+        {
+          "action": "click at 159,386",
+          "file": "02-asking-for-a-sign-in-link/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-asking-for-a-sign-in-link/step-03.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "02-asking-for-a-sign-in-link/step-04.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-asking-for-a-sign-in-link/step-05.png"
+        },
+        {
+          "action": "click at 72,390",
+          "file": "02-asking-for-a-sign-in-link/step-06.png"
+        },
+        {
+          "action": "click at 159,389",
+          "file": "02-asking-for-a-sign-in-link/step-07.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-asking-for-a-sign-in-link/step-08.png"
+        },
+        {
+          "action": "click at 136,390",
+          "file": "02-asking-for-a-sign-in-link/step-09.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-asking-for-a-sign-in-link/step-10.png"
+        },
+        {
+          "action": "click at 72,390",
+          "file": "02-asking-for-a-sign-in-link/step-11.png"
+        },
+        {
+          "action": "click at 84,441",
+          "file": "02-asking-for-a-sign-in-link/step-12.png"
+        }
+      ]
     },
     {
       "test": "an address that doesn't look right",
-      "file": "03-an-address-that-doesn-t-look-right.png"
+      "dir": "03-an-address-that-doesn-t-look-right",
+      "file": "03-an-address-that-doesn-t-look-right/final.png",
+      "doc": "03-an-address-that-doesn-t-look-right/README.md",
+      "ok": true,
+      "why": "After typing \"parent\" and tapping \"Email me a sign-in link\" once, the Account screen showed \"Enter a valid email address\" under the field and stayed on the form, without going to \"Check your email\". Mail now lists only two sign-in emails, both to parent@example.com, which fit the earlier scenario's first send and \"Send again\"; there is none to \"parent\".",
+      "data": [
+        "typed “parent”",
+        "the address \"parent\" typed in the Email field of the signed-out Account screen",
+        "two sign-in emails to parent@example.com already in Mail, apparently left by the earlier sign-in link scenario"
+      ],
+      "steps": [
+        {
+          "action": "type “parent” at 159,330",
+          "file": "03-an-address-that-doesn-t-look-right/step-01.png"
+        },
+        {
+          "action": "press Control+A",
+          "file": "03-an-address-that-doesn-t-look-right/step-02.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "03-an-address-that-doesn-t-look-right/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-an-address-that-doesn-t-look-right/step-04.png"
+        },
+        {
+          "action": "click at 159,125",
+          "file": "03-an-address-that-doesn-t-look-right/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-an-address-that-doesn-t-look-right/step-06.png"
+        },
+        {
+          "action": "click at 159,331",
+          "file": "03-an-address-that-doesn-t-look-right/step-07.png"
+        },
+        {
+          "action": "type “parent”",
+          "file": "03-an-address-that-doesn-t-look-right/step-08.png"
+        },
+        {
+          "action": "click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-09.png"
+        },
+        {
+          "action": "0.6 s after click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,386",
+          "file": "03-an-address-that-doesn-t-look-right/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-16.png"
+        },
+        {
+          "action": "0.6 s after click at 160,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 160,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "03-an-address-that-doesn-t-look-right/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-21.png"
+        },
+        {
+          "action": "0.6 s after click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 136,390",
+          "file": "03-an-address-that-doesn-t-look-right/step-25.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

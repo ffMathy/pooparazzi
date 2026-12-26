@@ -3,15 +3,115 @@
   "shots": [
     {
       "test": "the Diaper sheet says the sleep will end",
-      "file": "01-the-diaper-sheet-says-the-sleep-will-end.png"
+      "dir": "01-the-diaper-sheet-says-the-sleep-will-end",
+      "file": "01-the-diaper-sheet-says-the-sleep-will-end/final.png",
+      "doc": "01-the-diaper-sheet-says-the-sleep-will-end/README.md",
+      "ok": true,
+      "why": "With a sleep running since 4:56 PM (Home reads \"Asleep\", 20 m), tapping Diaper opened the Diaper sheet at 5:16 PM, and it reads \"Woke up will be logged too\" directly under the nudges −15m, −10m, −5m and +5m.",
+      "data": [
+        "typed “sleep 20m to now”",
+        "a running sleep started 20 minutes ago (Sat 26 Dec 16:56, now 17:16), on a fresh US install"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 20m to now” at 630,490",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-02.png"
+        },
+        {
+          "action": "3.2 s after click at 359,712",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.2 s after click at 359,712",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 233,553",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 233,553",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 233,553",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 233,553",
+          "file": "01-the-diaper-sheet-says-the-sleep-will-end/step-08.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "saving the diaper ends the sleep",
-      "file": "02-saving-the-diaper-ends-the-sleep.png"
+      "dir": "02-saving-the-diaper-ends-the-sleep",
+      "file": "02-saving-the-diaper-ends-the-sleep/final.png",
+      "doc": "02-saving-the-diaper-ends-the-sleep/README.md",
+      "ok": true,
+      "why": "After Save, Home reads \"Awake\" 1m · 5:16 PM (the change's time) and the sleep button reads \"Start sleep\". The diaper row reads \"Pee\" 1m · 5:16 PM, and Today counts 1 pee and \"20m\" sleep, which matches 4:56 PM to 5:16 PM.",
+      "data": [
+        "a running sleep started 20 minutes ago, at 4:56 PM (logged with \"sleep 20m to now\")",
+        "a Pee diaper saved at 5:16 PM during that sleep"
+      ],
+      "steps": [
+        {
+          "action": "click at 87,566",
+          "file": "02-saving-the-diaper-ends-the-sleep/step-01.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-saving-the-diaper-ends-the-sleep/step-02.png"
+        }
+      ]
     },
     {
       "test": "a diaper before the sleep began leaves it running",
-      "file": "03-a-diaper-before-the-sleep-began-leaves-it-running.png"
+      "dir": "03-a-diaper-before-the-sleep-began-leaves-i",
+      "file": "03-a-diaper-before-the-sleep-began-leaves-i/final.png",
+      "doc": "03-a-diaper-before-the-sleep-began-leaves-i/README.md",
+      "ok": true,
+      "why": "After tapping −15m and then −10m the Diaper sheet read 4:52 PM (was 5:17 PM), before the sleep's 4:57 PM start, and \"Woke up will be logged too\" was gone. After Save, Home's Lamp reads \"Asleep\" 20m since 4:57 PM, the sleep button reads \"Woke up\", and the diaper row reads Pee, 4:52 PM.",
+      "data": [
+        "a running sleep started 20 minutes ago (4:57 PM, now 5:17 PM), logged on a fresh US install",
+        "a Pee diaper saved at 4:52 PM, five minutes before the sleep began"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-01.png"
+        },
+        {
+          "action": "click at 233,553",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-02.png"
+        },
+        {
+          "action": "click at 52,467",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-03.png"
+        },
+        {
+          "action": "click at 124,467",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-04.png"
+        },
+        {
+          "action": "click at 87,566",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-05.png"
+        },
+        {
+          "action": "click at 233,647",
+          "file": "03-a-diaper-before-the-sleep-began-leaves-i/step-06.png"
+        }
+      ]
     }
   ]
 }

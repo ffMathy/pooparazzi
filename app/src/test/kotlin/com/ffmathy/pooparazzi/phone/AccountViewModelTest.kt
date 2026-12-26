@@ -286,6 +286,23 @@ class AccountViewModelTest {
     }
 
     @Test
+    fun aLinkOpenedWhileSigningOutFinishesIsKept() = test(FakeAccounts(signedIn = emailUser)) { rig ->
+        val tail = CompletableDeferred<Unit>()
+        rig.accounts.signOutTail = tail
+        rig.vm.onSignOut()
+        runCurrent()
+        assertNull(rig.state.user)
+
+        rig.open(FakeAccounts.LINK + "used")
+        runCurrent()
+        rig.vm.onEmail("parent@example.com")
+        tail.complete(Unit)
+        runCurrent()
+        assertTrue("the address is still asked for", rig.state.linkNeedsEmail)
+        assertEquals("parent@example.com", rig.state.email)
+    }
+
+    @Test
     fun deletingAnEmailAccountSendsALinkWhoseLinkCompletesTheDeletion() = test(FakeAccounts(signedIn = emailUser)) { rig ->
         rig.vm.onDeleteStart()
         runCurrent()

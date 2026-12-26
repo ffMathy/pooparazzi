@@ -3,11 +3,50 @@
   "shots": [
     {
       "test": "a new install follows the phone's language",
-      "file": "01-a-new-install-follows-the-phone-s-language.png"
+      "dir": "01-a-new-install-follows-the-phone-s-langua",
+      "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
+      "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
+      "ok": true,
+      "why": "On a fresh US-English install with the first run skipped, Settings shows Language with three radio rows, \"System default\", \"English\" and \"Dansk\". Only \"System default\" is chosen (its radio is filled, the other two are empty), and the app's text is in English like the phone.",
+      "data": [
+        "a new install on a phone set to English (US), with the baby setup and welcome tour skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,540",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
+        }
+      ]
     },
     {
       "test": "choosing dansk",
-      "file": "02-choosing-dansk.png"
+      "dir": "02-choosing-dansk",
+      "file": "02-choosing-dansk/final.png",
+      "doc": "02-choosing-dansk/README.md",
+      "ok": true,
+      "why": "After tapping Dansk in Settings, where \"System default\" had been chosen, the Dansk row is highlighted and its radio is filled, while the \"System default\" and \"English\" radios are empty.",
+      "steps": [
+        {
+          "action": "click at 159,317",
+          "file": "02-choosing-dansk/step-01.png"
+        }
+      ]
     }
   ]
 }

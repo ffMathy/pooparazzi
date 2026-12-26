@@ -1,0 +1,67 @@
+# JoinFamily · an invite asks first
+
+✅ **Holds.** With the phone signed in as partner@example.com and parent@example.com's invite link opened from Mail, a screen titled "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too." and "Your first baby and the family's first baby become one baby.", and shows the Join and "Not now" buttons.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: an invite asks first
+Given a phone signed in as "partner@example.com", and an invite link from "parent@example.com" opened
+Then a screen "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too."
+And "Your first baby and the family's first baby become one baby.", with Join and "Not now"
+```
+
+**Test data**
+
+- typed “partner@example.com”
+- an account parent@example.com, signed in with the backup on, that created a family invite link and shared it by Mail
+- an account partner@example.com, signed in by email link on the same phone after parent signed out, and agreed to the backup
+
+**Steps** (13)
+
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
+
+2. after: click at 85,290<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 85,290">
+
+3. after: click at 159,160<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,160">
+
+4. after: click at 159,116<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 159,116">
+
+5. after: click at 159,229<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,229">
+
+6. after: type “partner@example.com” at 159,331<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “partner@example.com” at 159,331">
+
+7. after: click at 159,386<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,386">
+
+8. after: click at 160,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 160,712">
+
+9. after: click at 136,390<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 136,390">
+
+10. after: click at 159,118<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 159,118">
+
+11. after: click at 159,554<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 159,554">
+
+12. after: click at 160,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 160,712">
+
+13. after: click at 136,390<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 136,390">
+
+**The screen it ended on**, after: click at 159,516
+
+<img src="final.png" width="512" alt="an invite asks first: the final screen">

@@ -4,7 +4,7 @@ With two or more babies, the name in Home's top bar is a button that opens the
 Switch baby sheet. Everything on the phone then shows and logs for that baby.
 
 ```ail
-node SwitchBaby : flow   level: experience
+node SwitchBaby : flow   level: 2-experience
   why   A parent of twins logs for one baby, then the other, and must always see
         which baby a tap is for.   <- Babies
   what

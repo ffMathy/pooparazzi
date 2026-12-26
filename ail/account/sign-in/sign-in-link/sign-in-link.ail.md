@@ -4,7 +4,7 @@ The link in the sign-in email opens the app and signs in, on the phone that
 asked for it; anywhere else it asks for the address first.
 
 ```ail
-node SignInLink : flow   level: experience
+node SignInLink : flow   level: 2-experience
   why   The link must sign in only on the phone it was meant for, and a parent who
         opens it elsewhere or twice must know what to do.   <- SignIn
   what

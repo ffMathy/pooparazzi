@@ -5,7 +5,7 @@ tap (or the crown to turn) to move it. It closes by itself after five seconds;
 Undo takes the log back and shows Undone.
 
 ```ail
-node WatchLogged : flow   level: experience
+node WatchLogged : flow   level: 2-experience
   why   The parent sees at once that the tap counted, and takes a wrong one back
         with one more tap, without a dialog to read in the dark.   <- Watch
   what
@@ -73,14 +73,17 @@ node WatchLogged : flow   level: experience
     decide a crown hint beside the crown shows that turning it moves the time; it is decorative, never spoken
       because Wear OS shows its scroll indicator only for content that scrolls, which this screen is not (DESIGN_SPEC §3.5.4, §3.5.6; wear/…/ui/CrownHint.kt; pull request #103)
   look
-    Logged: no time text; a 270° bezel arc in color.outline, open at the bottom, draining clockwise; the check circle in
-      the event's container with the check in its strong colour; the title in wear.titleLarge color.text with the time
+    Logged: no time text; a 270° bezel arc in color.outline, open at the bottom: it starts at
+      the lower left and runs clockwise over the top to the lower right, and drains as its lower-right tip retreats back
+      over the top (anticlockwise) while the lower-left end stays; the check circle in
+      the event's container with the check in the event's own strong colour (feed.strong, sleep.strong, pee.strong for a
+      pee and for pee + poop on its split circle, poop.strong), not diaper.strong; the title in wear.titleLarge color.text with the time
       in the event's colour (feed.strong, diaper.text, sleep.text) on a pill of watch.surface.container, radius.watch.pill,
       after the clock icon; a second line in wear.bodyMedium color.text.dim; the sync icon in color.text.dim, centred under the
       pill, where the top edge of Undo covers its lower part, so only its top shows; Undo as a
       size.edge.small edge button in watch.surface.container with the undo icon and "Undo" in wear.labelMedium color.text;
       where the time can be changed (every receipt but "Sleep cancelled"), a crown hint at 3 o'clock, beside the crown, just inside the bezel: a short 2dp track in color.outline
-      along the edge with a small chevron at each end, and a 4dp thumb in the time's colour that swings up and down
+      at 55 % opacity (full in ambient) along the edge with a small chevron at each end in the same, and a 4dp thumb in the time's colour that swings up and down
       twice when the screen appears, then rests in the middle (still with reduced motion), so a picture may catch it
       anywhere along the track
     Undone: the undo icon in color.text.dim over "Undone" in wear.titleLarge color.text, centred, no time text
@@ -93,6 +96,7 @@ node WatchLogged : flow   level: experience
     sync.offline      "Saved on watch · will sync"
     sync.synced       "Synced with phone · {time}"
     undone            "Undone"
+  uses      SleepEnding
   sources
     pull request #103 "Watch: show a crown hint beside the crown on Logged and Time" (commit 04ac346), wear/…/ui/CrownHint.kt
     docs/design/DESIGN_SPEC.md §3.5.6 (W6 Logged), §3.5.7 (W7 Undone), §3.5.11, §4.4, §5.9, §5.12

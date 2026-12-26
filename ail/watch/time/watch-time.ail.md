@@ -7,7 +7,7 @@ sleep's start and a wake-up. A running sleep's start moves there at any time
 while it runs: Main's "Asleep" title or the crown on Main, or the Tile, open it.
 
 ```ail
-node WatchTime : flow   level: experience
+node WatchTime : flow   level: 2-experience
   why   The parent often logs on the watch a while after it happened; the time is
         fixed right after logging, with the crown, never on the way in.   <- Watch
   what
@@ -100,7 +100,7 @@ node WatchTime : flow   level: experience
       type, in the event's colour (feed.strong, diaper.text, sleep.text); under it −5m and +5m as two tonal compact
       buttons 64dp wide, radius.watch.pill, 8dp apart; Done as a size.edge.small edge button in color.primary.container
       with the check icon and "Done" in color.on.primary.container; a crown hint at 3 o'clock, beside the crown, just inside the bezel: a short 2dp track in color.outline
-      along the edge with a small chevron at each end, and a 4dp thumb in the time's colour that swings up and down
+      at 55 % opacity (full in ambient) along the edge with a small chevron at each end in the same, and a 4dp thumb in the time's colour that swings up and down
       twice when the screen appears, then rests in the middle (still with reduced motion), so a picture may catch it
       anywhere along the track
   copy
@@ -112,7 +112,7 @@ node WatchTime : flow   level: experience
     time.earlier      "−5m"                       ; spoken "5 minutes earlier"
     time.later        "+5m"                       ; spoken "5 minutes later"
     time.done         "Done"
-  uses      WatchLogged
+  uses      WatchLogged, TimeShift
   sources
     pull request #103 "Watch: show a crown hint beside the crown on Logged and Time" (commit 04ac346), wear/…/ui/CrownHint.kt
     docs/design/DESIGN_SPEC.md §3.5.4 (W4 Time), §3.5.11; V1_ADDITIONS.md §2.2 ("every watch log's time is moved afterwards")

@@ -4,7 +4,7 @@
 phones, at that screen's one size.
 
 ```ail
-node CoverWidget : flow   level: experience
+node CoverWidget : flow   level: 2-experience
   why   A parent with a flip phone shut can log from its cover screen without
         opening the phone.   <- Widgets
   what

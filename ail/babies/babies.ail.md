@@ -12,7 +12,7 @@ switch-baby/switch-baby.ail.md   SwitchBaby: Home's switcher, the Switch baby sh
 ```
 
 ```ail
-node Babies : flow   level: experience
+node Babies : flow   level: 2-experience
   why   A baby's name makes the app speak of the baby, not "Baby", and twins or
         siblings each need their own log, sleep and predictions.   <- Pooparazzi
   what

@@ -3,7 +3,29 @@
   "shots": [
     {
       "test": "a new install has nothing to show yet",
-      "file": "01-a-new-install-has-nothing-to-show-yet.png"
+      "dir": "01-a-new-install-has-nothing-to-show-yet",
+      "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
+      "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
+      "ok": true,
+      "why": "On a new install with the first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line (the screen reader list confirms the same).",
+      "steps": [
+        {
+          "action": "click at 956,497",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-02.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-03.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-04.png"
+        }
+      ]
     }
   ]
 }
