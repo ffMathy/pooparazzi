@@ -41,7 +41,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "b3fd0358506317fae8f6fdc5e4a8410327072e2ca3da9b77b33d24401bff300b",
+      "key": "1767d53e3cd01694561fdcc420fd670869e69b50b8d4f95d7723590e3c4f4da8",
       "tests": [
         "what about offers",
         "the font licences"
@@ -368,7 +368,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "72015e89061388d9e984cf9bc79444b8064af26008199d838451c230287e8155",
+      "key": "4915bf679db348ce73060c65cc471d798b019cb7cdfe39993a7fe2a89a671395",
       "tests": [
         "notifications not allowed yet"
       ]
@@ -635,10 +635,18 @@
       ]
     },
     "WatchSettings": {
-      "key": "cb625be0f61b3c8150e03ccc62713db4ba6e078b7edef77851c3bd37c1ac432d",
+      "key": "bce48f644ffc1c3f27c1123f0e9331bb2e0de2fd2a776251971a6ccaba9da0d1",
       "tests": [
-        "a phone with its watch",
         "what the watch face shows"
+      ],
+      "elsewhere": [
+        {
+          "test": "a phone with its watch",
+          "needs": "An Android phone (or emulator) with Google Play services, paired with a Wear OS watch that has Pooparazzi installed"
+        }
+      ],
+      "on": [
+        "linux"
       ]
     },
     "WatchSide": {

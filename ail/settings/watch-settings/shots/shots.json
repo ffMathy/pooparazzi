@@ -78,9 +78,9 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "In Settings on a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\" its checkbox is empty, while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "On a new install's Settings, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\" its checkbox is empty, while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
       "data": [
-        "a new install (New: US) with the first run and the tour skipped, nothing logged"
+        "a new install (US) with its first run skipped, nothing logged"
       ],
       "steps": [
         {
@@ -88,76 +88,28 @@
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "02-what-the-watch-face-shows/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "02-what-the-watch-face-shows/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "02-what-the-watch-face-shows/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "02-what-the-watch-face-shows/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "02-what-the-watch-face-shows/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "02-what-the-watch-face-shows/step-07.png",
-          "watched": true
+          "file": "02-what-the-watch-face-shows/step-02.png"
         },
         {
           "action": "click at 288,23",
-          "file": "02-what-the-watch-face-shows/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "02-what-the-watch-face-shows/step-09.png",
-          "watched": true
+          "file": "02-what-the-watch-face-shows/step-03.png"
         },
         {
           "action": "click at 289,27",
-          "file": "02-what-the-watch-face-shows/step-10.png",
-          "watched": true
+          "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
-          "action": "scroll down at 160,450",
-          "file": "02-what-the-watch-face-shows/step-11.png"
+          "action": "scroll down at 160,500",
+          "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
           "action": "scroll up at 160,400",
-          "file": "02-what-the-watch-face-shows/step-12.png"
+          "file": "02-what-the-watch-face-shows/step-06.png"
         },
         {
-          "action": "click at 160,204",
-          "file": "02-what-the-watch-face-shows/step-13.png"
-        },
-        {
-          "action": "0.6 s after click at 160,204",
-          "file": "02-what-the-watch-face-shows/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,204",
-          "file": "02-what-the-watch-face-shows/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 160,204",
-          "file": "02-what-the-watch-face-shows/step-16.png",
-          "watched": true
+          "action": "click at 160,207",
+          "file": "02-what-the-watch-face-shows/step-07.png"
         }
       ]
     }

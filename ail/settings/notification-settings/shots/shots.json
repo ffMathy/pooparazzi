@@ -7,23 +7,30 @@
       "file": "01-notifications-not-allowed-yet/final.png",
       "doc": "01-notifications-not-allowed-yet/README.md",
       "ok": true,
-      "why": "On a new install with the first run skipped, Settings shows under Notifications \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\", the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Below them is \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "why": "On a fresh install with the first run skipped and notifications never allowed, Settings shows under Notifications \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\", the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Under them is \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "data": [
+        "a new US install with its first run and welcome tour skipped, and notifications not allowed"
+      ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 359,712",
           "file": "01-notifications-not-allowed-yet/step-01.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 160,429",
           "file": "01-notifications-not-allowed-yet/step-02.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 288,23",
           "file": "01-notifications-not-allowed-yet/step-03.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "click at 289,26",
           "file": "01-notifications-not-allowed-yet/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-notifications-not-allowed-yet/step-05.png"
         }
       ]
     }
