@@ -1,6 +1,6 @@
 # AddPastEntry · Add entry opens a feed 15 minutes ago
 
-✅ **Holds.** On a new install, tapping Add entry on History opened "Add past entry" on "Today · Fri 25 Dec" with Sleep, Feed and Diaper, Feed picked. "Type · Optional" offers Breast, Bottle and Food with Breast picked. "Side · Optional" shows Left, Right and "No side". The Time block reads "Today" and 11:31 PM, 15 minutes before the phone's clock (11:46 PM, read in the shade), with −5m, −1m, +1m and +5m, then Cancel and Save.
+✅ **Holds.** After tapping Add entry on History in a new install, the sheet "Add past entry" shows "Today · Sat 26 Dec" with Sleep, Feed and Diaper, Feed picked. "Type · Optional" offers Breast (picked), Bottle and Food; "Side · Optional" offers Left and Right and reads "No side". The Time block reads "Today" and 4:37 AM, 15 minutes before the phone's clock (4:52 AM in the shade), with −5m, −1m, +1m and +5m, then Cancel and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 204,27<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 204,27">
+2. after: click at 204,26<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 204,26">
 
 3. after: click at 243,654<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 243,654">

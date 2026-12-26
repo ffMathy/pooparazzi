@@ -1,6 +1,6 @@
 # EditSheet · a nudge shows what the time was
 
-✅ **Holds.** After one tap on −5m, the sheet showed Fell asleep 12:55 PM with "was 1:00 PM" and "Duration 1h 05m · was 1h 00m". After Save, the sheet closed and yesterday's row reads "Sleep · 1h 05m" over "12:55 PM – 2:00 PM".
+✅ **Holds.** After one tap on −5m under Fell asleep, the sheet read 12:55 PM with "was 1:00 PM" and "Duration 1h 05m · was 1h 00m". After Save, the sheet closed and the row on Yesterday · Fri 25 Dec reads "Sleep · 1h 05m" over "12:55 PM – 2:00 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Save lists "Sleep · 1h 05m" over "12:55 PM – 2:00 PM"
 
 **Test data**
 
-- a sleep yesterday (Thu 24 Dec) from 1:00 PM to 2:00 PM, logged with "sleep 1d 13:00 to 1d 14:00"
+- a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged with "sleep 1d 13:00 to 1d 14:00"
 
 **Steps** (2)
 
