@@ -1,6 +1,6 @@
 # StartSleep · nudging the start earlier
 
-✅ **Holds.** After tapping −15m once and then −5m once, the receipt "Sleep started" reads "2:00 PM · was 2:20 PM", which is 20 minutes earlier than the logged time now, 2:20 PM. The Lamp reads "Asleep", "20m", since "2:00 PM".
+✅ **Holds.** After tapping −15m and then −5m, the receipt "Sleep started" reads "4:17 PM · was 4:37 PM", which is 20 minutes earlier followed by "was" and the time now. The Lamp reads "Asleep", "20m", since 4:17 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,23 +16,17 @@ And the Lamp reads "Asleep" since 20 minutes ago, for how long in clock minutes 
 
 **Test data**
 
-- a sleep started now at 2:20 PM with Start sleep, then nudged to 2:00 PM
+- a sleep started at 4:37 PM, moved back to 4:17 PM with the −15m and −5m nudges
 
-**Steps** (4)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 264,540<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 264,540">
-
-3. after: click at 160,641<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,641">
-
-4. after: click at 52,592<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 52,592">
+2. after: click at 52,592<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 52,592">
 
 **The screen it ended on**, after: click at 195,592
 

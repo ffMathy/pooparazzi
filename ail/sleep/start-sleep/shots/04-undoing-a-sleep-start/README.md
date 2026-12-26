@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** After tapping Undo on the receipt "Sleep started" 2:21 PM, the receipt closed, the notice read "Undone" in place of Today, and the sleep button read "Start sleep" again. The notice was still shown at 2.1 s and gone by 2.5 s, with Today back in its place.
+✅ **Holds.** After tapping Undo on the "Sleep started" receipt, the receipt closed, the notice read "Undone" and the sleep button read "Start sleep" again. The notice was still there 2.1 s after the tap and gone at 2.6 s, with Today back in its place.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a fresh install (New: US) with onboarding skipped and no logs
-- a sleep started now (2:21 PM) with Start sleep, then undone
+- a freshly installed US app with onboarding skipped and no logs
+- a sleep started now (4:38 PM) with Start sleep, then undone
 
 **Steps** (16)
 
@@ -57,8 +57,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. 👁 watched, 2.1 s after click at 264,540<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 264,540">
 
-12. 👁 watched, 2.5 s after click at 264,540<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.5 s after click at 264,540">
+12. 👁 watched, 2.6 s after click at 264,540<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.6 s after click at 264,540">
 
 13. 👁 watched, 2.9 s after click at 264,540<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.9 s after click at 264,540">
