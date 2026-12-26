@@ -1,6 +1,6 @@
 # TopBar · the top bar opens History, Statistics and Settings
 
-✅ **Holds.** On a new install, tapping History opened the screen titled "History", tapping Statistics opened "Statistics", and tapping Settings opened "Settings". Back returned to Home each time; the screen now shows Home again ("Baby", Last fed, Today, Feed, Diaper, Start sleep) after going back from Settings.
+✅ **Holds.** On a new install, tapping History opened the screen titled "History", tapping Statistics opened "Statistics" and tapping Settings opened "Settings". Back returned to Home each time; the screen now shows Home again after Settings, with "Baby" and the three buttons in the top bar.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then each opens its screen ("History", "Statistics", "Settings"), and back retur
 
 **Test data**
 
-- a new US install with its first run skipped, no name given and nothing logged
+- a new install (US), first run skipped without a name, no logs
 
-**Steps** (14)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: wait 1.5 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-7. after: click at 26,27<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 26,27">
+7. after: click at 52,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 52,712">
 
 8. after: click at 247,26<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 247,26">
@@ -48,8 +48,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: wait 1.5 s<br>
    <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. after: click at 26,27<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 26,27">
+10. after: click at 52,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 52,712">
 
 11. after: wait 1.5 s<br>
    <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
@@ -59,9 +59,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 13. after: wait 1.5 s<br>
    <img src="step-13.png" width="512" alt="step 13: after: wait 1.5 s">
-
-14. after: click at 26,27<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 26,27">
 
 **The screen it ended on**, after: wait 1.5 s
 

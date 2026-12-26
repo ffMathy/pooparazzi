@@ -7,9 +7,9 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "After a new install with the first run skipped without a name, the top bar reads \"Baby\" with three icon buttons that the screen reader names \"History\", \"Statistics\" and \"Settings\", and the watch icon under the name is spoken \"Synced with watch · 3:53 PM\".",
+      "why": "After a new install with the first run skipped without a name, Home's top bar reads \"Baby\" with the buttons History, Statistics and Settings (the screen reader lists each as a button), and the watch icon under the name is spoken \"Synced with watch · 5:41 PM\".",
       "data": [
-        "a new US install with no logs, its first run skipped without a name (\"Skip for now\") and the intro tour skipped"
+        "a new US install with no logs, the name step skipped with no name and the welcome tour skipped"
       ],
       "steps": [
         {
@@ -66,7 +66,7 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click at 288,23",
+          "action": "1.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-12.png",
           "watched": true
         },
@@ -76,17 +76,17 @@
           "watched": true
         },
         {
-          "action": "3.1 s after click at 288,23",
+          "action": "3.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-14.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 288,23",
+          "action": "4.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-15.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click at 288,23",
+          "action": "5.2 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-16.png",
           "watched": true
         }
@@ -98,9 +98,9 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\", and tapping Settings opened \"Settings\". Back returned to Home each time; the screen now shows Home again (\"Baby\", Last fed, Today, Feed, Diaper, Start sleep) after going back from Settings.",
+      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\" and tapping Settings opened \"Settings\". Back returned to Home each time; the screen now shows Home again after Settings, with \"Baby\" and the three buttons in the top bar.",
       "data": [
-        "a new US install with its first run skipped, no name given and nothing logged"
+        "a new install (US), first run skipped without a name, no logs"
       ],
       "steps": [
         {
@@ -124,7 +124,7 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
         },
         {
@@ -136,7 +136,7 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 52,712",
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
         },
         {
@@ -152,12 +152,8 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-12.png"
         },
         {
-          "action": "click at 26,27",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png"
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "02-the-top-bar-opens-history-statistics-and/step-14.png"
+          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png"
         }
       ]
     }
