@@ -477,7 +477,7 @@ Breakpoints: §10.11.
 | Title / text | "Noa woke up at 03:12" (no name: "Woke up at 03:12") / "Slept 1h 07m · 02:05 – 03:12" |
 | Expanded | the text, then the feed, diaper and Today lines above |
 | Actions | "−5m" "−10m" "−15m" (lock screen too). Relative to the tap, never cumulative; the selected one reads "✓ −10m" and a second tap returns to the tap time. An offset that would end the sleep before its start is left out |
-| Lifetime | 30 minutes (`setTimeoutAfter`); cancelled when a sleep runs again (a new sleep, or the wake undone in the app) |
+| Lifetime | 30 minutes (`setTimeoutAfter`) from when it was first posted; cancelled when a sleep runs again (a new sleep, or the wake undone in the app). While it shows, the minute alarm renders it again, so its lines follow the clock ("just now" turns "1m ago") |
 
 Feed and diaper are never Live Updates. API details: §10.5.
 

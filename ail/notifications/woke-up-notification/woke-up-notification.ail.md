@@ -34,6 +34,8 @@ node WokeUpNotification : flow   level: 2-experience
       because they work as the receipt's chips do (DESIGN_SPEC §3.3.2, §3.3.7)
     decide it is silent, can be swiped away, goes by itself after 30 minutes, and is cancelled when a sleep runs again (a new sleep, or the wake-up undone in the app)
       because after that the wake-up is fixed in History (DESIGN_SPEC §3.3.7)
+    decide while it shows, its lines follow the clock, rendered again each minute as the sleep notification is ("Pee just now" turns "1m ago"); rendered again it keeps the 30 minutes from when it was first posted
+      because a line that stays "just now" for half an hour is wrong as soon as the minute turns (seen driving it, 2026-12-26: "Pee just now · 8:46 AM" under the shade's 8:47 AM)
   look
     The system's notification, as its own template draws it in the shade, expanded: the small wake icon in a filled circle
       and the app's name, the title, the text, then the day's line ("Today · 0 feeds · 0 pee · 0 poop · 20m sleep", as

@@ -141,10 +141,11 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
             val tag = tagFor(sleeping.baby.id)
             // A new sleep (or the woke-up undone in the app) makes that baby's woke-up offsets meaningless.
             manager.cancel(tag, WOKE_UP_ID)
+            forgetWokeUp(tag)
             sleeping.sleep.entryId !in dismissed && post(tag, SLEEP_ID, state) { buildSleep(state, sleeping) }
         }
         val predicted = forecasts.render(state)
-        scheduleMinuteRefresh(shown.any { it } || predicted, state.now)
+        scheduleMinuteRefresh(shown.any { it } || predicted || wokeUpsShowing(), state.now)
         // A breastfeed notification posted by an older version (when breastfeeds were timed) is never wanted now.
         manager.cancel(LEGACY_FEED_ID)
     }
@@ -159,11 +160,90 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
      * diaper whose log ended the sleep (DESIGN_SPEC §4.4), which the notification names; null for Woke up itself.
      */
     fun renderWokeUp(state: TimerState, sleep: Entry, baseMillis: Long, offsetMinutes: Int, cause: Entry? = null) {
+        val tag = tagFor(sleep.babyId)
         if (sleep.endMillis == null || sleep.deleted) {
-            manager.cancel(tagFor(sleep.babyId), WOKE_UP_ID)
+            manager.cancel(tag, WOKE_UP_ID)
+            forgetWokeUp(tag)
             return
         }
-        post(tagFor(sleep.babyId), WOKE_UP_ID, state) { buildWokeUp(state, sleep, baseMillis, offsetMinutes, cause) }
+        // It goes 30 minutes after it was first posted: rendered again (each minute, an Earlier offset) it keeps that time.
+        val postedAt = shownWokeUps().firstOrNull { it.sleepId == sleep.id }?.postedAt ?: state.now
+        val timeout = postedAt + WOKE_UP_TIMEOUT_MILLIS - state.now
+        if (timeout <= 0) {
+            manager.cancel(tag, WOKE_UP_ID)
+            forgetWokeUp(tag)
+            return
+        }
+        val posted = post(tag, WOKE_UP_ID, state) { buildWokeUp(state, sleep, baseMillis, offsetMinutes, cause, timeout) }
+        if (!posted) return
+        val shown = WokeUpShown(sleep.id, tag, baseMillis, offsetMinutes, cause?.id, postedAt)
+        prefs.wokeUps = shownWokeUps().filter { it.tag != tag }.plus(shown).mapTo(mutableSetOf()) { it.encode() }
+        // Its "Pee just now" and Today line follow the clock, as the sleep notification's "1h 07m" does.
+        scheduleMinuteRefresh(true, state.now)
+    }
+
+    /**
+     * Renders the woke-up notifications still showing again at [state]'s time (the once-a-minute alarm), so "Pee just
+     * now" turns into "1m ago" with the clock; [entry] finds a sleep or its cause by id. One the parent swiped away, or
+     * that went by itself, is forgotten.
+     */
+    suspend fun refreshWokeUps(state: TimerState, entry: suspend (String) -> Entry?) {
+        val posted = postedTags(WOKE_UP_ID)
+        for (shown in shownWokeUps()) {
+            val sleep = entry(shown.sleepId)
+            if (sleep == null || shown.tag !in posted || tagFor(sleep.babyId) != shown.tag) {
+                forgetWokeUp(shown.tag)
+                continue
+            }
+            renderWokeUp(state, sleep, shown.baseMillis, shown.offsetMinutes, shown.causeId?.let { entry(it) })
+        }
+    }
+
+    private fun shownWokeUps(): List<WokeUpShown> = prefs.wokeUps.mapNotNull(WokeUpShown::decode)
+
+    private fun forgetWokeUp(tag: String?) {
+        val all = shownWokeUps()
+        if (all.any { it.tag == tag }) prefs.wokeUps = all.filter { it.tag != tag }.mapTo(mutableSetOf()) { it.encode() }
+    }
+
+    /** Whether a woke-up notification the app remembers is still showing. */
+    private fun wokeUpsShowing(): Boolean {
+        val shown = shownWokeUps()
+        if (shown.isEmpty()) return false
+        val posted = postedTags(WOKE_UP_ID)
+        return shown.any { it.tag in posted }
+    }
+
+    /**
+     * A woke-up notification showing: its [sleepId], the baby's [tag], the time Woke up was tapped or the log ended the
+     * sleep ([baseMillis]) and the Earlier offset applied, the feed or diaper that ended it, and when it was first posted.
+     */
+    internal data class WokeUpShown(
+        val sleepId: String,
+        val tag: String?,
+        val baseMillis: Long,
+        val offsetMinutes: Int,
+        val causeId: String?,
+        val postedAt: Long,
+    ) {
+        fun encode(): String = listOf(sleepId, tag.orEmpty(), baseMillis, offsetMinutes, causeId.orEmpty(), postedAt).joinToString(SEPARATOR)
+
+        companion object {
+            private const val SEPARATOR = "\t"
+
+            fun decode(value: String): WokeUpShown? {
+                val parts = value.split(SEPARATOR)
+                if (parts.size != 6) return null
+                return WokeUpShown(
+                    sleepId = parts[0],
+                    tag = parts[1].ifEmpty { null },
+                    baseMillis = parts[2].toLongOrNull() ?: return null,
+                    offsetMinutes = parts[3].toIntOrNull() ?: return null,
+                    causeId = parts[4].ifEmpty { null },
+                    postedAt = parts[5].toLongOrNull() ?: return null,
+                )
+            }
+        }
     }
 
     private fun post(tag: String?, id: Int, state: TimerState, build: () -> Notification): Boolean {
@@ -186,7 +266,10 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
     fun cancelSleep(babyId: String) = manager.cancel(tagFor(babyId), SLEEP_ID)
 
     /** Cancels baby [babyId]'s woke-up notification; other babies' stay. */
-    fun cancelWokeUp(babyId: String) = manager.cancel(tagFor(babyId), WOKE_UP_ID)
+    fun cancelWokeUp(babyId: String) {
+        manager.cancel(tagFor(babyId), WOKE_UP_ID)
+        forgetWokeUp(tagFor(babyId))
+    }
 
     /**
      * The name in a notification's title: none for one unnamed baby (it reads "Asleep", as before several babies),
@@ -202,8 +285,8 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
         context.hasNotificationPermission() && NotificationManagerCompat.from(context).areNotificationsEnabled()
 
     /**
-     * Re-renders at the minute after [now] while the sleep notification or a prediction shows, so its "1h 07m" (or "in 55m")
-     * follows the clock. The alarm does not wake the phone: one that sleeps gets the update as soon as it wakes up.
+     * Re-renders at the minute after [now] while the sleep notification, a prediction or a woke-up notification shows, so
+     * its "1h 07m" (or "in 55m", "Pee 1m ago") follows the clock. The alarm does not wake the phone: one that sleeps gets the update as soon as it wakes up.
      */
     private fun scheduleMinuteRefresh(on: Boolean, now: Long) {
         val alarms = context.getSystemService(AlarmManager::class.java) ?: return
@@ -261,7 +344,14 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
     }
 
     @VisibleForTesting
-    internal fun buildWokeUp(state: TimerState, sleep: Entry, baseMillis: Long, offsetMinutes: Int, cause: Entry? = null): Notification {
+    internal fun buildWokeUp(
+        state: TimerState,
+        sleep: Entry,
+        baseMillis: Long,
+        offsetMinutes: Int,
+        cause: Entry? = null,
+        timeoutMillis: Long = WOKE_UP_TIMEOUT_MILLIS,
+    ): Notification {
         val strings = context.inAppLanguage(state.language)
         val text = NotificationText(strings, state.zone)
         val end = requireNotNull(sleep.endMillis)
@@ -274,7 +364,7 @@ class TimerNotifications(context: Context, private val prefs: SurfacePrefs = Sur
         val lines = text.lines(slept, state.dayOf(sleep.babyId), state.now)
         val builder = base(title, reason?.let { strings.getString(R.string.join_dot, it, text.sleptShort(sleep.startMillis, end)) } ?: slept, smallIcon = XDrawables.wake)
             .setCategory(Notification.CATEGORY_STATUS)
-            .setTimeoutAfter(WOKE_UP_TIMEOUT_MILLIS)
+            .setTimeoutAfter(timeoutMillis)
             .setStyle(Notification.BigTextStyle().bigText(reason?.let { it + "\n" + lines } ?: lines))
         // The Earlier offsets of the undo card (DESIGN_SPEC §3.3.2): relative to the tap, never cumulative; the
         // selected one reads "✓ −10m" and a second tap returns to the tapped time. Impossible ones are left out.
