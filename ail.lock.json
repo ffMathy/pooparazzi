@@ -637,7 +637,7 @@
       ]
     },
     "WatchSleep": {
-      "key": "cbb2207fd7c222737153ac7b9e17dfeffc6d522e320f91ae9b7ab29f8e4e8a14",
+      "key": "0b40d82448d418438ee335f0fc090c055431e775939b593190b63f4171291441",
       "tests": [
         "starting a sleep on the watch",
         "a second tap within two seconds changes nothing on the watch",

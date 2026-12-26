@@ -1,6 +1,6 @@
 # WatchLogged · a log within a minute of falling asleep cancels the sleep
 
-✅ **Holds.** After saving a plain diaper within a minute of starting a sleep, Logged read "Diaper at 11:25 AM" (the time now, the watch clock shows 11:25) over "Sleep cancelled too". Once Logged closed by itself, Main's sleep edge button reads "Start sleep", and the screen reader reads it as "Start sleep · button" with no state.
+✅ **Holds.** Logged read "Diaper at 6:59 PM" (the time now, 6:59) over "Sleep cancelled too"; after it closed by itself, Main's sleep edge button reads "Start sleep" with no state (spoken only "Start sleep · button").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,19 +16,19 @@ And once Logged has closed, the sleep edge button reads "Start sleep" with no st
 
 **Test data**
 
-- a new watch with no earlier logs
-- a sleep started on the watch at about 11:24 AM, its Logged closed
-- a plain diaper change logged on the watch at 11:25 AM, within a minute of the sleep's start
+- a new watch with no logs
+- a sleep started at 6:59 PM, its Logged left to close
+- a plain diaper change logged at 6:59 PM, seconds after the sleep started
 
-**Steps** (16)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 571,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 571,712">
+2. after: click at 572,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
 
 3. 👁 watched, 1.1 s after click at 227,494<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 1.1 s after click at 227,494">
@@ -71,6 +71,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 16. 👁 watched, 7.1 s after click at 227,496<br>
    <img src="step-16.png" width="512" alt="step 16: 👁 watched, 7.1 s after click at 227,496">
+
+17. 👁 watched, 8.1 s after click at 227,496<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 8.1 s after click at 227,496">
 
 **The screen it ended on**, after: click at 227,496
 
