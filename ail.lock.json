@@ -227,7 +227,7 @@
       ]
     },
     "FirstRun": {
-      "key": "0ef55e8522b6e54ffc698e021c947ac7f7b532ac85117631593e0a59d5efa345",
+      "key": "2b606f028b4552ef8a9d4e50052c826c3745e410e6c0648674eaa2781451533b",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -627,7 +627,7 @@
       ]
     },
     "WatchOngoing": {
-      "key": "572d259369d398d4e4dada6e08e26fb1882753124cd227661bb75fbe7de9dcc8",
+      "key": "1a3fa7cb14f14eff79534e34383552e46acc43f55645dec24c1f7a4ad6890e3d",
       "tests": [
         "a running sleep shows on the watch face",
         "no ongoing activity while awake with nothing predicted",
@@ -738,7 +738,7 @@
       ]
     },
     "YourBaby": {
-      "key": "d159d710607c4d48c8244fbe3c3576970677e208365fee039d4ab7f89de18b6d",
+      "key": "06577c299a18ac586446fd47eff0fe33a51498bd5eef8b811dd2ecb77a0960a2",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",
