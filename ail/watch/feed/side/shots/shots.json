@@ -7,7 +7,10 @@
       "file": "01-the-side-screen/final.png",
       "doc": "01-the-side-screen/README.md",
       "ok": true,
-      "why": "After one tap on Breast, Side showed \"Which side?\" over \"Breast · 7:53 PM\", the time of the Feed tap, and the screen reader panel reads \"Breast, 7:53 PM\". Left and Right are both unticked (\"not checked\"), with Save below. At rest the order line was hidden behind Save; now that the list is scrolled it reads \"No side\" under Right.",
+      "why": "After tapping Breast, Side showed \"Which side?\" over \"Breast · 9:05 PM\", the time of the Feed tap, spoken \"Breast, 9:05 PM\". Left and Right are both unticked (\"not checked\") and Save is shown. At rest the order line was hidden behind Save; once the list was scrolled it reads \"No side\" under Right.",
+      "data": [
+        "a feed started on the watch by tapping Feed at 9:05 PM, then Breast (not saved)"
+      ],
       "steps": [
         {
           "action": "click at 227,271",
@@ -29,13 +32,13 @@
       "file": "02-ticking-both-sides-records-their-order/final.png",
       "doc": "02-ticking-both-sides-records-their-order/README.md",
       "ok": true,
-      "why": "Left was ticked first (spoken \"Left, first\") and Right second (spoken \"Right, second\"); the order line read \"Left → Right\", spoken \"Left then right\". Save showed Logged \"Breast at 7:53 PM\", the time of the Feed tap, over \"Left → Right\", spoken \"Left then right\".",
+      "why": "Ticking Left then Right showed badges 1 and 2, spoken \"Left, first\" and \"Right, second\"; the order line read \"Left → Right\", spoken \"Left then right\". Save showed Logged \"Breast at 9:05 PM\" (the time of the Feed tap, as Side showed it) over \"Left → Right\", spoken \"Left then right\".",
       "data": [
-        "a breast feed at 7:53 PM, left then right, logged on the watch"
+        "a breast feed at 9:05 PM, left then right, logged on the watch"
       ],
       "steps": [
         {
-          "action": "click at 75,712",
+          "action": "click at 76,712",
           "file": "02-ticking-both-sides-records-their-order/step-01.png"
         },
         {
@@ -59,53 +62,33 @@
           "file": "02-ticking-both-sides-records-their-order/step-06.png"
         },
         {
-          "action": "0.4 s after click at 227,500",
+          "action": "0.6 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-07.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 227,500",
+          "action": "1.1 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-08.png",
           "watched": true
         },
         {
-          "action": "1 s after click at 227,500",
+          "action": "1.6 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-09.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 227,500",
+          "action": "2.1 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-10.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,500",
+          "action": "2.6 s after click at 227,500",
           "file": "02-ticking-both-sides-records-their-order/step-11.png",
           "watched": true
         },
         {
-          "action": "1.9 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.8 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-15.png",
-          "watched": true
-        },
-        {
           "action": "3.1 s after click at 227,500",
-          "file": "02-ticking-both-sides-records-their-order/step-16.png",
+          "file": "02-ticking-both-sides-records-their-order/step-12.png",
           "watched": true
         }
       ]
@@ -116,9 +99,9 @@
       "file": "03-unticking-a-side-moves-the-other-one-fir/final.png",
       "doc": "03-unticking-a-side-moves-the-other-one-fir/README.md",
       "ok": true,
-      "why": "After unticking Left, Left's box is empty and Right is ticked with the place badge \"1\"; the screen reader panel lists \"Right, first · checked · checkbox\"; and the order line under Right, seen once the list is scrolled, reads \"Right\".",
+      "why": "After unticking Left, Left's box is empty and Right is ticked with the place badge 1, spoken \"Right, first · checked · checkbox\". The order line under Right, seen once the list is scrolled clear of Save, reads \"Right\".",
       "data": [
-        "a breast feed being logged at 7:54 PM (not saved), with Left ticked first and Right second, then Left unticked"
+        "an unsaved Breast feed opened at 9:06 PM, with Left ticked, then Right ticked, then Left unticked"
       ],
       "steps": [
         {
@@ -153,10 +136,10 @@
       "file": "04-saving-a-breast-feed-with-no-side/final.png",
       "doc": "04-saving-a-breast-feed-with-no-side/README.md",
       "ok": true,
-      "why": "After one tap on Save with neither side ticked, Logged showed \"Breast at 7:55 PM\", the time of the Feed tap, with no side or order line under it (the time only wraps within the same text). The screen reader list also reads just \"Breast at 7:55 PM\", with no sides. Logged then closed by itself to Main, whose Feed row reads \"just now\".",
+      "why": "After tapping Save on Side with nothing ticked, Logged read \"Breast at 9:07 PM\", the time of the Feed tap, with no side or order line under it (the text only wraps by width). The screen reader list also showed just \"Breast at 9:07 PM\", the sync mark and Undo. Logged then closed to Main, whose Feed row reads \"just now\".",
       "data": [
         "a new watch with nothing logged",
-        "a breast feed with no side, logged on the watch at 7:55 PM"
+        "a breast feed with no side, logged at 9:07 PM"
       ],
       "steps": [
         {
@@ -176,52 +159,52 @@
           "file": "04-saving-a-breast-feed-with-no-side/step-04.png"
         },
         {
-          "action": "0.5 s after click at 227,500",
+          "action": "0.4 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-05.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click at 227,500",
+          "action": "0.7 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-06.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 227,500",
+          "action": "1 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-07.png",
           "watched": true
         },
         {
-          "action": "1.7 s after click at 227,500",
+          "action": "1.3 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,500",
+          "action": "1.6 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-09.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click at 227,500",
+          "action": "1.9 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-10.png",
           "watched": true
         },
         {
-          "action": "2.9 s after click at 227,500",
+          "action": "2.2 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-11.png",
           "watched": true
         },
         {
-          "action": "3.3 s after click at 227,500",
+          "action": "2.5 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-12.png",
           "watched": true
         },
         {
-          "action": "3.7 s after click at 227,500",
+          "action": "2.8 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-13.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click at 227,500",
+          "action": "3.1 s after click at 227,500",
           "file": "04-saving-a-breast-feed-with-no-side/step-14.png",
           "watched": true
         }
@@ -233,9 +216,10 @@
       "file": "05-swiping-back-from-side-returns-to-feed-t/final.png",
       "doc": "05-swiping-back-from-side-returns-to-feed-t/README.md",
       "ok": true,
-      "why": "From Side, the first swipe right (the simulator's Back control, which its help text defines as 'a swipe right'; an earlier mouse drag across Side had not registered) brought back Feed type with nothing logged. The second returned to Main, whose Feed row still reads \"No feeds yet\" (spoken \"Feed. No feeds yet\").",
+      "why": "From Side, just opened by tapping Breast, the first swipe right (made with the app's Back control, which the app describes as a swipe right, after a mouse drag across the watch did nothing) returned to Feed type, \"Feed · 9:08 PM\", with nothing logged. The second swipe right returned to Main, whose Feed row still reads \"No feeds yet\", spoken \"Feed. No feeds yet\".",
       "data": [
-        "a new watch with nothing logged, Feed tapped at 7:55 PM and then Breast to open Side"
+        "a new watch with no feeds or diapers logged",
+        "a feed begun at 9:08 PM and taken to Side with Breast, left unsaved with no side ticked"
       ],
       "steps": [
         {
@@ -251,7 +235,7 @@
           "file": "05-swiping-back-from-side-returns-to-feed-t/step-03.png"
         },
         {
-          "action": "drag from 40,326 to 420,326",
+          "action": "drag from 60,345 to 420,345",
           "file": "05-swiping-back-from-side-returns-to-feed-t/step-04.png"
         },
         {

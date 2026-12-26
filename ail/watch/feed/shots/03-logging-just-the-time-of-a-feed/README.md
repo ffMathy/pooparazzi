@@ -1,6 +1,6 @@
 # WatchFeed · logging just the time of a feed
 
-✅ **Holds.** After tapping "Just the time", Logged read "Feed at 7:49 PM", the same time as the Feed tap shown in the Feed type title ("Feed · 7:49 PM"), with an "Undo" button below it, enabled in watched screen 3.
+✅ **Holds.** After tapping Just the time, Logged read "Feed at 9:01 PM", the same time as the Feed type title "Feed · 9:01 PM" stamped by the Feed tap, with an Undo button below it (read out as "Undo · button").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Logged reads "Feed at" the time of the Feed tap, with Undo
 
 **Test data**
 
-- a feed with no type logged on the watch at 7:49 PM through Feed type's "Just the time"
+- a feed with no type logged on the watch at 9:01 PM
 
 **Steps** (9)
 

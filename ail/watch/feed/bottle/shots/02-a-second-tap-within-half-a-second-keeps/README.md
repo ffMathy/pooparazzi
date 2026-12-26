@@ -1,6 +1,6 @@
 # WatchBottle · a second tap within half a second keeps a choice
 
-✅ **Holds.** After two quick taps on Milk it stayed chosen (the screen reader list read "Milk · selected"). After a single tap more than a second later, Milk's radio is empty and the list reads "Milk · radiobutton" with no "selected", so the choice was cleared.
+✅ **Holds.** With nothing chosen, two taps on Milk within half a second left Milk chosen (seen on the screen after the double tap). A single tap on Milk more than a second later cleared it: Milk and Formula now both show empty radio circles, and the screen reader reads "Milk · radiobutton" with no chosen state.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
