@@ -1,6 +1,6 @@
 # SignIn · asking for a sign-in link
 
-✅ **Holds.** After typing parent@example.com and tapping "Email me a sign-in link", the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone.", with "Send again" and "Use another email", and Mail showed exactly 1 email to parent@example.com. After "Send again" the screen still read "Check your email" and Mail showed 2 emails. After "Use another email" the Email field and the "Email me a sign-in link" button are back, as the screen shows now.
+✅ **Holds.** After typing parent@example.com and tapping "Email me a sign-in link", Mail showed one sign-in email to parent@example.com, and the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone." with "Send again" and "Use another email". After "Send again", Mail showed a second email and the screen still read "Check your email". After "Use another email", the Email field and "Email me a sign-in link" are back on the screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ Then the Email field and "Email me a sign-in link" are back
 **Test data**
 
 - typed “parent@example.com”
-- two sign-in link emails sent to parent@example.com on the Firebase emulator, neither opened
+- two sign-in link emails sent to parent@example.com on the local emulator (neither link opened)
 
 **Steps** (12)
 
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 160,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 160,712">
 
-5. after: click at 136,390<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 136,390">
+5. after: click at 135,390<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 135,390">
 
 6. after: click at 160,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 160,712">
@@ -54,8 +54,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click at 160,712<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 160,712">
 
-10. after: click at 136,390<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 136,390">
+10. after: click at 135,390<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 135,390">
 
 11. after: click at 160,712<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 160,712">
