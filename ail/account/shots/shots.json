@@ -7,143 +7,56 @@
       "file": "01-a-build-without-a-backup/final.png",
       "doc": "01-a-build-without-a-backup/README.md",
       "ok": true,
-      "why": "On a new install without a backup, Your baby came first with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run and opening Settings, Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\"; it isn't read as a button and tapping it did nothing. The Settings list, read to its end, has the sections Account, Baby, Appearance, Language, Watch, Notifications, What comes next and About, and no Family section.",
-      "data": [
-        "a new install (New: US) of the build without a backup, with no baby added and nothing logged"
-      ],
+      "why": "On a new install without a backup, the app opened on Your baby with no Welcome or sign-in, and its hint read \"Names and birth dates stay on this phone and your watch.\" After skipping the first run, Settings › Account reads \"Backup isn't set up in this build. Everything is saved on this phone.\"; TalkBack lists it without \"button\" and tapping it did nothing. Scrolled to the end, Settings has only Account, Baby, Appearance, Language, Watch, Notifications and About: no Family section.",
       "steps": [
         {
           "action": "click at 359,712",
           "file": "01-a-build-without-a-backup/step-01.png"
         },
         {
-          "action": "1.6 s after click at 359,712",
+          "action": "2.1 s after click at 359,712",
           "file": "01-a-build-without-a-backup/step-02.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "4.1 s after click at 359,712",
           "file": "01-a-build-without-a-backup/step-03.png",
           "watched": true
         },
         {
-          "action": "4.6 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "01-a-build-without-a-backup/step-04.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "8.1 s after click at 359,712",
           "file": "01-a-build-without-a-backup/step-05.png",
           "watched": true
         },
         {
-          "action": "7.6 s after click at 359,712",
+          "action": "click at 160,429",
           "file": "01-a-build-without-a-backup/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 160,429",
-          "file": "01-a-build-without-a-backup/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "01-a-build-without-a-backup/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,429",
-          "file": "01-a-build-without-a-backup/step-09.png",
-          "watched": true
-        },
-        {
           "action": "click at 288,23",
-          "file": "01-a-build-without-a-backup/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-a-build-without-a-backup/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 288,23",
-          "file": "01-a-build-without-a-backup/step-12.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-07.png"
         },
         {
           "action": "click at 289,27",
-          "file": "01-a-build-without-a-backup/step-13.png",
-          "watched": true
+          "file": "01-a-build-without-a-backup/step-08.png"
         },
         {
-          "action": "1.1 s after click at 289,27",
-          "file": "01-a-build-without-a-backup/step-14.png",
-          "watched": true
+          "action": "scroll down at 160,500",
+          "file": "01-a-build-without-a-backup/step-09.png"
         },
         {
-          "action": "click at 159,123",
-          "file": "01-a-build-without-a-backup/step-15.png",
-          "watched": true
+          "action": "scroll down at 160,500",
+          "file": "01-a-build-without-a-backup/step-10.png"
         },
         {
-          "action": "1.1 s after click at 159,123",
-          "file": "01-a-build-without-a-backup/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-18.png"
-        },
-        {
-          "action": "0.6 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after scroll down at 640,120",
-          "file": "01-a-build-without-a-backup/step-27.png",
-          "watched": true
+          "action": "scroll up at 160,400",
+          "file": "01-a-build-without-a-backup/step-11.png"
         }
       ]
     }
