@@ -1,6 +1,6 @@
 # DeleteEntry · deleting from Home, and Undo
 
-✅ **Holds.** After Delete, the receipt read "Feed deleted" with Undo and Done, no nudges and no Edit, and the Lamp read "No feeds yet". After tapping Undo, the notice "Undone" showed on Home and the Lamp counted from the feed again ("Last fed 15 m, 5:55 PM", then 16 m as the minute turned).
+✅ **Holds.** After Delete the receipt read "Feed deleted" with Undo and Done, no nudges and no Edit, and the Lamp read "No feeds yet". After tapping Undo the notice "Undone" showed on Home and the Lamp counted from the feed again: "Last fed 16 m, 10:38 PM" (the clock had reached 10:54 PM).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And tapping Undo shows the notice "Undone" and the Lamp counts from the feed aga
 **Test data**
 
 - typed “feed 15m”
-- a feed logged 15 minutes ago (5:55 PM, phone time 6:10 PM) with just the time, on a newly installed US phone
+- a feed logged 15 minutes ago (Sat 26 Dec, 10:38 PM) with just the time, on a fresh US install
 
 **Steps** (24)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 15m” at 600,489<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 600,489">
+2. after: type “feed 15m” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 630,490">
 
 3. after: click at 956,498<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
@@ -35,14 +35,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “feed 15m”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m”">
 
-5. 👁 watched, 3.1 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.1 s after click at 359,712">
+5. 👁 watched, 3.2 s after click at 359,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.2 s after click at 359,712">
 
-6. 👁 watched, 6.2 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.2 s after click at 359,712">
+6. 👁 watched, 6.1 s after click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.1 s after click at 359,712">
 
-7. 👁 watched, click at 161,184<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 161,184">
+7. 👁 watched, click at 160,180<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 160,180">
 
 8. after: click at 359,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
