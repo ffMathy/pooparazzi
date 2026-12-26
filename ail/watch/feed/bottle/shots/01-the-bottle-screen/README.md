@@ -1,6 +1,6 @@
 # WatchBottle · the bottle screen
 
-✅ **Holds.** After one tap on Bottle from Feed type (Feed tapped at 9:54 PM), the title read "Bottle · 9:54 PM" over Milk and Formula, both with empty radio circles. The amount reads "No amount", "0.5 fl oz less" is dimmed and listed as "button, disabled", and the chips read 2, 3 and 4 fl oz with none highlighted or checked.
+✅ **Holds.** After tapping Bottle on Feed type ("Feed · 1:42 AM"), the screen read "Bottle · 1:42 AM" over Milk and Formula, both with empty radio circles. Scrolled down, the amount reads "No amount", the − button is dimmed and read as "0.5 fl oz less · button, disabled", and the chips read 2, 3 and 4 fl oz with none highlighted or checked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And the amount reads "No amount", its "0.5 fl oz less" button can't be tapped, a
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,9 +30,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 3. after: click at 227,376<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,376">
-
-4. after: scroll down at 227,300<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 227,300">
 
 **The screen it ended on**, after: scroll down at 227,300
 
