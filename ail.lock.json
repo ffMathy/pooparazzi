@@ -246,7 +246,7 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "f00059b354743e10855952b8f1e7fa0d52b8a90059564be2ed40067bec6c891d",
+      "key": "6db230ffd96e7dfdff96e8842b674a41cf0ee4b1edbc6ccaa14014c0aa0d7a91",
       "tests": [
         "the next feed in a notification",
         "the next feed soon",
@@ -714,7 +714,7 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "5c7859b269de17e1032c57c5d09c879e679288f4df344bb7d6f3d579dc88c302",
+      "key": "deea7459dcfeadddb03b6afc18caf7ed65866fd17a3c4df0eaacc41a0d1a1201",
       "tests": [
         "the woke-up notification",
         "an Earlier offset moves the wake-up",

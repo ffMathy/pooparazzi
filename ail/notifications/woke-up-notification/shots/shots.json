@@ -7,28 +7,29 @@
       "file": "01-the-woke-up-notification/final.png",
       "doc": "01-the-woke-up-notification/README.md",
       "ok": true,
-      "why": "After one tap on Woke up at 12:31 PM, the shade showed \"Woke up at 12:31 PM\" over \"Slept 22m · 12:09 PM – 12:31 PM\", matching the sleep's start and length in clock minutes. Expanded, it had the buttons −5m, −10m and −15m (drawn in capitals by the system). Swiping it sideways removed it: the shade now says \"No notifications\".",
+      "why": "After one tap on Woke up at 8:39 AM, the shade showed \"Woke up at 8:39 AM\" over \"Slept 21m · 8:18 AM – 8:39 AM\". Expanded, it had the buttons −5m, −10m and −15m. Swiping it sideways cleared it: the shade now says \"No notifications\".",
       "data": [
         "typed “sleep 20m to now”",
-        "a running sleep started 20 minutes before setup (12:09 PM), logged on a new US install",
-        "notifications allowed for Pooparazzi in the phone's system settings"
+        "a running sleep started 20 minutes before setup (8:18 AM), on a fresh US install",
+        "notifications allowed for the app through Settings",
+        "the sleep ended with Woke up on its notification at 8:39 AM"
       ],
       "steps": [
         {
-          "action": "type “sleep 20m to now” at 630,489",
+          "action": "type “sleep 20m to now” at 630,490",
           "file": "01-the-woke-up-notification/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 358,712",
           "file": "01-the-woke-up-notification/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "3.1 s after click at 358,712",
           "file": "01-the-woke-up-notification/step-03.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "6.1 s after click at 358,712",
           "file": "01-the-woke-up-notification/step-04.png",
           "watched": true
         },
@@ -73,11 +74,11 @@
           "watched": true
         },
         {
-          "action": "click at 159,184",
+          "action": "click at 158,202",
           "file": "01-the-woke-up-notification/step-13.png"
         },
         {
-          "action": "1.1 s after click at 159,184",
+          "action": "1.1 s after click at 158,202",
           "file": "01-the-woke-up-notification/step-14.png",
           "watched": true
         },
@@ -112,136 +113,53 @@
           "watched": true
         },
         {
-          "action": "click at 53,712",
+          "action": "click at 286,114",
           "file": "01-the-woke-up-notification/step-21.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 53,712",
+          "action": "0.8 s after click at 286,114",
           "file": "01-the-woke-up-notification/step-22.png",
           "watched": true
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 77,201",
           "file": "01-the-woke-up-notification/step-23.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 26,27",
+          "action": "1.1 s after click at 77,201",
           "file": "01-the-woke-up-notification/step-24.png",
           "watched": true
         },
         {
-          "action": "click at 258,712",
+          "action": "2.1 s after click at 77,201",
           "file": "01-the-woke-up-notification/step-25.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 258,712",
+          "action": "click at 286,114",
           "file": "01-the-woke-up-notification/step-26.png",
           "watched": true
         },
         {
-          "action": "click at 160,712",
+          "action": "1.1 s after click at 286,114",
           "file": "01-the-woke-up-notification/step-27.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,712",
+          "action": "drag from 60,131 to 300,131",
           "file": "01-the-woke-up-notification/step-28.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,712",
+          "action": "1.1 s after drag from 60,131 to 300,131",
           "file": "01-the-woke-up-notification/step-29.png",
           "watched": true
         },
         {
-          "action": "click at 102,390",
-          "file": "01-the-woke-up-notification/step-30.png"
-        },
-        {
-          "action": "1.1 s after click at 102,390",
-          "file": "01-the-woke-up-notification/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 102,390",
-          "file": "01-the-woke-up-notification/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 102,390",
-          "file": "01-the-woke-up-notification/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "01-the-woke-up-notification/step-34.png"
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "01-the-woke-up-notification/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click at 286,114",
-          "file": "01-the-woke-up-notification/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 286,114",
-          "file": "01-the-woke-up-notification/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click at 77,201",
-          "file": "01-the-woke-up-notification/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 77,201",
-          "file": "01-the-woke-up-notification/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 77,201",
-          "file": "01-the-woke-up-notification/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "click at 286,114",
-          "file": "01-the-woke-up-notification/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 286,114",
-          "file": "01-the-woke-up-notification/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "drag from 60,150 to 300,150",
-          "file": "01-the-woke-up-notification/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after drag from 60,150 to 300,150",
-          "file": "01-the-woke-up-notification/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after drag from 60,150 to 300,150",
-          "file": "01-the-woke-up-notification/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after drag from 60,150 to 300,150",
-          "file": "01-the-woke-up-notification/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after drag from 60,150 to 300,150",
-          "file": "01-the-woke-up-notification/step-47.png",
+          "action": "2.1 s after drag from 60,131 to 300,131",
+          "file": "01-the-woke-up-notification/step-30.png",
           "watched": true
         }
       ]
@@ -252,11 +170,11 @@
       "file": "02-an-earlier-offset-moves-the-wake-up/final.png",
       "doc": "02-an-earlier-offset-moves-the-wake-up/README.md",
       "ok": true,
-      "why": "After one tap on −10m the notification went from \"Woke up at 12:33 PM\", \"Slept 22m · 12:11 PM – 12:33 PM\" to \"Woke up at 12:23 PM\", \"Slept 12m · 12:11 PM – 12:23 PM\": 10 minutes before the Woke up tap (12:33 PM), and 10 minutes less sleep. Its buttons read \"−5m\", \"✓ −10m\" and \"−15m\" (drawn in capitals by the system, as the look says).",
+      "why": "After one tap on −10m, the notification changed from \"Woke up at 8:40 AM\" / \"Slept 21m · 8:19 AM – 8:40 AM\" to \"Woke up at 8:30 AM\" / \"Slept 11m · 8:19 AM – 8:30 AM\": the wake-up is 10 minutes earlier and the sleep 10 minutes shorter. Its buttons read \"−5m\", \"✓ −10m\" and \"−15m\" (drawn by the system in capitals, as the look section states).",
       "data": [
-        "a running sleep started 20 minutes before now (12:11 PM), logged on a new US phone",
-        "notifications allowed for Pooparazzi in the system settings",
-        "the sleep ended at 12:33 PM with Woke up on its notification"
+        "a running sleep started 20 minutes before now (8:19 AM), logged on a fresh US install",
+        "notifications allowed through the app's Settings",
+        "the sleep ended with Woke up on its notification at 8:40 AM (Slept 21m)"
       ],
       "steps": [
         {
@@ -264,211 +182,52 @@
           "file": "02-an-earlier-offset-moves-the-wake-up/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-08.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-02.png"
         },
         {
           "action": "click at 53,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-10.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-03.png"
         },
         {
           "action": "click at 289,27",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-11.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-04.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-12.png"
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-05.png"
         },
         {
-          "action": "click at 158,182",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-13.png"
-        },
-        {
-          "action": "1.1 s after click at 158,182",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 158,182",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-15.png",
-          "watched": true
+          "action": "click at 159,188",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-06.png"
         },
         {
           "action": "click at 281,116",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 281,116",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-17.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-07.png"
         },
         {
           "action": "click at 53,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-19.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-08.png"
         },
         {
           "action": "click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click at 26,27",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 26,27",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "click at 102,396",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-31.png"
-        },
-        {
-          "action": "1.1 s after click at 102,396",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-34.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-09.png"
         },
         {
           "action": "click at 286,114",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-35.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-10.png"
         },
         {
-          "action": "1.1 s after click at 286,114",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "click at 77,201",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 77,201",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-38.png",
-          "watched": true
+          "action": "wait 2 s",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-11.png"
         },
         {
           "action": "click at 286,114",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 286,114",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-40.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-12.png"
         },
         {
           "action": "click at 113,201",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 113,201",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 113,201",
-          "file": "02-an-earlier-offset-moves-the-wake-up/step-43.png",
-          "watched": true
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-13.png"
         }
       ]
     },
@@ -478,11 +237,11 @@
       "file": "03-the-selected-offset-tapped-again-goes-ba/final.png",
       "doc": "03-the-selected-offset-tapped-again-goes-ba/README.md",
       "ok": true,
-      "why": "After tapping \"✓ −10m\" once, the notification reads \"Woke up at 12:35 PM\", the time Woke up was tapped (the clock now shows 12:36 PM), with \"Slept 21m · 12:14 PM – 12:35 PM\". Its buttons are \"−5m\", \"−10m\" and \"−15m\", none with a check (drawn in capitals by the system, as the spec's look says).",
+      "why": "After tapping \"✓ −10m\" once, the notification reads \"Woke up at 8:42 AM\" again, the time Woke up was tapped, with \"Slept 21m · 8:21 AM – 8:42 AM\". Its buttons are \"−5m\", \"−10m\" and \"−15m\", none with a check (the system draws them in capitals, as the spec's look says).",
       "data": [
-        "a sleep started 20 minutes before now, at 12:14 PM, still running (fresh US install)",
+        "a running sleep started 20 minutes before setup, at 8:21 AM (logged with \"sleep 20m to now\")",
         "notifications allowed in the system settings",
-        "Woke up tapped on the sleep notification at 12:35 PM, then moved with −10m"
+        "the sleep ended with Woke up on its notification at 8:42 AM, then moved with −10m"
       ],
       "steps": [
         {
@@ -490,84 +249,84 @@
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-01.png"
         },
         {
+          "action": "3.7 s after click at 359,712",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-02.png",
+          "watched": true
+        },
+        {
           "action": "click at 258,712",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-02.png"
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 54,712",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-03.png"
-        },
-        {
-          "action": "click at 289,27",
+          "action": "click at 53,712",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-04.png"
         },
         {
-          "action": "scroll down at 160,450",
+          "action": "click at 289,27",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-05.png"
         },
         {
-          "action": "click at 158,171",
+          "action": "scroll down at 160,500",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-06.png"
         },
         {
-          "action": "click at 281,116",
+          "action": "click at 159,190",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-07.png"
         },
         {
-          "action": "click at 54,712",
+          "action": "click at 281,116",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-08.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 53,712",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-09.png"
         },
         {
-          "action": "click at 54,712",
+          "action": "click at 258,712",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-10.png"
         },
         {
-          "action": "click at 26,27",
+          "action": "click at 286,114",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-11.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 77,201",
           "file": "03-the-selected-offset-tapped-again-goes-ba/step-12.png"
         },
         {
-          "action": "click at 54,712",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-13.png"
-        },
-        {
-          "action": "click at 160,712",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-14.png"
-        },
-        {
-          "action": "click at 102,396",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-15.png"
-        },
-        {
-          "action": "click at 258,712",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-16.png"
+          "action": "1.1 s after click at 77,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-13.png",
+          "watched": true
         },
         {
           "action": "click at 286,114",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-17.png"
-        },
-        {
-          "action": "click at 77,201",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-18.png"
-        },
-        {
-          "action": "click at 286,114",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-19.png"
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-14.png",
+          "watched": true
         },
         {
           "action": "click at 113,201",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-20.png"
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-15.png"
+        },
+        {
+          "action": "1.1 s after click at 113,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-16.png",
+          "watched": true
         },
         {
           "action": "click at 119,201",
-          "file": "03-the-selected-offset-tapped-again-goes-ba/step-21.png"
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 119,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 119,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-19.png",
+          "watched": true
         }
       ]
     },
@@ -577,15 +336,15 @@
       "file": "04-offsets-before-the-start-are-left-out/final.png",
       "doc": "04-offsets-before-the-start-are-left-out/README.md",
       "ok": true,
-      "why": "After tapping Woke up on the running-sleep notification, the expanded woke-up notification reads \"Woke up at 12:37 PM\", \"Slept 6m · 12:31 PM – 12:37 PM\", and its only offset button is \"−5m\" (drawn \"−5M\" by the system); there is no −10m or −15m.",
+      "why": "After Woke up was tapped on the running-sleep notification, the expanded woke-up notification reads \"Woke up at 8:44 AM\", \"Slept 6m · 8:38 AM – 8:44 AM\", and its only button is \"−5M\" (read by the screen reader as \"−5m\"); there is no −10m or −15m. The sleep was logged as started 5 minutes before (8:38 at 8:43), and a minute passed before the tap.",
       "data": [
         "typed “sleep 5m to now”",
-        "a running sleep started 5 minutes before now (12:31 PM, logged at 12:36 PM) on a new US install",
-        "notifications switched on for Pooparazzi in the system settings"
+        "a running sleep started 5 minutes ago (Sat 26 Dec 08:38, logged at 08:43)",
+        "notifications allowed for Pooparazzi in the system settings"
       ],
       "steps": [
         {
-          "action": "type “sleep 5m to now” at 630,490",
+          "action": "type “sleep 5m to now” at 600,489",
           "file": "04-offsets-before-the-start-are-left-out/step-01.png"
         },
         {
@@ -593,7 +352,7 @@
           "file": "04-offsets-before-the-start-are-left-out/step-02.png"
         },
         {
-          "action": "type “sleep 5m to now” at 630,497",
+          "action": "type “sleep 5m to now” at 600,489",
           "file": "04-offsets-before-the-start-are-left-out/step-03.png"
         },
         {
@@ -601,68 +360,130 @@
           "file": "04-offsets-before-the-start-are-left-out/step-04.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 359,712",
           "file": "04-offsets-before-the-start-are-left-out/step-05.png"
         },
         {
-          "action": "click at 53,712",
-          "file": "04-offsets-before-the-start-are-left-out/step-06.png"
+          "action": "2.1 s after click at 359,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 289,27",
-          "file": "04-offsets-before-the-start-are-left-out/step-07.png"
+          "action": "4.1 s after click at 359,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-07.png",
+          "watched": true
         },
         {
-          "action": "scroll down at 160,500",
-          "file": "04-offsets-before-the-start-are-left-out/step-08.png"
+          "action": "6.1 s after click at 359,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 159,188",
-          "file": "04-offsets-before-the-start-are-left-out/step-09.png"
+          "action": "8.1 s after click at 359,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-09.png",
+          "watched": true
         },
         {
-          "action": "click at 281,116",
-          "file": "04-offsets-before-the-start-are-left-out/step-10.png"
+          "action": "click at 258,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-10.png",
+          "watched": true
         },
         {
           "action": "click at 53,712",
           "file": "04-offsets-before-the-start-are-left-out/step-11.png"
         },
         {
-          "action": "click at 258,712",
-          "file": "04-offsets-before-the-start-are-left-out/step-12.png"
+          "action": "1.1 s after click at 53,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-12.png",
+          "watched": true
         },
         {
-          "action": "click at 53,712",
-          "file": "04-offsets-before-the-start-are-left-out/step-13.png"
+          "action": "click at 289,27",
+          "file": "04-offsets-before-the-start-are-left-out/step-13.png",
+          "watched": true
         },
         {
-          "action": "click at 159,188",
+          "action": "scroll down at 160,500",
           "file": "04-offsets-before-the-start-are-left-out/step-14.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 158,193",
           "file": "04-offsets-before-the-start-are-left-out/step-15.png"
         },
         {
-          "action": "click at 102,390",
-          "file": "04-offsets-before-the-start-are-left-out/step-16.png"
+          "action": "1.1 s after click at 158,193",
+          "file": "04-offsets-before-the-start-are-left-out/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "04-offsets-before-the-start-are-left-out/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "04-offsets-before-the-start-are-left-out/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-20.png",
+          "watched": true
         },
         {
           "action": "click at 258,712",
-          "file": "04-offsets-before-the-start-are-left-out/step-17.png"
+          "file": "04-offsets-before-the-start-are-left-out/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-22.png",
+          "watched": true
         },
         {
           "action": "click at 286,114",
-          "file": "04-offsets-before-the-start-are-left-out/step-18.png"
+          "file": "04-offsets-before-the-start-are-left-out/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 286,114",
+          "file": "04-offsets-before-the-start-are-left-out/step-24.png",
+          "watched": true
         },
         {
           "action": "click at 77,201",
-          "file": "04-offsets-before-the-start-are-left-out/step-19.png"
+          "file": "04-offsets-before-the-start-are-left-out/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 77,201",
+          "file": "04-offsets-before-the-start-are-left-out/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 77,201",
+          "file": "04-offsets-before-the-start-are-left-out/step-27.png",
+          "watched": true
         },
         {
           "action": "click at 286,114",
-          "file": "04-offsets-before-the-start-are-left-out/step-20.png"
+          "file": "04-offsets-before-the-start-are-left-out/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 286,114",
+          "file": "04-offsets-before-the-start-are-left-out/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 286,114",
+          "file": "04-offsets-before-the-start-are-left-out/step-30.png",
+          "watched": true
         }
       ]
     }
