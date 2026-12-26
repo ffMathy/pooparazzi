@@ -6,55 +6,235 @@
       "dir": "01-the-bottle-step",
       "file": "01-the-bottle-step/final.png",
       "doc": "01-the-bottle-step/README.md",
-      "ok": true,
-      "why": "After tapping Bottle in the Feed sheet (UK phone, opened at 10:54), the sheet's title reads \"Bottle\" over \"10:54\" and the nudges −15m, −10m, −5m, +5m are still there. \"Contents · Optional\" is over Milk and Formula, both outlined with no fill or check, so neither is picked. \"Amount · Optional\" is over the slider, which reads \"No amount\" with its thumb at the start, and Log feed follows below.",
-      "data": [
-        "a fresh install on a phone in the United Kingdom, onboarding skipped, no feeds logged",
-        "the Feed sheet opened at 10:54"
-      ],
+      "ok": false,
+      "why": "The app never draws, so the Given could not be reached and Bottle was never tapped. The phone area is black and the TalkBack list and close-up are empty. This was the same after three presses of New: UK and one of New: US, after waits of about 20 s or more, after opening the app from the home screen widget's Feed and from its Pooparazzi icon, and with the clock stepped plus Wait one step. The phone's home screen does draw when Home is pressed. The spec says the sheet reads \"Bottle\" over the time with the nudges, \"Contents · Optional\" over Milk and Formula, \"Amount · Optional\" with \"No amount\", then Log feed; none of these is shown. The cause, whether the app or the phone it runs on here, can't be told from the screen.",
       "steps": [
         {
           "action": "click at 411,712",
           "file": "01-the-bottle-step/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 411,712",
           "file": "01-the-bottle-step/step-02.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "01-the-bottle-step/step-03.png"
+          "action": "3.1 s after click at 411,712",
+          "file": "01-the-bottle-step/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 85,553",
-          "file": "01-the-bottle-step/step-04.png"
+          "action": "6.1 s after click at 411,712",
+          "file": "01-the-bottle-step/step-04.png",
+          "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "01-the-bottle-step/step-05.png"
+          "action": "click at 160,712",
+          "file": "01-the-bottle-step/step-05.png",
+          "watched": true
         },
         {
-          "action": "click at 160,503",
-          "file": "01-the-bottle-step/step-06.png"
+          "action": "2.1 s after click at 160,712",
+          "file": "01-the-bottle-step/step-06.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 160,503",
+          "action": "4.1 s after click at 160,712",
           "file": "01-the-bottle-step/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,503",
+          "action": "click at 66,163",
           "file": "01-the-bottle-step/step-08.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 160,503",
+          "action": "2.1 s after click at 66,163",
           "file": "01-the-bottle-step/step-09.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,503",
+          "action": "wait 5 s",
           "file": "01-the-bottle-step/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 5 s",
+          "file": "01-the-bottle-step/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 5 s",
+          "file": "01-the-bottle-step/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-bottle-step/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "01-the-bottle-step/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 160,712",
+          "file": "01-the-bottle-step/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 160,712",
+          "file": "01-the-bottle-step/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "01-the-bottle-step/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "01-the-bottle-step/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 102,390",
+          "file": "01-the-bottle-step/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 102,390",
+          "file": "01-the-bottle-step/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 102,390",
+          "file": "01-the-bottle-step/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "01-the-bottle-step/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after wait 10 s",
+          "file": "01-the-bottle-step/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after wait 10 s",
+          "file": "01-the-bottle-step/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "7.6 s after wait 10 s",
+          "file": "01-the-bottle-step/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-the-bottle-step/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 359,712",
+          "file": "01-the-bottle-step/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-the-bottle-step/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "01-the-bottle-step/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 10 s",
+          "file": "01-the-bottle-step/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 10 s",
+          "file": "01-the-bottle-step/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-bottle-step/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,712",
+          "file": "01-the-bottle-step/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 160,712",
+          "file": "01-the-bottle-step/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "click at 711,712",
+          "file": "01-the-bottle-step/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 711,712",
+          "file": "01-the-bottle-step/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "click at 411,712",
+          "file": "01-the-bottle-step/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 411,712",
+          "file": "01-the-bottle-step/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 411,712",
+          "file": "01-the-bottle-step/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "click at 711,712",
+          "file": "01-the-bottle-step/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 711,712",
+          "file": "01-the-bottle-step/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 711,712",
+          "file": "01-the-bottle-step/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "click at 830,712",
+          "file": "01-the-bottle-step/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 830,712",
+          "file": "01-the-bottle-step/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 830,712",
+          "file": "01-the-bottle-step/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 830,712",
+          "file": "01-the-bottle-step/step-46.png",
           "watched": true
         }
       ]
@@ -64,28 +244,147 @@
       "dir": "02-picking-the-contents-and-the-amount",
       "file": "02-picking-the-contents-and-the-amount/final.png",
       "doc": "02-picking-the-contents-and-the-amount/README.md",
-      "ok": true,
-      "why": "On the UK phone's Bottle step, Formula is picked (filled, with a check) and Milk is not. With the slider at step 12 the amount read \"120 ml\", and at the slider's end it now reads \"300 ml\" with Formula still picked.",
+      "ok": false,
+      "why": "The app never showed a screen, so the Bottle step could not be reached. After New: UK (twice), opening Pooparazzi from its home screen icon, and New: Denmark, the phone stayed black each time, well past the ~10 s the window states for a fresh install, and the screen reader panel still reads only \"(a fresh install: the app starts again)\". The phone's home screen did show, so the display works. The scenario says Formula is picked and the amount reads \"120 ml\", then \"300 ml\" at the slider's end; none of this was shown or could be checked.",
       "steps": [
         {
-          "action": "click at 216,473",
+          "action": "click at 411,712",
           "file": "02-picking-the-contents-and-the-amount/step-01.png"
         },
         {
-          "action": "drag from 22,592 to 130,592",
-          "file": "02-picking-the-contents-and-the-amount/step-02.png"
+          "action": "3.6 s after click at 411,712",
+          "file": "02-picking-the-contents-and-the-amount/step-02.png",
+          "watched": true
         },
         {
-          "action": "click at 134,592",
-          "file": "02-picking-the-contents-and-the-amount/step-03.png"
+          "action": "wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-03.png",
+          "watched": true
         },
         {
-          "action": "drag from 133,592 to 297,592",
-          "file": "02-picking-the-contents-and-the-amount/step-04.png"
+          "action": "2.6 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-04.png",
+          "watched": true
         },
         {
-          "action": "drag from 282,592 to 316,592",
-          "file": "02-picking-the-contents-and-the-amount/step-05.png"
+          "action": "5.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "7.6 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 411,712",
+          "file": "02-picking-the-contents-and-the-amount/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 411,712",
+          "file": "02-picking-the-contents-and-the-amount/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 411,712",
+          "file": "02-picking-the-contents-and-the-amount/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-picking-the-contents-and-the-amount/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "02-picking-the-contents-and-the-amount/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 160,712",
+          "file": "02-picking-the-contents-and-the-amount/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "02-picking-the-contents-and-the-amount/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "02-picking-the-contents-and-the-amount/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 102,390",
+          "file": "02-picking-the-contents-and-the-amount/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 464,712",
+          "file": "02-picking-the-contents-and-the-amount/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 464,712",
+          "file": "02-picking-the-contents-and-the-amount/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 464,712",
+          "file": "02-picking-the-contents-and-the-amount/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after wait 5 s",
+          "file": "02-picking-the-contents-and-the-amount/step-28.png",
+          "watched": true
         }
       ]
     },
@@ -94,15 +393,197 @@
       "dir": "03-tapping-the-picked-contents-again-clears",
       "file": "03-tapping-the-picked-contents-again-clears/final.png",
       "doc": "03-tapping-the-picked-contents-again-clears/README.md",
-      "ok": true,
-      "why": "With Formula picked on the Bottle step, tapping Formula again cleared it: Milk and Formula both show as plain outlined buttons, with no fill and no check mark, so neither is picked.",
-      "data": [
-        "the Bottle step open at 10:54 with Formula picked and the amount at 300 ml, left on screen by an earlier scenario"
-      ],
+      "ok": false,
+      "why": "The app never shows its screen, so the Bottle step could not be reached and Formula could not be picked or tapped again. After New: UK (twice), New: US, the Pooparazzi icon on the Home screen (twice) and Feed on the widget, the phone stayed entirely black and the screen reader list stayed empty, though the phone's Home screen itself does appear. The scenario says that tapping Formula again leaves neither Milk nor Formula picked; the app shows no Feed sheet, Milk or Formula at all.",
       "steps": [
         {
-          "action": "click at 216,473",
+          "action": "click at 411,712",
           "file": "03-tapping-the-picked-contents-again-clears/step-01.png"
+        },
+        {
+          "action": "2.1 s after click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 411,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 359,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "03-tapping-the-picked-contents-again-clears/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 10 s",
+          "file": "03-tapping-the-picked-contents-again-clears/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 10 s",
+          "file": "03-tapping-the-picked-contents-again-clears/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 66,163",
+          "file": "03-tapping-the-picked-contents-again-clears/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 66,163",
+          "file": "03-tapping-the-picked-contents-again-clears/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 66,163",
+          "file": "03-tapping-the-picked-contents-again-clears/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 66,163",
+          "file": "03-tapping-the-picked-contents-again-clears/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 66,163",
+          "file": "03-tapping-the-picked-contents-again-clears/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,712",
+          "file": "03-tapping-the-picked-contents-again-clears/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after click at 102,390",
+          "file": "03-tapping-the-picked-contents-again-clears/step-38.png",
+          "watched": true
         }
       ]
     },
@@ -111,62 +592,111 @@
       "dir": "04-logging-a-bottle-with-its-contents-and-a",
       "file": "04-logging-a-bottle-with-its-contents-and-a/final.png",
       "doc": "04-logging-a-bottle-with-its-contents-and-a/README.md",
-      "ok": true,
-      "why": "After Log feed the sheet closed and no receipt appeared in the 8 watched screens. The Lamp read \"Last fed\" over \"2 m\" with \"10:54 · Bottle\", and its spoken text included \"bottle, formula\". History now lists \"Bottle · Formula\" over \"10:54 · 120 ml\".",
-      "data": [
-        "a bottle feed logged at 10:54 with Formula and 120 ml, on a phone in the United Kingdom"
-      ],
+      "ok": false,
+      "why": "The app never opened, so the scenario could not be reached. The phone screen stayed black after New: UK (twice, about 27 s and 19 s), after opening Pooparazzi from its home screen icon (about 14 s), and after New: US (about 20 s), where the panel says a start takes ~10 s. The phone's home screen did draw in between. The screen reader list still shows only \"(a fresh install: the app starts again)\". No Feed sheet, Bottle step, Lamp or History was ever shown, so Log feed could not be tapped and none of the Then lines were checked. This may be a fault in the app's start or in the phone it runs on, not in the bottle logging itself.",
       "steps": [
         {
-          "action": "click at 216,473",
+          "action": "click at 411,712",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-01.png"
         },
         {
-          "action": "click at 131,592",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-02.png"
+          "action": "3.6 s after click at 411,712",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-02.png",
+          "watched": true
         },
         {
-          "action": "click at 233,648",
-          "file": "04-logging-a-bottle-with-its-contents-and-a/step-03.png"
+          "action": "click at 411,712",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-03.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 233,648",
+          "action": "3.1 s after click at 411,712",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-04.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 233,648",
+          "action": "6.1 s after click at 411,712",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-05.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 233,648",
+          "action": "wait 10 s",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 233,648",
+          "action": "3.1 s after wait 10 s",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-07.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 233,648",
+          "action": "6.1 s after wait 10 s",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-08.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 233,648",
+          "action": "click at 161,712",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-09.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click at 233,648",
+          "action": "2.1 s after click at 161,712",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-10.png",
           "watched": true
         },
         {
-          "action": "click at 204,26",
+          "action": "4.1 s after click at 161,712",
           "file": "04-logging-a-bottle-with-its-contents-and-a/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "wait 8 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 8 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 8 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 359,712",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after wait 10 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 10 s",
+          "file": "04-logging-a-bottle-with-its-contents-and-a/step-21.png",
           "watched": true
         }
       ]
@@ -176,40 +706,146 @@
       "dir": "05-logging-a-bottle-with-nothing-picked",
       "file": "05-logging-a-bottle-with-nothing-picked/final.png",
       "doc": "05-logging-a-bottle-with-nothing-picked/README.md",
-      "ok": true,
-      "why": "After tapping Log feed with nothing picked, the Lamp reads \"Last fed\" over \"just now\" with \"10:56 · Bottle\" (the feed's time), and TalkBack reads \"Last feed, bottle, just now, at 10:56\", with neither milk nor formula spoken.",
-      "data": [
-        "a fresh UK install with onboarding skipped",
-        "one bottle feed logged at 10:56 with no contents and no amount"
-      ],
+      "ok": false,
+      "why": "The app never showed a screen, so the Bottle step could not be reached and Log feed was never tapped. After three fresh UK installs and one US install, the phone stayed black with an empty TalkBack list, for about 10 to 23 s each time. Opening Pooparazzi from its home screen icon (twice) and from the widget's Feed button also gave a black screen, still black 9 s after the last tap, though the phone's home screen itself did show. The scenario says the Lamp reads \"Last fed\" with the feed's time and \"Bottle\", spoken without contents; no Lamp and no spoken text appear. This is the app or its phone preview failing to display, not a wrong Lamp text that was seen.",
       "steps": [
         {
           "action": "click at 411,712",
           "file": "05-logging-a-bottle-with-nothing-picked/step-01.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 411,712",
           "file": "05-logging-a-bottle-with-nothing-picked/step-02.png"
         },
         {
-          "action": "click at 288,23",
-          "file": "05-logging-a-bottle-with-nothing-picked/step-03.png"
+          "action": "4.1 s after click at 411,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 85,553",
-          "file": "05-logging-a-bottle-with-nothing-picked/step-04.png"
+          "action": "wait 5 s",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 160,503",
-          "file": "05-logging-a-bottle-with-nothing-picked/step-05.png"
+          "action": "5.1 s after wait 5 s",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-05.png",
+          "watched": true
         },
         {
-          "action": "click at 234,648",
-          "file": "05-logging-a-bottle-with-nothing-picked/step-06.png"
+          "action": "click at 160,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-06.png",
+          "watched": true
         },
         {
-          "action": "wait 2 s",
-          "file": "05-logging-a-bottle-with-nothing-picked/step-07.png"
+          "action": "3.1 s after click at 160,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "wait 5 s",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 5 s",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 359,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "wait 5 s",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after wait 5 s",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 102,390",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 102,390",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click at 411,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 411,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,712",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 66,163",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 66,163",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 66,163",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after click at 66,163",
+          "file": "05-logging-a-bottle-with-nothing-picked/step-28.png",
+          "watched": true
         }
       ]
     },
@@ -218,44 +854,182 @@
       "dir": "06-a-phone-in-the-united-states-picks-ounce",
       "file": "06-a-phone-in-the-united-states-picks-ounce/final.png",
       "doc": "06-a-phone-in-the-united-states-picks-ounce/README.md",
-      "ok": true,
-      "why": "On a fresh US phone, in the Bottle step, the amount read \"4 fl oz\" with the slider at step 8 (seen on the earlier screen), and with the slider at its very end it now reads \"10 fl oz\".",
+      "ok": false,
+      "why": "The app never drew its screen, so the Bottle step could not be reached and the amount was never seen. The phone stayed black after New: US (three times, with waits of about 20 s or more), after New: UK, after tapping Feed on the home screen widget, and after opening Pooparazzi from its icon. The phone's home screen itself did draw. The screen reader panel still says only \"(a fresh install: the app starts again)\". The spec says the amount reads \"4 fl oz\" after 8 steps and \"10 fl oz\" at the slider's end; neither the slider nor any amount was ever shown. This may be a fault in the app or in the phone it runs on here; the ounce steps themselves remain untested.",
       "steps": [
         {
           "action": "click at 359,712",
           "file": "06-a-phone-in-the-united-states-picks-ounce/step-01.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-02.png"
+          "action": "3.1 s after click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-02.png",
+          "watched": true
         },
         {
-          "action": "click at 288,23",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-03.png"
+          "action": "6.1 s after click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 85,553",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-04.png"
+          "action": "click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-04.png",
+          "watched": true
         },
         {
-          "action": "click at 160,503",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-05.png"
+          "action": "3.1 s after click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-05.png",
+          "watched": true
         },
         {
-          "action": "drag from 22,592 to 131,592",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-06.png"
+          "action": "6.1 s after click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 133,592",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-07.png"
+          "action": "wait 8 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-07.png",
+          "watched": true
         },
         {
-          "action": "drag from 133,592 to 299,592",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-08.png"
+          "action": "3.1 s after wait 8 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 297,592",
-          "file": "06-a-phone-in-the-united-states-picks-ounce/step-09.png"
+          "action": "click at 160,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 160,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click at 66,163",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 66,163",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "wait 3 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 3 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 3 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 160,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 102,390",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 102,390",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 10 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 10 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click at 411,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 411,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "wait 8 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 8 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 359,712",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after wait 10 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 10 s",
+          "file": "06-a-phone-in-the-united-states-picks-ounce/step-35.png",
+          "watched": true
         }
       ]
     }

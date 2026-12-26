@@ -112,7 +112,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "478bae23a1236bd0930bb8d3d6e552dd369ba02157a98d9b88f321aadd9a6092",
+      "key": "7283fdfe69d2f049438c5b1fb34be487ddbe116592257826a7342c2bda98b058",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -208,7 +208,7 @@
       ]
     },
     "Feeds": {
-      "key": "31ad6f256ca3d5616c34647448864ef4bc6d3d0fb713bc69491d2edf98e78220",
+      "key": "5c50bcc82ae2249396181068a73489fe97a80691bc22546d166f5dbbe87ee810",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",
