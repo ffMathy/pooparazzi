@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep starts as the last 15 minutes
 
-✅ **Holds.** After Add entry, then Sleep on a new install, "Add past entry" shows Sleep picked, Fell asleep "3:46 PM" and Woke up "4:01 PM", both with the day chip "Today", and "Duration 15m". Home read 4:01 PM just before the sheet was opened, so Woke up is the time now and Fell asleep is 15 minutes ago.
+✅ **Holds.** After Add entry, then Sleep, the sheet reads Fell asleep "5:34 PM" and Woke up "5:49 PM", both day chips say "Today", and it shows "Duration 15m". The phone's own clock, read in the notification shade, was 5:49 PM, so Woke up is the time now and Fell asleep is 15 minutes ago.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Fell asleep reads 15 minutes ago and Woke up the time now, both "Today", wi
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,15 +33,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 204,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 204,27">
+5. after: click at 204,26<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click at 243,654<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 243,654">
 
-7. after: click at 243,654<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 243,654">
+7. after: click at 65,128<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 65,128">
 
-**The screen it ended on**, after: click at 66,129
+8. after: click at 258,712<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 258,712">
+
+**The screen it ended on**, after: click at 53,712
 
 <img src="final.png" width="512" alt="a past sleep starts as the last 15 minutes: the final screen">

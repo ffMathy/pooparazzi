@@ -1,6 +1,6 @@
 # AddPastEntry · every kind of past feed is listed by its kind
 
-✅ **Holds.** Yesterday (Fri 25 Dec) lists "Breast · Left" 10:00 AM, "Food" 9:00 AM and "Bottle · Milk" 8:00 AM, in that order, newest first, each with its time.
+✅ **Holds.** Under "Yesterday · Fri 25 Dec" the list reads "Breast · Left" 10:00 AM, "Food" 9:00 AM and "Bottle · Milk" 8:00 AM, in that order (newest first), each with its time; the summary counts 3 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,6 +14,7 @@ Then yesterday lists "Breast · Left", "Food" and "Bottle · Milk", newest first
 
 **Test data**
 
+- a new US install with onboarding and the intro tour skipped
 - a past feed yesterday at 8:00 AM: Bottle, Milk
 - a past feed yesterday at 9:00 AM: Food
 - a past feed yesterday at 10:00 AM: Breast, Left
@@ -37,8 +38,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 204,26<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 204,26">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
 
 7. after: click at 243,654<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 243,654">
@@ -70,11 +71,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: click at 250,377<br>
    <img src="step-16.png" width="512" alt="step 16: after: click at 250,377">
 
-17. after: wait 1.5 s<br>
-   <img src="step-17.png" width="512" alt="step 17: after: wait 1.5 s">
+17. after: click at 234,615<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click at 234,615">
 
-18. after: wait 1.5 s<br>
-   <img src="step-18.png" width="512" alt="step 18: after: wait 1.5 s">
+18. after: click at 243,654<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 243,654">
 
 19. after: click at 253,205<br>
    <img src="step-19.png" width="512" alt="step 19: after: click at 253,205">
@@ -103,14 +104,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 27. after: wait 1.5 s<br>
    <img src="step-27.png" width="512" alt="step 27: after: wait 1.5 s">
 
-28. after: click at 243,654<br>
-   <img src="step-28.png" width="512" alt="step 28: after: click at 243,654">
+28. after: wait 1.5 s<br>
+   <img src="step-28.png" width="512" alt="step 28: after: wait 1.5 s">
 
-29. after: click at 65,206<br>
-   <img src="step-29.png" width="512" alt="step 29: after: click at 65,206">
+29. after: click at 65,205<br>
+   <img src="step-29.png" width="512" alt="step 29: after: click at 65,205">
 
-30. after: click at 87,477<br>
-   <img src="step-30.png" width="512" alt="step 30: after: click at 87,477">
+30. after: click at 86,477<br>
+   <img src="step-30.png" width="512" alt="step 30: after: click at 86,477">
 
 31. after: click at 260,252<br>
    <img src="step-31.png" width="512" alt="step 31: after: click at 260,252">
@@ -133,9 +134,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 37. after: click at 250,377<br>
    <img src="step-37.png" width="512" alt="step 37: after: click at 250,377">
 
-38. after: wait 1.5 s<br>
-   <img src="step-38.png" width="512" alt="step 38: after: wait 1.5 s">
+38. after: click at 234,615<br>
+   <img src="step-38.png" width="512" alt="step 38: after: click at 234,615">
 
-**The screen it ended on**, after: click at 36,78
+**The screen it ended on**, after: click at 35,78
 
 <img src="final.png" width="512" alt="every kind of past feed is listed by its kind: the final screen">

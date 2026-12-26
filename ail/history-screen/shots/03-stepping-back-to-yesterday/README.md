@@ -1,6 +1,6 @@
 # HistoryScreen · stepping back to yesterday
 
-✅ **Holds.** After Previous day, the day read "Yesterday · Fri 25 Dec" with "1h 00m" sleep, the row "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After Next day, the day reads "Today · Sat 26 Dec" again, the list reads "Nothing logged on this day.", and Previous day is enabled (read as "Previous day · button", not disabled).
+✅ **Holds.** After Previous day, the day read "Yesterday · Fri 25 Dec" with "1h 00m" sleep. The row read "Sleep · 1h 00m" over "1:00 PM – 2:00 PM", spoken "Sleep, 1 hour, 1:00 PM to 2:00 PM", and Previous day was disabled. After Next day, the screen reads "Today · Sat 26 Dec" and "Nothing logged on this day.", and Previous day is enabled (TalkBack: "Previous day · button", not disabled).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then the day reads "Today ·" and today's short date again, its list "Nothing lo
 **Test data**
 
 - typed “sleep 1d 13:00 to 1d 14:00”
-- a new US install with one sleep logged yesterday, Fri 25 Dec, from 1:00 PM to 2:00 PM, and nothing before it
+- a new US install with one sleep logged yesterday, Fri 25 Dec, 1:00 PM to 2:00 PM, and nothing before it (now Sat 26 Dec 17:45)
 
 **Steps** (9)
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 1d 13:00 to 1d 14:00” at 630,489<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 630,489">
+2. after: type “sleep 1d 13:00 to 1d 14:00” at 630,490<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 1d 13:00 to 1d 14:00” at 630,490">
 
 3. 👁 watched, 3.2 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.2 s after click at 359,712">
@@ -44,8 +44,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 359,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: wait 2 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 2 s">
 
 8. after: click at 35,78<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 35,78">
