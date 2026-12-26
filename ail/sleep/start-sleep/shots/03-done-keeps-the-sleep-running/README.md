@@ -1,6 +1,6 @@
 # StartSleep · done keeps the sleep running
 
-✅ **Holds.** After tapping Done on the "Sleep started" receipt (10:39 PM), the receipt is closed and Home shows in full. The sleep button still reads "Woke up", and the Lamp reads "Asleep", "just now", since 10:39 PM.
+✅ **Holds.** After tapping Done once on the "Sleep started" receipt (3:51 AM), the receipt closed: Home shows with no sheet or scrim. The sleep button still reads "Woke up", and the Lamp reads "Asleep", "just now", since 3:51 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And the sleep button still reads "Woke up"
 
 **Test data**
 
-- a fresh US install with onboarding and the intro tour skipped
-- a sleep started now (10:39 PM) by tapping Start sleep on Home
+- a fresh US install with onboarding skipped (baby shown as "Baby", nothing logged)
+- a sleep started now, at 3:51 AM, by tapping Start sleep on Home
 
 **Steps** (6)
 
@@ -41,6 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 159,378<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,378">
 
-**The screen it ended on**, after: click at 234,647
+**The screen it ended on**, after: click at 233,647
 
 <img src="final.png" width="512" alt="done keeps the sleep running: the final screen">

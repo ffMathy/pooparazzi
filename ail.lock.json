@@ -359,7 +359,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "644195c93d4e91495ec48cbca71546645f91dd6a164c365c8f1a99f649341b4a"
+      "key": "fc734cf3165a34763f01eeac09c26a39b0c3c30ee96a1d9e332e9fb8c853c576"
     },
     "PoopDetails": {
       "key": "441fe153015f3cff9243d936f40ca0e9deabcd93446b7baa260fd7ae8af680bc",
@@ -452,7 +452,7 @@
       ]
     },
     "Sleep": {
-      "key": "c32f74d3a6781c0c053aeb53b6c5d819fae8737c25a4d2bfec6baac6c52486b8",
+      "key": "fd3028b276e8007ba00dfe79f1779905d3e5fa9827b0341df8aef078bde206cb",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]
@@ -470,7 +470,7 @@
       ]
     },
     "StartSleep": {
-      "key": "1844a587208e25ae6ae00ccbbac4d7b2d9c76508a62efc2beebbacdbe82055bc",
+      "key": "4cd06a35f36370184714573a836393748a97d700a497a6ff8d63a2f393ab43b9",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
