@@ -1,6 +1,6 @@
 # Diapers · cancel logs nothing
 
-✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row (Today 0 pee, 0 poop). Tapping Diaper right after opened the "Diaper" sheet again at 3:25 PM, with the Pee and Poop checkboxes both empty.
+✅ **Holds.** With Pee ticked, tapping Cancel closed the sheet and Home showed no diaper row (Today 0 pee, 0 poop). The next tap on Diaper opened the sheet again at once, "Diaper" 5:13 PM, with the Pee and Poop checkboxes both empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # Diapers · opening the Diaper sheet
 
-✅ **Holds.** Tapping Diaper on Home with nothing logged ("No feeds yet") opened the sheet "Diaper" over the time 3:18 PM, with Cancel. It offers −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader list says "5 minutes later · button, disabled", while the other three are plain buttons. Pee and Poop both show empty boxes and read "not checked", and Save is at the bottom.
+✅ **Holds.** After tapping Diaper on an empty Home, the sheet "Diaper" is open over the time 5:08 PM with Cancel. It offers −15m, −10m, −5m and +5m, with +5m dimmed and read by TalkBack as "5 minutes later · button, disabled". Pee and Poop both have empty boxes and are read as "not checked", and Save is shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And Pee and Poop, both unticked, and Save
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,15 +38,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: wait 2 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
 
-7. after: scroll down at 600,120<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 600,120">
+7. after: scroll down at 600,130<br>
+   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 600,130">
 
-8. after: scroll up at 600,120<br>
-   <img src="step-08.png" width="512" alt="step 8: after: scroll up at 600,120">
-
-**The screen it ended on**, after: scroll down at 600,120
+**The screen it ended on**, after: scroll up at 600,130
 
 <img src="final.png" width="512" alt="opening the Diaper sheet: the final screen">
