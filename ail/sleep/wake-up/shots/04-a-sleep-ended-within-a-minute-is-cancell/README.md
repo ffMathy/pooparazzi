@@ -1,6 +1,6 @@
 # WakeUp · a sleep ended within a minute is cancelled
 
-✅ **Holds.** After tapping Woke up within a minute of the start, the receipt reads "Sleep cancelled" over "Slept &lt;1m", with Undo and Done. It has no nudge buttons and no Edit. The sleep button behind the receipt reads "Start sleep", as the screen reader list shows ("Start sleep · button").
+✅ **Holds.** After tapping Woke up within a minute of the start, the receipt reads "Sleep cancelled" over "Slept &lt;1m", with Undo and Done. It shows no nudges and no Edit. The sleep button behind it is listed by the screen reader as "Start sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,8 @@ And the sleep button reads "Start sleep"
 
 **Test data**
 
-- a fresh US install with no logs, onboarding skipped
-- a sleep started at 4:42 PM, its receipt closed with Done, then ended with Woke up within a minute
+- a fresh US install with no logs, baby onboarding and welcome tour skipped
+- a sleep started at 9:26 PM, its receipt closed with Done, then ended with Woke up less than a minute later
 
 **Steps** (9)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 956,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 956,498">
+2. after: click at 957,497<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 957,497">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
@@ -51,6 +51,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: wait 1 s<br>
    <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
 
-**The screen it ended on**, after: scroll down at 560,120
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="a sleep ended within a minute is cancelled: the final screen">
