@@ -80,6 +80,7 @@ abstract class LiveDevice {
         ShadowLog.stream = java.io.PrintStream(java.io.FileOutputStream(File(dir, "logcat.txt"), true), true)
         listen()
         commands().clear()
+        watch(dir)
     }
 
     /** When the step clock began to hold the device's time: real time and the device's uptime, both in ms. */
@@ -93,6 +94,7 @@ abstract class LiveDevice {
         var previous: ByteArray? = null
         var frames = 0
         while (!File(dir, "stop").exists()) {
+            beat = System.nanoTime()
             var acted = false
             while (true) {
                 val command = commands().poll() ?: break
@@ -463,6 +465,39 @@ abstract class LiveDevice {
          * the socket outlive each install.
          */
         @Suppress("UNCHECKED_CAST")
+        /** When the loop last went round, as System.nanoTime: the watchdog's ([watch]) sign of life. */
+        @Volatile private var beat = System.nanoTime()
+        private var watching = false
+
+        /**
+         * A device that stops answering (its loop stuck, so its screen no longer changes) writes every thread's stack to
+         * .ail/stuck once it has gone a minute without a turn: outside live.dir, which the next start clears, so what it
+         * was stuck on is there after the run.
+         */
+        @Synchronized
+        fun watch(dir: File) {
+            beat = System.nanoTime()
+            if (watching) return
+            watching = true
+            val stuck = File(dir.absoluteFile.parentFile, "stuck").apply { mkdirs() }
+            Thread {
+                var reported = 0L
+                while (true) {
+                    Thread.sleep(5_000)
+                    val since = beat
+                    if (File(dir, "stop").exists() || since == reported || System.nanoTime() - since < 60_000_000_000L) continue
+                    reported = since
+                    val dump = Thread.getAllStackTraces().entries.joinToString("\n") { (t, frames) ->
+                        "\"${t.name}\" ${t.state}\n" + frames.take(80).joinToString("") { "    at $it\n" }
+                    }
+                    val name = "${dir.name}-${java.text.SimpleDateFormat("HHmmss").format(java.util.Date())}.txt"
+                    File(stuck, name).writeText(dump)
+                    File(dir, "problems.txt").appendText("stuck for a minute: every thread's stack is in ${File(stuck, name)}\n\n")
+                    println("live: stuck for a minute; threads in ${File(stuck, name)}")
+                }
+            }.apply { isDaemon = true; name = "live-watchdog" }.start()
+        }
+
         fun commands(): ConcurrentLinkedQueue<String> =
             System.getProperties().computeIfAbsent("live.commands") { ConcurrentLinkedQueue<String>() } as ConcurrentLinkedQueue<String>
 
