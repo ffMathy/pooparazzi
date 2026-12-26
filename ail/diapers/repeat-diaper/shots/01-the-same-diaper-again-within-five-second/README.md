@@ -1,6 +1,6 @@
 # RepeatDiaper · the same diaper again within five seconds
 
-✅ **Holds.** Saving a second pee, with Diaper tapped again within five seconds of the first tap, showed the notice "Pee" over "Already logged at 9:51 AM" (the first change's time) in Today's place. It was still there about 1.7 s later and gone by about 2.55 s (the clock steps 0.85 s at a time). Today is now back in its place, still counting 1 pee, with the last diaper Pee at 9:51 AM.
+✅ **Holds.** The second Diaper tap came about 2.6 s of phone time after the first. After its pee was saved, the notice read "Pee" over "Already logged at 3:30 PM", the first change's time, in place of Today. It was still shown about 1.7 s later and gone at about 2.55 s. Today is now back in its place, showing 0 feeds, 1 pee, 0 poop, and the last diaper is still Pee at 3:30 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And two seconds later the notice is gone, and Today is back in its place, still 
 
 **Test data**
 
-- a pee saved from the Diaper sheet at 9:51 AM
-- a second pee saved from the Diaper sheet, opened again within five seconds of the first tap (its sheet read 9:52 AM), refused as a repeat
+- a pee saved from the Diaper sheet at 3:30 PM
+- a second pee saved from the Diaper sheet, with Diaper tapped about 2.6 s after the first tap (refused as a repeat)
 
-**Steps** (10)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 710,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
 
-5. after: wait 1 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
 6. after: wait 1 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
@@ -50,9 +50,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: wait 1 s<br>
    <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
 
-10. after: wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
+10. 👁 watched, 0.6 s after click at 234,647<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click at 234,647">
 
-**The screen it ended on**, after: click at 830,712
+11. 👁 watched, 1.1 s after click at 234,647<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 234,647">
+
+12. 👁 watched, click at 830,712<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 830,712">
+
+**The screen it ended on**, after: click at 234,647
 
 <img src="final.png" width="512" alt="the same diaper again within five seconds: the final screen">

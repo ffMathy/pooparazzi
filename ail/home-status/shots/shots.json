@@ -7,13 +7,10 @@
       "file": "01-a-new-install-has-nothing-to-show-yet/final.png",
       "doc": "01-a-new-install-has-nothing-to-show-yet/README.md",
       "ok": true,
-      "why": "On a new install with the first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; Feed, Diaper and Start sleep show only their labels, with no forecast line.",
-      "data": [
-        "a new US install with no logs, its first run (baby details and welcome tour) skipped"
-      ],
+      "why": "On a new install with the first run skipped, the top bar reads \"Baby\" with History, Statistics and Settings; the Lamp reads \"Last fed\" over \"–\" and \"No feeds yet\"; there are no since-rows between the Lamp and Today; Today reads 0 feeds, 0 pee, 0 poop and \"<1m\" sleep; and Feed, Diaper and Start sleep show only their labels, with no forecast line.",
       "steps": [
         {
-          "action": "click at 957,497",
+          "action": "click at 956,497",
           "file": "01-a-new-install-has-nothing-to-show-yet/step-01.png"
         },
         {
@@ -21,49 +18,12 @@
           "file": "01-a-new-install-has-nothing-to-show-yet/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-04.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,429",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-07.png",
-          "watched": true
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-03.png"
         },
         {
           "action": "click at 288,23",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 288,23",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click at 288,23",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 288,23",
-          "file": "01-a-new-install-has-nothing-to-show-yet/step-11.png",
-          "watched": true
+          "file": "01-a-new-install-has-nothing-to-show-yet/step-04.png"
         }
       ]
     }
