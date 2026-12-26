@@ -1,6 +1,6 @@
 # RemoveBaby · removing the current baby
 
-✅ **Holds.** With Ida the current baby on Home, I removed her in Settings (Remove Ida, then Remove in the dialog). Back on Home, the top bar reads "Noa" and the screen shows Noa's log (no feeds yet), so Home fell back to Noa.
+✅ **Holds.** With Ida current on Home, she was removed in Settings (Remove Ida &gt; Remove). Home now shows Noa: its top bar reads "Noa", and the screen reader list reads "Noa" too.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ Then Home shows Noa, its top bar reading "Noa"
 **Test data**
 
 - typed “Ida”
-- a second baby, "Ida", added in Settings next to "Noa"
-- Ida chosen as the current baby through Home's top bar switcher, then removed in Settings
+- a second baby, "Ida", added in Settings beside the existing baby "Noa"
+- Ida chosen as the current baby in Home's switcher before she was removed
 
 **Steps** (12)
 
@@ -44,8 +44,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 40,27<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 40,27">
 
-8. after: click at 159,648<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,648">
+8. after: click at 160,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 160,647">
 
 9. after: click at 289,27<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 289,27">

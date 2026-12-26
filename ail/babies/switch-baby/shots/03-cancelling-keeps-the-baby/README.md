@@ -1,6 +1,6 @@
 # SwitchBaby · cancelling keeps the baby
 
-✅ **Holds.** After tapping Cancel on the Switch baby sheet with Noa chosen, the sheet is gone and Home shows again; the top bar reads "Noa" and the screen reader panel lists "Noa. Switch baby · button".
+✅ **Holds.** After tapping Cancel on the Switch baby sheet (Noa chosen), the sheet is closed, Home is showing, and the screen reader list still reads "Noa. Switch baby · button" for the top bar.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the sheet closes and the top bar is still spoken "Noa. Switch baby"
 
 **Test data**
 
-- two babies, Noa and Ida, already in the app from an earlier scenario, with Noa chosen as the current baby through the Switch baby sheet
+- two babies, Noa and Ida (left by an earlier scenario), with Noa chosen as the current baby through the Switch baby sheet
 
 **Steps** (4)
 
@@ -27,11 +27,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 37,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 37,27">
 
-3. after: click at 160,600<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,600">
+3. after: click at 159,600<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,600">
 
-4. after: click at 37,27<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 37,27">
+4. after: click at 40,27<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 40,27">
 
 **The screen it ended on**, after: click at 265,548
 
