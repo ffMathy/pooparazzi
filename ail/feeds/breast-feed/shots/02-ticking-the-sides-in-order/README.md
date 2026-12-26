@@ -1,6 +1,6 @@
 # BreastFeed · ticking the sides in order
 
-✅ **Holds.** After ticking Right and then Left on the Breast step, Right is checked with badge "1", Left is checked with badge "2", and the order under the tiles reads "Right → Left".
+✅ **Holds.** After ticking Right and then Left on the Breast step, both tiles are checked, Right shows the badge "1" and Left the badge "2", and the order under the tiles reads "Right → Left" beside Log feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Right is ticked first and Left second, and the order reads "Right → Left"
 
 **Test data**
 
-- a Breast step on a sheet nudged back 20 minutes (5:52 PM, was 6:12 PM), with Right ticked first and then Left, not logged
+- a Feed sheet nudged back 20 minutes (9:11 PM, was 9:31 PM) on its Breast step, with Right and then Left ticked, not logged
 
 **Steps** (2)
 

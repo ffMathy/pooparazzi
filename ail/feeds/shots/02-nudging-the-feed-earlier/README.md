@@ -1,6 +1,6 @@
 # Feeds · nudging the feed earlier
 
-✅ **Holds.** The Feed sheet opened at 4:44 PM with +5m dimmed. After tapping −15m and then −5m, the time line reads "4:24 PM · was 4:44 PM", 20 minutes earlier followed by "was" and the opening time. +5m is now shown at full strength like the other nudges, so it can be tapped again.
+✅ **Holds.** On a Feed sheet opened at 9:29 PM with +5m dimmed, tapping −15m and then −5m made the time line read "9:09 PM · was 9:29 PM": 20 minutes earlier, followed by "was" and the time it was opened. +5m is now as bright as the other nudges, and the screen reader lists it as "5 minutes later · button", not disabled.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And +5m can be tapped again
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,9 +31,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 85,553<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 85,553">
 
-4. after: click at 52,372<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 52,372">
+4. after: click at 52,414<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 52,414">
 
-**The screen it ended on**, after: click at 203,372
+5. after: click at 265,417<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 265,417">
+
+6. after: click at 85,553<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 85,553">
+
+7. after: click at 52,372<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 52,372">
+
+8. after: click at 195,372<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 195,372">
+
+**The screen it ended on**, after: scroll down at 600,130
 
 <img src="final.png" width="512" alt="nudging the feed earlier: the final screen">

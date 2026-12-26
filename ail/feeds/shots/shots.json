@@ -7,23 +7,27 @@
       "file": "01-opening-the-feed-sheet/final.png",
       "doc": "01-opening-the-feed-sheet/README.md",
       "ok": true,
-      "why": "After tapping Feed on an awake Home with nothing logged (\"No feeds yet\"), the sheet \"Feed\" is open with the time 4:44 PM under the title and Cancel at the end. It shows the nudges −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader list reads \"5 minutes later · button, disabled\". Below are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food and Just the time.",
+      "why": "From Home, awake with nothing logged (\"Last fed –, No feeds yet\"), one tap on Feed opened the sheet \"Feed\" over the time \"9:28 PM\", with Cancel. It shows −15m, −10m, −5m and +5m; +5m is dimmed and the screen reader reads \"5 minutes later · button, disabled\". The rows are Breast \"Then the sides, if you like\", Bottle \"Then milk or formula and the amount, if you like\", Food and Just the time.",
       "steps": [
         {
           "action": "click at 160,429",
           "file": "01-opening-the-feed-sheet/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 2 s",
           "file": "01-opening-the-feed-sheet/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 86,553",
           "file": "01-opening-the-feed-sheet/step-03.png"
         },
         {
-          "action": "scroll down at 600,130",
+          "action": "wait 1.5 s",
           "file": "01-opening-the-feed-sheet/step-04.png"
+        },
+        {
+          "action": "scroll down at 600,130",
+          "file": "01-opening-the-feed-sheet/step-05.png"
         }
       ]
     },
@@ -33,7 +37,7 @@
       "file": "02-nudging-the-feed-earlier/final.png",
       "doc": "02-nudging-the-feed-earlier/README.md",
       "ok": true,
-      "why": "The Feed sheet opened at 4:44 PM with +5m dimmed. After tapping −15m and then −5m, the time line reads \"4:24 PM · was 4:44 PM\", 20 minutes earlier followed by \"was\" and the opening time. +5m is now shown at full strength like the other nudges, so it can be tapped again.",
+      "why": "On a Feed sheet opened at 9:29 PM with +5m dimmed, tapping −15m and then −5m made the time line read \"9:09 PM · was 9:29 PM\": 20 minutes earlier, followed by \"was\" and the time it was opened. +5m is now as bright as the other nudges, and the screen reader lists it as \"5 minutes later · button\", not disabled.",
       "steps": [
         {
           "action": "wait 1.5 s",
@@ -44,12 +48,28 @@
           "file": "02-nudging-the-feed-earlier/step-02.png"
         },
         {
-          "action": "click at 52,372",
+          "action": "click at 52,414",
           "file": "02-nudging-the-feed-earlier/step-03.png"
         },
         {
-          "action": "click at 203,372",
+          "action": "click at 265,417",
           "file": "02-nudging-the-feed-earlier/step-04.png"
+        },
+        {
+          "action": "click at 85,553",
+          "file": "02-nudging-the-feed-earlier/step-05.png"
+        },
+        {
+          "action": "click at 52,372",
+          "file": "02-nudging-the-feed-earlier/step-06.png"
+        },
+        {
+          "action": "click at 195,372",
+          "file": "02-nudging-the-feed-earlier/step-07.png"
+        },
+        {
+          "action": "scroll down at 600,130",
+          "file": "02-nudging-the-feed-earlier/step-08.png"
         }
       ]
     },
@@ -59,10 +79,10 @@
       "file": "03-logging-food/final.png",
       "doc": "03-logging-food/README.md",
       "ok": true,
-      "why": "With the Feed sheet at \"4:30 PM · was 4:45 PM\" after −15m, one tap on Food closed the sheet and Home showed no receipt on any watched screen or now. The Lamp reads \"Last fed\", \"15 m\", \"4:30 PM · Food\" (spoken \"Last feed, food, 15 minutes ago, at 4:30 PM\"), and Today shows \"1 feed\".",
+      "why": "After tapping Food on the sheet at \"9:15 PM · was 9:30 PM\", the sheet closed and no receipt appeared on any watched screen over 3 s or on the screen now. The Lamp reads \"Last fed\" 15 m with \"9:15 PM · Food\", and Today shows 1 feed.",
       "data": [
-        "a fresh US install with onboarding skipped and nothing logged, at 4:45 PM",
-        "a food feed logged at 4:30 PM, nudged back 15 minutes from 4:45 PM"
+        "a fresh US install with nothing logged, onboarding skipped",
+        "a food feed at 9:15 PM, logged from the Feed sheet opened at 9:30 PM and nudged back once with −15m"
       ],
       "steps": [
         {
@@ -86,36 +106,36 @@
           "file": "03-logging-food/step-05.png"
         },
         {
-          "action": "click at 159,576",
+          "action": "click at 160,576",
           "file": "03-logging-food/step-06.png"
         },
         {
-          "action": "0.6 s after click at 159,576",
+          "action": "0.6 s after click at 160,576",
           "file": "03-logging-food/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,576",
+          "action": "1.1 s after click at 160,576",
           "file": "03-logging-food/step-08.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 159,576",
+          "action": "1.6 s after click at 160,576",
           "file": "03-logging-food/step-09.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,576",
+          "action": "2.1 s after click at 160,576",
           "file": "03-logging-food/step-10.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 159,576",
+          "action": "2.6 s after click at 160,576",
           "file": "03-logging-food/step-11.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 159,576",
+          "action": "3.1 s after click at 160,576",
           "file": "03-logging-food/step-12.png",
           "watched": true
         }
@@ -127,10 +147,10 @@
       "file": "04-logging-just-the-time/final.png",
       "doc": "04-logging-just-the-time/README.md",
       "ok": true,
-      "why": "After tapping Just the time once, the sheet is closed and Home shows the Lamp reading \"Last fed\" over \"1 m\" with \"4:45 PM\" and no type. The sheet's time was 4:45 PM and the watch sync line reads 4:46 PM, so 1 clock minute is right; the screen reader says \"Last feed, 1 minute ago, at 4:45 PM\", also with no type.",
+      "why": "After tapping Just the time, the Feed sheet closed back to Home, and the Lamp reads \"Last fed\" over \"just now\" with \"9:31 PM\" (the time the sheet was stamped) and no type; the screen reader line says \"Last feed, just now, at 9:31 PM\", also with no type.",
       "data": [
-        "a fresh US install with onboarding skipped and nothing logged",
-        "one feed with no type, logged with Just the time at 4:45 PM"
+        "a fresh US install with baby setup and welcome tour skipped",
+        "one feed with no type, logged at 9:31 PM with Just the time"
       ],
       "steps": [
         {
@@ -138,24 +158,64 @@
           "file": "04-logging-just-the-time/step-01.png"
         },
         {
+          "action": "3.1 s after click at 359,712",
+          "file": "04-logging-just-the-time/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "04-logging-just-the-time/step-03.png",
+          "watched": true
+        },
+        {
           "action": "click at 160,429",
-          "file": "04-logging-just-the-time/step-02.png"
+          "file": "04-logging-just-the-time/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,429",
+          "file": "04-logging-just-the-time/step-05.png",
+          "watched": true
         },
         {
           "action": "click at 288,23",
-          "file": "04-logging-just-the-time/step-03.png"
+          "file": "04-logging-just-the-time/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 86,553",
-          "file": "04-logging-just-the-time/step-04.png"
+          "action": "1.2 s after click at 288,23",
+          "file": "04-logging-just-the-time/step-07.png",
+          "watched": true
         },
         {
-          "action": "click at 159,641",
-          "file": "04-logging-just-the-time/step-05.png"
+          "action": "click at 85,553",
+          "file": "04-logging-just-the-time/step-08.png",
+          "watched": true
         },
         {
-          "action": "wait 2 s",
-          "file": "04-logging-just-the-time/step-06.png"
+          "action": "1.1 s after click at 85,553",
+          "file": "04-logging-just-the-time/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click at 137,641",
+          "file": "04-logging-just-the-time/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 137,641",
+          "file": "04-logging-just-the-time/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 137,641",
+          "file": "04-logging-just-the-time/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 137,641",
+          "file": "04-logging-just-the-time/step-13.png",
+          "watched": true
         }
       ]
     }

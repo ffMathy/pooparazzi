@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On a phone in the United States, in the Bottle step, the amount read "4 fl oz" with the slider at its 8th step, and with the thumb dragged to the slider's end it now reads "10 fl oz".
+✅ **Holds.** On a fresh US phone, in the Bottle step, the amount read "4 fl oz" with the slider at step 8 (seen before the last drag), and with the thumb at the slider's end it now reads "10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then the amount reads "4 fl oz", and at the slider's end "10 fl oz"
 
 **Test data**
 
-- a freshly installed app on a phone in the United States (New: US), onboarding skipped, with no feeds logged
+- a freshly installed app on a phone in the United States, onboarding and tour skipped, no feeds logged
+- an unsaved Bottle step with the amount slid to 4 fl oz, then to 10 fl oz
 
 **Steps** (8)
 
@@ -39,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 160,503<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 160,503">
 
-7. after: drag from 22,592 to 131,592<br>
-   <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 131,592">
+7. after: drag from 22,592 to 130,592<br>
+   <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 130,592">
 
 8. after: click at 134,592<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 134,592">
