@@ -1,6 +1,6 @@
 # EditFeed · moving a feed's time
 
-✅ **Holds.** After one tap on +5m under Time, the edit sheet read 11:05 AM with "was 11:00 AM"; after Save, History for Yesterday · Fri 25 Dec lists "Bottle" at 11:05 AM.
+✅ **Holds.** After tapping +5m once, Time read 11:05 AM with "was 11:00 AM"; after Save, Yesterday · Fri 25 Dec lists "Bottle" at 11:05 AM as its only feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -33,12 +33,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 36,79<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 36,79">
 
-5. after: click at 159,298<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
+5. after: click at 160,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 160,298">
 
-6. after: click at 266,315<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 266,315">
+6. after: click at 267,315<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 267,315">
 
-**The screen it ended on**, after: click at 233,615
+**The screen it ended on**, after: click at 234,615
 
 <img src="final.png" width="512" alt="moving a feed's time: the final screen">

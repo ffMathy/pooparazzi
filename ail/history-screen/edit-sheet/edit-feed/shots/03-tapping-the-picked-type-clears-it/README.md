@@ -1,6 +1,6 @@
 # EditFeed · tapping the picked type clears it
 
-✅ **Holds.** After tapping the picked Bottle (which cleared it) and Save, the history for "Yesterday · Fri 25 Dec" lists a single row reading "Feed" at "11:00 AM".
+✅ **Holds.** After tapping the picked Bottle (which cleared it) and then Save, History on "Yesterday · Fri 25 Dec" lists a single row reading "Feed" at "11:00 AM", no longer "Bottle".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then yesterday lists "Feed" at 11:00 AM
 
 **Test data**
 
-- a Bottle feed logged yesterday (Fri 25 Dec) at 11:00 AM on a fresh US install
+- a Bottle feed yesterday (Fri 25 Dec) at 11:00 AM, logged with "bottle 1d 11:00" on a newly installed app (US)
 
 **Steps** (6)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 359,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
-3. after: click at 204,27<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 204,27">
+3. after: click at 204,26<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 204,26">
 
 4. after: click at 36,79<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 36,79">
