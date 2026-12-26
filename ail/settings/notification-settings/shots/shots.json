@@ -7,27 +7,51 @@
       "file": "01-notifications-not-allowed-yet/final.png",
       "doc": "01-notifications-not-allowed-yet/README.md",
       "ok": true,
-      "why": "Settings, opened after skipping the first run on a new install, shows under Notifications \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\" the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Under them is \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "why": "On a fresh install with the first run skipped and notifications not allowed, Settings shows under Notifications \"Notifications are off\" over \"Turn them on to see a running sleep outside the app\". Under \"What comes next\", the rows \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\" each read \"Off\". Below them is the hint \"What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings.\"",
+      "data": [
+        "a fresh US install with the first run and the welcome tour skipped, notifications never allowed"
+      ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 359,712",
           "file": "01-notifications-not-allowed-yet/step-01.png"
         },
         {
+          "action": "2.1 s after click at 359,712",
+          "file": "01-notifications-not-allowed-yet/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "01-notifications-not-allowed-yet/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-notifications-not-allowed-yet/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "01-notifications-not-allowed-yet/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-notifications-not-allowed-yet/step-06.png",
+          "watched": true
+        },
+        {
           "action": "click at 288,23",
-          "file": "01-notifications-not-allowed-yet/step-02.png"
+          "file": "01-notifications-not-allowed-yet/step-07.png"
         },
         {
           "action": "click at 289,27",
-          "file": "01-notifications-not-allowed-yet/step-03.png"
+          "file": "01-notifications-not-allowed-yet/step-08.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "01-notifications-not-allowed-yet/step-04.png"
-        },
-        {
-          "action": "scroll down at 160,500",
-          "file": "01-notifications-not-allowed-yet/step-05.png"
+          "file": "01-notifications-not-allowed-yet/step-09.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # About · what about offers
 
-✅ **Holds.** On a fresh US install, Settings › About reads "Pooparazzi" and "Version 0.1.0", then the rows in order: "Introduction" ("How to use Pooparazzi, step by step"), "Privacy policy" ("What is stored, where, and your rights"), "Download my data" ("The whole log and the babies' names as a ZIP file"), "Import data" ("Merge a downloaded ZIP file into the log") and "Font licences" ("Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1").
+✅ **Holds.** On a fresh US install, Settings › About shows "Pooparazzi" over "Version 0.1.0", then in order: "Introduction" ("How to use Pooparazzi, step by step"), "Privacy policy" ("What is stored, where, and your rights"), "Download my data" ("The whole log and the babies' names as a ZIP file"), "Import data" ("Merge a downloaded ZIP file into the log") and "Font licences" ("Google Sans Flex and Atkinson Hyperlegible Next, SIL Open Font License 1.1").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And its rows read "Introduction" ("How to use Pooparazzi, step by step"), "Priva
 
 **Test data**
 
-- a fresh US install with the baby step and the introduction skipped, nothing logged
+- a new US install with the baby setup and introduction skipped, nothing logged
 
 **Steps** (5)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 358,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 358,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">

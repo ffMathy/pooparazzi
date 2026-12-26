@@ -1,6 +1,6 @@
 # WatchSettings · a phone with its watch
 
-✅ **Holds.** On a new install (New: US) with the first run skipped and the watch joined, Settings' Watch section reads "Synced with watch · 7:08 AM" with a "Sync now" button, and "No watch yet" is not shown there.
+✅ **Holds.** In Settings, opened on a new install with its first run skipped and the watch joined, the Watch section reads "Synced with watch · 12:47 PM" with a "Sync now" button under it, and no "No watch yet" appears in the section.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then once the watch has answered, Watch reads "Synced with watch ·" and a time,
 
 **Test data**
 
-- a new US install with its first run skipped, on a phone with its watch in reach
+- a new US install with a watch joined and in reach, its first run skipped (Skip for now, then Skip on the intro)
 
 **Steps** (9)
 
@@ -39,15 +39,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 288,23<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 288,23">
 
-7. after: click at 289,27<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 289,27">
+7. after: click at 289,26<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 289,26">
 
 8. after: scroll down at 160,500<br>
    <img src="step-08.png" width="512" alt="step 8: after: scroll down at 160,500">
 
-9. after: scroll up at 160,400<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll up at 160,400">
+9. after: scroll up at 160,300<br>
+   <img src="step-09.png" width="512" alt="step 9: after: scroll up at 160,300">
 
-**The screen it ended on**, after: scroll up at 160,400
+**The screen it ended on**, after: scroll up at 160,300
 
 <img src="final.png" width="512" alt="a phone with its watch: the final screen">
