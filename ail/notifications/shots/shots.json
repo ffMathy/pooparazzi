@@ -7,10 +7,10 @@
       "file": "01-the-first-sleep-asks-for-notifications/final.png",
       "doc": "01-the-first-sleep-asks-for-notifications/README.md",
       "ok": true,
-      "why": "On a new US install, tapping Start sleep made the system ask \"Allow Pooparazzi to send you notifications?\". After Allow, the shade shows \"Asleep\" over \"<1m · since 8:28 AM\" while the phone read 8:28, then \"1m · since 8:28 AM\" at 8:29, with a \"Woke up\" button on the expanded notification.",
+      "why": "On a new install, tapping Start sleep brought up the system dialog \"Allow Pooparazzi to send you notifications?\". After tapping Allow, the shade shows \"Asleep\" over \"<1m · since 2:00 PM\" (the sleep started at 2:00 PM), with a \"Woke up\" button.",
       "data": [
-        "a new US install, with the baby setup and the welcome tour skipped",
-        "a running sleep started at 8:28 AM with Start sleep on Home"
+        "a fresh US install with onboarding skipped",
+        "a running sleep started on Home at 2:00 PM"
       ],
       "steps": [
         {
@@ -18,91 +18,28 @@
           "file": "01-the-first-sleep-asks-for-notifications/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "01-the-first-sleep-asks-for-notifications/step-06.png",
-          "watched": true
+          "file": "01-the-first-sleep-asks-for-notifications/step-02.png"
         },
         {
           "action": "click at 288,23",
-          "file": "01-the-first-sleep-asks-for-notifications/step-07.png"
+          "file": "01-the-first-sleep-asks-for-notifications/step-03.png"
         },
         {
           "action": "click at 160,641",
-          "file": "01-the-first-sleep-asks-for-notifications/step-08.png"
-        },
-        {
-          "action": "1.1 s after click at 160,641",
-          "file": "01-the-first-sleep-asks-for-notifications/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,641",
-          "file": "01-the-first-sleep-asks-for-notifications/step-10.png",
-          "watched": true
+          "file": "01-the-first-sleep-asks-for-notifications/step-04.png"
         },
         {
           "action": "click at 159,378",
-          "file": "01-the-first-sleep-asks-for-notifications/step-11.png",
-          "watched": true
+          "file": "01-the-first-sleep-asks-for-notifications/step-05.png"
         },
         {
           "action": "click at 258,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-12.png"
-        },
-        {
-          "action": "0.6 s after click at 258,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 258,712",
-          "file": "01-the-first-sleep-asks-for-notifications/step-15.png",
-          "watched": true
+          "file": "01-the-first-sleep-asks-for-notifications/step-06.png"
         },
         {
           "action": "click at 286,114",
-          "file": "01-the-first-sleep-asks-for-notifications/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 286,114",
-          "file": "01-the-first-sleep-asks-for-notifications/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 286,114",
-          "file": "01-the-first-sleep-asks-for-notifications/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 286,114",
-          "file": "01-the-first-sleep-asks-for-notifications/step-19.png",
-          "watched": true
+          "file": "01-the-first-sleep-asks-for-notifications/step-07.png"
         }
       ]
     },
@@ -112,11 +49,11 @@
       "file": "02-notifications-not-allowed-show-nothing/final.png",
       "doc": "02-notifications-not-allowed-show-nothing/README.md",
       "ok": true,
-      "why": "After Don't allow, with the first sleep running, the shade read \"No notifications\". The next Start sleep showed only the \"Sleep started 8:30 AM\" sheet over Home reading \"Asleep, just now\"; no system permission question appeared during the 3 seconds watched or on the screen now.",
+      "why": "After answering the system's question with Don't allow, the shade showed \"No notifications\" while the first sleep was running. After ending it, tapping Start sleep again started a second sleep with no permission dialog over about 3 s of watching, and the shade now still reads \"No notifications\".",
       "data": [
-        "a new US install with the baby setup and intro skipped",
-        "a first sleep started at 8:29 AM, with the system's notification question answered Don't allow, then ended with Woke up (sleep cancelled)",
-        "a second sleep started at 8:30 AM"
+        "a new install (US region), onboarding skipped",
+        "a first sleep started on Home at 2:01 PM, with notifications answered Don't allow, then ended with Woke up (Sleep cancelled)",
+        "a second sleep started on Home at 2:02 PM, still running"
       ],
       "steps": [
         {
@@ -167,55 +104,88 @@
           "watched": true
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 258,712",
           "file": "02-notifications-not-allowed-show-nothing/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 258,712",
-          "file": "02-notifications-not-allowed-show-nothing/step-12.png"
-        },
-        {
           "action": "1.1 s after click at 258,712",
-          "file": "02-notifications-not-allowed-show-nothing/step-13.png",
+          "file": "02-notifications-not-allowed-show-nothing/step-12.png",
           "watched": true
         },
         {
           "action": "click at 53,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 53,712",
           "file": "02-notifications-not-allowed-show-nothing/step-14.png",
           "watched": true
         },
         {
-          "action": "click at 160,641",
-          "file": "02-notifications-not-allowed-show-nothing/step-15.png"
+          "action": "click at 234,648",
+          "file": "02-notifications-not-allowed-show-nothing/step-15.png",
+          "watched": true
         },
         {
-          "action": "1.1 s after click at 160,641",
+          "action": "0.9 s after click at 234,648",
           "file": "02-notifications-not-allowed-show-nothing/step-16.png",
           "watched": true
         },
         {
-          "action": "click at 233,647",
+          "action": "click at 160,641",
           "file": "02-notifications-not-allowed-show-nothing/step-17.png",
           "watched": true
         },
         {
-          "action": "click at 160,641",
-          "file": "02-notifications-not-allowed-show-nothing/step-18.png"
+          "action": "0.9 s after click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-18.png",
+          "watched": true
         },
         {
-          "action": "1.1 s after click at 160,641",
+          "action": "click at 234,647",
           "file": "02-notifications-not-allowed-show-nothing/step-19.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,641",
+          "action": "0.8 s after click at 234,647",
           "file": "02-notifications-not-allowed-show-nothing/step-20.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 160,641",
+          "action": "click at 160,641",
           "file": "02-notifications-not-allowed-show-nothing/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click at 160,641",
+          "file": "02-notifications-not-allowed-show-nothing/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 258,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 258,712",
+          "file": "02-notifications-not-allowed-show-nothing/step-27.png",
           "watched": true
         }
       ]
@@ -226,11 +196,10 @@
       "file": "03-notifications-allowed-later-in-the-syste/final.png",
       "doc": "03-notifications-allowed-later-in-the-syste/README.md",
       "ok": true,
-      "why": "After Don't allow, the shade said \"No notifications\" while the sleep ran. Once Allow notifications was turned on in the system's settings and the app was reopened on Home, the shade shows \"Asleep\" over \"1m · since 8:30 AM\" for the running sleep.",
+      "why": "With the sleep running since 2:02 PM after Don't allow, the shade showed \"No notifications\". After turning on Allow notifications in the system's settings and coming back to the app, the shade shows \"Asleep\" over \"1m · since 2:02 PM\" for that running sleep.",
       "data": [
         "a fresh US install with onboarding skipped",
-        "a sleep started at 8:30 AM and still running, with the notification question answered Don't allow",
-        "Allow notifications turned on afterwards in the system's App notifications page"
+        "a sleep started at 2:02 PM and still running, with notifications answered Don't allow, then allowed in the system's settings"
       ],
       "steps": [
         {
@@ -246,7 +215,7 @@
           "file": "03-notifications-allowed-later-in-the-syste/step-03.png"
         },
         {
-          "action": "click at 159,641",
+          "action": "click at 160,641",
           "file": "03-notifications-allowed-later-in-the-syste/step-04.png"
         },
         {
@@ -262,7 +231,7 @@
           "file": "03-notifications-allowed-later-in-the-syste/step-07.png"
         },
         {
-          "action": "click at 159,143",
+          "action": "click at 160,143",
           "file": "03-notifications-allowed-later-in-the-syste/step-08.png"
         },
         {
@@ -289,13 +258,13 @@
       "file": "04-a-tap-on-the-notification-opens-home/final.png",
       "doc": "04-a-tap-on-the-notification-opens-home/README.md",
       "ok": true,
-      "why": "With a sleep running and its notification in the shade (\"Asleep\", 1m · since 8:30 AM), one tap on the notification closed the shade and opened the app on Home, whose ring reads \"Asleep\", 1 m, 8:30 AM, with Feed, Diaper and Woke up below.",
+      "why": "With a sleep running and its notification in the shade (\"Asleep\", 1m · since 2:02 PM), one tap on the notification opened the app on Home, whose ring reads \"Asleep\", 1 m, 2:02 PM, with Feed, Diaper and Woke up below.",
       "data": [
-        "a running sleep since 8:30 AM, with its notification in the shade"
+        "a running sleep started at 2:02 PM, with notifications allowed"
       ],
       "steps": [
         {
-          "action": "click at 150,113",
+          "action": "click at 130,114",
           "file": "04-a-tap-on-the-notification-opens-home/step-01.png"
         }
       ]

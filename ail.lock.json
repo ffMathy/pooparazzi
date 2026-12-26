@@ -125,7 +125,7 @@
       "key": "8f2bc521b4d2c1c040e04dc570831af7b3c613931a78ca28fc473d569c8918e7"
     },
     "CoverWidget": {
-      "key": "adfbb8d76616e256b451d655de1a6a6e5b2f73b23b66e2473267d2028aa014e7",
+      "key": "dc5be561601ea40795023e45f91fdd58d67c567655f125f66f9017b3824b96d8",
       "tests": [
         "the cover widget shows the three buttons",
         "Start sleep on the cover widget logs at once"
@@ -344,7 +344,7 @@
       ]
     },
     "Notifications": {
-      "key": "e5330958f8604e0aefdea5599194bb072646e263e42b70ed645b252144e52521",
+      "key": "37e3cafaf2f27f99c50b81abe5372d583ad098966868c9cddda1631db1cd00a5",
       "tests": [
         "the first sleep asks for notifications",
         "notifications not allowed show nothing",
@@ -372,7 +372,7 @@
       ]
     },
     "QuickWidget": {
-      "key": "baeb47a1961611e32d971541f7f4af40ab0e8ac69c1c1e75e36cb4cf41d84036",
+      "key": "69c85a24ccd6519c4f1fe0605f76ffc78801ff798f8a99199cff96d7766463de",
       "tests": [
         "the quick widget shows three labelled buttons",
         "the sleep button logs in place",
