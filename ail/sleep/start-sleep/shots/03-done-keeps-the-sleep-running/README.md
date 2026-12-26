@@ -1,6 +1,6 @@
 # StartSleep · done keeps the sleep running
 
-✅ **Holds.** After one tap on Done the receipt is gone and Home shows with no sheet or scrim. The sleep button still reads "Woke up" (TalkBack: "Woke up, end sleep · Asleep since 9:22 PM"), and the Lamp reads "Asleep", "just now", 9:22 PM.
+✅ **Holds.** After tapping Done once on the "Sleep started" receipt (10:57 PM), the receipt closed and Home shows with no sheet or scrim. The sleep button still reads "Woke up", and the Lamp reads "Asleep", "just now", since 10:57 PM, so the sleep keeps running.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And the sleep button still reads "Woke up"
 
 **Test data**
 
-- a fresh US install with onboarding skipped and no earlier logs
-- a sleep started now (9:22 PM) with Start sleep on Home
+- a fresh US install with onboarding skipped and no logs
+- a sleep started now (10:57 PM) by tapping Start sleep on Home
 
-**Steps** (14)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,32 +38,35 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. 👁 watched, 1.1 s after click at 160,429<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 160,429">
 
-6. 👁 watched, click at 288,23<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 288,23">
+6. 👁 watched, 2.1 s after click at 160,429<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after click at 160,429">
 
-7. 👁 watched, 1.2 s after click at 288,23<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.2 s after click at 288,23">
+7. 👁 watched, click at 288,23<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 288,23">
 
-8. 👁 watched, click at 160,641<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 160,641">
+8. 👁 watched, 1.2 s after click at 288,23<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.2 s after click at 288,23">
 
-9. 👁 watched, 1.1 s after click at 160,641<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 160,641">
+9. 👁 watched, click at 160,641<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 160,641">
 
-10. 👁 watched, click at 159,378<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 159,378">
+10. 👁 watched, 1.1 s after click at 160,641<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 160,641">
 
-11. 👁 watched, 1.1 s after click at 159,378<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 159,378">
+11. 👁 watched, click at 159,378<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 159,378">
 
-12. 👁 watched, click at 234,647<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 234,647">
+12. 👁 watched, 1.1 s after click at 159,378<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 159,378">
 
-13. 👁 watched, 1.1 s after click at 234,647<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 234,647">
+13. 👁 watched, click at 234,647<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 234,647">
 
-14. 👁 watched, 2.1 s after click at 234,647<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click at 234,647">
+14. 👁 watched, 1.1 s after click at 234,647<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 234,647">
+
+15. 👁 watched, 2.2 s after click at 234,647<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.2 s after click at 234,647">
 
 **The screen it ended on**, after: click at 359,712
 

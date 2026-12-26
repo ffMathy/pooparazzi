@@ -1,6 +1,6 @@
 # StatisticsChart · Sleep's chart stacks night and day
 
-✅ **Holds.** After opening Statistics and tapping Sleep, the open Sleep row reads "3h 30m", and its chart's legend reads "By night 2h 00m" and "By day 1h 30m", with each bar stacked in two shades (night at the bottom, day above).
+✅ **Holds.** After opening Statistics and tapping Sleep, the Sleep row reads "3h 30m" and its legend reads "By night 2h 00m" and "By day 1h 30m", with each bar stacked in two shades (night at the bottom, day above).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,9 @@ And the legend reads "By night 2h 00m" and "By day 1h 30m"
 **Test data**
 
 - typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…”
-- a sleep from 12:00 PM to 1:30 PM on each of the last four days (22 to 25 December)
-- a sleep from 9:00 PM to 11:00 PM on each of the last four days (22 to 25 December)
+- Eight sleeps logged: 12:00 PM to 1:30 PM and 9:00 PM to 11:00 PM on each of the last four days (22 to 25 December, with the phone's clock at Sat 26 Dec 23:07)
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,23 +29,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 630,496<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 630,496">
 
-3. 👁 watched, 3.7 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.7 s after click at 359,712">
+3. after: click at 359,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
 
-4. 👁 watched, click at 956,497<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, click at 956,497">
+4. after: click at 957,497<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 957,497">
 
-5. after: click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 359,712">
+5. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…”">
 
-6. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 630,496<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 21…” at 630,496">
+6. after: click at 359,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 359,712">
 
-7. 👁 watched, click at 247,27<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 247,27">
-
-8. after: click at 359,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
+7. after: click at 247,27<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 247,27">
 
 **The screen it ended on**, after: click at 160,471
 

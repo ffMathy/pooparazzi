@@ -1,6 +1,6 @@
 # StatisticsScreen · a row opens its chart
 
-✅ **Holds.** Opened fresh from Home, Statistics showed Poop's chart first with the other rows closed. After one tap on Feeds, the Feeds card shows its chart (bars at the 25 Dec end, the legend Breast/Bottle/Food/Just the time) and is read as "selected", while Poop is closed, showing only "0.3" and a chevron.
+✅ **Holds.** Statistics opened with Poop's chart showing and the other rows closed. After one tap on Feeds, the Feeds card shows its chart (bars, 26 Nov to 25 Dec, legend Breast/Bottle/Food/Just the time) and is read as selected, while Poop is closed, showing only "0.3" and a chevron.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,21 +15,33 @@ Then Poop's chart shows first, and after the tap Feeds' chart shows and Poop's i
 
 **Test data**
 
-- four days of entries, 4 to 1 days ago: each day a feed at 8:00, a pee diaper at 9:00 (with poop four and two days ago), a bottle at 11:00 and a sleep from 12:00 to 13:30
+- on each of the last four days: a feed at 8:00 AM, a bottle at 11:00 AM, a pee diaper at 9:00 AM (with poop too four and two days ago) and a sleep from 12:00 PM to 1:30 PM
 
-**Steps** (3)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 52,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 52,712">
+2. 👁 watched, 3.7 s after click at 359,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 3.7 s after click at 359,712">
 
-3. after: click at 247,27<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 247,27">
+3. 👁 watched, click at 247,27<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, click at 247,27">
 
-**The screen it ended on**, after: click at 160,156
+4. 👁 watched, 1.1 s after click at 247,27<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after click at 247,27">
+
+5. 👁 watched, click at 160,180<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 160,180">
+
+6. 👁 watched, 1.1 s after click at 160,180<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click at 160,180">
+
+7. 👁 watched, 2.1 s after click at 160,180<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 160,180">
+
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="a row opens its chart: the final screen">
