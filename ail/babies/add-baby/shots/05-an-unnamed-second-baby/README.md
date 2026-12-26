@@ -1,6 +1,6 @@
 # AddBaby · an unnamed second baby
 
-✅ **Holds.** After adding a baby without a name, Settings' spoken list had "Remove Baby 1" and "Remove Baby 2". Back on Home, the top bar is spoken "Baby 1. Switch baby · button".
+✅ **Holds.** After adding a baby without a name, the spoken list in Settings showed "Remove Baby 1 · button" and "Remove Baby 2 · button". Back on Home, the top bar shows "Baby 1" with a chevron and is spoken "Baby 1. Switch baby · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And Home's top bar is spoken "Baby 1. Switch baby"
 
 **Test data**
 
-- a second baby added with no name and no birth date, beside the one unnamed baby
+- a second baby added with no name and no birth date, next to the one unnamed baby
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,12 +31,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 275,289<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 275,289">
 
-4. after: scroll down at 600,130<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 600,130">
+4. after: scroll down at 620,120<br>
+   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 620,120">
 
-5. after: click at 26,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 26,27">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 26,27
 
 <img src="final.png" width="512" alt="an unnamed second baby: the final screen">

@@ -54,7 +54,7 @@
       ]
     },
     "AddBaby": {
-      "key": "da16cef0eebd11e3b39ef2669c0bcba3d4640b3face051ae68204434035f82a6",
+      "key": "16f806b56546f87f5746d988a2ba839a30df4fe76c27b7bfceea3439bad254a1",
       "tests": [
         "what add a baby asks",
         "adding a second baby",
@@ -85,7 +85,7 @@
       ]
     },
     "Babies": {
-      "key": "285b1f890744cdf124410916f3f592bd4941aa1e479184906b73645db014e030",
+      "key": "45d0c67a2cc988baf85369bf40f03de4db2169b89c78910e187ad9965942a7d8",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",
@@ -382,7 +382,7 @@
       ]
     },
     "RemoveBaby": {
-      "key": "9f48cb3230a42350267140b1d3486a9bf26c3a6f55d59ed8fc9937d57c064ad3",
+      "key": "8e7b40f21304cff6927112af7e609823d3e1390ec04b026be46eb5d7d14ba30b",
       "tests": [
         "removing asks first",
         "cancelling keeps the baby",
