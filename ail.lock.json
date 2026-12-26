@@ -294,7 +294,7 @@
       ]
     },
     "Introduction": {
-      "key": "708898c6416d04b58d792fcae7e88087142f012fb0b1020135c18ec10101609b",
+      "key": "607d649ed1a6a9eb5be3380e6d4a5d04fea6379c1f60d171ef1cf20a021885c2",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -419,13 +419,13 @@
       ]
     },
     "ReviewPrompt": {
-      "key": "b8f8f2641080a2b9a941a40f7b0e67ef5b76cbd6782c2eff41fde2c96fe4de90",
+      "key": "f3af2a01c84357c969ed8b8bf2173dcecb9299852bc4bd681da55cdcfbe16c99",
       "tests": [
         "a new install is not asked"
       ]
     },
     "Settings": {
-      "key": "e6689916491f15e6ee38b35f5b22d2d31db5a90be3e792f414b16d18b8a96a8b",
+      "key": "032b60effe9e6a6cfb9005250ea4906a4771e6b39ebc08439440a7b0a6a7c4f2",
       "tests": [
         "the sections of settings",
         "back returns to home"
