@@ -1,6 +1,6 @@
 # WatchComplications · complications while asleep
 
-✅ **Holds.** With a sleep started on the watch at 4:17 PM and the face showing 4:17 PM, "Asleep or awake" reads "&lt;1m" with the title "Asleep", spoken "Asleep less than a minute, since 4:17 PM"; "Sleep and last feed" reads "Asleep &lt;1m".
+✅ **Holds.** With a sleep just started on the watch, the face at 2:01 AM shows "Asleep or awake" reading "&lt;1m" with the title "Asleep", spoken "Asleep less than a minute, since 2:01 AM". "Sleep and last feed" reads "Asleep &lt;1m".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,10 @@ And "Sleep and last feed" reads "Asleep" and that duration ("Asleep <1m")
 
 **Test data**
 
-- a sleep started on the watch at 4:17 PM, still running
+- a sleep started on the watch's Main screen at 2:01 AM, still running
+- a feed and a pee logged about 1 minute earlier, already there from before this scenario
 
-**Steps** (7)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,18 +31,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 3. after: click at 227,494<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 227,494">
-
-4. 👁 watched, 0.6 s after click at 226,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click at 226,712">
-
-5. 👁 watched, 1.1 s after click at 226,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after click at 226,712">
-
-6. 👁 watched, 1.6 s after click at 226,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.6 s after click at 226,712">
-
-7. 👁 watched, 2.1 s after click at 226,712<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click at 226,712">
 
 **The screen it ended on**, after: click at 226,712
 
