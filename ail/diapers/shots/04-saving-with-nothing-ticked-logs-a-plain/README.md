@@ -1,6 +1,6 @@
 # Diapers · saving with nothing ticked logs a plain change
 
-✅ **Holds.** After Save with nothing ticked, the sheet closed and Home's diaper row reads "Diaper" over "1m · 9:45 AM": the change was stamped 9:45 AM and the clock is now 9:46 AM, so 1 clock minute is right. Today counts 0 pee and 0 poop.
+✅ **Holds.** After Save with nothing ticked, Home's diaper row reads "Diaper" over "just now · 3:24 PM", the time the sheet was opened, and Today shows 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And Today counts 0 pee and 0 poop
 
 **Test data**
 
-- a plain diaper change at 9:45 AM with neither Pee nor Poop ticked, on a fresh US install with nothing else logged
+- a plain diaper change at 3:24 PM with neither Pee nor Poop ticked, on a freshly installed app (New: US)
 
 **Steps** (5)
 
@@ -37,6 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 233,553<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 233,553">
 
-**The screen it ended on**, after: click at 233,648
+**The screen it ended on**, after: click at 233,647
 
 <img src="final.png" width="512" alt="saving with nothing ticked logs a plain change: the final screen">

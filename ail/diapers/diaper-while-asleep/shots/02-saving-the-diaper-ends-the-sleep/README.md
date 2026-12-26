@@ -1,6 +1,6 @@
 # DiaperWhileAsleep · saving the diaper ends the sleep
 
-✅ **Holds.** After Save, Home reads "Awake" with "&lt;1m · 9:50 AM" (the change's time) and the sleep button reads "Start sleep". The diaper row reads "Pee · just now · 9:50 AM", and Today shows 1 pee and "20m" sleep, which is 9:30 to 9:50.
+✅ **Holds.** After Save, Home reads "Awake" with "&lt;1m · 3:29 PM", the change's time, and the sleep button reads "Start sleep". The diaper row reads "Pee" ("just now · 3:29 PM"), and Today shows "21m" sleep, matching the clock minutes from the 3:08 PM start to the 3:29 PM change (the minute turned in between).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,25 +16,19 @@ And Home's diaper row reads "Pee", and Today counts the sleep from its start to 
 
 **Test data**
 
-- a fresh US install with a running sleep started 20 minutes ago (9:30 AM, now 9:50 AM)
-- a Pee diaper logged at 9:50 AM from the Diaper sheet while the sleep was running
+- a running sleep started 20 minutes before now (3:08 PM), logged with "sleep 20m to now"
+- a pee diaper saved at 3:29 PM from the Diaper sheet while the sleep was running
 
-**Steps** (4)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 87,566<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 87,566">
 
-3. after: click at 233,553<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 233,553">
-
-4. after: click at 87,566<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 87,566">
-
-**The screen it ended on**, after: click at 233,647
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="saving the diaper ends the sleep: the final screen">

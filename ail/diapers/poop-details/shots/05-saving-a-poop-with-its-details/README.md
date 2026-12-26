@@ -1,6 +1,6 @@
 # PoopDetails · saving a poop with its details
 
-✅ **Holds.** After one tap on Save with Pee, Poop, Pale and Seedy picked, Home's diaper row read "Both" with "2m · 9:47 AM" and no colour or texture. History now lists "Pee + poop" over "9:47 AM · Pale · Seedy".
+✅ **Holds.** After one tap on Save, Home's diaper row read "Both" (2m · 3:26 PM) with no colour or texture, and History now lists "Pee + poop" over "3:26 PM · Pale · Seedy".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And History lists it as "Pee + poop" over the change's time, "Pale" and "Seedy"
 
 **Test data**
 
-- a diaper change today at 9:47 AM with Pee and Poop, colour Pale, texture Seedy
+- a diaper change at 3:26 PM with Pee and Poop ticked, colour Pale, texture Seedy
 
 **Steps** (6)
 
@@ -37,8 +37,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: wait 2 s<br>
    <img src="step-05.png" width="512" alt="step 5: after: wait 2 s">
 
-6. after: click at 204,26<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 204,26">
+6. after: click at 204,27<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 204,27">
 
 **The screen it ended on**, after: wait 1.5 s
 
