@@ -1,6 +1,6 @@
 # HistoryScreen · History of a new install
 
-✅ **Holds.** After one tap on History on a new install's Home, "History" opened with Back and a Statistics button, on "Today · Sat 26 Dec". Previous day and Next day are dimmed and read as "button, disabled". The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day.", with the "Add entry" button at the bottom end.
+✅ **Holds.** After tapping History on Home of a new install, "History" shows with Back and a Statistics button, on "Today · Sat 26 Dec". Previous day and Next day are dimmed and read as "button, disabled". The counts read 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, spoken "Today: 0 feeds, 0 pee, 0 poop, less than a minute sleep". The list reads "Nothing logged on this day.", with the "Add entry" button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ And the list reads "Nothing logged on this day.", with "Add entry"
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a new install (US) with onboarding skipped and nothing logged
 
-**Steps** (6)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,12 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 204,26<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 204,26">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
-
-6. after: scroll down at 600,120<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 600,120">
-
-**The screen it ended on**, after: scroll up at 600,120
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="History of a new install: the final screen">
