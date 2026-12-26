@@ -7,18 +7,18 @@
       "file": "01-a-second-tap-within-two-seconds-changes/final.png",
       "doc": "01-a-second-tap-within-two-seconds-changes/README.md",
       "ok": true,
-      "why": "After Woke up was tapped straight after the receipt was closed with Done, the notice read \"Asleep\" over \"Already asleep since 3:46 AM\", matching the sleep's start, and the button still read \"Woke up\". After three clock steps of 0.85 s (about 2.5 s) the notice is gone and Today is back, while the ring still shows Asleep, 1 m, since 3:46 AM and the button still reads \"Woke up\".",
+      "why": "Tapping Woke up right after closing the receipt with Done left the sleep running: the ring still says \"Asleep\", since 9:11 AM, and the button still reads \"Woke up\". The notice \"Asleep\" over \"Already asleep since 9:11 AM\" showed in place of Today after the tap. It was still there about 1.7 s later, and on the screen now, about 2.55 s after the tap, it is gone and Today is back.",
       "data": [
-        "a first sleep started at 3:46 AM and ended within the same minute (receipt \"Sleep cancelled\"), only to get past the one-time notification permission dialog",
-        "a running sleep started at 3:46 AM, its receipt closed with Done"
+        "a first sleep started at 9:11 AM and ended within the same minute (receipt \"Sleep cancelled\"), to settle the notification permission",
+        "a running sleep started at 9:11 AM, its receipt closed with Done"
       ],
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "wait 1.5 s",
           "file": "01-a-second-tap-within-two-seconds-changes/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 288,23",
           "file": "01-a-second-tap-within-two-seconds-changes/step-02.png"
         },
         {
