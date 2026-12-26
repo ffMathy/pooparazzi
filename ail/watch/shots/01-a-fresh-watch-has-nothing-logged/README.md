@@ -1,6 +1,6 @@
 # Watch · a fresh watch has nothing logged
 
-✅ **Holds.** On a freshly installed watch app, Main shows the Feed row reading "No feeds yet", the Diaper row reading "No diapers yet", and the sleep edge button reading "Start sleep" with no time under it. The title line between the system time (6:27) and the Feed row is empty, and the screen reader list has only the two rows and the button.
+✅ **Holds.** On the fresh install, Main shows the Feed row reading "No feeds yet" and the Diaper row reading "No diapers yet". The sleep edge button reads "Start sleep" with no time under it. The title line is empty: only the system time 11:11 is above the rows, and the screen reader list holds just the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And the title line says nothing
 
 **Test data**
 
-- a new install of the phone and watch apps with the Logs box emptied, so nothing is logged
+- nothing typed or made beyond what the steps below show
 
 **Steps** (11)
 
