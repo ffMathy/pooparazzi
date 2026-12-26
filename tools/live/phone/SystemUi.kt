@@ -481,7 +481,12 @@ internal class SystemUi(
     private fun placeWidgets() {
         // Fresh for each install: WorkManager is one per process, and the last install's would run this one's work (the
         // widgets' drawing, Glance's sessions) for an app that is gone.
-        WorkManagerTestInitHelper.initializeTestWorkManager(app, Configuration.Builder().setExecutor(Executors.newCachedThreadPool()).build())
+        // Its clock is the phone's, as the alarms' is ([runDue]): on the step clock a job then comes due with the steps
+        // (a receipt's redraw ten seconds on), not by real time before the app's own clock has reached it.
+        WorkManagerTestInitHelper.initializeTestWorkManager(
+            app,
+            Configuration.Builder().setExecutor(Executors.newCachedThreadPool()).setClock { phoneNow() }.build(),
+        )
         val picker = app.packageManager.queryBroadcastReceivers(Intent(AppWidgetManager.ACTION_APPWIDGET_UPDATE).setPackage(app.packageName), 0)
             .associate { it.loadLabel(app.packageManager).toString() to ComponentName(it.activityInfo.packageName, it.activityInfo.name) }
         fun place(receiver: Class<*>, size: DpSize, sizes: List<DpSize>) {
@@ -574,10 +579,11 @@ internal class SystemUi(
     private var lastDue = 0L
 
     fun runDue() {
-        val now = System.currentTimeMillis()
-        if (now - lastDue < 500) return
-        lastDue = now
-        fireDueAlarms(app, phoneNow(), problem)
+        val real = System.currentTimeMillis()
+        if (real - lastDue < 500) return
+        lastDue = real
+        val now = phoneNow()
+        fireDueAlarms(app, now, problem)
         val driver = WorkManagerTestInitHelper.getTestDriver(app) ?: return
         runCatching {
             WorkManager.getInstance(app).getWorkInfos(WorkQuery.fromStates(WorkInfo.State.ENQUEUED)).get()
