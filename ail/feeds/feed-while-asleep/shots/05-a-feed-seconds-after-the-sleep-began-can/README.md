@@ -1,6 +1,6 @@
 # FeedWhileAsleep · a feed seconds after the sleep began cancels it
 
-✅ **Holds.** After Food was tapped with the sheet nudged back 20 minutes to 2:55 PM, Home shows the sleep button "Start sleep", no "Awake" row (only "Last fed 20m, 2:55 PM · Food"), and Today reads "&lt;1m" sleep with 1 feed; the screen reader list agrees ("less than a minute sleep", "Start sleep · button").
+✅ **Holds.** After Food was tapped with the feed nudged back 20 minutes to 4:44 PM, the sleep button reads "Start sleep", Home shows only "Last fed 20m, 4:44 PM · Food" with no "Awake" row (none in the screen reader list either), and Today reads 1 feed and "&lt;1m" sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the sleep is gone: the sleep button reads "Start sleep", Home shows no "Awa
 
 **Test data**
 
-- a running sleep started 20 minutes ago (Sat 26 Dec 14:55), logged with "sleep 20m to now" on a new US install
-- a Food feed at 2:55 PM, from the Feed sheet opened at 3:15 PM and nudged back 10 minutes twice
+- a running sleep started 20 minutes ago (Sat 26 Dec 16:44), logged with New: US
+- a Food feed at 4:44 PM, from a Feed sheet opened seconds later at 5:04 PM and nudged back with -10m twice
 
 **Steps** (5)
 
@@ -37,6 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 124,348<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 124,348">
 
-**The screen it ended on**, after: click at 159,576
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="a feed seconds after the sleep began cancels it: the final screen">

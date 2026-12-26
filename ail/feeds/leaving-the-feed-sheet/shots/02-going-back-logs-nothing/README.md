@@ -1,6 +1,6 @@
 # LeavingTheFeedSheet · going back logs nothing
 
-✅ **Holds.** After pressing Back once with the Feed sheet open, the sheet closed and Home is shown. The Lamp still reads "No feeds yet" and Today shows 0 feeds, so nothing was logged.
+✅ **Holds.** With the Feed sheet open, pressing the phone's Back once closed the sheet: Home is shown in full with Feed, Diaper and Start sleep, the Lamp still reads "Last fed – No feeds yet", and Today still shows 0 feeds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

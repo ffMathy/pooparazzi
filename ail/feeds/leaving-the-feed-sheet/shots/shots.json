@@ -7,13 +7,13 @@
       "file": "01-cancel-logs-nothing/final.png",
       "doc": "01-cancel-logs-nothing/README.md",
       "ok": true,
-      "why": "Tapping Cancel closed the Feed sheet and Home showed the Lamp still reading \"No feeds yet\" with 0 feeds. Tapping Feed again opened the sheet at once: it was fully shown 0.7 s after the tap (Feed, 3:16 PM, Breast, Bottle, Food, Just the time), with \"No feeds yet\" still on the dimmed Lamp behind it.",
+      "why": "Tapping Cancel closed the Feed sheet and the Lamp still read \"No feeds yet\". Tapping Feed again opened the sheet at once (it shows \"Feed 5:05 PM\" 0.4 s after the tap), and the Lamp behind it still reads \"No feeds yet\".",
       "data": [
-        "a freshly installed US app with onboarding and the tour skipped, and no feeds logged"
+        "a freshly installed US app with onboarding skipped and no feeds logged"
       ],
       "steps": [
         {
-          "action": "click at 956,498",
+          "action": "click at 956,497",
           "file": "01-cancel-logs-nothing/step-01.png"
         },
         {
@@ -54,47 +54,63 @@
           "file": "01-cancel-logs-nothing/step-09.png"
         },
         {
-          "action": "click at 265,322",
-          "file": "01-cancel-logs-nothing/step-10.png"
+          "action": "0.6 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-10.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click at 265,322",
+          "action": "1.1 s after click at 85,553",
           "file": "01-cancel-logs-nothing/step-11.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 265,322",
+          "action": "1.6 s after click at 85,553",
           "file": "01-cancel-logs-nothing/step-12.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
+          "action": "click at 265,322",
           "file": "01-cancel-logs-nothing/step-13.png",
           "watched": true
         },
         {
-          "action": "0.4 s after click at 85,553",
+          "action": "0.3 s after click at 265,322",
           "file": "01-cancel-logs-nothing/step-14.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 85,553",
+          "action": "0.6 s after click at 265,322",
           "file": "01-cancel-logs-nothing/step-15.png",
           "watched": true
         },
         {
-          "action": "1 s after click at 85,553",
+          "action": "0.9 s after click at 265,322",
           "file": "01-cancel-logs-nothing/step-16.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 85,553",
+          "action": "click at 85,553",
           "file": "01-cancel-logs-nothing/step-17.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 85,553",
+          "action": "0.4 s after click at 85,553",
           "file": "01-cancel-logs-nothing/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click at 85,553",
+          "file": "01-cancel-logs-nothing/step-21.png",
           "watched": true
         }
       ]
@@ -105,7 +121,7 @@
       "file": "02-going-back-logs-nothing/final.png",
       "doc": "02-going-back-logs-nothing/README.md",
       "ok": true,
-      "why": "After pressing Back once with the Feed sheet open, the sheet closed and Home is shown. The Lamp still reads \"No feeds yet\" and Today shows 0 feeds, so nothing was logged.",
+      "why": "With the Feed sheet open, pressing the phone's Back once closed the sheet: Home is shown in full with Feed, Diaper and Start sleep, the Lamp still reads \"Last fed – No feeds yet\", and Today still shows 0 feeds.",
       "steps": [
         {
           "action": "click at 53,712",
@@ -119,14 +135,14 @@
       "file": "03-a-tap-outside-the-sheet-logs-nothing/final.png",
       "doc": "03-a-tap-outside-the-sheet-logs-nothing/README.md",
       "ok": true,
-      "why": "After one tap on the dimmed Home above the open Feed sheet, the sheet closed: Home shows undimmed with Feed, Diaper and Start sleep. The Lamp still reads \"No feeds yet\", and Today shows 0 feeds.",
+      "why": "After one tap on the dimmed Home above the open Feed sheet, the sheet closed: Home shows undimmed with Feed, Diaper and Start sleep. The Lamp still reads \"No feeds yet\" (the screen reader list says \"Last fed, No feeds yet\") and Today shows 0 feeds, so nothing was logged.",
       "steps": [
         {
           "action": "click at 85,553",
           "file": "03-a-tap-outside-the-sheet-logs-nothing/step-01.png"
         },
         {
-          "action": "click at 60,240",
+          "action": "wait 1.5 s",
           "file": "03-a-tap-outside-the-sheet-logs-nothing/step-02.png"
         }
       ]
@@ -137,13 +153,13 @@
       "file": "04-home-rests-a-moment-after-a-feed-is-logg/final.png",
       "doc": "04-home-rests-a-moment-after-a-feed-is-logg/README.md",
       "ok": true,
-      "why": "After Food was logged (Lamp: \"just now\", \"3:17 PM · Food\") and the sheet had just closed, tapping Feed at once opened nothing, neither right after nor over the next three 0.3 s steps. Tapping Feed again about a second later opened the sheet, which now shows \"Feed 3:17 PM\" with Breast, Bottle, Food and Just the time.",
+      "why": "After a feed was logged with Food (Home reads \"Last fed just now, 5:06 PM · Food\"), tapping Feed at once after the sheet closed opened nothing, and no sheet appeared over the next three 0.3 s steps. Tapping Feed again about a second later opened the Feed sheet, now showing \"Feed 5:06 PM\" with Breast, Bottle, Food and Just the time.",
       "data": [
-        "a feed logged with Food at 3:17 PM, through the Feed sheet"
+        "a feed logged with Food at 5:06 PM, on the phone with its clock stepped 0.3 s at a time"
       ],
       "steps": [
         {
-          "action": "click at 710,712",
+          "action": "click at 85,553",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-01.png"
         },
         {
@@ -151,7 +167,7 @@
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-02.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "click at 710,712",
           "file": "04-home-rests-a-moment-after-a-feed-is-logg/step-03.png"
         },
         {
