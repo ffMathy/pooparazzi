@@ -1,6 +1,6 @@
 # Settings · back returns to home
 
-✅ **Holds.** After tapping Back once in Settings (opened from Home), Home shows again: the "Baby" title with the History, Statistics and Settings icons, "Last fed – No feeds yet", the Today counts, and the Feed, Diaper and Start sleep buttons. The screen reader list also reads only Home's items, with nothing of Settings left.
+✅ **Holds.** After one tap on Back in Settings (opened from Home), Settings faded out and Home shows again: the "Baby" title with the History, Statistics and Settings icons, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. The Settings title and Back button are gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Home shows again
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,9 +36,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: wait 1.5 s<br>
    <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
-6. after: click at 26,27<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 26,27">
+6. 👁 watched, 0.6 s after click at 26,27<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click at 26,27">
 
-**The screen it ended on**, after: wait 1.5 s
+7. 👁 watched, 1.1 s after click at 26,27<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click at 26,27">
+
+8. 👁 watched, 1.7 s after click at 26,27<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.7 s after click at 26,27">
+
+9. 👁 watched, 2.2 s after click at 26,27<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.2 s after click at 26,27">
+
+**The screen it ended on**, after: click at 26,27
 
 <img src="final.png" width="512" alt="back returns to home: the final screen">
