@@ -1,6 +1,6 @@
 # WatchFeed · logging food on the watch
 
-✅ **Holds.** After tapping Food, Logged read "Food at 1:34 AM", the time of the Feed tap, with an Undo button. Once Logged closed, Main at 1:35 shows the Feed row as "1m", spoken "Feed. Last feed, food, 1 minute ago, at 1:34 AM".
+✅ **Holds.** After tapping Food, Logged read "Food at 5:53 AM" (the time of the Feed tap) with an Undo button. Once it closed by itself, Main's Feed row reads "just now" with the clock still at 5:53, and the screen reader speaks "Feed. Last feed, food, just now, at 5:53 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ And once Logged has closed, the Feed row reads how long since the feed in clock 
 
 **Test data**
 
-- a new watch with nothing logged (New watch)
-- a food feed logged on the watch at 1:34 AM
+- a fresh watch (New watch) with no earlier logs
+- a food feed logged on the watch at 5:53 AM
 
-**Steps** (16)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -67,9 +67,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 15. 👁 watched, 7.8 s after click at 227,484<br>
    <img src="step-15.png" width="512" alt="step 15: 👁 watched, 7.8 s after click at 227,484">
-
-16. 👁 watched, 8.5 s after click at 227,484<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 8.5 s after click at 227,484">
 
 **The screen it ended on**, after: click at 227,271
 

@@ -588,7 +588,7 @@
       ]
     },
     "WatchFeed": {
-      "key": "b4f65ea1eb1b77ee4167827cdbf181810ab51e1c09c5c294b6bed77c501bdb47",
+      "key": "9a8aa05e6492fce3fa09c03bcc3176a694d1cc801a007d8684065e47c4656712",
       "tests": [
         "the feed type screen",
         "logging food on the watch",
@@ -645,7 +645,7 @@
       ]
     },
     "WatchSleep": {
-      "key": "557503e754fc097108ba8814028b863bb0ee74772cf9c9ebfb661daf2110e904",
+      "key": "ee2bf481763596c7b23fa47239565e53bf98b09057c0115e229c66a469532af8",
       "tests": [
         "starting a sleep on the watch",
         "a second tap within two seconds changes nothing on the watch",
@@ -665,7 +665,7 @@
       ]
     },
     "WatchTime": {
-      "key": "a89b37c873f4a2076013fde8301e4ae824442ef089f5ec60958d894fb930bedc",
+      "key": "d75598e16ed1b7d2d77c659ac1012922bf5f7bf97233e019ac8ab58f3db274c2",
       "tests": [
         "moving a feed's time",
         "moving a feed's time back ten minutes",
