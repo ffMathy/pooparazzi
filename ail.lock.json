@@ -112,7 +112,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "7283fdfe69d2f049438c5b1fb34be487ddbe116592257826a7342c2bda98b058",
+      "key": "b83e3dc5387001ba37cfa1548f4b2d0b58c3611ebc4dc28ca8790ea93ee846ee",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -480,7 +480,7 @@
       ]
     },
     "StatisticsChart": {
-      "key": "3749f8dd6afe0718ea6576ab045a2a1d7c4070b9f00450d6dd1b0ca9ae7ddb9c",
+      "key": "4469570488d6774b0f7051bd4c625be631c4859cf6c53857ee2f10afc2f0ecd5",
       "tests": [
         "the open row's chart",
         "pressing a bar shows its day, value and kinds",
@@ -490,7 +490,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "c7f5860c811bc8fc389f5e91eb3a846caa9ffa58a1e66ec93538eae5b051fe29",
+      "key": "fe247242dc1fc36f5b107c8cda8a90c7b745921a0f9d15cb0bf965530c3cb78d",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",

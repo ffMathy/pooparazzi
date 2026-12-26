@@ -1,6 +1,6 @@
 # StatisticsScreen · averages per day over the last 30 days
 
-✅ **Holds.** With the four days logged, Statistics showed the range "Last 30 days", spoken with 26 November to 25 December and "3 of 30 days logged". Feeds read "2.0", Pee "1.0", Poop "0.3" and Sleep "1h 30m", with the spoken lines for Feeds, Pee and Poop in the form "Feeds. Last 30 days: 2.0 a day." and Sleep spoken "Sleep. Last 30 days: 1 hour 30 minutes a day.". The footnote begins "Averages count whole days up to yesterday."
+✅ **Holds.** The range reads "Last 30 days" with 26 Nov – 25 Dec and "3 of 30 days logged", and was spoken with them. Feeds reads 2.0, Pee 1.0, Poop 0.3 and Sleep 1h 30m. They are spoken in the form "Feeds. Last 30 days: 2.0 a day.", through to "Sleep. Last 30 days: 1 hour 30 minutes a day." The footnote begins "Averages count whole days up to yesterday."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,11 +18,10 @@ And the footnote begins "Averages count whole days up to yesterday."
 **Test data**
 
 - typed “feed 4d 08:00; bottle 4d 11:00; pee+poo…”
-- on each of the last four days (22 to 25 Dec, now Sat 26 Dec 10:44): a feed at 08:00, a bottle at 11:00 and a sleep from 12:00 to 13:30
-- a pee + poop diaper at 09:00 four and two days ago
-- a pee diaper at 09:00 three days ago and one day ago
+- On each of 22, 23, 24 and 25 Dec (now Sat 26 Dec): a feed at 8:00 AM, a bottle at 11:00 AM, a pee diaper at 9:00 AM and a sleep from 12:00 PM to 1:30 PM
+- The 9:00 AM diapers four and two days ago (22 and 24 Dec) were pee and poop
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,9 +43,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: wait 2 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
 
-7. after: scroll down at 160,500<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,500">
-
-**The screen it ended on**, after: scroll down at 640,120
+**The screen it ended on**, after: scroll down at 630,130
 
 <img src="final.png" width="512" alt="averages per day over the last 30 days: the final screen">

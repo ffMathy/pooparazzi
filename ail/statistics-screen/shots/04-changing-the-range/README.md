@@ -1,6 +1,6 @@
 # StatisticsScreen · changing the range
 
-✅ **Holds.** The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and "Choose dates…". After tapping Last 7 days the chip read "Last 7 days", spoken "19 December to 25 December, 3 of 7 days logged". With All days chosen, it is spoken "All days, 23 December to 25 December": the first counted day (the first logged day, 22 December, is left out) and yesterday, with no days-logged count.
+✅ **Holds.** The range menu offered Last 7 days, Last 30 days, Last 90 days, All days and "Choose dates…". After tapping Last 7 days the range read "Last 7 days", spoken "Last 7 days, 19 December to 25 December, 3 of 7 days logged". All days is now spoken "All days, 23 December to 25 December": the first counted day (22 December, the first logged day, is left out) and yesterday (today is Sat 26 December), with no days-logged count.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And All days is spoken with the first counted day and yesterday, and no days-log
 **Test data**
 
 - typed “feed 4d 08:00; pee+poop 4d 09:00; bottl…”
-- on each of the last four days (22 to 25 December): a feed at 8:00 AM, a pee diaper at 9:00 AM (with poop too four and two days ago), a bottle at 11:00 AM and a sleep from 12:00 PM to 1:30 PM
+- Four days logged, 22 to 25 December: each with a feed at 8:00 AM, a pee diaper at 9:00 AM (with poop too four and two days ago), a bottle at 11:00 AM and a sleep from 12:00 PM to 1:30 PM
 
 **Steps** (9)
 
@@ -33,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. 👁 watched, 3.2 s after click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 3.2 s after click at 359,712">
 
-4. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 359,712">
+4. 👁 watched, 6.2 s after click at 359,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.2 s after click at 359,712">
 
 5. 👁 watched, click at 247,27<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, click at 247,27">
