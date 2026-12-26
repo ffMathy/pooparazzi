@@ -17,7 +17,8 @@ Then the pill reads "Add birth date" again
 
 **Test data**
 
-- one baby, Noa, given the birth date Dec 26, 2026 (today), then removed again
+- one baby, Noa, without a birth date
+- birth date Dec 26, 2026 (today) given to Noa, then removed
 
 **Steps** (5)
 

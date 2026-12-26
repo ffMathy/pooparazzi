@@ -1,6 +1,6 @@
 # Babies · one baby has no remove button
 
-✅ **Holds.** Settings with one baby (Noa) shows the section heading "Baby", one Name field, "Add birth date" and "Add a baby", and no remove button on screen or in the screen reader list. Under them are "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and "Names and birth dates stay on this phone and your watch."
+✅ **Holds.** Settings with one baby (Noa) shows the section heading "Baby", a single Name field with no remove button (the screen reader list goes from "Name, Noa · text field" straight to "Add birth date · button" and "Add a baby · button"), and under them "The birth date is optional, but it improves the predictions and estimates: they then follow the baby's age." and "Names and birth dates stay on this phone and your watch."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And under them "The birth date is optional, but it improves the predictions and 
 
 **Test data**
 
-- one baby named Noa without a birth date, left from the earlier naming scenario
+- one baby named Noa, without a birth date, left from an earlier scenario
 
 **Steps** (2)
 

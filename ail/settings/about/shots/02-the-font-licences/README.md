@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 150,530<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 150,530">
+2. after: click at 150,531<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 150,531">
 
 3. after: wait 1.5 s<br>
    <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
