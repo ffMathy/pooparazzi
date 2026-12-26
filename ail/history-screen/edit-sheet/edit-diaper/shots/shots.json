@@ -7,14 +7,14 @@
       "file": "01-a-pee-diaper-s-sheet/final.png",
       "doc": "01-a-pee-diaper-s-sheet/README.md",
       "ok": true,
-      "why": "Tapping the Pee 9:00 AM row on yesterday (Fri 25 Dec) opened a sheet titled \"Edit diaper\" with one Time block reading \"Yesterday\" and \"9:00 AM\", and the Pee (ticked) and Poop (unticked) tiles below it.",
+      "why": "Tapping the Pee row on yesterday opened a sheet titled \"Edit diaper\" with one Time block, its day reading \"Yesterday\" and its time \"9:00 AM\", and the Pee (ticked) and Poop (unticked) tiles below it.",
       "data": [
         "typed “pee 1d 09:00”",
-        "a pee diaper logged yesterday, Fri 25 Dec, at 9:00 AM (phone's time now Sat 26 Dec 05:10, US region)"
+        "a pee diaper logged yesterday (Fri 25 Dec) at 9:00 AM, on a freshly installed US phone where now is Sat 26 Dec 10:39"
       ],
       "steps": [
         {
-          "action": "type “pee 1d 09:00” at 600,489",
+          "action": "type “pee 1d 09:00” at 630,490",
           "file": "01-a-pee-diaper-s-sheet/step-01.png"
         },
         {
@@ -45,21 +45,25 @@
           "watched": true
         },
         {
-          "action": "click at 36,78",
+          "action": "wait 1.5 s",
           "file": "01-a-pee-diaper-s-sheet/step-08.png"
         },
         {
-          "action": "click at 158,298",
+          "action": "click at 36,78",
           "file": "01-a-pee-diaper-s-sheet/step-09.png"
         },
         {
-          "action": "1.1 s after click at 158,298",
-          "file": "01-a-pee-diaper-s-sheet/step-10.png",
+          "action": "click at 160,298",
+          "file": "01-a-pee-diaper-s-sheet/step-10.png"
+        },
+        {
+          "action": "1.1 s after click at 160,298",
+          "file": "01-a-pee-diaper-s-sheet/step-11.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 158,298",
-          "file": "01-a-pee-diaper-s-sheet/step-11.png",
+          "action": "2.1 s after click at 160,298",
+          "file": "01-a-pee-diaper-s-sheet/step-12.png",
           "watched": true
         }
       ]
@@ -70,9 +74,9 @@
       "file": "02-ticking-poop-shows-its-colour-and-textur/final.png",
       "doc": "02-ticking-poop-shows-its-colour-and-textur/README.md",
       "ok": true,
-      "why": "After ticking Poop, the sheet showed \"Colour\" with Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" with Watery, Seedy, Mushy, Formed and Hard. After Save, History for Yesterday · Fri 25 Dec lists \"Pee + poop\" at 9:00 AM.",
+      "why": "After ticking Poop, the sheet showed \"Colour\" with Yellow, Green, Brown, Black, Red and Pale, and \"Texture\" with Watery, Seedy, Mushy, Formed and Hard. After Save, the sheet closed and yesterday (Fri 25 Dec) lists \"Pee + poop\" at 9:00 AM.",
       "data": [
-        "a pee diaper logged yesterday (Fri 25 Dec) at 9:00 AM, edited to pee + poop with no colour or texture picked"
+        "a pee diaper logged yesterday (Fri 25 Dec) at 9:00 AM, changed to Pee + poop in its edit sheet"
       ],
       "steps": [
         {
@@ -82,6 +86,26 @@
         {
           "action": "click at 234,615",
           "file": "02-ticking-poop-shows-its-colour-and-textur/step-02.png"
+        },
+        {
+          "action": "0.6 s after click at 234,615",
+          "file": "02-ticking-poop-shows-its-colour-and-textur/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 234,615",
+          "file": "02-ticking-poop-shows-its-colour-and-textur/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 234,615",
+          "file": "02-ticking-poop-shows-its-colour-and-textur/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 234,615",
+          "file": "02-ticking-poop-shows-its-colour-and-textur/step-06.png",
+          "watched": true
         }
       ]
     },
@@ -91,9 +115,9 @@
       "file": "03-a-diaper-with-nothing-ticked-is-a-plain/final.png",
       "doc": "03-a-diaper-with-nothing-ticked-is-a-plain/README.md",
       "ok": true,
-      "why": "After unticking Pee and tapping Save, the edit sheet closed and History for \"Yesterday · Fri 25 Dec\" lists one row reading \"Diaper\" at \"9:00 AM\", with the day's totals at 0 pee and 0 poop.",
+      "why": "After unticking Pee (Poop was already off) and tapping Save, the edit sheet closed and History on \"Yesterday · Fri 25 Dec\" lists one row, \"Diaper\" at 9:00 AM, with 0 pee and 0 poop.",
       "data": [
-        "a pee diaper logged yesterday (Fri 25 Dec) at 9:00 AM, on a newly installed app in the US region"
+        "a pee diaper logged yesterday (Fri 25 Dec) at 9:00 AM, on a freshly installed US-region app"
       ],
       "steps": [
         {
@@ -101,24 +125,45 @@
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-01.png"
         },
         {
+          "action": "4.2 s after click at 359,712",
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-02.png",
+          "watched": true
+        },
+        {
           "action": "click at 204,27",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-02.png"
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-03.png",
+          "watched": true
         },
         {
           "action": "click at 36,78",
-          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-03.png"
-        },
-        {
-          "action": "click at 160,298",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-04.png"
         },
         {
-          "action": "click at 87,313",
+          "action": "click at 159,298",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-05.png"
         },
         {
-          "action": "click at 234,615",
+          "action": "click at 87,313",
           "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-06.png"
+        },
+        {
+          "action": "click at 234,615",
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-07.png"
+        },
+        {
+          "action": "1.1 s after click at 234,615",
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 234,615",
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 234,615",
+          "file": "03-a-diaper-with-nothing-ticked-is-a-plain/step-10.png",
+          "watched": true
         }
       ]
     }

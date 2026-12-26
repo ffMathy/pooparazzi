@@ -7,10 +7,10 @@
       "file": "01-deleting-from-history-and-undo/final.png",
       "doc": "01-deleting-from-history-and-undo/README.md",
       "ok": true,
-      "why": "After Delete was tapped, the edit sheet closed, the sleep row was gone from History and the note at the bottom read \"Sleep deleted\" with Undo. After tapping Undo, yesterday (Fri 25 Dec) lists \"Sleep · 1h 00m\", 1:00 PM – 2:00 PM, again, and the day's total reads 1h 00m sleep.",
+      "why": "Tapping Delete closed the edit sheet, removed the sleep row from History and showed the note \"Sleep deleted\" with Undo. After tapping Undo, History lists \"Sleep · 1h 00m\", 1:00 PM – 2:00 PM, under Yesterday again, and the day's sleep total reads 1h 00m.",
       "data": [
         "typed “sleep 1d 13:00 to 1d 14:00”",
-        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US phone"
+        "a sleep yesterday (Fri 25 Dec) from 1:00 PM to 2:00 PM, logged on a fresh US install"
       ],
       "steps": [
         {
@@ -18,11 +18,11 @@
           "file": "01-deleting-from-history-and-undo/step-01.png"
         },
         {
-          "action": "click at 957,498",
+          "action": "click at 956,498",
           "file": "01-deleting-from-history-and-undo/step-02.png"
         },
         {
-          "action": "type “sleep 1d 13:00 to 1d 14:00”",
+          "action": "type “sleep 1d 13:00 to 1d 14:00” at 600,489",
           "file": "01-deleting-from-history-and-undo/step-03.png"
         },
         {
@@ -30,80 +30,69 @@
           "file": "01-deleting-from-history-and-undo/step-04.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "01-deleting-from-history-and-undo/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "01-deleting-from-history-and-undo/step-06.png",
-          "watched": true
-        },
-        {
           "action": "click at 204,27",
-          "file": "01-deleting-from-history-and-undo/step-07.png",
-          "watched": true
+          "file": "01-deleting-from-history-and-undo/step-05.png"
         },
         {
-          "action": "click at 36,78",
-          "file": "01-deleting-from-history-and-undo/step-08.png"
+          "action": "click at 36,79",
+          "file": "01-deleting-from-history-and-undo/step-06.png"
         },
         {
-          "action": "click at 160,298",
-          "file": "01-deleting-from-history-and-undo/step-09.png"
+          "action": "click at 159,298",
+          "file": "01-deleting-from-history-and-undo/step-07.png"
         },
         {
           "action": "click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-10.png"
+          "file": "01-deleting-from-history-and-undo/step-08.png"
         },
         {
           "action": "0.6 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-11.png",
+          "file": "01-deleting-from-history-and-undo/step-09.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-12.png",
+          "file": "01-deleting-from-history-and-undo/step-10.png",
           "watched": true
         },
         {
           "action": "1.6 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-13.png",
+          "file": "01-deleting-from-history-and-undo/step-11.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-14.png",
+          "file": "01-deleting-from-history-and-undo/step-12.png",
           "watched": true
         },
         {
           "action": "2.6 s after click at 263,59",
-          "file": "01-deleting-from-history-and-undo/step-15.png",
+          "file": "01-deleting-from-history-and-undo/step-13.png",
           "watched": true
         },
         {
           "action": "click at 266,589",
-          "file": "01-deleting-from-history-and-undo/step-16.png",
+          "file": "01-deleting-from-history-and-undo/step-14.png",
           "watched": true
         },
         {
           "action": "0.6 s after click at 266,589",
-          "file": "01-deleting-from-history-and-undo/step-17.png",
+          "file": "01-deleting-from-history-and-undo/step-15.png",
           "watched": true
         },
         {
           "action": "1.1 s after click at 266,589",
-          "file": "01-deleting-from-history-and-undo/step-18.png",
+          "file": "01-deleting-from-history-and-undo/step-16.png",
           "watched": true
         },
         {
           "action": "1.6 s after click at 266,589",
-          "file": "01-deleting-from-history-and-undo/step-19.png",
+          "file": "01-deleting-from-history-and-undo/step-17.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 266,589",
-          "file": "01-deleting-from-history-and-undo/step-20.png",
+          "file": "01-deleting-from-history-and-undo/step-18.png",
           "watched": true
         }
       ]
@@ -114,18 +103,18 @@
       "file": "02-deleting-from-home-and-undo/final.png",
       "doc": "02-deleting-from-home-and-undo/README.md",
       "ok": true,
-      "why": "After Delete the receipt read \"Feed deleted\" with Undo and Done, no nudges and no Edit, and the Lamp read \"No feeds yet\". After tapping Undo the notice \"Undone\" showed (gone again by 2.5 s) and the Lamp counts from the 4:58 AM feed again: \"Last fed 16 m, 4:58 AM\".",
+      "why": "After Delete, the receipt read \"Feed deleted\" with Undo and Done, with no nudges and no Edit, and the Lamp read \"No feeds yet\". After tapping Undo, the notice \"Undone\" showed for about two seconds and the Lamp read \"Last fed 15m, 10:27 AM\" again.",
       "data": [
         "typed “feed 15m”",
-        "a feed logged 15 minutes ago (4:58 AM) with Just the time, on a fresh US install"
+        "a feed logged 15 minutes ago (10:27 AM) with just the time, on a fresh US install"
       ],
       "steps": [
         {
-          "action": "type “feed 15m” at 600,489",
+          "action": "type “feed 15m” at 630,490",
           "file": "02-deleting-from-home-and-undo/step-01.png"
         },
         {
-          "action": "click at 956,497",
+          "action": "click at 956,498",
           "file": "02-deleting-from-home-and-undo/step-02.png"
         },
         {
@@ -142,12 +131,12 @@
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
+          "action": "6.1 s after click at 359,712",
           "file": "02-deleting-from-home-and-undo/step-06.png",
           "watched": true
         },
         {
-          "action": "click at 160,182",
+          "action": "click at 161,183",
           "file": "02-deleting-from-home-and-undo/step-07.png",
           "watched": true
         },
@@ -213,13 +202,13 @@
       "file": "03-done-keeps-the-delete/final.png",
       "doc": "03-done-keeps-the-delete/README.md",
       "ok": true,
-      "why": "After tapping Done, the \"Feed deleted\" receipt is closed (Home shows with no sheet over it) and the Lamp still reads \"No feeds yet\"; Today shows 0 feeds.",
+      "why": "After tapping Done on the \"Feed deleted\" receipt, the receipt sheet is closed (Home shows Feed, Diaper and Start sleep with nothing over them) and the Lamp still reads \"No feeds yet\", with Today at 0 feeds.",
       "data": [
-        "a feed logged 15 minutes ago with Just the time (Sat 26 Dec 04:58), deleted from the Lamp's edit sheet"
+        "a feed logged 15 minutes ago (Sat 26 Dec 10:27, just the time), then deleted from the Lamp's edit sheet"
       ],
       "steps": [
         {
-          "action": "click at 162,184",
+          "action": "click at 161,183",
           "file": "03-done-keeps-the-delete/step-01.png"
         },
         {
@@ -227,7 +216,7 @@
           "file": "03-done-keeps-the-delete/step-02.png"
         },
         {
-          "action": "click at 234,648",
+          "action": "wait 1.5 s",
           "file": "03-done-keeps-the-delete/step-03.png"
         }
       ]

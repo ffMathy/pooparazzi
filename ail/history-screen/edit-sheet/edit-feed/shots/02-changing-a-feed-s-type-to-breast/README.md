@@ -1,6 +1,6 @@
 # EditFeed · changing a feed's type to breast
 
-✅ **Holds.** After tapping Breast, ticking Left and tapping Save, the sheet closed and History for "Yesterday · Fri 25 Dec" lists one entry, "Breast · Left" at 11:00 AM, with the day's count at 1 feed.
+✅ **Holds.** After tapping Breast, ticking Left and tapping Save, the sheet closed and History for "Yesterday · Fri 25 Dec" lists one row, "Breast · Left" at 11:00 AM, in place of the Bottle feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then yesterday lists "Breast · Left" at 11:00 AM
 
 **Test data**
 
-- a Bottle feed logged yesterday (Fri 25 Dec) at 11:00 AM, through the log box: bottle 1d 11:00
+- a Bottle feed yesterday (Fri 25 Dec) at 11:00 AM, logged with "bottle 1d 11:00"
 
 **Steps** (3)
 
@@ -30,6 +30,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 87,428<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 87,428">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="changing a feed's type to breast: the final screen">
