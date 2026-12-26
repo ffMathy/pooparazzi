@@ -1,6 +1,6 @@
 # EditDiaper · a diaper with nothing ticked is a plain change
 
-✅ **Holds.** After unticking Pee and tapping Save, the sheet closed and History on "Yesterday · Thu 24 Dec" lists a single row reading "Diaper" with "9:00 AM"; the totals show 0 pee and 0 poop.
+✅ **Holds.** After unticking Pee (Poop also off) and tapping Save, the sheet closed and History for "Yesterday · Fri 25 Dec" lists one row reading "Diaper" at "9:00 AM", with 0 pee and 0 poop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then yesterday lists "Diaper" at 9:00 AM
 
 **Test data**
 
-- a pee diaper logged yesterday (Thu 24 Dec) at 9:00 AM, on a freshly installed US phone
+- a pee diaper logged yesterday (Fri 25 Dec) at 9:00 AM, on a freshly installed US phone
 
 **Steps** (6)
 
@@ -27,18 +27,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 359,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
 
-3. after: click at 204,26<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 204,26">
+3. after: click at 204,27<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 204,27">
 
-4. after: click at 36,78<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 36,78">
+4. after: click at 36,79<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 36,79">
 
-5. after: click at 159,298<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,298">
+5. after: click at 160,298<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 160,298">
 
 6. after: click at 87,313<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 87,313">
 
-**The screen it ended on**, after: click at 233,615
+**The screen it ended on**, after: click at 234,615
 
 <img src="final.png" width="512" alt="a diaper with nothing ticked is a plain change: the final screen">
