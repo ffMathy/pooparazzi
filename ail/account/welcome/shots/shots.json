@@ -7,13 +7,13 @@
       "file": "01-the-welcome-on-a-first-run-with-backup/final.png",
       "doc": "01-the-welcome-on-a-first-run-with-backup/README.md",
       "ok": true,
-      "why": "After a fresh install of the build with a backup, the app opened on the Welcome: \"No account needed\" over \"Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later.\" The first card \"Only on this phone\" says the log is lost if the phone is lost or reset, that you can switch to cloud backup at any time in Settings › Account, and offers \"Continue without an account\". The second card \"Back up to the cloud\" offers \"Continue with Google\", then \"or use email\" with an Email field and \"Email me a sign-in link\", and ends with \"By continuing you agree to the privacy policy.\"",
+      "why": "On a new install with + backup on, the app opened on the Welcome: \"No account needed\" over \"Pooparazzi works fully without an account. Choose where your log is kept. You can change your mind later.\" The first card, \"Only on this phone\", says \"If the phone is lost or reset, the log is lost with it.\" and \"You can switch to cloud backup at any time in Settings › Account.\", and offers \"Continue without an account\". The second card, \"Back up to the cloud\", offers \"Continue with Google\", then \"or use email\" with an Email field and \"Email me a sign-in link\", and ends with \"By continuing you agree to the privacy policy.\"",
       "data": [
-        "a new US install of the build with a backup, on emptied Firebase emulators, nobody signed in"
+        "a new US install of the build with a backup, nobody signed in and no logs"
       ],
       "steps": [
         {
-          "action": "click at 604,712",
+          "action": "click at 605,712",
           "file": "01-the-welcome-on-a-first-run-with-backup/step-01.png"
         },
         {
@@ -53,9 +53,9 @@
       "file": "02-continuing-without-an-account/final.png",
       "doc": "02-continuing-without-an-account/README.md",
       "ok": true,
-      "why": "After tapping \"Continue without an account\" on the Welcome, Your baby followed with the hint \"Names and birth dates stay on this phone and your watch.\" After the rest of the first run (Skip for now, tour skipped) Home was shown, and Settings › Account now reads \"Not signed in\" (\"Your log is only on this phone. Sign in to back it up.\").",
+      "why": "After tapping \"Continue without an account\" on the Welcome, Your baby followed with the hint \"Names and birth dates stay on this phone and your watch.\" After finishing the first run (Skip for now, then skipping the tour) Home appeared, and Settings › Account now reads \"Not signed in\" (\"Your log is only on this phone. Sign in to back it up.\").",
       "data": [
-        "a new US install of the build with a backup, nobody signed in, no baby details entered (Skip for now)"
+        "a new install (New: US) of the build with a backup, nobody signed in, no baby name or birth date entered"
       ],
       "steps": [
         {
@@ -71,7 +71,7 @@
           "file": "02-continuing-without-an-account/step-03.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 289,27",
           "file": "02-continuing-without-an-account/step-04.png"
         },
         {
@@ -86,11 +86,11 @@
       "file": "03-signing-in-on-the-welcome/final.png",
       "doc": "03-signing-in-on-the-welcome/README.md",
       "ok": true,
-      "why": "After \"Email me a sign-in link\" the second card read \"Check your email\"; opening the link from Mail brought the consent \"Back up to Google Firebase?\"; after \"I agree\" the screen \"Your baby\" follows, its hint reading \"Names and birth dates are shared with your family and kept in your backup.\"",
+      "why": "After tapping \"Email me a sign-in link\" the second card read \"Check your email\" until the link was opened from Mail; then the consent asked \"Back up to Google Firebase?\". After \"I agree\", the screen shows \"Your baby\" with the hint \"Names and birth dates are shared with your family and kept in your backup.\"",
       "data": [
         "typed “parent@example.com”",
-        "a fresh US install of the build with a backup, nobody signed in",
-        "an account for parent@example.com, signed in through the emailed link on the Firebase emulators"
+        "a fresh US install of the build with a backup, on emptied Firebase emulators",
+        "an account for parent@example.com, signed in through the emailed link, with backup consent given"
       ],
       "steps": [
         {
@@ -127,7 +127,7 @@
           "watched": true
         },
         {
-          "action": "click at 161,712",
+          "action": "click at 160,712",
           "file": "03-signing-in-on-the-welcome/step-08.png",
           "watched": true
         },
@@ -193,11 +193,6 @@
         {
           "action": "4.1 s after click at 159,554",
           "file": "03-signing-in-on-the-welcome/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,554",
-          "file": "03-signing-in-on-the-welcome/step-22.png",
           "watched": true
         }
       ]

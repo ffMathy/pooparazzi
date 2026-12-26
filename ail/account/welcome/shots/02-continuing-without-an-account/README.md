@@ -1,6 +1,6 @@
 # Welcome · continuing without an account
 
-✅ **Holds.** After tapping "Continue without an account" on the Welcome, Your baby followed with the hint "Names and birth dates stay on this phone and your watch." After the rest of the first run (Skip for now, tour skipped) Home was shown, and Settings › Account now reads "Not signed in" ("Your log is only on this phone. Sign in to back it up.").
+✅ **Holds.** After tapping "Continue without an account" on the Welcome, Your baby followed with the hint "Names and birth dates stay on this phone and your watch." After finishing the first run (Skip for now, then skipping the tour) Home appeared, and Settings › Account now reads "Not signed in" ("Your log is only on this phone. Sign in to back it up.").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And after the first run, Home, with Settings › Account reading "Not signed in"
 
 **Test data**
 
-- a new US install of the build with a backup, nobody signed in, no baby details entered (Skip for now)
+- a new install (New: US) of the build with a backup, nobody signed in, no baby name or birth date entered
 
 **Steps** (5)
 
@@ -34,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 289,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
 **The screen it ended on**, after: wait 1.5 s
 
