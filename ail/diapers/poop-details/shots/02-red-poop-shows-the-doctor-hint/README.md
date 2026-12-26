@@ -1,6 +1,6 @@
 # PoopDetails · red poop shows the doctor hint
 
-✅ **Holds.** With Poop ticked, picking Red made the sheet read "Pale, red or black poop can be a reason to call your doctor or health visitor." After a second tap on Red, the Red chip is unpicked (outline only, no check) and the hint is gone from the sheet.
+✅ **Holds.** With Poop ticked, picking Red showed "Pale, red or black poop can be a reason to call your doctor or health visitor." under the colour chips. A second tap on Red cleared it: Red is now an unfilled chip with no check, and the hint is gone, with Texture directly below the colours.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And a second tap on Red clears it, and the hint is gone
 
 **Test data**
 
-- an unsaved diaper change with Poop ticked, Red picked and then cleared
+- an unsaved Diaper sheet at 4:22 AM with Poop ticked, and Red picked then cleared
 
 **Steps** (2)
 
