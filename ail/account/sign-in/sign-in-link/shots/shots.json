@@ -7,322 +7,56 @@
       "file": "01-the-link-in-the-email-signs-in/final.png",
       "doc": "01-the-link-in-the-email-signs-in/README.md",
       "ok": true,
-      "why": "From Settings › Account reading \"Check your email\" for parent@example.com, tapping the link in Mail opened the consent \"Back up to Google Firebase?\" for parent@example.com. After \"I agree\", Home showed with its cloud icon spoken \"Backed up · 5:05 PM\" (the time of the backup, in the US phone's format), and Settings › Account's row now reads \"parent@example.com\" over \"Backed up · 5:05 PM\".",
+      "why": "Opening the emailed link on this phone showed the consent \"Back up to Google Firebase?\" for parent@example.com. After \"I agree\" (then skipping Your baby and the intro tour, which follow a sign-in from the Welcome), Home's cloud icon was spoken \"Backed up · 2:47 AM\", and Settings › Account's row now reads \"parent@example.com\" over \"Backed up · 2:47 AM\", the time of the backup in the US phone's 12-hour format.",
       "data": [
         "typed “parent@example.com”",
-        "a fresh US install with backup on, past the Welcome without an account, with no baby added",
-        "a sign-in link sent to parent@example.com from Settings › Account and opened from the phone's Mail"
+        "a fresh US install with backup on the emptied Firebase emulators",
+        "a sign-in link requested from the Welcome for parent@example.com and opened from Mail on the same phone"
       ],
       "steps": [
         {
-          "action": "click at 605,712",
+          "action": "click at 359,712",
           "file": "01-the-link-in-the-email-signs-in/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "type “parent@example.com” at 159,588",
           "file": "01-the-link-in-the-email-signs-in/step-02.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "type “parent@example.com” at 159,588",
-          "file": "01-the-link-in-the-email-signs-in/step-04.png",
-          "watched": true
-        },
-        {
           "action": "click at 159,643",
+          "file": "01-the-link-in-the-email-signs-in/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-link-in-the-email-signs-in/step-04.png"
+        },
+        {
+          "action": "click at 136,390",
           "file": "01-the-link-in-the-email-signs-in/step-05.png"
         },
         {
-          "action": "1.1 s after click at 159,643",
-          "file": "01-the-link-in-the-email-signs-in/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,643",
-          "file": "01-the-link-in-the-email-signs-in/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,643",
-          "file": "01-the-link-in-the-email-signs-in/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-14.png",
-          "watched": true
-        },
-        {
           "action": "click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-19.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-06.png"
         },
         {
           "action": "click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "click at 359,712",
-          "file": "01-the-link-in-the-email-signs-in/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,337",
-          "file": "01-the-link-in-the-email-signs-in/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,337",
-          "file": "01-the-link-in-the-email-signs-in/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,337",
-          "file": "01-the-link-in-the-email-signs-in/step-29.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-07.png"
         },
         {
           "action": "click at 159,429",
-          "file": "01-the-link-in-the-email-signs-in/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,429",
-          "file": "01-the-link-in-the-email-signs-in/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,429",
-          "file": "01-the-link-in-the-email-signs-in/step-32.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-08.png"
         },
         {
           "action": "click at 288,23",
-          "file": "01-the-link-in-the-email-signs-in/step-33.png",
-          "watched": true
+          "file": "01-the-link-in-the-email-signs-in/step-09.png"
         },
         {
-          "action": "1.1 s after click at 288,23",
-          "file": "01-the-link-in-the-email-signs-in/step-34.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "01-the-link-in-the-email-signs-in/step-10.png"
         },
         {
-          "action": "2.1 s after click at 288,23",
-          "file": "01-the-link-in-the-email-signs-in/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click at 289,26",
-          "file": "01-the-link-in-the-email-signs-in/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,26",
-          "file": "01-the-link-in-the-email-signs-in/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,124",
-          "file": "01-the-link-in-the-email-signs-in/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,124",
-          "file": "01-the-link-in-the-email-signs-in/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "type “parent@example.com” at 159,331",
-          "file": "01-the-link-in-the-email-signs-in/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-41.png"
-        },
-        {
-          "action": "1.1 s after click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,386",
-          "file": "01-the-link-in-the-email-signs-in/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "01-the-link-in-the-email-signs-in/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-48.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "01-the-link-in-the-email-signs-in/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,118",
-          "file": "01-the-link-in-the-email-signs-in/step-54.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-55.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-57.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after click at 159,554",
-          "file": "01-the-link-in-the-email-signs-in/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "click at 289,26",
-          "file": "01-the-link-in-the-email-signs-in/step-61.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,26",
-          "file": "01-the-link-in-the-email-signs-in/step-62.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 289,26",
-          "file": "01-the-link-in-the-email-signs-in/step-63.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-the-link-in-the-email-signs-in/step-11.png"
         }
       ]
     },
@@ -332,11 +66,11 @@
       "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/final.png",
       "doc": "02-a-link-opened-on-a-phone-that-didn-t-ask/README.md",
       "ok": true,
-      "why": "On a new install showing the Welcome, opening the link another phone asked for showed the card \"To finish signing in, enter the email address the link was sent to.\" with the Email field and \"Sign in\". After typing parent@example.com and tapping \"Sign in\", the screen now asks \"Back up to Google Firebase?\" and says \"You're signed in as parent@example.com. Nothing has been uploaded yet.\"",
+      "why": "On a new install showing the Welcome, opening the link another phone asked for showed the card \"To finish signing in, enter the email address the link was sent to.\" with the Email field and \"Sign in\". After typing parent@example.com and tapping \"Sign in\", the consent asks \"Back up to Google Firebase?\" and says \"You're signed in as parent@example.com.\"",
       "data": [
         "typed “parent@example.com”",
-        "a new install (US region, build with backup) showing the Welcome",
-        "a sign-in link to parent@example.com asked for by another phone, from the Mail screen"
+        "a new US install with backup on, on the emptied Firebase emulators",
+        "a sign-in link to parent@example.com asked for by another phone (from Mail's \"Ask for a sign-in link there\")"
       ],
       "steps": [
         {
@@ -344,7 +78,7 @@
           "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-01.png"
         },
         {
-          "action": "click at 160,712",
+          "action": "click at 161,712",
           "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-02.png"
         },
         {
@@ -366,26 +100,6 @@
         {
           "action": "click at 159,602",
           "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-07.png"
-        },
-        {
-          "action": "1.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 159,602",
-          "file": "02-a-link-opened-on-a-phone-that-didn-t-ask/step-11.png",
-          "watched": true
         }
       ]
     },
@@ -395,12 +109,12 @@
       "file": "03-a-link-that-was-used/final.png",
       "doc": "03-a-link-that-was-used/README.md",
       "ok": true,
-      "why": "After signing in with the emailed link and signing out, opening the same link again showed the Account screen asking \"To finish signing in, enter the email address the link was sent to.\" After typing parent@example.com and tapping \"Sign in\", it says \"That link has expired or was already used. Send a new one.\" under the Email field.",
+      "why": "After signing in with the link and signing out, reopening the same link showed the Account screen asking \"To finish signing in, enter the email address the link was sent to.\" After typing parent@example.com and tapping \"Sign in\", it says \"That link has expired or was already used. Send a new one.\" under the Email field.",
       "data": [
         "typed “parent@example.com”",
-        "a new US install with backup on the Firebase emulators",
-        "an account for parent@example.com, signed in with the emailed link, then signed out",
-        "the same sign-in link in Mail, opened a second time after signing out"
+        "a new install (US, with backup) that asked for a sign-in link to parent@example.com",
+        "an account for parent@example.com, signed in with that link, consent agreed, then signed out",
+        "the same, already used link opened again from Mail"
       ],
       "steps": [
         {
@@ -408,204 +122,203 @@
           "file": "03-a-link-that-was-used/step-01.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "3.6 s after click at 359,712",
           "file": "03-a-link-that-was-used/step-02.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "type “parent@example.com” at 159,588",
           "file": "03-a-link-that-was-used/step-03.png",
           "watched": true
         },
         {
-          "action": "type “parent@example.com” at 159,588",
-          "file": "03-a-link-that-was-used/step-04.png",
+          "action": "click at 159,643",
+          "file": "03-a-link-that-was-used/step-04.png"
+        },
+        {
+          "action": "2.1 s after click at 159,643",
+          "file": "03-a-link-that-was-used/step-05.png",
           "watched": true
         },
         {
-          "action": "click at 159,643",
-          "file": "03-a-link-that-was-used/step-05.png"
-        },
-        {
-          "action": "1.1 s after click at 159,643",
+          "action": "click at 160,712",
           "file": "03-a-link-that-was-used/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,643",
+          "action": "1.1 s after click at 160,712",
           "file": "03-a-link-that-was-used/step-07.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 159,643",
+          "action": "2.1 s after click at 160,712",
           "file": "03-a-link-that-was-used/step-08.png",
           "watched": true
         },
         {
-          "action": "click at 160,712",
-          "file": "03-a-link-that-was-used/step-09.png",
-          "watched": true
+          "action": "click at 136,390",
+          "file": "03-a-link-that-was-used/step-09.png"
         },
         {
-          "action": "1.1 s after click at 160,712",
+          "action": "1.1 s after click at 136,390",
           "file": "03-a-link-that-was-used/step-10.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,712",
+          "action": "click at 159,118",
           "file": "03-a-link-that-was-used/step-11.png",
           "watched": true
         },
         {
-          "action": "click at 136,390",
-          "file": "03-a-link-that-was-used/step-12.png"
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "03-a-link-that-was-used/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,118",
-          "file": "03-a-link-that-was-used/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 159,118",
-          "file": "03-a-link-that-was-used/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,118",
-          "file": "03-a-link-that-was-used/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 159,118",
-          "file": "03-a-link-that-was-used/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,554",
-          "file": "03-a-link-that-was-used/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 159,554",
-          "file": "03-a-link-that-was-used/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,554",
-          "file": "03-a-link-that-was-used/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 159,554",
-          "file": "03-a-link-that-was-used/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,429",
-          "file": "03-a-link-that-was-used/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 159,429",
-          "file": "03-a-link-that-was-used/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click at 288,23",
-          "file": "03-a-link-that-was-used/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 288,23",
-          "file": "03-a-link-that-was-used/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "click at 289,27",
-          "file": "03-a-link-that-was-used/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "03-a-link-that-was-used/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,116",
-          "file": "03-a-link-that-was-used/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,116",
-          "file": "03-a-link-that-was-used/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,229",
-          "file": "03-a-link-that-was-used/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,229",
-          "file": "03-a-link-that-was-used/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "03-a-link-that-was-used/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "03-a-link-that-was-used/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "click at 136,390",
-          "file": "03-a-link-that-was-used/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 136,390",
-          "file": "03-a-link-that-was-used/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,118",
-          "file": "03-a-link-that-was-used/step-36.png",
-          "watched": true
-        },
-        {
           "action": "1.1 s after click at 159,118",
-          "file": "03-a-link-that-was-used/step-37.png",
+          "file": "03-a-link-that-was-used/step-12.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 159,118",
-          "file": "03-a-link-that-was-used/step-38.png",
+          "file": "03-a-link-that-was-used/step-13.png",
           "watched": true
         },
         {
           "action": "3.1 s after click at 159,118",
-          "file": "03-a-link-that-was-used/step-39.png",
+          "file": "03-a-link-that-was-used/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,554",
+          "file": "03-a-link-that-was-used/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,554",
+          "file": "03-a-link-that-was-used/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,554",
+          "file": "03-a-link-that-was-used/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,554",
+          "file": "03-a-link-that-was-used/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,429",
+          "file": "03-a-link-that-was-used/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,429",
+          "file": "03-a-link-that-was-used/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,429",
+          "file": "03-a-link-that-was-used/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "03-a-link-that-was-used/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click at 288,23",
+          "file": "03-a-link-that-was-used/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-a-link-that-was-used/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 289,27",
+          "file": "03-a-link-that-was-used/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,116",
+          "file": "03-a-link-that-was-used/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,116",
+          "file": "03-a-link-that-was-used/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,229",
+          "file": "03-a-link-that-was-used/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,229",
+          "file": "03-a-link-that-was-used/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "03-a-link-that-was-used/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "03-a-link-that-was-used/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "03-a-link-that-was-used/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click at 136,390",
+          "file": "03-a-link-that-was-used/step-33.png"
+        },
+        {
+          "action": "1.1 s after click at 136,390",
+          "file": "03-a-link-that-was-used/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "click at 159,118",
+          "file": "03-a-link-that-was-used/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 159,118",
+          "file": "03-a-link-that-was-used/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,118",
+          "file": "03-a-link-that-was-used/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 159,118",
+          "file": "03-a-link-that-was-used/step-38.png",
           "watched": true
         },
         {
           "action": "type “parent@example.com” at 159,290",
-          "file": "03-a-link-that-was-used/step-40.png",
+          "file": "03-a-link-that-was-used/step-39.png",
           "watched": true
         },
         {
           "action": "click at 159,345",
-          "file": "03-a-link-that-was-used/step-41.png"
+          "file": "03-a-link-that-was-used/step-40.png"
         },
         {
-          "action": "1.6 s after click at 159,345",
+          "action": "1.1 s after click at 159,345",
+          "file": "03-a-link-that-was-used/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,345",
           "file": "03-a-link-that-was-used/step-42.png",
           "watched": true
         },
@@ -615,12 +328,12 @@
           "watched": true
         },
         {
-          "action": "4.6 s after click at 159,345",
+          "action": "4.1 s after click at 159,345",
           "file": "03-a-link-that-was-used/step-44.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 159,345",
+          "action": "5.1 s after click at 159,345",
           "file": "03-a-link-that-was-used/step-45.png",
           "watched": true
         }

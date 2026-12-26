@@ -1,6 +1,6 @@
 # BackupConsent · the consent after signing in
 
-✅ **Holds.** After signing in from the Welcome on a new install, a full screen asks "Back up to Google Firebase?" with "You're signed in as parent@example.com. Nothing has been uploaded yet. Before anything is, please agree to this:". It has the paragraphs What is uploaded, Who sees it, Where and Changing your mind, then "Details are in the privacy policy.", and offers "I agree" and "Not now, sign out". The Backend screen, opened while the consent was pending, showed Firestore with "No documents." (only the sign-in user parent@example.com exists in Auth).
+✅ **Holds.** After signing in on the Welcome through the emailed link, a full screen asked "Back up to Google Firebase?" with "You're signed in as parent@example.com. Nothing has been uploaded yet. Before anything is, please agree to this:". It showed the four paragraphs (what is uploaded, who sees it, where, changing your mind), then "Details are in the privacy policy.", and offered "I agree" and "Not now, sign out". The Backend screen now shows Firestore with "No documents."; only the sign-in account parent@example.com exists under Authentication.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ And nothing is in the backend yet
 
 - typed “parent@example.com”
 - a new US install with the backup build, on emptied Firebase emulators
-- an account parent@example.com, signed in with the emailed sign-in link, consent not answered
+- an account for parent@example.com, signed in through the emailed link, consent not answered
 
-**Steps** (28)
+**Steps** (26)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -52,17 +52,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 2.1 s after click at 159,643<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 159,643">
 
-10. 👁 watched, 3.1 s after click at 159,643<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click at 159,643">
+10. 👁 watched, click at 160,712<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 160,712">
 
-11. 👁 watched, click at 160,712<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click at 160,712">
+11. 👁 watched, 1.1 s after click at 160,712<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 160,712">
 
-12. 👁 watched, 1.1 s after click at 160,712<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click at 160,712">
+12. 👁 watched, 2.1 s after click at 160,712<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 160,712">
 
-13. 👁 watched, click at 136,390<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click at 136,390">
+13. after: click at 159,643<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 159,643">
 
 14. 👁 watched, 1.1 s after click at 136,390<br>
    <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 136,390">
@@ -82,33 +82,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. 👁 watched, 4.1 s after click at 159,118<br>
    <img src="step-19.png" width="512" alt="step 19: 👁 watched, 4.1 s after click at 159,118">
 
-20. 👁 watched, click at 160,712<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, click at 160,712">
+20. 👁 watched, 5.1 s after click at 159,118<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 5.1 s after click at 159,118">
 
-21. 👁 watched, 1.1 s after click at 160,712<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.1 s after click at 160,712">
+21. 👁 watched, click at 160,712<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, click at 160,712">
 
-22. 👁 watched, click at 194,390<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, click at 194,390">
+22. 👁 watched, 1.1 s after click at 160,712<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.1 s after click at 160,712">
 
-23. 👁 watched, 1.1 s after click at 194,390<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 1.1 s after click at 194,390">
+23. 👁 watched, 2.1 s after click at 160,712<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 2.1 s after click at 160,712">
 
-24. 👁 watched, click at 160,712<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, click at 160,712">
+24. after: click at 136,390<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click at 136,390">
 
-25. 👁 watched, 1.1 s after click at 160,712<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.1 s after click at 160,712">
+25. 👁 watched, 1.1 s after click at 194,390<br>
+   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.1 s after click at 194,390">
 
-26. 👁 watched, click at 72,390<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, click at 72,390">
+26. 👁 watched, 2.1 s after click at 194,390<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 2.1 s after click at 194,390">
 
-27. 👁 watched, 1.1 s after click at 72,390<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1.1 s after click at 72,390">
-
-28. 👁 watched, 2.1 s after click at 72,390<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 2.1 s after click at 72,390">
-
-**The screen it ended on**, after: click at 159,643
+**The screen it ended on**, after: click at 194,390
 
 <img src="final.png" width="512" alt="the consent after signing in: the final screen">
