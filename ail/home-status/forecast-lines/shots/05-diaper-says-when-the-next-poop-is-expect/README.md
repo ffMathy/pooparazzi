@@ -1,6 +1,6 @@
 # ForecastLines · Diaper says when the next poop is expected
 
-✅ **Holds.** Diaper's second line reads "12h 00m", and the screen reader list reads "next poop in about 12 hours, around 10:12 PM", which is 12 hours after the current time, 10:12 AM.
+✅ **Holds.** Diaper's second line reads "12h 00m", and the screen reader list reads "next poop in about 12 hours, around 3:52 AM", which is 12 hours after the current time, 3:52 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And it is spoken "next poop in about 12 hours, around" the time 12 hours from no
 **Test data**
 
 - typed “poop 4d 09:00; poop 4d 21:00; poop 3d 0…”
-- poop diapers at 9:00 AM and 9:00 PM on each of the last four days (22 to 25 December)
-- a poop diaper logged now (26 December, 10:12 AM)
+- poop diapers at 9:00 AM and 9:00 PM on each of the last four days (22 to 25 Dec)
+- a poop diaper logged now (26 Dec, 3:52 PM)
 
 **Steps** (4)
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 620,496<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 620,496">
 
-3. after: click at 957,497<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 957,497">
+3. after: click at 957,498<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 957,498">
 
 4. after: type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 620,496<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “poop 4d 09:00; poop 4d 21:00; poop 3d 0…” at 620,496">

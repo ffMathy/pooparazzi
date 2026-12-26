@@ -7,9 +7,9 @@
       "file": "01-the-top-bar-of-a-new-install/final.png",
       "doc": "01-the-top-bar-of-a-new-install/README.md",
       "ok": true,
-      "why": "On a new install with the first run skipped without a name, the top bar reads \"Baby\" with three icon buttons, read by TalkBack as \"History · button\", \"Statistics · button\" and \"Settings · button\". The watch icon under the name is spoken \"Synced with watch · 10:13 AM\".",
+      "why": "After a new install with the first run skipped without a name, the top bar reads \"Baby\" with three icon buttons that the screen reader names \"History\", \"Statistics\" and \"Settings\", and the watch icon under the name is spoken \"Synced with watch · 3:53 PM\".",
       "data": [
-        "a new US install with no logs, its first run skipped without a baby name"
+        "a new US install with no logs, its first run skipped without a name (\"Skip for now\") and the intro tour skipped"
       ],
       "steps": [
         {
@@ -76,13 +76,18 @@
           "watched": true
         },
         {
-          "action": "3.2 s after click at 288,23",
+          "action": "3.1 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-14.png",
           "watched": true
         },
         {
           "action": "4.1 s after click at 288,23",
           "file": "01-the-top-bar-of-a-new-install/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 288,23",
+          "file": "01-the-top-bar-of-a-new-install/step-16.png",
           "watched": true
         }
       ]
@@ -93,9 +98,9 @@
       "file": "02-the-top-bar-opens-history-statistics-and/final.png",
       "doc": "02-the-top-bar-opens-history-statistics-and/README.md",
       "ok": true,
-      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\" and tapping Settings opened \"Settings\". Back returned to Home after each one, and the screen now shows Home again with \"Baby\", Last fed, Today, Feed, Diaper and Start sleep.",
+      "why": "On a new install, tapping History opened the screen titled \"History\", tapping Statistics opened \"Statistics\", and tapping Settings opened \"Settings\". Back returned to Home each time; the screen now shows Home again (\"Baby\", Last fed, Today, Feed, Diaper, Start sleep) after going back from Settings.",
       "data": [
-        "a new US install with the first run skipped, no baby name and nothing logged"
+        "a new US install with its first run skipped, no name given and nothing logged"
       ],
       "steps": [
         {
@@ -115,15 +120,15 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-04.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-05.png"
         },
         {
-          "action": "click at 247,26",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-06.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 247,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-07.png"
         },
         {
@@ -131,7 +136,7 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-08.png"
         },
         {
-          "action": "click at 289,26",
+          "action": "click at 26,27",
           "file": "02-the-top-bar-opens-history-statistics-and/step-09.png"
         },
         {
@@ -139,12 +144,20 @@
           "file": "02-the-top-bar-opens-history-statistics-and/step-10.png"
         },
         {
-          "action": "click at 26,26",
+          "action": "click at 289,26",
           "file": "02-the-top-bar-opens-history-statistics-and/step-11.png"
         },
         {
           "action": "wait 1.5 s",
           "file": "02-the-top-bar-opens-history-statistics-and/step-12.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-13.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-top-bar-opens-history-statistics-and/step-14.png"
         }
       ]
     }
