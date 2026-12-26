@@ -66,7 +66,7 @@ node WatchLogged : flow   level: 2-experience
       because logging never needs the phone, and the watch never shows a dead-end "check connection" (DESIGN_SPEC §3.5.11)
     decide the first log after a new install has no sync icon on its Logged; the icon appears from a later log, once the watch has tried to reach the phone
       because "unknown, confirm with the owner"
-    decide the sync icon sits under the time pill, partly behind the Undo edge button
+    decide the sync icon sits under the time pill, above the Undo edge button; under a second line, partly behind it
       because "unknown, confirm with the owner": the icon is drawn whole but the edge button covers its lower part on a 227dp watch; keep it there, or move it clear of Undo?
     decide if Undo would resume a sleep another sleep now overlaps, nothing changes and Main is back
       because sleeps never overlap (wear/…/MainViewModel.kt; commit c043766)
@@ -77,7 +77,7 @@ node WatchLogged : flow   level: 2-experience
       the lower left and runs clockwise over the top to the lower right, and drains as its lower-right tip retreats back
       over the top (anticlockwise) while the lower-left end stays; the check circle in
       the event's container with the check in the event's own strong colour (feed.strong, sleep.strong, pee.strong for a
-      pee and for pee + poop on its split circle, poop.strong), not diaper.strong; the title in wear.titleLarge color.text with the time
+      pee and for pee + poop on its split circle, poop.strong), not diaper.strong; the title on one line in wear.titleLarge color.text, stepping down to 14 sp to fit, with the time
       in the event's colour (feed.strong, diaper.text, sleep.text) on a pill of watch.surface.container, radius.watch.pill,
       after the clock icon; a second line in wear.bodyMedium color.text.dim; the sync icon in color.text.dim, centred under the
       pill, clear above Undo; under a second line it sits lower, where the top edge of Undo may cover its lower part; Undo as a

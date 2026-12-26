@@ -575,7 +575,7 @@ The watch does not edit history: that is on the phone. Only the time just logged
 | TimeText | none |
 | Bezel drain arc | radius 111, stroke 2, outline `#8A7864`, round caps. 270° **open at the bottom** (gap centred on 6 o'clock, clearing the Undo button). It starts at the lower left, runs clockwise over the top and ends at the lower right. As time passes its tip retreats from the lower right back over the top. 5 s window |
 | Check circle | Ø64 centred at (114, 66), event container fill; `check` 32 in event strong (Sleep cancelled: `wake`) |
-| Title | y 106–130, titleLarge, centred |
+| Title | y 106–130, titleLarge, centred, on one line: it steps down to 14 sp to fit ("Pee + poop at 2:32 PM" on a 12-hour watch, "Amning kl. 14:32"), and takes a second line only when even 14 sp is too wide |
 | Line 2 / sync icon | y 132–152: the `phoneSynced` icon 20 in `#B8A48E`, centred, spoken "Synced with phone · 14:32" (offline: `phoneOffline`, "Saved on watch · will sync"). When a second line is needed it takes y 132–146 in bodyMedium `#B8A48E`, and the icon moves to y 148–168 |
 | Undo | EdgeButton **Small** (56), fill `#1E1914`, `undo` 20 + 6 + "Undo" labelMedium `#E8D8C3` |
 | Time | the title sits on a tonal pill (r 16, `surfaceContainer`, padding 12 × 2; ambient: a 1 dp outline) after a `clock` 16 in the event colour. A tap opens Time (W4), click label "Change time"; so does any turn of the crown. Not for "Sleep cancelled" (plain title, no crown) |

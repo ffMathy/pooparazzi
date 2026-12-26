@@ -172,6 +172,19 @@ abstract class WatchScreenshots(private val lang: String) {
         LoggedScreen(WearSamples.receiptBreastWokeUp(), WearSamples.syncAt1431, onUndo = {}, onDismiss = {}, onTimeout = {})
     }
 
+    /**
+     * "Pee + poop at 2:32 PM" on a 12-hour watch: the title steps down to stay on one line, so the sync icon sits
+     * clear above Undo (DESIGN_SPEC §3.5.6). Danish is 24 h regardless.
+     */
+    @Test
+    fun s09j_loggedDiaper12Hour() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        Settings.System.putString(context.contentResolver, Settings.System.TIME_12_24, "12")
+        capture("09j-logged-diaper-12-hour", SampleData.NOW_1432, timeText = false) {
+            LoggedScreen(WearSamples.receiptDiaper(), WearSamples.syncAt1431, onUndo = {}, onDismiss = {}, onTimeout = {})
+        }
+    }
+
     /** A wet diaper saved while asleep: "Pee at 03:12" / "Woke up too". */
     @Test
     fun s09f_loggedDiaperWokeUp() = capture("09f-logged-diaper-woke-up", SampleData.NOW_0312, timeText = false) {

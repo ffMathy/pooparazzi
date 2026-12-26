@@ -54,9 +54,11 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.Hyphens
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -67,6 +69,7 @@ import androidx.wear.compose.material3.MaterialTheme
 import androidx.wear.compose.material3.ScreenScaffold
 import androidx.wear.compose.material3.Text
 import androidx.wear.compose.ui.tooling.preview.WearPreviewDevices
+import com.ffmathy.pooparazzi.core.R as CoreR
 import com.ffmathy.pooparazzi.core.format.DOT_SEPARATOR
 import com.ffmathy.pooparazzi.core.format.Formatters
 import com.ffmathy.pooparazzi.core.format.Labels
@@ -99,7 +102,6 @@ import com.ffmathy.pooparazzi.wear.ui.rememberCooldown
 import com.ffmathy.pooparazzi.wear.ui.rotarySteps
 import com.ffmathy.pooparazzi.wear.ui.spokenText
 import kotlinx.coroutines.delay
-import com.ffmathy.pooparazzi.core.R as CoreR
 
 /** The Logged window before it returns to Main (DESIGN_SPEC §5.12: 5 s, stretched by the accessibility timeout). */
 const val LOGGED_WINDOW_MILLIS = 5_000
@@ -338,17 +340,27 @@ private fun ReceiptTitle(
     } else {
         title.text
     }
+    val style = MaterialTheme.typography.titleLarge.copy(color = onSurface, textAlign = TextAlign.Center, hyphens = Hyphens.Auto)
+    val measurer = rememberTextMeasurer()
     val text: @Composable (Modifier) -> Unit = { textModifier ->
-        BasicText(
-            text = title,
-            modifier = textModifier.semantics {
-                liveRegion = LiveRegionMode.Polite
-                contentDescription = spoken
-            },
-            style = MaterialTheme.typography.titleLarge.copy(color = onSurface, textAlign = TextAlign.Center, hyphens = Hyphens.Auto),
-            maxLines = 2,
-            autoSize = TextAutoSize.StepBased(minFontSize = 15.sp, maxFontSize = 20.sp),
-        )
+        BoxWithConstraints(textModifier, contentAlignment = Alignment.Center) {
+            // One line, stepping down to fit ("Pee and poop at 8:24 PM"); a second line only when even the smallest
+            // size is too wide (DESIGN_SPEC §3.5.6).
+            val width = constraints.maxWidth
+            val oneLine = remember(title, style, width) {
+                !measurer.measure(title, style.copy(fontSize = TITLE_MIN), maxLines = 1, softWrap = false, constraints = Constraints(maxWidth = width)).hasVisualOverflow
+            }
+            BasicText(
+                text = title,
+                modifier = Modifier.semantics {
+                    liveRegion = LiveRegionMode.Polite
+                    contentDescription = spoken
+                },
+                style = style,
+                maxLines = if (oneLine) 1 else 2,
+                autoSize = TextAutoSize.StepBased(minFontSize = TITLE_MIN, maxFontSize = 20.sp),
+            )
+        }
     }
     if (onClick == null) {
         text(modifier.fillMaxWidth())
@@ -372,6 +384,9 @@ private fun ReceiptTitle(
         text(Modifier.weight(1f, fill = false))
     }
 }
+
+/** The smallest size the title steps down to before it takes a second line. */
+private val TITLE_MIN = 14.sp
 
 /** The colour of a receipt's time: feed strong, diaper text, sleep text. */
 @Composable
