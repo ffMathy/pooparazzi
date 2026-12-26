@@ -1,6 +1,6 @@
 # Appearance · choosing day
 
-✅ **Holds.** Starting from Settings with Night chosen, one tap on Day left the Day segment filled with a check before its label, while Night (and Auto) show no fill and no check. The screen is in the light Day theme.
+✅ **Holds.** With Night chosen in Settings, one tap on Day left Day filled with a check mark ("✓ Day"), while Night, like Auto, shows no fill and no check; the screen is in the light Day theme.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
