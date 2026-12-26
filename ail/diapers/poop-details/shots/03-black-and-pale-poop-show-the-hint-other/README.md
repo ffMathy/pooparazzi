@@ -1,6 +1,6 @@
 # PoopDetails · black and pale poop show the hint, other colours don't
 
-✅ **Holds.** With Poop ticked, picking Black and then Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." Picking Yellow removed it, and it stayed away for Green and for Brown: Brown is now picked and no hint shows under the colour chips.
+✅ **Holds.** With Poop ticked, picking Black and then Pale each showed the hint "Pale, red or black poop can be a reason to call your doctor or health visitor." Picking Yellow removed it, and it stayed absent for Green and for Brown, which is picked on the screen now with no hint under the chips.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the hint shows for Black and for Pale, and not for Yellow, Green or Brown
 
 **Test data**
 
-- an unsaved diaper change with Poop ticked, its colour picked as Black, Pale, Yellow, Green, then Brown
+- an unsaved Diaper sheet with Poop ticked, its colour picked as Black, Pale, Yellow, Green, then Brown
 
 **Steps** (5)
 
@@ -30,8 +30,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 202,441<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 202,441">
 
-4. after: click at 59,402<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 59,402">
+4. after: click at 60,402<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 60,402">
 
 5. after: click at 145,444<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 145,444">
