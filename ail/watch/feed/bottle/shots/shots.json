@@ -7,7 +7,10 @@
       "file": "01-the-bottle-screen/final.png",
       "doc": "01-the-bottle-screen/README.md",
       "ok": true,
-      "why": "After one tap on Bottle, the title read \"Bottle · 12:07 PM\", matching the Feed tap time shown on Feed type (\"Feed · 12:07 PM\"), over Milk and Formula with both radio buttons empty. Scrolled down, the amount reads \"No amount\", the screen reader lists \"0.5 fl oz less · button, disabled\", and the chips read 2, 3 and 4 fl oz with none highlighted or checked.",
+      "why": "After tapping Bottle, the title read \"Bottle · 7:56 PM\", the time of the Feed tap, over Milk and Formula with both radio buttons empty. The amount reads \"No amount\", \"0.5 fl oz less\" is listed as disabled and its − is dimmed, and the chips read 2, 3 and 4 fl oz with none chosen.",
+      "data": [
+        "a feed started by tapping Feed at 7:56 PM on the watch, with no bottle logged"
+      ],
       "steps": [
         {
           "action": "click at 227,271",
@@ -20,6 +23,10 @@
         {
           "action": "scroll down at 227,330",
           "file": "01-the-bottle-screen/step-03.png"
+        },
+        {
+          "action": "scroll down at 227,330",
+          "file": "01-the-bottle-screen/step-04.png"
         }
       ]
     },
@@ -29,18 +36,18 @@
       "file": "02-a-second-tap-within-half-a-second-keeps/final.png",
       "doc": "02-a-second-tap-within-half-a-second-keeps/README.md",
       "ok": true,
-      "why": "After two taps on Milk within half a second, Milk stayed chosen (seen on the screen after the double tap). A single tap on Milk more than a second later cleared it: its radio ring is now empty and the screen reader reads \"Milk · radiobutton\" with no checked state, with Formula also not chosen.",
+      "why": "After two quick taps on Milk it stayed chosen (the screen reader list read \"Milk · selected\"). After a single tap more than a second later, Milk's radio is empty and the list reads \"Milk · radiobutton\" with no \"selected\", so the choice was cleared.",
       "steps": [
         {
-          "action": "scroll up at 227,290",
+          "action": "scroll up at 227,300",
           "file": "02-a-second-tap-within-half-a-second-keeps/step-01.png"
         },
         {
-          "action": "double-click at 200,185",
+          "action": "double-click at 200,244",
           "file": "02-a-second-tap-within-half-a-second-keeps/step-02.png"
         },
         {
-          "action": "click at 200,185",
+          "action": "click at 200,244",
           "file": "02-a-second-tap-within-half-a-second-keeps/step-03.png"
         }
       ]
@@ -51,58 +58,62 @@
       "file": "03-stepping-the-amount/final.png",
       "doc": "03-stepping-the-amount/README.md",
       "ok": true,
-      "why": "From \"No amount\", one tap on + made the amount read \"0.5 fl oz\", spoken \"Amount, 0.5 fl oz\". Stepped up to \"10 fl oz\", the screen reader lists \"0.5 fl oz more · button, disabled\", and another tap on + left the amount at \"10 fl oz\".",
+      "why": "From \"No amount\", one tap on + made the amount read \"0.5 fl oz\", spoken \"Amount, 0.5 fl oz\". Stepped up to \"10 fl oz\", the screen reader lists \"0.5 fl oz more · button, disabled\", and a further tap on + left the amount at \"10 fl oz\".",
       "data": [
-        "an unsaved bottle with no contents chosen, its amount stepped from none up to 10 fl oz"
+        "an unsaved bottle with no contents chosen, its amount stepped from No amount up to 10 fl oz"
       ],
       "steps": [
         {
-          "action": "click at 361,394",
+          "action": "scroll down at 227,300",
           "file": "03-stepping-the-amount/step-01.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "click at 361,392",
           "file": "03-stepping-the-amount/step-02.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-03.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-04.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-05.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-06.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-07.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-08.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-09.png"
         },
         {
-          "action": "double-click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-10.png"
         },
         {
-          "action": "click at 361,394",
+          "action": "double-click at 361,392",
           "file": "03-stepping-the-amount/step-11.png"
         },
         {
-          "action": "click at 361,394",
+          "action": "click at 361,392",
           "file": "03-stepping-the-amount/step-12.png"
+        },
+        {
+          "action": "click at 361,392",
+          "file": "03-stepping-the-amount/step-13.png"
         }
       ]
     },
@@ -112,13 +123,10 @@
       "file": "04-an-amount-chip-sets-the-amount/final.png",
       "doc": "04-an-amount-chip-sets-the-amount/README.md",
       "ok": true,
-      "why": "From a fresh Bottle reading \"No amount\", one tap on the 3 fl oz chip chose it and the amount read \"3 fl oz\". One tap on + then made the amount \"3.5 fl oz\" (spoken \"Amount, 3.5 fl oz\"), and the 2, 3 and 4 fl oz chips all show unchosen, with no border, check or selected state.",
-      "data": [
-        "a fresh, unsaved Bottle opened from Feed with no amount, set to 3 fl oz by the chip and then stepped up to 3.5 fl oz"
-      ],
+      "why": "From Bottle with \"No amount\", tapping the 3 fl oz chip chose it and the amount read \"3 fl oz\". One tap on + then made the amount read \"3.5 fl oz\" (spoken \"Amount, 3.5 fl oz\"), and none of the chips 2, 3 and 4 fl oz is chosen: all are plain dark, with no border or check.",
       "steps": [
         {
-          "action": "click at 76,712",
+          "action": "click at 75,712",
           "file": "04-an-amount-chip-sets-the-amount/step-01.png"
         },
         {
@@ -149,10 +157,10 @@
       "file": "05-saving-a-bottle/final.png",
       "doc": "05-saving-a-bottle/README.md",
       "ok": true,
-      "why": "After Save with Formula and 4.5 fl oz chosen, Logged read \"Bottle at 12:09 PM\" (the time of the Feed tap) over \"Formula · 4.5 fl oz\". After Save with nothing chosen, Logged read \"Bottle at 12:10 PM\" (the time of that Feed tap) with no second line: only the synced-with-phone icon and Undo are below it, and the screen reader list shows no contents or amount.",
+      "why": "With Formula and 4.5 fl oz chosen, Save showed Logged reading \"Bottle at 7:59 PM\" (the time of the Feed tap) over \"Formula · 4.5 fl oz\". With nothing chosen, Save showed Logged reading \"Bottle at 8:00 PM\" (the time of the second Feed tap) with no second line: only the synced-with-phone icon and Undo are below it.",
       "data": [
-        "a bottle logged on the watch at 12:09 PM with Formula and 4.5 fl oz",
-        "a bottle logged on the watch at 12:10 PM with no contents and no amount"
+        "a bottle at 7:59 PM with Formula and 4.5 fl oz, logged on a new watch",
+        "a bottle at 8:00 PM with no contents and no amount"
       ],
       "steps": [
         {
@@ -168,7 +176,7 @@
           "file": "05-saving-a-bottle/step-03.png"
         },
         {
-          "action": "click at 227,358",
+          "action": "click at 200,358",
           "file": "05-saving-a-bottle/step-04.png"
         },
         {
@@ -180,11 +188,11 @@
           "file": "05-saving-a-bottle/step-06.png"
         },
         {
-          "action": "click at 351,380",
+          "action": "click at 352,408",
           "file": "05-saving-a-bottle/step-07.png"
         },
         {
-          "action": "click at 361,286",
+          "action": "click at 361,322",
           "file": "05-saving-a-bottle/step-08.png"
         },
         {
@@ -271,9 +279,9 @@
       "file": "06-the-chips-follow-the-last-bottle/final.png",
       "doc": "06-the-chips-follow-the-last-bottle/README.md",
       "ok": true,
-      "why": "About a minute after a 4.5 fl oz bottle was saved, the reopened Bottle shows the chips 3.5, 4.5 and 5.5 fl oz. The screen reader panel reads the middle one as \"4.5 fl oz, as last time · radiobutton\". No chip is highlighted, bordered or checked, and the amount reads \"No amount\".",
+      "why": "With a 4.5 fl oz bottle logged about a minute earlier, reopening Bottle shows chips 3.5, 4.5 and 5.5 fl oz. The screen reader panel lists the middle one as \"4.5 fl oz, as last time\". None is chosen: no chip has a border or check, and the amount reads \"No amount\".",
       "data": [
-        "a bottle of 4.5 fl oz with no contents chosen, logged on the watch at 12:11 PM, about a minute before Bottle was reopened"
+        "a bottle of 4.5 fl oz with no contents chosen, logged at 8:00 PM, about a minute before Bottle was reopened"
       ],
       "steps": [
         {
@@ -285,7 +293,7 @@
           "file": "06-the-chips-follow-the-last-bottle/step-02.png"
         },
         {
-          "action": "scroll down at 227,330",
+          "action": "scroll down at 227,300",
           "file": "06-the-chips-follow-the-last-bottle/step-03.png"
         },
         {
@@ -301,20 +309,16 @@
           "file": "06-the-chips-follow-the-last-bottle/step-06.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "click at 227,271",
           "file": "06-the-chips-follow-the-last-bottle/step-07.png"
         },
         {
-          "action": "click at 227,271",
+          "action": "click at 227,376",
           "file": "06-the-chips-follow-the-last-bottle/step-08.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "scroll down at 227,300",
           "file": "06-the-chips-follow-the-last-bottle/step-09.png"
-        },
-        {
-          "action": "scroll down at 227,330",
-          "file": "06-the-chips-follow-the-last-bottle/step-10.png"
         }
       ]
     }

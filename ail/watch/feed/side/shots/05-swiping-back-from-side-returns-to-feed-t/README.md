@@ -1,6 +1,6 @@
 # WatchSide · swiping back from side returns to feed type
 
-✅ **Holds.** From Side, just opened, the first swipe right (done with the app's Back control, which its help text defines as "a swipe right"; a mouse drag across the watch had no effect) brought Feed type back, reading "Feed · 12:06 PM", with no Logged screen. The second returned to Main, where the Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet"), so nothing was logged.
+✅ **Holds.** From Side, the first swipe right (the simulator's Back control, which its help text defines as 'a swipe right'; an earlier mouse drag across Side had not registered) brought back Feed type with nothing logged. The second returned to Main, whose Feed row still reads "No feeds yet" (spoken "Feed. No feeds yet").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,7 @@ And a second swipe right returns to Main, its Feed row still reading "No feeds y
 
 **Test data**
 
-- a new watch with no feeds or diapers logged, from New watch
-- a feed opened at 12:06 PM with Breast chosen, left without saving
+- a new watch with nothing logged, Feed tapped at 7:55 PM and then Breast to open Side
 
 **Steps** (6)
 
@@ -35,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 227,264<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,264">
 
-5. after: drag from 60,200 to 420,200<br>
-   <img src="step-05.png" width="512" alt="step 5: after: drag from 60,200 to 420,200">
+5. after: drag from 40,326 to 420,326<br>
+   <img src="step-05.png" width="512" alt="step 5: after: drag from 40,326 to 420,326">
 
 6. after: click at 75,712<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">

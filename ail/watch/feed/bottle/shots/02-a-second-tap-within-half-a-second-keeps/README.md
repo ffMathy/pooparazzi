@@ -1,6 +1,6 @@
 # WatchBottle · a second tap within half a second keeps a choice
 
-✅ **Holds.** After two taps on Milk within half a second, Milk stayed chosen (seen on the screen after the double tap). A single tap on Milk more than a second later cleared it: its radio ring is now empty and the screen reader reads "Milk · radiobutton" with no checked state, with Formula also not chosen.
+✅ **Holds.** After two quick taps on Milk it stayed chosen (the screen reader list read "Milk · selected"). After a single tap more than a second later, Milk's radio is empty and the list reads "Milk · radiobutton" with no "selected", so the choice was cleared.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,12 +25,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: scroll up at 227,290<br>
-   <img src="step-02.png" width="512" alt="step 2: after: scroll up at 227,290">
+2. after: scroll up at 227,300<br>
+   <img src="step-02.png" width="512" alt="step 2: after: scroll up at 227,300">
 
-3. after: double-click at 200,185<br>
-   <img src="step-03.png" width="512" alt="step 3: after: double-click at 200,185">
+3. after: double-click at 200,244<br>
+   <img src="step-03.png" width="512" alt="step 3: after: double-click at 200,244">
 
-**The screen it ended on**, after: click at 200,185
+**The screen it ended on**, after: click at 200,244
 
 <img src="final.png" width="512" alt="a second tap within half a second keeps a choice: the final screen">

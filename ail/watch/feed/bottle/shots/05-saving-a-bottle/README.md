@@ -1,6 +1,6 @@
 # WatchBottle · saving a bottle
 
-✅ **Holds.** After Save with Formula and 4.5 fl oz chosen, Logged read "Bottle at 12:09 PM" (the time of the Feed tap) over "Formula · 4.5 fl oz". After Save with nothing chosen, Logged read "Bottle at 12:10 PM" (the time of that Feed tap) with no second line: only the synced-with-phone icon and Undo are below it, and the screen reader list shows no contents or amount.
+✅ **Holds.** With Formula and 4.5 fl oz chosen, Save showed Logged reading "Bottle at 7:59 PM" (the time of the Feed tap) over "Formula · 4.5 fl oz". With nothing chosen, Save showed Logged reading "Bottle at 8:00 PM" (the time of the second Feed tap) with no second line: only the synced-with-phone icon and Undo are below it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And with nothing chosen, Logged reads "Bottle at" that time with no second line
 
 **Test data**
 
-- a bottle logged on the watch at 12:09 PM with Formula and 4.5 fl oz
-- a bottle logged on the watch at 12:10 PM with no contents and no amount
+- a bottle at 7:59 PM with Formula and 4.5 fl oz, logged on a new watch
+- a bottle at 8:00 PM with no contents and no amount
 
 **Steps** (24)
 
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 227,376<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 227,376">
 
-5. after: click at 227,358<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,358">
+5. after: click at 200,358<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 200,358">
 
 6. after: scroll down at 227,300<br>
    <img src="step-06.png" width="512" alt="step 6: after: scroll down at 227,300">
@@ -44,11 +44,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: scroll down at 227,300<br>
    <img src="step-07.png" width="512" alt="step 7: after: scroll down at 227,300">
 
-8. after: click at 351,380<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 351,380">
+8. after: click at 352,408<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 352,408">
 
-9. after: click at 361,286<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 361,286">
+9. after: click at 361,322<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 361,322">
 
 10. 👁 watched, 0.6 s after click at 227,500<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click at 227,500">
