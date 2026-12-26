@@ -7,18 +7,18 @@
       "file": "01-the-cover-widget-shows-the-three-buttons/final.png",
       "doc": "01-the-cover-widget-shows-the-three-buttons/README.md",
       "ok": true,
-      "why": "The widget captioned \"Cover screen widget · 352 × 339\" shows three rows labelled Feed, Diaper and Start sleep, and the TalkBack list under that widget reads \"Log feed · button\", \"Log diaper · button\" and \"Start sleep · button\".",
+      "why": "The \"Cover screen widget · 352 × 339\" on Home shows three rows labelled \"Feed\", \"Diaper\" and \"Start sleep\", and the screen reader list under that widget reads \"Log feed · button\", \"Log diaper · button\" and \"Start sleep · button\".",
       "steps": [
         {
-          "action": "click at 160,712",
+          "action": "click at 160,429",
           "file": "01-the-cover-widget-shows-the-three-buttons/step-01.png"
         },
         {
-          "action": "scroll down at 160,400",
+          "action": "scroll down at 160,560",
           "file": "01-the-cover-widget-shows-the-three-buttons/step-02.png"
         },
         {
-          "action": "scroll down at 600,120",
+          "action": "scroll down at 500,120",
           "file": "01-the-cover-widget-shows-the-three-buttons/step-03.png"
         }
       ]
@@ -29,43 +29,38 @@
       "file": "02-start-sleep-on-the-cover-widget-logs-at/final.png",
       "doc": "02-start-sleep-on-the-cover-widget-logs-at/README.md",
       "ok": true,
-      "why": "After one tap on Start sleep, the 352 × 339 cover widget reads \"Sleep started at 3:34 AM\", matching the phone's clock (3:34 AM), with \"Undo\" beside it, and its sleep button now reads \"Woke up\" (<1m). Aside: the first watched screen, 0.6 s after the tap, briefly showed a Feed sheet stamped 3:33 AM, gone by 1.1 s; the scenario doesn't cover it.",
+      "why": "After one tap on Start sleep, the 352 × 339 cover screen widget reads \"Sleep started at 8:27 AM\", matching the phone's clock (8:27 AM), with Undo beside it, and its sleep button now reads \"Woke up\" (<1m). It logged directly on the widget, without opening the app.",
       "data": [
-        "a sleep started at 3:34 AM from the cover widget, still running"
+        "a running sleep started at 8:27 AM from the cover screen widget, with the baby awake before it"
       ],
       "steps": [
         {
-          "action": "click at 159,608",
+          "action": "click at 159,609",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-01.png"
         },
         {
-          "action": "0.6 s after click at 159,608",
+          "action": "0.9 s after click at 159,609",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-02.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 159,608",
+          "action": "1.7 s after click at 159,609",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-03.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 159,608",
+          "action": "2.5 s after click at 159,609",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-04.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 159,608",
+          "action": "3.3 s after click at 159,609",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-05.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 159,608",
+          "action": "4.1 s after click at 159,609",
           "file": "02-start-sleep-on-the-cover-widget-logs-at/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 159,608",
-          "file": "02-start-sleep-on-the-cover-widget-logs-at/step-07.png",
           "watched": true
         }
       ]

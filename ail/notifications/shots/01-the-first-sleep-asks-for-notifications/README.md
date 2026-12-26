@@ -1,6 +1,6 @@
 # Notifications · the first sleep asks for notifications
 
-✅ **Holds.** On a new install, tapping Start sleep brought up the system's question "Allow Pooparazzi to send you notifications?". After tapping Allow, the shade shows "Asleep" over "&lt;1m · since 3:35 AM" (the sleep started at 3:35 AM, and the phone's clock still reads 3:35 AM), with a "Woke up" button.
+✅ **Holds.** On a new US install, tapping Start sleep made the system ask "Allow Pooparazzi to send you notifications?". After Allow, the shade shows "Asleep" over "&lt;1m · since 8:28 AM" while the phone read 8:28, then "1m · since 8:28 AM" at 8:29, with a "Woke up" button on the expanded notification.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And when the parent allows them, the shade shows "Asleep" over how long in clock
 
 **Test data**
 
-- a new US install, with the baby setup and intro tour skipped
-- a running sleep started from Home at 3:35 AM
+- a new US install, with the baby setup and the welcome tour skipped
+- a running sleep started at 8:28 AM with Start sleep on Home
 
 **Steps** (19)
 
@@ -59,14 +59,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: click at 160,641<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 160,641">
 
-13. 👁 watched, 0.6 s after click at 257,712<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 257,712">
+13. 👁 watched, 0.6 s after click at 258,712<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click at 258,712">
 
-14. 👁 watched, 1.1 s after click at 257,712<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 257,712">
+14. 👁 watched, 1.1 s after click at 258,712<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click at 258,712">
 
-15. 👁 watched, 1.6 s after click at 257,712<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click at 257,712">
+15. 👁 watched, 1.6 s after click at 258,712<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click at 258,712">
 
 16. 👁 watched, click at 286,114<br>
    <img src="step-16.png" width="512" alt="step 16: 👁 watched, click at 286,114">
@@ -80,6 +80,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. 👁 watched, 1.6 s after click at 286,114<br>
    <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.6 s after click at 286,114">
 
-**The screen it ended on**, after: click at 257,712
+**The screen it ended on**, after: click at 258,712
 
 <img src="final.png" width="512" alt="the first sleep asks for notifications: the final screen">

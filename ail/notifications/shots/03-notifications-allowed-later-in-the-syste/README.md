@@ -1,6 +1,6 @@
 # Notifications · notifications allowed later in the system's settings
 
-✅ **Holds.** With the sleep running since 3:37 AM and notifications denied, the shade was empty. After turning Allow notifications on in the system's settings and coming back to the app, the shade shows "Asleep" with "&lt;1m · since 3:37 AM" for that running sleep.
+✅ **Holds.** After Don't allow, the shade said "No notifications" while the sleep ran. Once Allow notifications was turned on in the system's settings and the app was reopened on Home, the shade shows "Asleep" over "1m · since 8:30 AM" for the running sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ Then the shade shows "Asleep" for the running sleep
 **Test data**
 
 - a fresh US install with onboarding skipped
-- a sleep started on Home at 3:37 AM and left running, with the notification question answered Don't allow
-- Allow notifications turned on afterwards in the system's App notifications settings
+- a sleep started at 8:30 AM and still running, with the notification question answered Don't allow
+- Allow notifications turned on afterwards in the system's App notifications page
 
 **Steps** (12)
 
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 160,641<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 160,641">
+5. after: click at 159,641<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,641">
 
 6. after: click at 159,422<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,422">
@@ -47,8 +47,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 258,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 258,712">
 
-9. after: click at 160,143<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 160,143">
+9. after: click at 159,143<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 159,143">
 
 10. after: click at 281,116<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 281,116">

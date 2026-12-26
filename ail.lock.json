@@ -125,7 +125,7 @@
       "key": "c4a740ddc2b17132315a7806db885bc6a4682c181515fd6a42ae0a88123a95e4"
     },
     "CoverWidget": {
-      "key": "f644aa665dd99b5cc4fc5733dbae2e6bdb52ac0a3d23de38e49c82c8391486df",
+      "key": "adfbb8d76616e256b451d655de1a6a6e5b2f73b23b66e2473267d2028aa014e7",
       "tests": [
         "the cover widget shows the three buttons",
         "Start sleep on the cover widget logs at once"
@@ -344,7 +344,7 @@
       ]
     },
     "Notifications": {
-      "key": "a62b5788a326c86e69717c54433b9f7a03af23e5e17cf345640cd0b57a928257",
+      "key": "e5330958f8604e0aefdea5599194bb072646e263e42b70ed645b252144e52521",
       "tests": [
         "the first sleep asks for notifications",
         "notifications not allowed show nothing",
@@ -461,7 +461,7 @@
       "key": "c5beb64956bea486ab4723da93e4ec9583460c6058db99ddba753d834a29d07b"
     },
     "SleepNotification": {
-      "key": "ff52b6871b44a339820976339d4c69d29a1588d6a49003bc3644abde565bd2b2",
+      "key": "555f4b7d540139156ff4580a6fee42c3134e18dcc99cfc3e2f75b76cf567c878",
       "tests": [
         "the notification of a running sleep",
         "the last feed shows in the expanded notification",
