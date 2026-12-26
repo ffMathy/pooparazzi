@@ -568,7 +568,7 @@
       ]
     },
     "WatchComplications": {
-      "key": "b81aa4836d8a4d76f56fce81084afdce7817bad6da0dfbbfdc734ea3863ea60c",
+      "key": "a38ff68319a366962c01a0922fa086028b26973bb76e65d017cceb1e9dc13d35",
       "tests": [
         "complications before anything is logged",
         "complications after a feed and a pee",
@@ -577,7 +577,7 @@
       ]
     },
     "WatchDiaper": {
-      "key": "39f8738c2dc467fde6abbab8e5ab07b42cf52c334dbb5086f447e33b8be0f0c5",
+      "key": "f47bc8d9ca5a39793d5299ebf925d430420d132e6d7c5a7c7f1d9f00735a20b6",
       "tests": [
         "the diaper screen",
         "poop shows its colour and texture",
@@ -646,7 +646,7 @@
       ]
     },
     "WatchTile": {
-      "key": "03c116e9c943a31bcb67bfdcb455f243682df4c37c25ae9724178940aa9a2971",
+      "key": "9227035b44816377649d5d25de0605db4fc3bfbb84ff81831d6b1b1fbf5ed6bd",
       "tests": [
         "a fresh tile",
         "the tile shows the last feed and diaper",

@@ -1,6 +1,6 @@
 # WatchTile · starting a sleep from the tile
 
-✅ **Holds.** After one tap on Start sleep at 6:43 AM the Tile's title read "Asleep 6:43 AM · Undo", spoken "Asleep at 6:43 AM. Tap the tile to undo". The sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 6:43 AM". Ten seconds later the title reads "Asleep &lt;1m", spoken "Asleep, less than a minute", with no Undo, so the confirmation is gone.
+✅ **Holds.** After one tap on Start sleep at 12:20 PM, the Tile's title read "Asleep · Undo" (the time left out, as the spec states where a 12-hour time from 10:00 to 12:59 does not fit), spoken "Asleep at 12:20 PM. Tap the tile to undo". The sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 12:20 PM". The confirmation was still there at 10.1 s on the last watched screen, and on the screen now the title is "Asleep &lt;1m" with the confirmation gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,10 +18,9 @@ And ten seconds later the title is "Asleep" and how long in clock minutes ("Asle
 
 **Test data**
 
-- a sleep started from the Tile at 6:43 AM, still running
-- a feed and a diaper already logged on the watch about 1 minute earlier
+- a sleep started from the Tile at 12:20 PM, still running
 
-**Steps** (15)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -55,20 +54,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 9.1 s after click at 227,464<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 9.1 s after click at 227,464">
 
-11. 👁 watched, wait 1 s<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, wait 1 s">
-
-12. 👁 watched, 1.1 s after wait 1 s<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after wait 1 s">
-
-13. 👁 watched, 2.1 s after wait 1 s<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after wait 1 s">
-
-14. 👁 watched, 3.1 s after wait 1 s<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after wait 1 s">
-
-15. 👁 watched, 4.1 s after wait 1 s<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4.1 s after wait 1 s">
+11. 👁 watched, 10.1 s after click at 227,464<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 10.1 s after click at 227,464">
 
 **The screen it ended on**, after: click at 227,464
 

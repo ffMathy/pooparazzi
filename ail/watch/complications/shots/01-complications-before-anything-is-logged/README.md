@@ -1,6 +1,6 @@
 # WatchComplications · complications before anything is logged
 
-✅ **Holds.** On a new watch with nothing logged, the face shows "Since last feed" as "--" (spoken "No feeds yet"), "Last diaper" as "--" (spoken "No diapers yet"), "Asleep or awake" as "--" (spoken "No sleep yet"), and "Sleep and last feed" as "No sleep yet".
+✅ **Holds.** On a new watch with nothing logged, the face shows all four complications: "Since last feed" reads "--" (spoken "No feeds yet"), "Last diaper" reads "--" (spoken "No diapers yet"), "Asleep or awake" reads "--" (spoken "No sleep yet"), and "Sleep and last feed" reads "No sleep yet".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And "Asleep or awake" reads "--", spoken "No sleep yet"; "Sleep and last feed" r
 
 **Test data**
 
-- a new watch install made with New watch, with nothing logged
+- a newly installed watch (New watch) with nothing logged
 
 **Steps** (2)
 

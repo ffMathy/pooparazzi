@@ -1,6 +1,6 @@
 # WatchDiaper · pee alone
 
-✅ **Holds.** Diaper was opened at 6:40 AM (its title time). With only Pee ticked, tapping Save showed Logged reading "Pee at 6:40 AM", the time of the Diaper tap, although the clock was already 6:41 at Save. Main then showed "Pee 1m ago".
+✅ **Holds.** After ticking only Pee and tapping Save, Logged read "Pee at 12:18 PM", the time in Diaper's title when it was opened, although the clock was already at 12:19 PM. Logged then closed by itself, and Main shows the diaper as pee, at 12:18 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Logged reads "Pee at" the time of the Diaper tap
 
 **Test data**
 
-- a pee-only diaper logged from the watch at 6:40 AM
+- a pee diaper logged from the watch at 12:18 PM
 
 **Steps** (9)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 227,376<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 227,376">
 
-3. after: click at 133,254<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 133,254">
+3. after: click at 132,254<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 132,254">
 
 4. 👁 watched, 0.6 s after click at 227,496<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click at 227,496">

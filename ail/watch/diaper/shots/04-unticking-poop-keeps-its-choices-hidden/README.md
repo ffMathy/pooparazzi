@@ -1,6 +1,6 @@
 # WatchDiaper · unticking poop keeps its choices hidden
 
-✅ **Holds.** After unticking Poop the colours were hidden, and ticking it again brought them back with Yellow still chosen. Unticked again, Save showed Logged "Diaper at 6:39 AM", the time of the Diaper tap, with no poop or colour named. Main then read "Last diaper, diaper, 1 minute ago, at 6:39 AM", a plain change.
+✅ **Holds.** After unticking Poop and ticking it again, the colours were back with Yellow still chosen. Unticked again, Save showed Logged reading "Diaper at 12:17 PM", the time of the Diaper tap, with no colour or poop mentioned; Main then shows "Diaper 1m ago", read as "Last diaper, diaper, 1 minute ago, at 12:17 PM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,48 +16,44 @@ And unticked again, Save shows Logged "Diaper at" the time of the Diaper tap: a 
 
 **Test data**
 
-- a new watch with no logs
-- a plain diaper logged at 6:39 AM, after Poop was ticked with Yellow chosen and then unticked before Save
+- a plain diaper change logged from the watch at 12:17 PM, after Poop was ticked with Yellow chosen and then unticked
 
-**Steps** (12)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 572,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 572,712">
+2. after: click at 227,376<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 227,376">
 
-3. after: click at 227,376<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,376">
+3. after: click at 321,254<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 321,254">
 
-4. after: click at 320,254<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 320,254">
+4. after: click at 103,412<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 103,412">
 
-5. after: click at 102,410<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 102,410">
+5. after: click at 321,254<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 321,254">
 
-6. after: click at 320,254<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 320,254">
+6. after: click at 321,254<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 321,254">
 
-7. after: click at 320,254<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 320,254">
+7. after: click at 321,254<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 321,254">
 
-8. after: click at 320,254<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 320,254">
+8. 👁 watched, 0.6 s after click at 227,496<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click at 227,496">
 
-9. 👁 watched, 0.6 s after click at 227,496<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 227,496">
+9. 👁 watched, 1.1 s after click at 227,496<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click at 227,496">
 
-10. 👁 watched, 1.1 s after click at 227,496<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 227,496">
+10. 👁 watched, 1.6 s after click at 227,496<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click at 227,496">
 
-11. 👁 watched, 1.6 s after click at 227,496<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click at 227,496">
-
-12. 👁 watched, 2.1 s after click at 227,496<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click at 227,496">
+11. 👁 watched, 2.1 s after click at 227,496<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 227,496">
 
 **The screen it ended on**, after: click at 227,496
 
