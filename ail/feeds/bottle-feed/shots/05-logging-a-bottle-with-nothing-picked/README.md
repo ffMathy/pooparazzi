@@ -1,6 +1,6 @@
 # BottleFeed · logging a bottle with nothing picked
 
-❌ **Does not hold.** The app never showed a screen, so the Bottle step could not be reached and Log feed was never tapped. After three fresh UK installs and one US install, the phone stayed black with an empty TalkBack list, for about 10 to 23 s each time. Opening Pooparazzi from its home screen icon (twice) and from the widget's Feed button also gave a black screen, still black 9 s after the last tap, though the phone's home screen itself did show. The scenario says the Lamp reads "Last fed" with the feed's time and "Bottle", spoken without contents; no Lamp and no spoken text appear. This is the app or its phone preview failing to display, not a wrong Lamp text that was seen.
+✅ **Holds.** After Log feed was tapped on the Bottle step with nothing picked, the Lamp reads "Last fed", "just now", "16:57 · Bottle", and the screen reader speaks "Last feed, bottle, just now, at 16:57", with neither formula nor milk named.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,10 @@ Then the Lamp reads "Last fed" with the feed's time and "Bottle", spoken without
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a bottle feed at 16:57 on the UK phone, with no contents and no amount picked
+- an earlier bottle feed with formula at 16:55, left by a previous scenario
 
-**Steps** (28)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -27,84 +28,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 411,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 411,712">
 
-3. 👁 watched, 4.1 s after click at 411,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 4.1 s after click at 411,712">
+3. after: wait 6 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 6 s">
 
-4. 👁 watched, wait 5 s<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, wait 5 s">
+4. after: click at 85,553<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 85,553">
 
-5. 👁 watched, 5.1 s after wait 5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 5.1 s after wait 5 s">
+5. after: click at 159,503<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 159,503">
 
-6. 👁 watched, click at 160,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 160,712">
+6. after: click at 233,648<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 233,648">
 
-7. 👁 watched, 3.1 s after click at 160,712<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click at 160,712">
-
-8. 👁 watched, click at 102,390<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click at 102,390">
-
-9. 👁 watched, 2.1 s after click at 102,390<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 102,390">
-
-10. 👁 watched, wait 5 s<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, wait 5 s">
-
-11. 👁 watched, 3.1 s after wait 5 s<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after wait 5 s">
-
-12. 👁 watched, click at 359,712<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 359,712">
-
-13. 👁 watched, 5.1 s after click at 359,712<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 5.1 s after click at 359,712">
-
-14. 👁 watched, wait 5 s<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, wait 5 s">
-
-15. 👁 watched, 5.1 s after wait 5 s<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 5.1 s after wait 5 s">
-
-16. 👁 watched, click at 160,712<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, click at 160,712">
-
-17. 👁 watched, 3.1 s after click at 160,712<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 3.1 s after click at 160,712">
-
-18. 👁 watched, click at 102,390<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, click at 102,390">
-
-19. 👁 watched, 3.1 s after click at 102,390<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.1 s after click at 102,390">
-
-20. 👁 watched, 6.1 s after click at 102,390<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 6.1 s after click at 102,390">
-
-21. 👁 watched, click at 411,712<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, click at 411,712">
-
-22. 👁 watched, 5.1 s after click at 411,712<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 5.1 s after click at 411,712">
-
-23. 👁 watched, click at 160,712<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, click at 160,712">
-
-24. 👁 watched, 3.1 s after click at 160,712<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 3.1 s after click at 160,712">
-
-25. 👁 watched, click at 66,163<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, click at 66,163">
-
-26. 👁 watched, 3.1 s after click at 66,163<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 3.1 s after click at 66,163">
-
-27. 👁 watched, 6.1 s after click at 66,163<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 6.1 s after click at 66,163">
-
-28. 👁 watched, 9.1 s after click at 66,163<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 9.1 s after click at 66,163">
-
-**The screen it ended on**, after: click at 411,712
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="logging a bottle with nothing picked: the final screen">
