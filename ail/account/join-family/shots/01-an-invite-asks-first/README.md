@@ -1,6 +1,6 @@
 # JoinFamily · an invite asks first
 
-✅ **Holds.** Signed in as partner@example.com with parent@example.com's invite link opened, the screen titled "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too." and "Your first baby and the family's first baby become one baby.", and shows the Join and "Not now" buttons.
+✅ **Holds.** Signed in as partner@example.com with parent@example.com's invite link opened, the screen titled "Family invite" asks "Join parent@example.com's family?" with "Your babies and your log on this phone are added to the family's and shared with its members. You'll see theirs too." and "Your first baby and the family's first baby become one baby.", with the buttons Join and "Not now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,52 +16,59 @@ And "Your first baby and the family's first baby become one baby.", with Join an
 **Test data**
 
 - typed “partner@example.com”
-- an account parent@example.com, which created a family invite and shared its link by Mail
-- an account partner@example.com, signed in by email link on the same phone after parent signed out, and agreed to the backup
+- an account parent@example.com, signed in by email, which created an invite link with Invite someone and sent it by Mail
+- an account partner@example.com, signed in by email link and agreed to the backup, the only member of its own family
+- parent@example.com's invite link (join/xmFSR-tsRqP68OEu8TrKhA), opened from Mail as the partner
 
-**Steps** (13)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 85,290<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 85,290">
+2. after: click at 86,290<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 86,290">
 
-3. after: click at 159,160<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,160">
+3. after: click at 159,147<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 159,147">
 
 4. after: click at 159,116<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 159,116">
 
-5. after: click at 159,229<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,229">
+5. after: wait 1 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
 
-6. after: type “partner@example.com” at 159,331<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “partner@example.com” at 159,331">
+6. after: click at 159,229<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,229">
 
-7. after: click at 159,386<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,386">
+7. after: type “partner@example.com” at 159,331<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “partner@example.com” at 159,331">
 
-8. after: click at 160,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 160,712">
+8. after: click at 159,386<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 159,386">
 
-9. after: click at 136,390<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 136,390">
+9. after: click at 160,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 160,712">
 
-10. after: click at 159,118<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 159,118">
+10. after: click at 136,390<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 136,390">
 
-11. after: click at 159,554<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 159,554">
+11. after: click at 159,118<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 159,118">
 
-12. after: click at 160,712<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 160,712">
+12. after: click at 159,554<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 159,554">
 
-13. after: click at 136,390<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 136,390">
+13. after: click at 289,27<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 289,27">
 
-**The screen it ended on**, after: click at 159,522
+14. after: click at 160,712<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 160,712">
+
+15. after: click at 136,390<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 136,390">
+
+**The screen it ended on**, after: click at 159,516
 
 <img src="final.png" width="512" alt="an invite asks first: the final screen">

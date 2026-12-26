@@ -1,6 +1,6 @@
 # Family · inviting someone
 
-✅ **Holds.** After tapping "Invite someone", the share sheet opened with "Join my family on Pooparazzi to share our baby log: https://demo-pooparazzi.web.app/join/GEOQCpI43cEnEk1NP4l7gw (works once, for 6 days)". The link is on the project's website and its code is 22 characters long.
+✅ **Holds.** After tapping "Invite someone" the Share sheet opened with "Join my family on Pooparazzi to share our baby log: https://demo-pooparazzi.web.app/join/dySIRHBlj44xA5jzDi9QSQ (works once, for 6 days)"; the code after /join/ is 22 characters long.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the share sheet opens with "Join my family on Pooparazzi to share our baby 
 
 **Test data**
 
-- an open invite made by parent@example.com, who is alone in the family
+- an open invite made by parent@example.com, code dySIRHBlj44xA5jzDi9QSQ
 
 **Steps** (1)
 

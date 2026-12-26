@@ -1,6 +1,6 @@
 # SignedIn · deleting the account asks first
 
-✅ **Holds.** Tapping "Delete account…" showed "Delete account?" in place, with the body text and "We'll email you a link to confirm. Open it on this phone." as the spec words them, plus Cancel and "Email me a link". After tapping Cancel the confirmation closed and "Delete account…" is back, with "Back up now" and "Sign out", still signed in as parent@example.com.
+✅ **Holds.** Tapping "Delete account…" on the Account screen signed in as parent@example.com opened "Delete account?" in place, with the stated body, "We'll email you a link to confirm. Open it on this phone.", Cancel and "Email me a link". After tapping Cancel the confirmation is closed, and "Delete account…" is back with "Back up now" and "Sign out".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ Then the confirmation closes and "Delete account…" is back
 **Test data**
 
 - typed “parent@example.com”
-- an account signed in by emailed link as parent@example.com, agreed to the backup and backed up at 5:11 PM
+- an email account parent@example.com, signed in with the emailed link on the phone and agreed to the backup
 
 **Steps** (12)
 
@@ -28,26 +28,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 159,124<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 159,124">
+2. after: click at 158,124<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 158,124">
 
 3. after: wait 1.5 s<br>
    <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: type “parent@example.com” at 159,331<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “parent@example.com” at 159,331">
+4. after: type “parent@example.com” at 158,331<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “parent@example.com” at 158,331">
 
-5. after: click at 159,386<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 159,386">
+5. after: click at 158,386<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 158,386">
 
-6. after: click at 160,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 160,712">
+6. after: click at 161,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 161,712">
 
-7. after: click at 136,390<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 136,390">
+7. after: click at 135,390<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 135,390">
 
-8. after: click at 159,118<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,118">
+8. after: click at 158,118<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 158,118">
 
 9. after: click at 159,554<br>
    <img src="step-09.png" width="512" alt="step 9: after: click at 159,554">
@@ -55,12 +55,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 289,27<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 289,27">
 
-11. after: click at 159,116<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 159,116">
+11. after: click at 158,116<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 158,116">
 
 12. after: click at 79,325<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 79,325">
 
-**The screen it ended on**, after: click at 142,493
+**The screen it ended on**, after: click at 142,492
 
 <img src="final.png" width="512" alt="deleting the account asks first: the final screen">

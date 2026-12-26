@@ -198,7 +198,7 @@
       ]
     },
     "Family": {
-      "key": "508d1f4fe801ea79cfd8e819d473964118e09c362dc2db83d87fb2f078b07ab3",
+      "key": "d24a44279ecf3d3ecb04df747361ab0888ca47abdd8d77aa64733b76740617eb",
       "tests": [
         "a family of one",
         "inviting someone",
@@ -305,7 +305,7 @@
       ]
     },
     "JoinFamily": {
-      "key": "325f305c4631453420b3d3a3d9e6cfe91a403d25cf7cca109d2afdc91199e125",
+      "key": "19d099b0079094a3becd378d45f4cec32064fe8dfa46ea116f6330ff17c46403",
       "tests": [
         "an invite asks first",
         "joining",
@@ -432,7 +432,7 @@
       ]
     },
     "SignedIn": {
-      "key": "3ac596cf33d891fab5ee72cef5f669d24d03ec48a4d8d961e3097213cf847351",
+      "key": "9bf85eaa18678edbda4359c7334f529a9c9bed503f6f8841c821193526b88d04",
       "tests": [
         "the account screen signed in",
         "signing out",

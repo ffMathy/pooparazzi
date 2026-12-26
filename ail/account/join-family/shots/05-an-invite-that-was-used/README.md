@@ -1,6 +1,6 @@
 # JoinFamily · an invite that was used
 
-✅ **Holds.** After partner@example.com joined with parent@example.com's invite and opened the same link again from Mail, the "Family invite" screen says "This invite has expired or was already used. Ask for a new one.", with a Done button.
+✅ **Holds.** After partner@example.com had joined with parent@example.com's invite, opening the same link again from Mail shows the "Family invite" screen saying "This invite has expired or was already used. Ask for a new one.", with a Done button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,9 @@ Then the join screen says "This invite has expired or was already used. Ask for 
 
 **Test data**
 
-- partner@example.com joined parent@example.com's family with the parent's invite link
-- the same invite link opened a second time from the phone's Mail
+- an invite link from parent@example.com, delivered in the phone's Mail
+- partner@example.com signed in and joined parent@example.com's family with that invite
+- the same invite link opened a second time from Mail
 
 **Steps** (5)
 
