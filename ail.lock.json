@@ -149,7 +149,7 @@
       ]
     },
     "Diapers": {
-      "key": "2813c3c49b78ab7235aad55296cfa5aa20c84db4e48c84faf880c6203e0d75b5",
+      "key": "c0e592746b7d4424c942429c75f9c0b3a8704bcd251b071a091d08f069bd3822",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -160,7 +160,7 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "b8ebff8998a85962c322b0d0c6ab2e046c35b145ba535f0d2e9e0f295e1d00fc",
+      "key": "e6ab6ffda77c0beb5a26096ccae16ab7ef6f76ea078c71a97462cd5ea6996160",
       "tests": [
         "the Diaper sheet says the sleep will end",
         "saving the diaper ends the sleep",
@@ -362,7 +362,7 @@
       "key": "e0e11d0e834d6fb471e58d7ec1ebd9e2db36916d814a9600c3c88c01b6b6eb53"
     },
     "PoopDetails": {
-      "key": "4cf77765be6cb9d1c059260171be81071a8aab91b765ad5eb103f3966636285f",
+      "key": "0297441c18c2d98da84734d64597ab468bfc20ee2926d11d633060e1aa656c68",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
