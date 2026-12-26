@@ -1,6 +1,6 @@
 # YourBaby · continuing with nothing given
 
-✅ **Holds.** After tapping Continue on Your baby with no name or birth date, the introduction followed ("Welcome to Pooparazzi", page 1 of 6); after skipping it, Home is shown and its top bar reads "Baby".
+✅ **Holds.** On a new install, with the Name field empty and no birth date picked, tapping Continue led to the introduction ("Welcome to Pooparazzi", page 1 of 6). After skipping it, Home opened and its top bar reads "Baby".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

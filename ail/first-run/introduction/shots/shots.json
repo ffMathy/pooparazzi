@@ -7,31 +7,77 @@
       "file": "01-the-six-pages/final.png",
       "doc": "01-the-six-pages/README.md",
       "ok": true,
-      "why": "Tapping Next five times showed, in order, \"Welcome to Pooparazzi\", \"Sleep\", \"Feeds and diapers\", \"Fix anything\", \"What comes next\" and \"Always at hand\", each with its paragraph, and the dots read \"Page 1 of 6\" through \"Page 6 of 6\". The last page now shows \"Get started\" in place of Next, with Back under it, and no Skip on the screen or in the screen reader's list.",
+      "why": "Tapping Next five times from the first page showed, in order, \"Welcome to Pooparazzi\", \"Sleep\", \"Feeds and diapers\", \"Fix anything\", \"What comes next\" and \"Always at hand\", each with its paragraph, and the dots read \"Page 1 of 6\" to \"Page 6 of 6\". The last page offers \"Get started\" in place of Next, with only Back under it and no Skip.",
       "steps": [
         {
-          "action": "click at 160,429",
+          "action": "click at 289,27",
           "file": "01-the-six-pages/step-01.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "scroll down at 160,500",
           "file": "01-the-six-pages/step-02.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "click at 160,312",
           "file": "01-the-six-pages/step-03.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "wait 1.5 s",
           "file": "01-the-six-pages/step-04.png"
         },
         {
-          "action": "click at 159,605",
+          "action": "click at 160,605",
           "file": "01-the-six-pages/step-05.png"
         },
         {
-          "action": "click at 159,605",
-          "file": "01-the-six-pages/step-06.png"
+          "action": "0.8 s after click at 160,605",
+          "file": "01-the-six-pages/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,605",
+          "file": "01-the-six-pages/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click at 160,605",
+          "file": "01-the-six-pages/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,605",
+          "file": "01-the-six-pages/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click at 160,605",
+          "file": "01-the-six-pages/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,605",
+          "file": "01-the-six-pages/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click at 160,605",
+          "file": "01-the-six-pages/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,605",
+          "file": "01-the-six-pages/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 160,605",
+          "file": "01-the-six-pages/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,605",
+          "file": "01-the-six-pages/step-15.png",
+          "watched": true
         }
       ]
     },
@@ -41,129 +87,43 @@
       "file": "02-back-on-the-first-page-can-t-be-tapped/final.png",
       "doc": "02-back-on-the-first-page-can-t-be-tapped/README.md",
       "ok": true,
-      "why": "On the introduction's first page (\"Welcome to Pooparazzi\", \"Page 1 of 6\"), Skip and Next show and are read as buttons. Tapping Next turned to \"Sleep\", and tapping Skip opened Home. Back is there but can't be tapped: the screen reader reads \"Back · button, disabled\", it is invisible in its place under Next, and tapping that place left page 1 showing.",
-      "data": [
-        "a fresh US install with no logs, with Your baby skipped (\"Skip for now\") to reach the introduction's first page"
-      ],
+      "why": "On the first page, \"Welcome to Pooparazzi\", the screen reader list showed Skip and Next as buttons and Back as \"button, disabled\". Tapping Back's place under Next left the introduction on page 1. Tapping Next went to page 2, \"Sleep\", and tapping Skip back on page 1 closed the introduction, returning to Settings, where it had been opened from.",
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 159,650",
           "file": "02-back-on-the-first-page-can-t-be-tapped/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-02.png",
-          "watched": true
+          "action": "click at 159,650",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-02.png"
         },
         {
-          "action": "4.1 s after click at 359,712",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-03.png",
-          "watched": true
+          "action": "click at 159,650",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-03.png"
         },
         {
-          "action": "6.1 s after click at 359,712",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-04.png",
-          "watched": true
+          "action": "click at 159,650",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-04.png"
         },
         {
-          "action": "8.1 s after click at 359,712",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-05.png",
-          "watched": true
+          "action": "click at 159,650",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-05.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-06.png",
-          "watched": true
+          "action": "click at 159,605",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-06.png"
         },
         {
-          "action": "1.1 s after click at 160,429",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,656",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,656",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,605",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 160,605",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,605",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,651",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 160,651",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,651",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-15.png",
-          "watched": true
+          "action": "click at 159,650",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-07.png"
         },
         {
           "action": "click at 288,23",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-16.png",
-          "watched": true
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-08.png"
         },
         {
-          "action": "0.6 s after click at 288,23",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 288,23",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 288,23",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click at 359,712",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 359,712",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,429",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,429",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,429",
-          "file": "02-back-on-the-first-page-can-t-be-tapped/step-24.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "02-back-on-the-first-page-can-t-be-tapped/step-09.png"
         }
       ]
     },
@@ -173,15 +133,19 @@
       "file": "03-back-turns-to-the-page-before/final.png",
       "doc": "03-back-turns-to-the-page-before/README.md",
       "ok": true,
-      "why": "From the second page, \"Sleep\" (Page 2 of 6), one tap on the on-screen Back returned to the first page: the heading reads \"Welcome to Pooparazzi\" with its paragraph, the first dot is highlighted, and the screen reader reads \"Page 1 of 6\".",
+      "why": "After tapping Back on the second page, \"Sleep\" (Page 2 of 6), the first page shows again: the heading reads \"Welcome to Pooparazzi\" with its paragraph, the first dot is the wide one, and the screen reader lists \"Page 1 of 6\".",
       "steps": [
         {
-          "action": "click at 159,605",
+          "action": "click at 158,312",
           "file": "03-back-turns-to-the-page-before/step-01.png"
         },
         {
-          "action": "click at 159,651",
+          "action": "click at 159,605",
           "file": "03-back-turns-to-the-page-before/step-02.png"
+        },
+        {
+          "action": "click at 159,651",
+          "file": "03-back-turns-to-the-page-before/step-03.png"
         }
       ]
     },
@@ -191,9 +155,9 @@
       "file": "04-skipping-the-introduction/final.png",
       "doc": "04-skipping-the-introduction/README.md",
       "ok": true,
-      "why": "On a fresh install, tapping Skip once on the introduction's third page (\"Feeds and diapers\") led to Home: it shows \"Baby\", \"Last fed\" with \"No feeds yet\", Today's totals, and the Feed, Diaper and Start sleep buttons, with no introduction left on screen.",
+      "why": "On a fresh first run, after two taps on Next to the introduction's third page, tapping Skip closed the introduction and Home shows: \"Baby\" with History, Statistics and Settings, \"Last fed\" / \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons.",
       "data": [
-        "a fresh US install with nothing logged, Your baby skipped, and the introduction stepped to its third page with Next twice"
+        "a fresh US install with nothing logged, with Your baby skipped (\"Skip for now\")"
       ],
       "steps": [
         {
@@ -201,40 +165,60 @@
           "file": "04-skipping-the-introduction/step-01.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
+          "action": "2.1 s after click at 359,712",
           "file": "04-skipping-the-introduction/step-02.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click at 359,712",
+          "action": "4.1 s after click at 359,712",
           "file": "04-skipping-the-introduction/step-03.png",
           "watched": true
         },
         {
-          "action": "click at 160,429",
+          "action": "6.1 s after click at 359,712",
           "file": "04-skipping-the-introduction/step-04.png",
           "watched": true
         },
         {
-          "action": "click at 160,605",
-          "file": "04-skipping-the-introduction/step-05.png"
+          "action": "8.1 s after click at 359,712",
+          "file": "04-skipping-the-introduction/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-skipping-the-introduction/step-06.png",
+          "watched": true
         },
         {
           "action": "click at 160,605",
-          "file": "04-skipping-the-introduction/step-06.png"
-        },
-        {
-          "action": "click at 288,23",
           "file": "04-skipping-the-introduction/step-07.png"
         },
         {
+          "action": "click at 160,605",
+          "file": "04-skipping-the-introduction/step-08.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "04-skipping-the-introduction/step-09.png"
+        },
+        {
+          "action": "0.6 s after click at 288,23",
+          "file": "04-skipping-the-introduction/step-10.png",
+          "watched": true
+        },
+        {
           "action": "1.2 s after click at 288,23",
-          "file": "04-skipping-the-introduction/step-08.png",
+          "file": "04-skipping-the-introduction/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 288,23",
+          "file": "04-skipping-the-introduction/step-12.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 288,23",
-          "file": "04-skipping-the-introduction/step-09.png",
+          "file": "04-skipping-the-introduction/step-13.png",
           "watched": true
         }
       ]
@@ -245,9 +229,9 @@
       "file": "05-getting-started/final.png",
       "doc": "05-getting-started/README.md",
       "ok": true,
-      "why": "After tapping \"Get started\" on the last page of the first run's introduction, Home shows: \"Baby\" at the top, \"Last fed\" with \"No feeds yet\", the Today row, and the Feed, Diaper and Start sleep buttons, with nothing of the introduction left.",
+      "why": "After tapping \"Get started\" on the first run's last introduction page, Home shows: the title \"Baby\", the \"Last fed\" ring with \"No feeds yet\", the Today summary, and the Feed, Diaper and Start sleep buttons. The introduction is no longer on screen.",
       "data": [
-        "a fresh US install with no logs, Your baby skipped, and the introduction stepped with Next to its last page"
+        "a fresh US install with no logs, with Your baby skipped and the introduction stepped to page 6 of 6 with Next"
       ],
       "steps": [
         {
@@ -255,80 +239,32 @@
           "file": "05-getting-started/step-01.png"
         },
         {
-          "action": "2.1 s after click at 359,712",
-          "file": "05-getting-started/step-02.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 359,712",
-          "file": "05-getting-started/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "05-getting-started/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "05-getting-started/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "05-getting-started/step-06.png",
-          "watched": true
+          "file": "05-getting-started/step-02.png"
         },
         {
-          "action": "1.1 s after click at 160,429",
-          "file": "05-getting-started/step-07.png",
-          "watched": true
+          "action": "click at 159,605",
+          "file": "05-getting-started/step-03.png"
         },
         {
-          "action": "click at 160,605",
-          "file": "05-getting-started/step-08.png",
-          "watched": true
+          "action": "click at 159,605",
+          "file": "05-getting-started/step-04.png"
         },
         {
-          "action": "click at 160,605",
-          "file": "05-getting-started/step-09.png"
+          "action": "click at 159,605",
+          "file": "05-getting-started/step-05.png"
         },
         {
-          "action": "click at 160,605",
-          "file": "05-getting-started/step-10.png"
+          "action": "click at 159,605",
+          "file": "05-getting-started/step-06.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "05-getting-started/step-11.png"
+          "action": "click at 159,605",
+          "file": "05-getting-started/step-07.png"
         },
         {
-          "action": "click at 160,605",
-          "file": "05-getting-started/step-12.png"
-        },
-        {
-          "action": "1.1 s after click at 160,605",
-          "file": "05-getting-started/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,605",
-          "file": "05-getting-started/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,605",
-          "file": "05-getting-started/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,605",
-          "file": "05-getting-started/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 160,605",
-          "file": "05-getting-started/step-17.png",
-          "watched": true
+          "action": "click at 159,605",
+          "file": "05-getting-started/step-08.png"
         }
       ]
     },
@@ -338,34 +274,34 @@
       "file": "06-the-introduction-from-settings/final.png",
       "doc": "06-the-introduction-from-settings/README.md",
       "ok": true,
-      "why": "Tapping Introduction under About in Settings opened the introduction on \"Welcome to Pooparazzi\" (Page 1 of 6), and going back on that first page returned to Settings. Opened again, Next showed \"Sleep\" (Page 2 of 6), and going back now shows the first page again: \"Welcome to Pooparazzi\", Page 1 of 6.",
+      "why": "From Settings, tapping Introduction under About opened the introduction on \"Welcome to Pooparazzi\" (Page 1 of 6), and Back on that first page returned to Settings. Opened again, Next showed \"Sleep\" (Page 2 of 6), and Back then showed the first page again: the screen now reads \"Welcome to Pooparazzi\", \"Page 1 of 6\", with the first dot highlighted.",
       "steps": [
         {
           "action": "click at 289,27",
           "file": "06-the-introduction-from-settings/step-01.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,450",
           "file": "06-the-introduction-from-settings/step-02.png"
         },
         {
-          "action": "click at 159,312",
+          "action": "click at 158,312",
           "file": "06-the-introduction-from-settings/step-03.png"
         },
         {
-          "action": "click at 54,712",
+          "action": "wait 1.5 s",
           "file": "06-the-introduction-from-settings/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 53,712",
           "file": "06-the-introduction-from-settings/step-05.png"
         },
         {
-          "action": "click at 159,312",
+          "action": "wait 1.5 s",
           "file": "06-the-introduction-from-settings/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 158,312",
           "file": "06-the-introduction-from-settings/step-07.png"
         },
         {
@@ -373,7 +309,7 @@
           "file": "06-the-introduction-from-settings/step-08.png"
         },
         {
-          "action": "click at 54,712",
+          "action": "click at 53,712",
           "file": "06-the-introduction-from-settings/step-09.png"
         }
       ]

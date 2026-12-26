@@ -1,6 +1,6 @@
 # FirstRun · skipping both ends on Home
 
-✅ **Holds.** After tapping "Skip for now" on Your baby and then Skip on the introduction, Home shows with its top bar reading "Baby" (unnamed). Last fed shows "–" with "No feeds yet", and Today shows 0 feeds, 0 pee, 0 poop and "&lt;1m" sleep, with "Start sleep" offered, so no sleep is running.
+✅ **Holds.** After "Skip for now" on Your baby and Skip on the introduction, Home shows with its top bar reading "Baby" (unnamed), and Last fed shows "–" with "No feeds yet"; Today counts 0 feeds, 0 pee, 0 poop, and no sleep is running (the button reads "Start sleep"). Today's sleep total reads "&lt;1m" rather than 0, which the scenario doesn't mention.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ And nothing is logged: Last fed reads "No feeds yet"
 
 **Test data**
 
-- a new US install with an empty Logs box, no sample week and no backup: nothing logged, baby unnamed
+- a new US install with nothing logged and an unnamed baby
 
-**Steps** (12)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,21 +43,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, click at 160,429<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 160,429">
 
-8. after: click at 359,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 359,712">
+8. 👁 watched, 1.1 s after click at 160,429<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 160,429">
 
-9. 👁 watched, 0.6 s after click at 288,23<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click at 288,23">
+9. 👁 watched, click at 288,23<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click at 288,23">
 
-10. 👁 watched, 1.2 s after click at 288,23<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.2 s after click at 288,23">
+10. 👁 watched, 1.1 s after click at 288,23<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click at 288,23">
 
-11. 👁 watched, 1.7 s after click at 288,23<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.7 s after click at 288,23">
+11. 👁 watched, 2.1 s after click at 288,23<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 288,23">
 
-12. 👁 watched, 2.2 s after click at 288,23<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.2 s after click at 288,23">
-
-**The screen it ended on**, after: click at 288,23
+**The screen it ended on**, after: click at 359,712
 
 <img src="final.png" width="512" alt="skipping both ends on Home: the final screen">
