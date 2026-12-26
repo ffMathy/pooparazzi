@@ -7,15 +7,19 @@
       "file": "01-the-quick-widget-shows-three-labelled-bu/final.png",
       "doc": "01-the-quick-widget-shows-three-labelled-bu/README.md",
       "ok": true,
-      "why": "The 3×1 widget at 260 × 100 shows three buttons labelled \"Feed\", \"Diaper\" and \"Start sleep\" with no times on them, and the screen reader list under \"Feed, diaper and sleep widget · 260 × 100\" reads \"Log feed\", \"Log diaper\" and \"Start sleep\", each a button with no time.",
+      "why": "The 3×1 widget placed at 260 × 100 shows three labelled buttons, Feed, Diaper and Start sleep, with no times on it. The screen reader list under \"Feed, diaper and sleep widget · 260 × 100\" reads \"Log feed\", \"Log diaper\" and \"Start sleep\", each a button.",
       "steps": [
         {
-          "action": "scroll down at 600,130",
+          "action": "click at 160,429",
           "file": "01-the-quick-widget-shows-three-labelled-bu/step-01.png"
         },
         {
-          "action": "scroll up at 600,130",
+          "action": "click at 288,23",
           "file": "01-the-quick-widget-shows-three-labelled-bu/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-the-quick-widget-shows-three-labelled-bu/step-03.png"
         }
       ]
     },
@@ -25,85 +29,23 @@
       "file": "02-the-sleep-button-logs-in-place/final.png",
       "doc": "02-the-sleep-button-logs-in-place/README.md",
       "ok": true,
-      "why": "After one tap on Start sleep, the 260 × 100 widget's sleep button read \"Woke up\", the screen reader list gave it as \"Woke up, end sleep\", and the widget showed only its three buttons, with no receipt. The app's Home now reads \"Asleep\", 1 m, since 5:54 PM.",
+      "why": "After one tap on Start sleep, the 260 × 100 widget's sleep button read \"Woke up\", the TalkBack list spoke it as \"Woke up, end sleep\", and the widget showed no receipt or times. The app's Home now reads \"Asleep\", 1 m, since 3:31 AM.",
       "data": [
-        "typed “sleep 3h to 1h”",
-        "a finished sleep from 3 hours ago to 1 hour ago (14:54 to 16:54), so the baby was awake",
-        "a running sleep started at 5:54 PM by the widget's Start sleep"
+        "a 3×1 widget at 260 × 100 on the home screen, with the baby awake",
+        "a running sleep started at 3:31 AM from the widget's Start sleep button"
       ],
       "steps": [
         {
-          "action": "type “sleep 3h to 1h” at 630,489",
+          "action": "wait 2 s",
           "file": "02-the-sleep-button-logs-in-place/step-01.png"
         },
         {
-          "action": "click at 957,498",
+          "action": "scroll down at 600,120",
           "file": "02-the-sleep-button-logs-in-place/step-02.png"
         },
         {
-          "action": "type “sleep 3h to 1h” at 630,497",
-          "file": "02-the-sleep-button-logs-in-place/step-03.png"
-        },
-        {
-          "action": "click at 359,712",
-          "file": "02-the-sleep-button-logs-in-place/step-04.png"
-        },
-        {
-          "action": "click at 160,712",
-          "file": "02-the-sleep-button-logs-in-place/step-05.png"
-        },
-        {
-          "action": "click at 225,302",
-          "file": "02-the-sleep-button-logs-in-place/step-06.png"
-        },
-        {
-          "action": "1.1 s after click at 225,302",
-          "file": "02-the-sleep-button-logs-in-place/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 225,302",
-          "file": "02-the-sleep-button-logs-in-place/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 600,130",
-          "file": "02-the-sleep-button-logs-in-place/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "scroll down at 480,120",
-          "file": "02-the-sleep-button-logs-in-place/step-10.png"
-        },
-        {
-          "action": "0.6 s after scroll down at 480,120",
-          "file": "02-the-sleep-button-logs-in-place/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after scroll down at 480,120",
-          "file": "02-the-sleep-button-logs-in-place/step-12.png",
-          "watched": true
-        },
-        {
           "action": "click at 102,390",
-          "file": "02-the-sleep-button-logs-in-place/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 102,390",
-          "file": "02-the-sleep-button-logs-in-place/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 102,390",
-          "file": "02-the-sleep-button-logs-in-place/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 102,390",
-          "file": "02-the-sleep-button-logs-in-place/step-16.png",
-          "watched": true
+          "file": "02-the-sleep-button-logs-in-place/step-03.png"
         }
       ]
     },
@@ -113,35 +55,54 @@
       "file": "03-the-quick-widget-s-background-moves-a-ru/final.png",
       "doc": "03-the-quick-widget-s-background-moves-a-ru/README.md",
       "ok": true,
-      "why": "Tapping the 3×1 widget's padding, outside its buttons, opened the app on \"Edit sleep\" (Today · Fri 25 Dec). Fell asleep shows Today 5:40 PM, the logged sleep's start (17:40, 15 minutes before 17:55), and Woke up reads \"Still asleep\".",
+      "why": "Tapping the 3×1 widget's background, outside its buttons, opened the app on \"Edit sleep\". Fell asleep shows 3:17 AM, Today, which is the running sleep's logged start (03:17, 15 minutes before 03:32), and Woke up reads \"Still asleep\", with Duration 15m.",
       "data": [
         "typed “sleep 15m to now”",
-        "a running sleep that started 15 minutes ago (Fri 25 Dec 17:40, logged at 17:55), on a fresh US install"
+        "a running sleep started 15 minutes ago (Sat 26 Dec 03:17, now 03:32), logged with \"sleep 15m to now\" on a new US phone",
+        "a 3×1 quick widget at 260 × 100 on the home screen"
       ],
       "steps": [
         {
-          "action": "type “sleep 15m to now” at 630,490",
+          "action": "type “sleep 15m to now” at 630,496",
           "file": "03-the-quick-widget-s-background-moves-a-ru/step-01.png"
         },
         {
-          "action": "click at 956,498",
+          "action": "click at 359,712",
           "file": "03-the-quick-widget-s-background-moves-a-ru/step-02.png"
         },
         {
-          "action": "type “sleep 15m to now” at 630,490",
-          "file": "03-the-quick-widget-s-background-moves-a-ru/step-03.png"
+          "action": "3.1 s after click at 359,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-03.png",
+          "watched": true
         },
         {
-          "action": "click at 359,712",
-          "file": "03-the-quick-widget-s-background-moves-a-ru/step-04.png"
+          "action": "6.1 s after click at 359,712",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-04.png",
+          "watched": true
         },
         {
           "action": "click at 160,712",
-          "file": "03-the-quick-widget-s-background-moves-a-ru/step-05.png"
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-05.png",
+          "watched": true
         },
         {
-          "action": "click at 159,339",
+          "action": "click at 58,303",
           "file": "03-the-quick-widget-s-background-moves-a-ru/step-06.png"
+        },
+        {
+          "action": "1.1 s after click at 58,303",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 58,303",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 58,303",
+          "file": "03-the-quick-widget-s-background-moves-a-ru/step-09.png",
+          "watched": true
         }
       ]
     },
@@ -151,14 +112,14 @@
       "file": "04-a-narrow-quick-widget-shows-icons-only/final.png",
       "doc": "04-a-narrow-quick-widget-shows-icons-only/README.md",
       "ok": true,
-      "why": "The widget labelled \"Feed, diaper and sleep widget · 180 × 100\" shows three buttons with only their icons (bottle, diaper, moon) and no labels, and the screen reader list under that widget reads \"Log feed · button\", \"Log diaper · button\" and \"Start sleep · button\".",
+      "why": "The 3×1 widget, captioned \"Feed, diaper and sleep widget · 180 × 100\", shows three buttons with only their icons (bottle, diaper, moon) and no text labels. The screen reader list under that widget reads \"Log feed · button\", \"Log diaper · button\" and \"Start sleep · button\".",
       "data": [
-        "a freshly installed app (New: US) with no logs, so the baby is awake",
-        "the 3×1 Feed, diaper and sleep widget set to 180 × 100 from its long-press sizes"
+        "a freshly installed app (New: US) with onboarding skipped, no logs and the baby awake",
+        "the 3×1 Feed, diaper and sleep widget resized from 260 × 100 to 180 × 100 on the home screen"
       ],
       "steps": [
         {
-          "action": "click at 956,498",
+          "action": "click at 956,497",
           "file": "04-a-narrow-quick-widget-shows-icons-only/step-01.png"
         },
         {
@@ -166,35 +127,24 @@
           "file": "04-a-narrow-quick-widget-shows-icons-only/step-02.png"
         },
         {
-          "action": "3.1 s after click at 359,712",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-04.png",
-          "watched": true
-        },
-        {
           "action": "click at 160,429",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-05.png",
-          "watched": true
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-03.png"
         },
         {
           "action": "click at 288,23",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-06.png"
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-04.png"
         },
         {
           "action": "click at 160,712",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-07.png"
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-05.png"
         },
         {
-          "action": "right-click at 159,268",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-08.png"
+          "action": "right-click at 160,338",
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-06.png"
         },
         {
           "action": "click at 159,381",
-          "file": "04-a-narrow-quick-widget-shows-icons-only/step-09.png"
+          "file": "04-a-narrow-quick-widget-shows-icons-only/step-07.png"
         }
       ]
     },
@@ -204,7 +154,7 @@
       "file": "05-feed-on-the-quick-widget-opens-the-feed/final.png",
       "doc": "05-feed-on-the-quick-widget-opens-the-feed/README.md",
       "ok": true,
-      "why": "Tapping Feed on the 3×1 widget at 260 × 100 opened the app on Home (\"Baby\", \"Last fed\", \"No feeds yet\" dimmed behind) with the Feed sheet up. The sheet shows \"Feed\" over \"5:57 PM\", and the screen reader gives its window title as \"Feed · 5:57 PM\". The phone's clock read 5:56 PM just before the tap, so this is consistent with the time now.",
+      "why": "Tapping Feed on the 260 × 100 widget opened the app on Home (\"Last fed\", \"No feeds yet\" dimmed behind) with the Feed sheet up. Its heading shows \"Feed\" over \"3:33 AM\", and the screen reader reads the window title as \"Feed · 3:33 AM\", the phone's time at the tap.",
       "data": [
         "a 3×1 quick widget set to 260 × 100 on the home screen, for a baby with no feeds logged"
       ],

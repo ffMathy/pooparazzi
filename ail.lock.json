@@ -125,7 +125,7 @@
       "key": "0bd91409b63b16ff89127f3bb35d1ff86132c2a86f95c9895a8f5e5147143f87"
     },
     "CoverWidget": {
-      "key": "f2e766e9b6d49c4e5632cc1ea5f40fc036a500d66abcab64bca8d3f0da2074b0",
+      "key": "f644aa665dd99b5cc4fc5733dbae2e6bdb52ac0a3d23de38e49c82c8391486df",
       "tests": [
         "the cover widget shows the three buttons",
         "Start sleep on the cover widget logs at once"
@@ -344,27 +344,12 @@
       ]
     },
     "Notifications": {
-      "key": "3eceff62ddc8cb0babe17c32091334387363103ed80fe3ef25f5200bbe03ee84",
-      "elsewhere": [
-        {
-          "test": "the first sleep asks for notifications",
-          "needs": "An Android phone or emulator with system UI (notification permission prompt and notification shade), on a fresh install"
-        },
-        {
-          "test": "notifications not allowed show nothing",
-          "needs": "An Android 13 or later phone (or emulator) with a fresh install, where the system's notification permission dialog and the notification shade exist"
-        },
-        {
-          "test": "notifications allowed later in the system's settings",
-          "needs": "a real Android phone or emulator, with the system's notification permission dialog, its app notification settings and the notification shade"
-        },
-        {
-          "test": "a tap on the notification opens Home",
-          "needs": "an Android phone or emulator with a working notification shade"
-        }
-      ],
-      "on": [
-        "linux"
+      "key": "a62b5788a326c86e69717c54433b9f7a03af23e5e17cf345640cd0b57a928257",
+      "tests": [
+        "the first sleep asks for notifications",
+        "notifications not allowed show nothing",
+        "notifications allowed later in the system's settings",
+        "a tap on the notification opens Home"
       ]
     },
     "NotificationSettings": {
@@ -387,7 +372,7 @@
       ]
     },
     "QuickWidget": {
-      "key": "a421081547f2a39359fc2bef7779d655927d4a9306a3dfda69759b0901f1aa11",
+      "key": "16b7bcb3be67f88b4ae2df65d0e370128fa0002c3418f0f22780f46f1910da87",
       "tests": [
         "the quick widget shows three labelled buttons",
         "the sleep button logs in place",

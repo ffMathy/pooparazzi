@@ -1,6 +1,6 @@
 # CoverWidget · the cover widget shows the three buttons
 
-✅ **Holds.** The cover screen widget at 352 × 339 shows three stacked buttons, Feed, Diaper and Start sleep, and the screen reader list under "Cover screen widget · 352 × 339" reads "Log feed", "Log diaper" and "Start sleep", each as a button.
+✅ **Holds.** The widget captioned "Cover screen widget · 352 × 339" shows three rows labelled Feed, Diaper and Start sleep, and the TalkBack list under that widget reads "Log feed · button", "Log diaper · button" and "Start sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,33 +14,21 @@ Then it shows Feed, Diaper and Start sleep, spoken "Log feed", "Log diaper" and 
 
 **Test data**
 
-- a fresh US install with onboarding skipped and nothing logged, so the baby is awake
+- nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 957,498<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 957,498">
+2. after: click at 160,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 160,712">
 
-3. after: click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">
+3. after: scroll down at 160,400<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 160,400">
 
-4. after: click at 160,429<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 160,429">
-
-5. after: click at 288,23<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 288,23">
-
-6. after: click at 160,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 160,712">
-
-7. after: scroll down at 160,560<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 160,560">
-
-**The screen it ended on**, after: scroll down at 500,120
+**The screen it ended on**, after: scroll down at 600,120
 
 <img src="final.png" width="512" alt="the cover widget shows the three buttons: the final screen">

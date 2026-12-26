@@ -1,6 +1,6 @@
 # Notifications · notifications allowed later in the system's settings
 
-✅ **Holds.** After Don't allow, the shade was empty while the sleep ran. Once notifications were allowed in the system's settings and the app was reopened, the shade shows "Asleep" with "&lt;1m · since 6:23 PM", the start of the sleep that was already running.
+✅ **Holds.** With the sleep running since 3:37 AM and notifications denied, the shade was empty. After turning Allow notifications on in the system's settings and coming back to the app, the shade shows "Asleep" with "&lt;1m · since 3:37 AM" for that running sleep.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the shade shows "Asleep" for the running sleep
 
 **Test data**
 
-- a new US install with onboarding skipped
-- a sleep started on Home at 6:23 PM, with the notification question answered Don't allow
-- notifications then switched on in the system's notification settings, reached through Manage in the shade
+- a fresh US install with onboarding skipped
+- a sleep started on Home at 3:37 AM and left running, with the notification question answered Don't allow
+- Allow notifications turned on afterwards in the system's App notifications settings
 
 **Steps** (12)
 
