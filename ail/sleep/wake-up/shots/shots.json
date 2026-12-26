@@ -7,10 +7,10 @@
       "file": "01-waking-up/final.png",
       "doc": "01-waking-up/README.md",
       "ok": true,
-      "why": "After tapping Woke up on a sleep running since 3:33 AM (20 minutes), the receipt read \"Woke up\" over \"3:53 AM · Slept 20m\" with Undo, and offered −15m, −10m, −5m and +5m, with +5m dimmed and reported disabled by TalkBack. With the receipt closed by Done, the sleep button reads \"Start sleep\" and Home reads \"Awake\", \"<1m · 3:53 AM\", which is the time now.",
+      "why": "After one tap on Woke up, the receipt read \"Woke up\" over \"9:17 AM · Slept 20m\" (sleep started 8:57 AM), with Undo and the nudges −15m, −10m, −5m and +5m, of which +5m was dimmed and read as disabled by TalkBack. With the receipt closed, the sleep button reads \"Start sleep\" and Home reads \"Awake\" 1m · 9:17 AM, the time of the tap.",
       "data": [
         "typed “sleep 20m to now”",
-        "a running sleep started 20 minutes ago (3:33 AM, with the phone's time at 3:53 AM), logged through the Logs box as \"sleep 20m to now\" on a new US install"
+        "a running sleep started 20 minutes ago (Sat 26 Dec 08:57, now 09:17), logged on a new US install with \"sleep 20m to now\""
       ],
       "steps": [
         {
@@ -32,17 +32,17 @@
           "watched": true
         },
         {
-          "action": "click at 160,641",
+          "action": "click at 159,641",
           "file": "01-waking-up/step-05.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,641",
+          "action": "1.1 s after click at 159,641",
           "file": "01-waking-up/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,641",
+          "action": "2.1 s after click at 159,641",
           "file": "01-waking-up/step-07.png",
           "watched": true
         },
@@ -54,6 +54,16 @@
         {
           "action": "click at 233,647",
           "file": "01-waking-up/step-09.png"
+        },
+        {
+          "action": "1.1 s after click at 233,647",
+          "file": "01-waking-up/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 233,647",
+          "file": "01-waking-up/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -63,9 +73,10 @@
       "file": "02-undoing-a-wake-up/final.png",
       "doc": "02-undoing-a-wake-up/README.md",
       "ok": true,
-      "why": "After tapping Undo on the \"Woke up\" receipt, the notice read \"Undone\" (gone about 2 s later). The sleep runs again: the Lamp reads \"Asleep\", 21m, since 3:33 AM, the original start (20 minutes before the 3:53 AM setup; the clock has since reached 3:54), and the sleep button reads \"Woke up\".",
+      "why": "After tapping Undo on the \"Woke up\" receipt, the notice reads \"Undone\". On the same screen the Lamp reads \"Asleep\", 20m, since 8:58 AM (its start 20 minutes before 9:18 AM), and the sleep button reads \"Woke up\". The notice then went away and the sleep kept running.",
       "data": [
-        "a running sleep started at 3:33 AM, 20 minutes before the setup at 3:53 AM, ended with Woke up at 3:54 AM"
+        "a running sleep that started 20 minutes ago (8:58 AM, with the phone's time at 9:18 AM), logged with \"sleep 20m to now\" on a new US install",
+        "that sleep ended with Woke up at 9:18 AM (receipt: \"Slept 20m\"), then undone"
       ],
       "steps": [
         {
@@ -73,7 +84,7 @@
           "file": "02-undoing-a-wake-up/step-01.png"
         },
         {
-          "action": "click at 160,641",
+          "action": "wait 1.5 s",
           "file": "02-undoing-a-wake-up/step-02.png"
         },
         {
@@ -81,52 +92,52 @@
           "file": "02-undoing-a-wake-up/step-03.png"
         },
         {
-          "action": "0.4 s after click at 264,540",
+          "action": "0.5 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-04.png",
           "watched": true
         },
         {
-          "action": "0.7 s after click at 264,540",
+          "action": "0.9 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-05.png",
           "watched": true
         },
         {
-          "action": "1 s after click at 264,540",
+          "action": "1.3 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-06.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click at 264,540",
+          "action": "1.7 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-07.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 264,540",
+          "action": "2.1 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-08.png",
           "watched": true
         },
         {
-          "action": "1.9 s after click at 264,540",
+          "action": "2.5 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-09.png",
           "watched": true
         },
         {
-          "action": "2.2 s after click at 264,540",
+          "action": "2.9 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-10.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click at 264,540",
+          "action": "3.3 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-11.png",
           "watched": true
         },
         {
-          "action": "2.8 s after click at 264,540",
+          "action": "3.7 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-12.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 264,540",
+          "action": "4.1 s after click at 264,540",
           "file": "02-undoing-a-wake-up/step-13.png",
           "watched": true
         }
@@ -138,23 +149,39 @@
       "file": "03-going-back-from-the-receipt-keeps-the-lo/final.png",
       "doc": "03-going-back-from-the-receipt-keeps-the-lo/README.md",
       "ok": true,
-      "why": "After one press of Back, the \"Woke up · 3:54 AM · Slept 20m\" receipt closed. Home reads \"Awake\" (<1m · 3:54 AM), the sleep button reads \"Start sleep\", and Today still shows 20m sleep, so the log was kept.",
+      "why": "After one tap on Back, the \"Woke up\" receipt (9:18 AM · Slept 20m) closed and Home shows \"Awake\", \"1m · 9:18 AM\". The log is kept: Today reads 20m sleep and the sleep button reads \"Start sleep\".",
       "data": [
-        "a sleep started 20 minutes ago (3:34 AM), still running, logged with \"sleep 20m to now\" on a fresh US install",
-        "that sleep ended with Woke up at 3:54 AM"
+        "a sleep started 20 minutes ago (8:58 AM), still running, logged with \"sleep 20m to now\" on a new US phone",
+        "that sleep ended at 9:18 AM with Woke up"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "wait 1.5 s",
           "file": "03-going-back-from-the-receipt-keeps-the-lo/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 53,712",
           "file": "03-going-back-from-the-receipt-keeps-the-lo/step-02.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "03-going-back-from-the-receipt-keeps-the-lo/step-03.png"
+          "action": "0.6 s after click at 53,712",
+          "file": "03-going-back-from-the-receipt-keeps-the-lo/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 53,712",
+          "file": "03-going-back-from-the-receipt-keeps-the-lo/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 53,712",
+          "file": "03-going-back-from-the-receipt-keeps-the-lo/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 53,712",
+          "file": "03-going-back-from-the-receipt-keeps-the-lo/step-06.png",
+          "watched": true
         }
       ]
     },
@@ -164,29 +191,30 @@
       "file": "04-a-sleep-ended-within-a-minute-is-cancell/final.png",
       "doc": "04-a-sleep-ended-within-a-minute-is-cancell/README.md",
       "ok": true,
-      "why": "After one tap on Woke up, the receipt reads \"Sleep cancelled\" over \"Slept <1m\", with Undo and Done; it shows no nudges and no Edit. The sleep button behind it is read by the screen reader as \"Start sleep · Awake since 3:54 AM\".",
+      "why": "After one tap on Woke up, within a minute of starting the sleep, the receipt reads \"Sleep cancelled\" over \"Slept <1m\", with Undo and Done. It shows no nudges and no Edit. The screen reader list reads the sleep button behind the receipt as \"Start sleep · button\".",
       "data": [
-        "a sleep started at 3:54 AM with Start sleep, its receipt closed with Done, then ended with Woke up within a minute"
+        "a clean US install with no logs, onboarding skipped",
+        "a sleep started at 9:19 AM, its receipt closed with Done, then ended with Woke up within a minute"
       ],
       "steps": [
         {
-          "action": "click at 710,712",
+          "action": "click at 957,498",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-01.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "click at 359,712",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-02.png"
         },
         {
-          "action": "click at 234,648",
+          "action": "click at 160,429",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-03.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "click at 288,23",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-04.png"
         },
         {
-          "action": "click at 830,712",
+          "action": "click at 710,712",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-05.png"
         },
         {
@@ -194,8 +222,24 @@
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-06.png"
         },
         {
-          "action": "scroll down at 600,120",
+          "action": "click at 234,647",
           "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-07.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-08.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-09.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-10.png"
+        },
+        {
+          "action": "scroll down at 600,120",
+          "file": "04-a-sleep-ended-within-a-minute-is-cancell/step-11.png"
         }
       ]
     },
@@ -205,77 +249,30 @@
       "file": "05-undoing-a-cancelled-sleep/final.png",
       "doc": "05-undoing-a-cancelled-sleep/README.md",
       "ok": true,
-      "why": "After tapping Undo on the \"Sleep cancelled\" receipt, the notice read \"Undone\", the Lamp reads \"Asleep\", just now, since 3:56 AM (the sleep's original start), and the sleep button reads \"Woke up\" (\"Woke up, end sleep · Asleep since 3:56 AM\").",
+      "why": "After tapping Undo on the \"Sleep cancelled\" receipt, the Lamp reads \"Asleep\", \"just now\", since 9:19 AM (the sleep's original start), and the sleep button reads \"Woke up\"; the notice \"Undone\" shows.",
       "data": [
-        "a fresh US app with no logs, onboarding skipped",
-        "a sleep started at 3:56 AM, its receipt closed with Done, then cancelled by tapping Woke up within a minute"
+        "a sleep started at 9:19 AM, its receipt closed with Done, then ended with Woke up within a minute so that it was cancelled"
       ],
       "steps": [
         {
-          "action": "click at 956,498",
+          "action": "click at 830,712",
           "file": "05-undoing-a-cancelled-sleep/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 830,712",
           "file": "05-undoing-a-cancelled-sleep/step-02.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 830,712",
           "file": "05-undoing-a-cancelled-sleep/step-03.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "click at 830,712",
           "file": "05-undoing-a-cancelled-sleep/step-04.png"
         },
         {
-          "action": "click at 160,641",
+          "action": "click at 830,712",
           "file": "05-undoing-a-cancelled-sleep/step-05.png"
-        },
-        {
-          "action": "click at 159,422",
-          "file": "05-undoing-a-cancelled-sleep/step-06.png"
-        },
-        {
-          "action": "click at 234,647",
-          "file": "05-undoing-a-cancelled-sleep/step-07.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "05-undoing-a-cancelled-sleep/step-08.png"
-        },
-        {
-          "action": "click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-09.png"
-        },
-        {
-          "action": "0.6 s after click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 264,589",
-          "file": "05-undoing-a-cancelled-sleep/step-15.png",
-          "watched": true
         }
       ]
     }
