@@ -1,6 +1,6 @@
 # StartSleep · undoing a sleep start
 
-✅ **Holds.** After tapping Undo the receipt closed and the notice "Undone" showed in place of Today (watched screens at 0.6 s to 2.1 s), with the sleep button reading "Start sleep" again. By the 2.6 s screen the notice was gone and Today was back, and it stays gone on the screen now.
+✅ **Holds.** After tapping Undo on the receipt "Sleep started" 2:21 PM, the receipt closed, the notice read "Undone" in place of Today, and the sleep button read "Start sleep" again. The notice was still shown at 2.1 s and gone by 2.5 s, with Today back in its place.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- a fresh install (New: US) with no logs
-- a sleep started at 9:16 AM from Home, then undone from its receipt
+- a fresh install (New: US) with onboarding skipped and no logs
+- a sleep started now (2:21 PM) with Start sleep, then undone
 
-**Steps** (14)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,29 +42,35 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 159,378<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,378">
 
-7. 👁 watched, 0.6 s after click at 264,540<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click at 264,540">
+7. 👁 watched, 0.5 s after click at 264,540<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.5 s after click at 264,540">
 
-8. 👁 watched, 1.1 s after click at 264,540<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 264,540">
+8. 👁 watched, 0.9 s after click at 264,540<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.9 s after click at 264,540">
 
-9. 👁 watched, 1.6 s after click at 264,540<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click at 264,540">
+9. 👁 watched, 1.3 s after click at 264,540<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.3 s after click at 264,540">
 
-10. 👁 watched, 2.1 s after click at 264,540<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click at 264,540">
+10. 👁 watched, 1.7 s after click at 264,540<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.7 s after click at 264,540">
 
-11. 👁 watched, 2.6 s after click at 264,540<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.6 s after click at 264,540">
+11. 👁 watched, 2.1 s after click at 264,540<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click at 264,540">
 
-12. 👁 watched, 3.1 s after click at 264,540<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.1 s after click at 264,540">
+12. 👁 watched, 2.5 s after click at 264,540<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.5 s after click at 264,540">
 
-13. 👁 watched, 3.6 s after click at 264,540<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.6 s after click at 264,540">
+13. 👁 watched, 2.9 s after click at 264,540<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.9 s after click at 264,540">
 
-14. 👁 watched, 4.1 s after click at 264,540<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 4.1 s after click at 264,540">
+14. 👁 watched, 3.3 s after click at 264,540<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.3 s after click at 264,540">
+
+15. 👁 watched, 3.7 s after click at 264,540<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3.7 s after click at 264,540">
+
+16. 👁 watched, 4.1 s after click at 264,540<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 4.1 s after click at 264,540">
 
 **The screen it ended on**, after: click at 264,540
 
