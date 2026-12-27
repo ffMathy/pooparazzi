@@ -326,7 +326,7 @@
       ]
     },
     "JoinFamily": {
-      "key": "499393062d16e82e17dcfcea0cd9f0b2fae03fcdf392c868132e35e1b39f0397",
+      "key": "f24deed6e9eb89f71eab13bace20041d5ee505127e4f52090f999d6ee04365a9",
       "tests": [
         "an invite asks first",
         "joining",
@@ -354,7 +354,7 @@
       ]
     },
     "LogWidget": {
-      "key": "d8a2a9b26ca42c8a8d071f1fdd9432e830eeff351f7af964d44cf5f047a97448",
+      "key": "5fd4b028c24744597921dd54ba1dcd8955a73e95e166fa6e45b5b4b71c512289",
       "tests": [
         "a new widget has nothing to show yet",
         "the sleep button says how long the baby has slept",
@@ -721,7 +721,7 @@
       ]
     },
     "Widgets": {
-      "key": "1faed997707394742caf373875701a6f70d1eb7fba6ac41aa03e213ac305f813",
+      "key": "a5c67131fe384af2976bae187d2595692542ce9d90d95ed89582ef415b846522",
       "tests": [
         "Feed on a widget opens the Feed sheet",
         "Diaper on a widget opens the Diaper sheet",

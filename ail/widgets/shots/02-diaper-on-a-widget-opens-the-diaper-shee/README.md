@@ -1,6 +1,6 @@
 # Widgets · Diaper on a widget opens the Diaper sheet
 
-✅ **Holds.** After tapping the 4×2 widget's Diaper button (spoken "Log diaper"), the app opened on Home ("Baby", "Last fed", "No feeds yet" dimmed behind) with the Diaper sheet. The sheet shows "Diaper" with "1:58 AM", and its window is titled "Diaper · 1:58 AM", the phone's time at the tap. It offers Pee, Poop and Save.
+✅ **Holds.** Tapping the 4×2 widget's Diaper button (spoken "Log diaper") opened the app on Home with the Diaper sheet over it. The sheet shows "Diaper" and "9:41 PM", is announced as "Diaper · 9:41 PM", and that is the time now (food at 6:40 PM, 3 h 01 m ago). It offers Pee, Poop and Save.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Home with the Diaper sheet, titled "Diaper ·" the time no
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- a food feed logged 3h earlier, at 6:40 PM (from the Logs box: food 3h)
 
 **Steps** (2)
 
