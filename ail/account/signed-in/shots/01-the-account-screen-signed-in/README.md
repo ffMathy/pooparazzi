@@ -1,6 +1,6 @@
 # SignedIn · the account screen signed in
 
-✅ **Holds.** Opened from Settings › Account, the screen reads "Signed in as", "parent@example.com" and "Backed up · 1:20 PM", with "Back up now", "Sign out" and "Delete account…", and the hint "Signing out keeps the log on this phone." The time is in the US phone's 12-hour format.
+✅ **Holds.** Settings › Account reads "Signed in as", "parent@example.com" and "Backed up · 1:39 AM" (the backup's time, in the US phone's 12-hour format), with "Back up now", "Sign out" and "Delete account…", and the hint "Signing out keeps the log on this phone."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ And "Signing out keeps the log on this phone."
 
 - typed “parent@example.com”
 - a fresh US phone with the backup build, on the emptied Firebase emulators
-- an account signed in by the emailed link as parent@example.com, with the backup agreed to and just backed up (1:20 PM)
+- an account signed in by the emailed link as parent@example.com, agreed to the backup, and backed up at 1:39 AM
 
 **Steps** (13)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 604,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 604,712">
+2. after: click at 605,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 605,712">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">

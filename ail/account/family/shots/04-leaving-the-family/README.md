@@ -1,6 +1,6 @@
 # Family · leaving the family
 
-✅ **Holds.** "Leave family" asked "Leave the family?" with the specified body, Cancel and Leave; Cancel kept the family of two. After "Leave family" again and Leave, Family lists only "partner@example.com" with "You · Started the family" and "Only you so far. Invite someone to share the log and the babies."
+✅ **Holds.** Tapping "Leave family" asked "Leave the family?" with the stated body, Cancel and Leave. Cancel kept both members. After "Leave family" again and Leave, Family lists only "partner@example.com" with "You · Started the family" and "Only you so far. Invite someone to share the log and the babies."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Family lists only "partner@example.com" with "You · Started the family" an
 
 **Test data**
 
-- a family of two: partner@example.com, signed in on the phone, in the family parent@example.com started
+- a family of two: started by parent@example.com, joined by partner@example.com, with the partner signed in on the phone
 
 **Steps** (4)
 

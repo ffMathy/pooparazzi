@@ -1,6 +1,6 @@
 # Family · a family of one
 
-✅ **Holds.** In Settings, the Family section under Account lists only "parent@example.com" with "You · Started the family". Below it are "Only you so far. Invite someone to share the log and the babies." and the "Invite someone" button. The Baby section follows directly, on screen and in the screen reader list, with no "Leave family".
+✅ **Holds.** Under Account, the Family section lists only "parent@example.com" with "You · Started the family", then says "Only you so far. Invite someone to share the log and the babies." with an "Invite someone" button. The Baby section follows directly, on the screen and in the screen reader list, with no "Leave family".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And it says "Only you so far. Invite someone to share the log and the babies.", 
 **Test data**
 
 - typed “parent@example.com”
-- parent@example.com signed in through the emailed sign-in link, with backup agreed to, alone in its own new family
+- an account for parent@example.com, signed in with the emailed link, with backup agreed to and alone in its new family
 
 **Steps** (7)
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 159,118<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,118">
 
-7. after: click at 159,553<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 159,553">
+7. after: click at 159,554<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,554">
 
 **The screen it ended on**, after: click at 289,27
 

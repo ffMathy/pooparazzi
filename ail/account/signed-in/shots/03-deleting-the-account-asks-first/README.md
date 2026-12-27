@@ -1,6 +1,6 @@
 # SignedIn · deleting the account asks first
 
-✅ **Holds.** Tapping "Delete account…" on the Account screen signed in by email opened "Delete account?" in place, with the body text and "We'll email you a link to confirm. Open it on this phone." as in the spec, plus Cancel and "Email me a link". After tapping Cancel the confirmation is gone and "Delete account…" is back, under "Back up now", "Sign out" and "Signing out keeps the log on this phone.", still signed in as parent@example.com.
+✅ **Holds.** Tapping "Delete account…" opened "Delete account?" in place, with the body text from the spec, "We'll email you a link to confirm. Open it on this phone.", Cancel and "Email me a link". After tapping Cancel the confirmation is gone and "Delete account…" is back, with "Back up now" and "Sign out", still signed in as parent@example.com.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ Then the confirmation closes and "Delete account…" is back
 **Test data**
 
 - typed “parent@example.com”
-- an email account parent@example.com, signed in with the link from the phone's Mail, with the backup agreed to and backed up at 1:22 PM
+- an account signed in by email as parent@example.com through the emailed link, agreed to the backup and backed up at 1:41 AM
 
 **Steps** (11)
 
