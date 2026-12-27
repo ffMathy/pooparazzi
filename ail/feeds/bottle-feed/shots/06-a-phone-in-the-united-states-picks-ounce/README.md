@@ -1,6 +1,6 @@
 # BottleFeed · a phone in the United States picks ounces
 
-✅ **Holds.** On a fresh US phone, in the Bottle step, the amount read "4 fl oz" with the slider at step 8 (seen before the last drag), and with the thumb at the slider's end it now reads "10 fl oz".
+✅ **Holds.** On a phone installed as US, on the Bottle step, the amount slider at 8 steps read "4 fl oz" (seen on the earlier screen), and with the thumb at the slider's end the amount now reads "10 fl oz".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,7 @@ Then the amount reads "4 fl oz", and at the slider's end "10 fl oz"
 
 **Test data**
 
-- a freshly installed app on a phone in the United States, onboarding and tour skipped, no feeds logged
-- an unsaved Bottle step with the amount slid to 4 fl oz, then to 10 fl oz
+- a fresh install on a phone in the United States, first run skipped, clock at 2:46 AM, with no feeds logged
 
 **Steps** (8)
 
@@ -25,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 357,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 357,712">
 
 3. after: click at 160,429<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
@@ -40,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 160,503<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 160,503">
 
-7. after: drag from 22,592 to 130,592<br>
-   <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 130,592">
+7. after: drag from 22,592 to 132,592<br>
+   <img src="step-07.png" width="512" alt="step 7: after: drag from 22,592 to 132,592">
 
 8. after: click at 134,592<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 134,592">
