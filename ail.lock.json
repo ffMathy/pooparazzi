@@ -581,7 +581,7 @@
       ]
     },
     "WatchBottle": {
-      "key": "c38eac36e397aacf570cff26528e9a5f25d77bc772cdc4a80516cf5a2b8aab4e",
+      "key": "6efdac51be78ae386c90dec24d9feab1148f7b206d6ca982b3ad722510df50ed",
       "tests": [
         "the bottle screen",
         "a second tap within half a second keeps a choice",
@@ -612,7 +612,7 @@
       ]
     },
     "WatchFeed": {
-      "key": "17c6a74139a40ee2cf5db9fa9a7f4c2fe84c331aa0f24dfb82a3b923133385c8",
+      "key": "e016852e1a1bb2c2fa8f9cb921c61fab34f1a2d2eca3f368ffa8aba9c144fda5",
       "tests": [
         "the feed type screen",
         "logging food on the watch",
@@ -651,7 +651,7 @@
       ]
     },
     "WatchSide": {
-      "key": "fbf126609179a9b3d2036c7bfdbbd29f8dbee41197df63cb915d8e900631db1e",
+      "key": "e02fa5ecc7cc9374dc5d6b296380b5950901b7a9299eebedf669ee87bc5606cf",
       "tests": [
         "the side screen",
         "ticking both sides records their order",
