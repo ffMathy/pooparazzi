@@ -1,6 +1,6 @@
 # WatchTime · the crown on main moves a running sleep's start
 
-✅ **Holds.** After turning the crown once on Main with a sleep running since 8:24 PM (30 minutes before the 8:54 clock), Time opened reading "Asleep" over "8:24 PM", the sleep's start, with −5m, +5m and Done; the screen reader reads "Asleep, 8:24 PM".
+✅ **Holds.** After one turn of the crown on Main, Time opened with the heading "Asleep" (no offset) over "11:44 PM", the running sleep's start, 30 minutes before the watch's clock of 12:14; −5m, +5m and Done are shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then Time reads "Asleep" over the sleep's start
 
 **Test data**
 
-- a running sleep whose start was moved to 8:24 PM, 30 minutes before the watch's clock (8:54)
+- a running sleep whose start was moved to 11:44 PM, 30 minutes before the watch's clock (12:14)
 
-**Steps** (8)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,15 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 228,508<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 228,508">
 
-6. 👁 watched, 0.6 s after scroll down at 228,300<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after scroll down at 228,300">
-
-7. 👁 watched, 1.1 s after scroll down at 228,300<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after scroll down at 228,300">
-
-8. 👁 watched, 1.6 s after scroll down at 228,300<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.6 s after scroll down at 228,300">
-
-**The screen it ended on**, after: scroll down at 228,300
+**The screen it ended on**, after: scroll down at 228,400
 
 <img src="final.png" width="512" alt="the crown on main moves a running sleep's start: the final screen">
