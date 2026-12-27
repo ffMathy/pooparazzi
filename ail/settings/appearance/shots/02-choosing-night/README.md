@@ -1,6 +1,6 @@
 # Appearance · choosing night
 
-✅ **Holds.** With Auto chosen, one tap on Night made Night the chosen segment (filled, with a check), and Auto and Day were not chosen. After going back to Home and opening Settings again, Appearance still shows "✓ Night" filled, with Auto and Day unfilled and unchecked.
+✅ **Holds.** After tapping Night, the Appearance group showed Night checked and filled, with Auto and Day not. After going back to Home and reopening Settings, it still shows "✓ Night" filled, with Auto and Day unfilled and without a check.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

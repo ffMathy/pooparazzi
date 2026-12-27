@@ -95,7 +95,7 @@
       ]
     },
     "Appearance": {
-      "key": "f809c7fef423e707c00b5045b59bf020dfae14f8f0e51dfde1033b153e9c97cc",
+      "key": "76822f122d7fcd5e94524c22cb52e3cee78c75422c294d5cea60bbc2a30f991a",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -338,7 +338,7 @@
       ]
     },
     "Language": {
-      "key": "f095959a95bbc80be2ab842e7b67d256ac8d5f9c116ac0a5f633f5d2d6ea7857",
+      "key": "3a33d966f1d5535ebccb583d3b83a24ab203e0438daa7dcabd0b8a7ac4b7e108",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
@@ -434,7 +434,7 @@
       ]
     },
     "Settings": {
-      "key": "603150506e099a85a46c2d0fa50500f9c44d5f4f1928e108bde12841d2580501",
+      "key": "1c710c8049c9dcebf66bf3198fc4035061b163d9159aeacf12217b962d3e17db",
       "tests": [
         "the sections of settings",
         "back returns to home"

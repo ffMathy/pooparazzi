@@ -1,6 +1,6 @@
 # Language · choosing dansk
 
-✅ **Holds.** With "System default" chosen beforehand, one tap on Dansk left the Dansk row's radio filled, while "System default" and "English" both show empty radios.
+✅ **Holds.** After one tap on Dansk in Settings, the Dansk row is highlighted and its radio button is filled, while "System default" (chosen before the tap) and "English" show empty radio buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,6 +24,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-**The screen it ended on**, after: click at 159,232
+**The screen it ended on**, after: click at 159,412
 
 <img src="final.png" width="512" alt="choosing dansk: the final screen">
