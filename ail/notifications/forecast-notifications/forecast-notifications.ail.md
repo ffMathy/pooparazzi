@@ -50,7 +50,7 @@ node ForecastNotifications : flow   level: 2-experience
     group               "What comes next"
     settings.state      "On" "Off"
     settings.hint       "What Home expects next, as a silent notification while the app is closed. Tap one to turn it on or off in Android's notification settings."
-  uses      SleepNotification
+  uses      SleepNotification, EstimateLeft
   sources
     docs/design/DESIGN_SPEC.md §10.5 (Prediction notifications); V1_ADDITIONS.md §9; commit 1b7624c
     driven on Robolectric, 2026-11-27: feeds three hours apart over three days made with History's Add entry, then a feed now

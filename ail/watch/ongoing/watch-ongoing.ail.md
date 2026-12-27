@@ -41,6 +41,7 @@ node WatchOngoing : flow   level: 2-experience
     ongoing.poop      "Poop {in}"
     ongoing.sleep     "Sleep {in}"
     ongoing.spoken    "Asleep since {time}"
+  uses      EstimateLeft
   sources
     docs/design/DESIGN_SPEC.md §3.8 (W11 Ongoing Activity), §10.6
     commit 874a042 (the notification shows the time asleep), 634958f "Keep the watch tile and Ongoing Activity in step"

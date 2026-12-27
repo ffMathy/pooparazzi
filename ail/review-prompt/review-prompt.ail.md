@@ -21,8 +21,8 @@ node ReviewPrompt : flow   level: 2-experience
       because it must never cover a log, a running sleep or a night feed (app/…/home/HomeScreen.kt, the review prompt)
     decide the time Home was first seen starts when Home is first shown; the answers travel with Android's backup and a device transfer
       because a parent who rated or said "Don't ask again" must not be asked again on a new phone (app/…/review/ReviewPrompt.kt)
-    decide the checks show only that a new install is not asked: the prompt needs three days of real logging, which a check can't make through the screen in real time
-      because the checks act only as a parent does, in real time (checks/e2e/Phone.kt)
+    decide when it is due is ReviewDue's rule, checked by its examples; the running app's checks show only that a new install is not asked
+      because the prompt needs three days of real logging, which a check can't make through the screen
   look
     A dialog over Home with a color.scrim, fill color.dialog, radius.sheet: "Enjoying Pooparazzi?" in type.headlineSmall
       color.text, the body in type.bodyMedium color.text.dim, then stacked full width: "Rate on Google Play" filled
@@ -33,6 +33,7 @@ node ReviewPrompt : flow   level: 2-experience
     rate    "Rate on Google Play"
     later   "Not now"
     never   "Don't ask again"
+  children  ReviewDue
   sources
     docs/design/DESIGN_SPEC.md §3.3.1 ("Enjoying Pooparazzi?")
     README.md, "First run" (the review prompt screenshot)

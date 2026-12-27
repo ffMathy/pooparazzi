@@ -19,6 +19,24 @@
       "intent": "2bc357b287c64704e93a5e0aab6ed39844cb8e7276898718a761bf34816d941c",
       "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
     },
+    "EstimateLeft": {
+      "hash": "7c39964bfe551ea437f4cecf3fd0be4c63c57b4bb33ecd94ffc885b321c3b8de",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/timing/estimate-left/EstimateLeft.kt": "66e188fecb2ef791703f219d7b6cad85e0d06afb1e8a7fdab24bf25e5fee00c5"
+      },
+      "by": "claude-code",
+      "intent": "12f74f1ab971a1b14a81d730f7820df0462488a96973ddff056a5437c95f9339",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
+    "ReviewDue": {
+      "hash": "c118b89168cab54e7c01f7227a12c2a9cae3796dc2b0625f7c99f0a0215aa6be",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/review-prompt/review-due/ReviewDue.kt": "8aa9ff00708f0f613b81a4b2fc68202fe5b95b29ddbf4a84c7ca3d6df1d56d7b"
+      },
+      "by": "claude-code",
+      "intent": "b91d942be34982ee309a90cfa0e9ae77bef9ce18ab382bfe333161361f684a6f",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
     "SleepEnding": {
       "hash": "2f24b41c7a974bd1e843ba0edbe96931a46fb8f249c869fe2ca9429e8aebbb2a",
       "files": {
@@ -197,6 +215,9 @@
         "Cancel keeps the entry as it was"
       ]
     },
+    "EstimateLeft": {
+      "key": "eee7fbb3bbcdd11d5f1e69e6390c963bb4a3da1fd134b15e42a47d1e72fce491"
+    },
     "Family": {
       "key": "01f32fd50852fa4b32f22e88703eed8ac6b6b9afdfbb99582ec7adf4e31684a0",
       "tests": [
@@ -332,6 +353,9 @@
         "Home rests a moment after a feed is logged"
       ]
     },
+    "LiveHarness": {
+      "key": "7effaef00d5bb2da4fdd8e178d003faa5fde2cf0d98454090c7fed3875c15655"
+    },
     "LogWidget": {
       "key": "d8a2a9b26ca42c8a8d071f1fdd9432e830eeff351f7af964d44cf5f047a97448",
       "tests": [
@@ -402,6 +426,9 @@
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"
       ]
+    },
+    "ReviewDue": {
+      "key": "a8fac5936b762fe5817fbad878aaa1a81596d118ce0e4c4e677f76e790bcf160"
     },
     "ReviewPrompt": {
       "key": "8a54a29631187f7f69cac4ffe3d5cbb1facf088f72827b6c71d78a4c01e95a80",
@@ -513,7 +540,7 @@
       "key": "8d6581bd37c9b498da5bab15e9a49f13fe27a6f378a21e57e89827f8dc703253"
     },
     "Timing": {
-      "key": "ffbee27a0ee3ec23cb4e0a1d7586c030ac89869ce0b6346b06c26fa7b35a8d6a"
+      "key": "1b2cb4dce8d22b59d4e0ddc2cacc35867bc356bb1e74014e261b895373e62447"
     },
     "TodayGrid": {
       "key": "8ed6b30247341d6ef4b7be904e523f10ab9108c59375fcdbf94a75da05334724",
