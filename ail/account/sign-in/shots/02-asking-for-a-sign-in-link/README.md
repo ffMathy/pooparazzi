@@ -1,6 +1,6 @@
 # SignIn · asking for a sign-in link
 
-✅ **Holds.** After typing parent@example.com and tapping "Email me a sign-in link", Mail showed exactly 1 email with a sign-in link to parent@example.com, and the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone.", with "Send again" and "Use another email". After "Send again", Mail showed 2 emails and the screen still read "Check your email". After "Use another email", the Email field and the "Email me a sign-in link" button are back, as the screen now shows.
+✅ **Holds.** After "Email me a sign-in link", Mail held exactly 1 email to parent@example.com and the screen read "Check your email" and "We sent a sign-in link to parent@example.com. Tap the link in it on this phone.", with "Send again" and "Use another email". After one tap on "Send again", the screen still read "Check your email" and Mail held 2 emails. After "Use another email", the screen now shows the Email field and the "Email me a sign-in link" button again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ Then the Email field and "Email me a sign-in link" are back
 **Test data**
 
 - typed “parent@example.com”
-- two sign-in link emails sent to parent@example.com (one from "Email me a sign-in link", one from "Send again")
+- two sign-in emails sent to parent@example.com from the signed-out Account screen (build with a backup, on the Firebase emulators)
 
 **Steps** (12)
 
