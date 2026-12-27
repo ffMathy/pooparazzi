@@ -256,7 +256,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "3e2c4d0564edce1cfeecd238a1ad838098667acf7fab9066024ff13eab3ed80b",
+      "key": "d732f0329a10bba26e5ff9178b892fa469d411ed2b137dbc94e7e180e95cbe78",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -289,7 +289,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "4c17b523cfdc5f9d146ac0d48fd4bc65d559e42febb55ba45ba4ff3d1587c032",
+      "key": "f4d5cf2a86b07197bd681bcfdaa333ae30db8595921c3596fc65334bb3de68ba",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
@@ -548,7 +548,7 @@
       ]
     },
     "TopBar": {
-      "key": "6d8a0a3cc6d31d4fcd64b0a9f1836fd31458ec464c95962e72053dbd81335db1",
+      "key": "46c923710626240c19e2b9e664a399119cd22a6afc0e36ee52d637eea5ce3d8b",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"
