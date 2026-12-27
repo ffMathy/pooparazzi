@@ -18,9 +18,9 @@ Then it says "That link has expired or was already used. Send a new one."
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with backup on, on the Firebase emulators
-- an account for parent@example.com, signed in with the emailed link (consent agreed), then signed out in Settings › Account
-- the same, already used sign-in link opened again from Mail
+- a new US install with backup on the Firebase emulators
+- an account for parent@example.com, signed in with an emailed link, consent agreed, then signed out
+- the same, already used sign-in link opened a second time from Mail
 
 **Steps** (21)
 

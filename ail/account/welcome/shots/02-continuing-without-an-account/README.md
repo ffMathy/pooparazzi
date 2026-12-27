@@ -1,6 +1,6 @@
 # Welcome · continuing without an account
 
-✅ **Holds.** After tapping "Continue without an account" on the Welcome, Your baby followed with the hint "Names and birth dates stay on this phone and your watch." After finishing the first run (Skip for now, then Skip on the intro), Home was shown, and Settings › Account now reads "Not signed in" with "Your log is only on this phone. Sign in to back it up."
+✅ **Holds.** Tapping "Continue without an account" on the Welcome led to Your baby, whose hint read "Names and birth dates stay on this phone and your watch." After finishing the first run (Skip for now, then skipping the tour) Home appeared, and Settings › Account now reads "Not signed in" ("Your log is only on this phone. Sign in to back it up.").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

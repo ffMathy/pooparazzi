@@ -1,6 +1,6 @@
 # SignInLink · a link opened on a phone that didn't ask for it
 
-✅ **Holds.** On a fresh install at the Welcome, opening the link another phone asked for showed the card "To finish signing in, enter the email address the link was sent to." with the Email field and "Sign in". After typing parent@example.com and tapping "Sign in", the consent asks "Back up to Google Firebase?" and says "You're signed in as parent@example.com."
+✅ **Holds.** On a new install showing the Welcome, opening the link another phone asked for showed the card "To finish signing in, enter the email address the link was sent to." with the Email field and "Sign in". After typing parent@example.com and tapping "Sign in", the consent asks "Back up to Google Firebase?" and says "You're signed in as parent@example.com."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,10 +18,10 @@ Then the consent asks "Back up to Google Firebase?" for parent@example.com
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with backup on, showing the Welcome, not signed in
-- a sign-in link to parent@example.com asked for by another phone, made from the phone's Mail with "Ask for a sign-in link there"
+- a new install (New: US, with + backup) showing the Welcome
+- a sign-in link to parent@example.com asked for by another phone, made from the Mail screen
 
-**Steps** (7)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,6 +45,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: type “parent@example.com” at 159,548<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “parent@example.com” at 159,548">
+
+8. 👁 watched, 1.1 s after click at 159,602<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 159,602">
+
+9. 👁 watched, 2.1 s after click at 159,602<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 159,602">
+
+10. 👁 watched, 3.1 s after click at 159,602<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click at 159,602">
+
+11. 👁 watched, 4.1 s after click at 159,602<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 4.1 s after click at 159,602">
 
 **The screen it ended on**, after: click at 159,602
 
