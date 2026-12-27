@@ -53,6 +53,8 @@ fail() {
 clock() { LIVE_DIR="$LIVE" LIVE_PORT="$PORT" scripts/ail/clock.sh "$@" >/dev/null || fail "scripts/ail/clock.sh $* failed"; }
 # send COMMAND…: one line each to the phone's socket.
 send() { exec 3<>"/dev/tcp/127.0.0.1/$PORT"; printf '%s\n' "$@" >&3; exec 3>&-; }
+# watch COMMAND…: the same, to the watch's socket (the phone's port + 1).
+watch() { exec 3<>"/dev/tcp/127.0.0.1/$((PORT + 1))"; printf '%s\n' "$@" >&3; exec 3>&-; }
 # expect FILE TEXT [SECONDS]: waits until FILE (in the run's folder) holds TEXT, a fixed string.
 expect() {
   local file="$LIVE/$1" text="$2" end=$((SECONDS + ${3:-60}))
@@ -92,6 +94,10 @@ expect spoken.txt "Last feed, $(ago 4 5)"
 
 # The watch, joined to the phone, follows its clock (on real time, so a minute may have gone by on it since).
 expect watch/spoken.txt "Last feed, 4 hours " 90
+# Its tile too, which works the hours out by itself: from the watch's clock, not the computer's.
+watch "tile"
+expect watch/spoken.txt "Feed. Last feed 4 hours " 30
+watch "face"
 
 # The step clock: two steps with nothing touched leave the minute as it was.
 send "wait" "wait"
@@ -128,5 +134,10 @@ expect status.txt "en-US real"
 # ail's clock sets the time: a fresh install whose clock starts then.
 clock set 2026-12-24 02:46
 expect installed "2026-12-24 02:46"
+
+# Left as ail's agents find it: a fresh install on the computer's time.
+rm -f "$LIVE/installed"
+send "reset en-US"
+expect installed "$(date +%Y-%m-%d)"
 
 echo "✓ the live harness works"

@@ -350,6 +350,7 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
             pendingTileClick = state.lastClickableId
             holder.post { draw(); tick() }
         }
+        followWatchClock(renderer)
         val inflated = renderer.inflateAsync(entry.layout!!, resources, holder)
         awaitService { inflated.isDone }
         inflated.get()
@@ -445,4 +446,37 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
 }
 
 /** The watch's time: the app's own clock on the live watch (it stands still on the step clock), else the wall clock. */
+/**
+ * Makes the tile's own clock the watch's. The renderer works out what reads against the time ("3h ago", a sleep's
+ * minutes) by itself, from the system's clock, which on Robolectric is the computer's: a `pass` or a time ail set
+ * would leave the tile counting from the real time, against logs stamped on the watch's. It offers no way to give it
+ * another clock, so the clock the renderer's time source holds (EpochTimePlatformDataSource.mClock) is swapped for
+ * the watch's.
+ */
+private fun followWatchClock(renderer: Any) {
+    val clock = java.util.function.Supplier<java.time.Instant> { java.time.Instant.ofEpochMilli(watchNow()) }
+    val seen = java.util.Collections.newSetFromMap(java.util.IdentityHashMap<Any, Boolean>())
+    var swapped = 0
+    fun walk(o: Any?, depth: Int) {
+        if (o == null || depth > 8 || !seen.add(o)) return
+        val type = o.javaClass
+        if (!type.name.startsWith("androidx.wear.")) return
+        if (type.name == "androidx.wear.protolayout.expression.pipeline.EpochTimePlatformDataSource") {
+            type.getDeclaredField("mClock").apply { isAccessible = true }.set(o, clock)
+            swapped++
+            return
+        }
+        var c: Class<*>? = type
+        while (c != null && c != Any::class.java) {
+            for (field in c.declaredFields) {
+                if (java.lang.reflect.Modifier.isStatic(field.modifiers) || field.type.isPrimitive) continue
+                walk(runCatching { field.isAccessible = true; field.get(o) }.getOrNull(), depth + 1)
+            }
+            c = c.superclass
+        }
+    }
+    walk(renderer, 0)
+    check(swapped > 0) { "the tile renderer's clock wasn't found (EpochTimePlatformDataSource.mClock): its times would run on the computer's clock" }
+}
+
 private fun watchNow(): Long = com.ffmathy.pooparazzi.core.data.ClockOverride.instance?.now() ?: System.currentTimeMillis()
