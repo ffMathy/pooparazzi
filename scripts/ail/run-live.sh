@@ -8,7 +8,7 @@
 # watch is joined to it (tools/live/watch/LiveWatch.kt: the watch app, its face with the app's complications, its
 # tile), the two sharing a Data Layer in .ail/live/link (tools/live/common/LinkedDataLayer.kt) as Play services
 # joins them: the window's Watch button shows it.
-# LIVE_WATCH=0 leaves the watch out.
+# LIVE_WATCH=0 leaves the watch out; LIVE_FIREBASE=0 leaves the Firebase emulators off (no "+ backup").
 #
 # .ail/live/ready says the window shows the app; this then stays up until ail stops it, which closes the app.
 set -euo pipefail
@@ -30,7 +30,7 @@ fi
 
 phone= viewer= firebase=
 # The Firebase emulators, for the window's "+ backup": started here unless they already run.
-if ! curl -s -o /dev/null --max-time 2 http://127.0.0.1:9099/ && command -v bun >/dev/null; then
+if [[ "${LIVE_FIREBASE:-1}" != 0 ]] && ! curl -s -o /dev/null --max-time 2 http://127.0.0.1:9099/ && command -v bun >/dev/null; then
   setsid scripts/ail/firebase-emulators.sh > "$LIVE/firebase.log" 2>&1 &
   firebase=$!
 fi

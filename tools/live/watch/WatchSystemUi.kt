@@ -337,7 +337,7 @@ internal class WatchSystemUi(private val app: Application, private val problem: 
         awaitService { answer.get() != null }
         val tile = fromProto("androidx.wear.tiles.proto.TileProto\$Tile", answer.get().contents, TileBuilders.Tile::class.java)
         val resources = tileResources(provider, tile.resourcesVersion)
-        val now = System.currentTimeMillis()
+        val now = watchNow()
         val entry = tile.tileTimeline!!.timelineEntries.firstOrNull { entry ->
             val validity = entry.validity
             validity == null || (validity.startMillis <= now && (validity.endMillis == 0L || now < validity.endMillis))

@@ -577,13 +577,21 @@ internal class SystemUi(
      * and the scheduled work whose delay is over (a receipt that goes after ten seconds).
      */
     private var lastDue = 0L
+    private var lastMinute = -1L
 
-    fun runDue() {
+    fun runDue(force: Boolean = false) {
         val real = System.currentTimeMillis()
-        if (real - lastDue < 500) return
+        if (!force && real - lastDue < 500) return
         lastDue = real
         val now = phoneNow()
         fireDueAlarms(app, now, problem)
+        // The system's minute broadcast, as a phone sends it at each minute of its clock while the screen is on: the
+        // app redraws its widgets on it (SystemSurfaces.followMinutes).
+        val minute = now.floorDiv(60_000L)
+        if (minute != lastMinute) {
+            lastMinute = minute
+            runCatching { app.sendBroadcast(Intent(Intent.ACTION_TIME_TICK)) }.onFailure { problem("the minute broadcast", it) }
+        }
         val driver = WorkManagerTestInitHelper.getTestDriver(app) ?: return
         runCatching {
             WorkManager.getInstance(app).getWorkInfos(WorkQuery.fromStates(WorkInfo.State.ENQUEUED)).get()

@@ -1,5 +1,5 @@
-# Pull requests: unit tests (JVM + Robolectric, no emulator), the repository's Bun tests (tests/) and debug builds of the
-# phone and watch apps. The AIL checks (checks/) are not run here: ail build runs a node's checks only when something
+# Pull requests: unit tests (JVM + Robolectric, no emulator), the repository's Bun tests (tests/), debug builds of the
+# phone and watch apps, and the smoke test of the live harness the AIL agents check the app in. The AIL checks (checks/) are not run here: ail build runs a node's checks only when something
 # they test changed, and records each pass in ail.lock.json.
 name: CI
 
@@ -55,10 +55,16 @@ jobs:
       - name: Debug builds
         run: ./gradlew --console=plain :app:assembleDebug :wear:assembleDebug
 
+      # The live phone and watch the AIL agents work in (ail/live-harness), driven with no agent, on a virtual display.
+      - name: Live harness smoke test
+        run: SMOKE_DIR="$RUNNER_TEMP/smoke" scripts/ail/smoke-live.sh
+
       - name: Upload test reports
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: test-reports
-          path: "*/build/reports/tests/"
+          path: |
+            */build/reports/tests/
+            ${{ runner.temp }}/smoke/
           if-no-files-found: ignore
