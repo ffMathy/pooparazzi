@@ -1,6 +1,6 @@
 # Widgets · the widget's background opens Home
 
-✅ **Holds.** Tapping the 4×2 widget's background outside its buttons opened the app on Home: it shows "Baby", "Last fed" with "No feeds yet", the Today row, and Feed, Diaper and "Start sleep". No Feed or Diaper sheet is open, and the screen reader list holds only Home's items.
+✅ **Holds.** Tapping the 4×2 widget's background, outside its buttons, opened the app on Home: "Baby", "Last fed", "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. No Feed or Diaper sheet is shown, and the screen reader list has only Home's own items.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then the app opens on Home, with no sheet
 
 **Test data**
 
-- a fresh US install with the default baby "Baby", nothing logged and the baby awake
+- a fresh US install with onboarding skipped: one baby with the default name "Baby", awake, nothing logged
+- the 4×2 widget on the home screen, following that baby
 
 **Steps** (5)
 

@@ -1,6 +1,6 @@
 # Widgets · what the sheets log shows on the widget
 
-✅ **Holds.** After logging Food from the 4×2 widget's Feed button, its Feed read "just now", spoken "Log feed, Last feed just now" (seen at 1:40 PM). Now, at 1:41 PM, it reads "1m", spoken "Log feed, Last feed 1 minute ago". After logging a poop from its Diaper button, its Diaper reads "just now", spoken "Log diaper, Last diaper just now". The first poop, logged at 1:40 PM, had also turned to "1m", spoken "Last diaper 1 minute ago", once the minute turned.
+✅ **Holds.** At 1:59 AM the 4×2 widget's Feed reads "1m" for the Food logged at 1:58, spoken "Log feed, Last feed 1 minute ago" (the minute had turned), and its Diaper reads "just now" for the poop logged at 1:59, spoken "Log diaper, Last diaper just now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,11 @@ And its Diaper reads how long since the poop the same way, spoken "Log diaper, L
 
 **Test data**
 
-- a fresh US install with onboarding and the welcome tour skipped
-- a Food feed logged at 1:40 PM from the 4×2 widget's Feed button
-- a poop logged at 1:40 PM from the 4×2 widget's Diaper button
-- a second poop logged at 1:41 PM from the same Diaper button, with the clock stepped, to see "just now" within its minute
+- a fresh US install with onboarding skipped
+- a Food feed logged at 1:58 AM from the 4×2 widget's Feed button
+- a poop diaper logged at 1:59 AM from the 4×2 widget's Diaper button
 
-**Steps** (16)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,8 +42,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 66,163<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 66,163">
 
-7. after: click at 160,576<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 160,576">
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
 
 8. after: click at 160,712<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 160,712">
@@ -55,24 +54,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click at 231,566<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 231,566">
 
-11. after: click at 233,647<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 233,647">
+11. after: click at 234,647<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 234,647">
 
-12. after: click at 160,712<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 160,712">
+12. 👁 watched, 0.6 s after click at 160,712<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click at 160,712">
 
-13. after: click at 710,712<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click at 710,712">
+13. 👁 watched, 1.1 s after click at 160,712<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 160,712">
 
-14. after: click at 830,712<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 830,712">
+14. 👁 watched, 1.6 s after click at 160,712<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click at 160,712">
 
-15. after: click at 830,712<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click at 830,712">
+15. 👁 watched, 2.1 s after click at 160,712<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click at 160,712">
 
-16. after: click at 830,712<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click at 830,712">
-
-**The screen it ended on**, after: click at 830,712
+**The screen it ended on**, after: click at 160,712
 
 <img src="final.png" width="512" alt="what the sheets log shows on the widget: the final screen">

@@ -1,6 +1,6 @@
 # Widgets · Feed on a widget opens the Feed sheet
 
-✅ **Holds.** Tapping the 4×2 widget's Feed button (spoken "Log feed") opened the app on Home with the Feed sheet over it. The sheet is titled "Feed" with "1:39 PM", read by the screen reader as "Feed · 1:39 PM", the time of the tap, and it offers Breast, Bottle, Food and Just the time.
+✅ **Holds.** Tapping the 4×2 widget's Feed button (spoken "Log feed") opened the app on Home with the Feed sheet over it. The sheet shows "Feed" with "1:58 AM" under it, and the screen reader names its window "Feed · 1:58 AM"; the phone read 1:57 AM just before the tap. It offers Breast, Bottle, Food and Just the time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

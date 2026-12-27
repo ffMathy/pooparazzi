@@ -333,7 +333,7 @@
       ]
     },
     "LogWidget": {
-      "key": "24583fb8eb62fa7fe9167c53f87ec6ec6162a5c461b706a2f180a807544a1fe4",
+      "key": "d8a2a9b26ca42c8a8d071f1fdd9432e830eeff351f7af964d44cf5f047a97448",
       "tests": [
         "a new widget has nothing to show yet",
         "the sleep button says how long the baby has slept",
@@ -683,7 +683,7 @@
       ]
     },
     "WidgetReceipt": {
-      "key": "e1cbf3c565ba141f2620ac1666f68c966b3497fd2e794193e52a8f320c4a07f5",
+      "key": "d5a305757fe5c546ca89ce82feef9f44556ce298d847e5ae74188d6174baca05",
       "tests": [
         "Start sleep on the widget logs at once",
         "Undo on the widget takes the sleep back",
@@ -697,7 +697,7 @@
       ]
     },
     "Widgets": {
-      "key": "de4c2414353643221a2ed92506fc6772f02ce8b98217e1cda5234aa109d57ed3",
+      "key": "1faed997707394742caf373875701a6f70d1eb7fba6ac41aa03e213ac305f813",
       "tests": [
         "Feed on a widget opens the Feed sheet",
         "Diaper on a widget opens the Diaper sheet",
