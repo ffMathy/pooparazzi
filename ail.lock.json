@@ -150,7 +150,7 @@
       ]
     },
     "DanishPhone": {
-      "key": "fecdb19794dcc8d5fd0648036e8187365e5f1eb5c165e502a6f8efe57b60cfe1",
+      "key": "c5cb7aa50190620dcb7f857eb1de54688c6a8eb9c4486da0924c0e248ed8dc5d",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -374,7 +374,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "10bbdd0462f6f60fbb3bb68f7c181592a0ff8f70ad9536fb2b19935f24cc2228",
+      "key": "85a5b8c39ff1909ee53bce71e1586aeed369377a0f30872d8aab8ea2352bc8a5",
       "tests": [
         "notifications not allowed yet"
       ]
@@ -644,7 +644,7 @@
       ]
     },
     "WatchSettings": {
-      "key": "39a8aae388f1625b48d2d837442d40431abc02663361b636b52f47c55247a3e6",
+      "key": "b574ac522d3343e32ab7df0d1592ce69a99a45c6422f67ff2d629f21f124ea47",
       "tests": [
         "a phone with its watch",
         "what the watch face shows"
