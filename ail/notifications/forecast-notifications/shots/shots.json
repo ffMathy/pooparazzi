@@ -7,255 +7,156 @@
       "file": "01-the-next-feed-in-a-notification/final.png",
       "doc": "01-the-next-feed-in-a-notification/README.md",
       "ok": true,
-      "why": "With notifications allowed and a feed logged with Just the time at 2:46 AM, the shade shows \"Next feed in 3h 05m\" over \"Around 5:45 AM\" (3 hours from now, rounded to 5 minutes). After dragging it sideways to clear it, the notification is still in the shade, unchanged, on every screen watched for about 3 seconds and on the screen now.",
+      "why": "At 10:29 PM, right after logging a feed with Just the time, the shade shows \"Next feed in 3h 05m\" over \"Around 1:30 AM\" (3 hours from 10:29 PM, rounded to 5 minutes). After a sideways swipe and a further step to let it settle, the notification is still there with the same text.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds four days ago (Wed 23 Dec) at 8:00 AM and 11:00 AM",
-        "feeds three days ago (Thu 24 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
-        "feeds two days ago (Fri 25 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
-        "notifications allowed for the app in the system's notification settings",
-        "a feed logged now (Sun 27 Dec, 2:46 AM) with Just the time"
+        "Feeds four days ago (Wed 23 Dec) at 8:00 AM and 11:00 AM",
+        "Feeds three days ago (Thu 24 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "Feeds two days ago (Fri 25 Dec) at 8:00 AM, 11:00 AM and 2:00 PM",
+        "Notifications allowed in the system's settings, opened from the app's Settings",
+        "A feed logged now with Just the time at 10:29 PM, after two earlier tries at 10:27 PM and 10:28 PM that are also in the log"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 640,490",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 600,451",
           "file": "01-the-next-feed-in-a-notification/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 956,453",
           "file": "01-the-next-feed-in-a-notification/step-02.png"
         },
         {
-          "action": "3.2 s after click at 359,712",
-          "file": "01-the-next-feed-in-a-notification/step-03.png",
-          "watched": true
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 600,451",
+          "file": "01-the-next-feed-in-a-notification/step-03.png"
         },
         {
-          "action": "6.2 s after click at 359,712",
-          "file": "01-the-next-feed-in-a-notification/step-04.png",
-          "watched": true
+          "action": "click at 357,712",
+          "file": "01-the-next-feed-in-a-notification/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "3.2 s after click at 357,712",
           "file": "01-the-next-feed-in-a-notification/step-05.png",
           "watched": true
         },
         {
-          "action": "wait 2 s",
-          "file": "01-the-next-feed-in-a-notification/step-06.png"
+          "action": "6.2 s after click at 357,712",
+          "file": "01-the-next-feed-in-a-notification/step-06.png",
+          "watched": true
         },
         {
-          "action": "click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-07.png"
+          "action": "click at 85,553",
+          "file": "01-the-next-feed-in-a-notification/step-07.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
+          "action": "click at 159,641",
           "file": "01-the-next-feed-in-a-notification/step-08.png"
         },
         {
-          "action": "1.1 s after wait 1 s",
-          "file": "01-the-next-feed-in-a-notification/step-09.png",
-          "watched": true
+          "action": "click at 258,712",
+          "file": "01-the-next-feed-in-a-notification/step-09.png"
         },
         {
-          "action": "2.1 s after wait 1 s",
-          "file": "01-the-next-feed-in-a-notification/step-10.png",
-          "watched": true
+          "action": "click at 53,712",
+          "file": "01-the-next-feed-in-a-notification/step-10.png"
         },
         {
-          "action": "3.1 s after wait 1 s",
-          "file": "01-the-next-feed-in-a-notification/step-11.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "01-the-next-feed-in-a-notification/step-11.png"
         },
         {
-          "action": "4.1 s after wait 1 s",
-          "file": "01-the-next-feed-in-a-notification/step-12.png",
-          "watched": true
+          "action": "scroll down at 160,450",
+          "file": "01-the-next-feed-in-a-notification/step-12.png"
         },
         {
-          "action": "click at 159,143",
-          "file": "01-the-next-feed-in-a-notification/step-13.png",
-          "watched": true
+          "action": "click at 159,205",
+          "file": "01-the-next-feed-in-a-notification/step-13.png"
         },
         {
           "action": "click at 281,116",
           "file": "01-the-next-feed-in-a-notification/step-14.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 53,712",
           "file": "01-the-next-feed-in-a-notification/step-15.png"
         },
         {
-          "action": "1.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-16.png",
-          "watched": true
+          "action": "click at 26,27",
+          "file": "01-the-next-feed-in-a-notification/step-16.png"
         },
         {
-          "action": "2.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-17.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-the-next-feed-in-a-notification/step-17.png"
         },
         {
-          "action": "3.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-18.png",
-          "watched": true
+          "action": "click at 85,553",
+          "file": "01-the-next-feed-in-a-notification/step-18.png"
         },
         {
-          "action": "4.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-23.png",
-          "watched": true
+          "action": "click at 159,641",
+          "file": "01-the-next-feed-in-a-notification/step-19.png"
         },
         {
           "action": "click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-24.png",
-          "watched": true
+          "file": "01-the-next-feed-in-a-notification/step-20.png"
         },
         {
-          "action": "1.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-25.png",
-          "watched": true
+          "action": "click at 680,712",
+          "file": "01-the-next-feed-in-a-notification/step-21.png"
         },
         {
-          "action": "2.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-26.png",
-          "watched": true
+          "action": "click at 785,712",
+          "file": "01-the-next-feed-in-a-notification/step-22.png"
         },
         {
-          "action": "3.1 s after click at 258,712",
+          "action": "click at 785,712",
+          "file": "01-the-next-feed-in-a-notification/step-23.png"
+        },
+        {
+          "action": "click at 785,712",
+          "file": "01-the-next-feed-in-a-notification/step-24.png"
+        },
+        {
+          "action": "click at 785,712",
+          "file": "01-the-next-feed-in-a-notification/step-25.png"
+        },
+        {
+          "action": "drag from 80,114 to 300,114",
+          "file": "01-the-next-feed-in-a-notification/step-26.png"
+        },
+        {
+          "action": "0.6 s after drag from 80,114 to 300,114",
           "file": "01-the-next-feed-in-a-notification/step-27.png",
           "watched": true
         },
         {
-          "action": "click at 359,712",
+          "action": "1.1 s after drag from 80,114 to 300,114",
           "file": "01-the-next-feed-in-a-notification/step-28.png",
           "watched": true
         },
         {
-          "action": "3.2 s after click at 359,712",
+          "action": "1.6 s after drag from 80,114 to 300,114",
           "file": "01-the-next-feed-in-a-notification/step-29.png",
           "watched": true
         },
         {
-          "action": "6.2 s after click at 359,712",
+          "action": "click at 785,712",
           "file": "01-the-next-feed-in-a-notification/step-30.png",
           "watched": true
         },
         {
-          "action": "click at 258,712",
+          "action": "0.6 s after click at 785,712",
           "file": "01-the-next-feed-in-a-notification/step-31.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 258,712",
+          "action": "1.1 s after click at 785,712",
           "file": "01-the-next-feed-in-a-notification/step-32.png",
           "watched": true
         },
         {
-          "action": "click at 159,143",
+          "action": "1.6 s after click at 785,712",
           "file": "01-the-next-feed-in-a-notification/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "click at 281,116",
-          "file": "01-the-next-feed-in-a-notification/step-34.png"
-        },
-        {
-          "action": "0.6 s after click at 281,116",
-          "file": "01-the-next-feed-in-a-notification/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "0.7 s after click at 53,712",
-          "file": "01-the-next-feed-in-a-notification/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "click at 85,553",
-          "file": "01-the-next-feed-in-a-notification/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,642",
-          "file": "01-the-next-feed-in-a-notification/step-41.png"
-        },
-        {
-          "action": "0.6 s after click at 159,642",
-          "file": "01-the-next-feed-in-a-notification/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,642",
-          "file": "01-the-next-feed-in-a-notification/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "01-the-next-feed-in-a-notification/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "drag from 80,114 to 300,114",
-          "file": "01-the-next-feed-in-a-notification/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after drag from 80,114 to 300,114",
-          "file": "01-the-next-feed-in-a-notification/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after drag from 80,114 to 300,114",
-          "file": "01-the-next-feed-in-a-notification/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after drag from 80,114 to 300,114",
-          "file": "01-the-next-feed-in-a-notification/step-50.png",
           "watched": true
         }
       ]
@@ -266,33 +167,34 @@
       "file": "02-the-next-feed-soon/final.png",
       "doc": "02-the-next-feed-soon/README.md",
       "ok": true,
-      "why": "The notification shade shows \"Next feed soon\" with \"Around 2:50 AM\" beneath it, a clock time, as the scenario states.",
+      "why": "With the app closed and notifications allowed, the shade at 10:33 PM shows a notification reading \"Next feed soon\" over \"Around 10:35 PM\", a clock time.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "feeds at 8:00 AM and 11:00 AM four days ago",
-        "feeds at 8:00 AM, 11:00 AM and 2:00 PM three days ago and two days ago",
-        "a feed 2 hours 58 minutes ago",
-        "notifications allowed for the app in the system's settings"
+        "Feeds four days ago at 8:00 AM and 11:00 AM",
+        "Feeds three days ago at 8:00 AM, 11:00 AM and 2:00 PM",
+        "Feeds two days ago at 8:00 AM, 11:00 AM and 2:00 PM",
+        "A feed 2 hours 58 minutes before the new install at 10:32 PM",
+        "Notifications allowed in the system's settings for the app"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,451",
           "file": "02-the-next-feed-soon/step-01.png"
         },
         {
-          "action": "click at 956,497",
+          "action": "click at 957,453",
           "file": "02-the-next-feed-soon/step-02.png"
         },
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 620,451",
           "file": "02-the-next-feed-soon/step-03.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 357,712",
           "file": "02-the-next-feed-soon/step-04.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 257,712",
           "file": "02-the-next-feed-soon/step-05.png"
         },
         {
@@ -300,125 +202,167 @@
           "file": "02-the-next-feed-soon/step-06.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 257,712",
           "file": "02-the-next-feed-soon/step-07.png"
         },
         {
-          "action": "1.1 s after click at 258,712",
-          "file": "02-the-next-feed-soon/step-08.png",
-          "watched": true
+          "action": "click at 160,712",
+          "file": "02-the-next-feed-soon/step-08.png"
         },
         {
-          "action": "2.1 s after click at 258,712",
-          "file": "02-the-next-feed-soon/step-09.png",
-          "watched": true
+          "action": "click at 102,390",
+          "file": "02-the-next-feed-soon/step-09.png"
         },
         {
-          "action": "3.1 s after click at 258,712",
-          "file": "02-the-next-feed-soon/step-10.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "02-the-next-feed-soon/step-10.png"
         },
         {
-          "action": "click at 160,144",
-          "file": "02-the-next-feed-soon/step-11.png",
-          "watched": true
+          "action": "scroll down at 160,500",
+          "file": "02-the-next-feed-soon/step-11.png"
         },
         {
-          "action": "click at 281,116",
+          "action": "click at 159,191",
           "file": "02-the-next-feed-soon/step-12.png"
         },
         {
-          "action": "1.1 s after click at 281,116",
-          "file": "02-the-next-feed-soon/step-13.png",
-          "watched": true
+          "action": "click at 281,116",
+          "file": "02-the-next-feed-soon/step-13.png"
         },
         {
           "action": "click at 160,712",
-          "file": "02-the-next-feed-soon/step-14.png",
-          "watched": true
+          "file": "02-the-next-feed-soon/step-14.png"
         },
         {
-          "action": "1.1 s after click at 160,712",
-          "file": "02-the-next-feed-soon/step-15.png",
-          "watched": true
+          "action": "click at 257,712",
+          "file": "02-the-next-feed-soon/step-15.png"
         },
         {
-          "action": "2.1 s after click at 160,712",
-          "file": "02-the-next-feed-soon/step-16.png",
-          "watched": true
+          "action": "wait 1 s",
+          "file": "02-the-next-feed-soon/step-16.png"
         },
         {
-          "action": "click at 258,712",
+          "action": "1.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-17.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 258,712",
+          "action": "2.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-18.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 258,712",
+          "action": "3.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-19.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 258,712",
+          "action": "4.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-20.png",
           "watched": true
         },
         {
-          "action": "wait 1 s",
+          "action": "5.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-21.png",
           "watched": true
         },
         {
-          "action": "click at 160,712",
+          "action": "6.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-22.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 160,712",
+          "action": "7.1 s after wait 1 s",
           "file": "02-the-next-feed-soon/step-23.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 160,712",
+          "action": "click at 160,712",
           "file": "02-the-next-feed-soon/step-24.png",
           "watched": true
         },
         {
-          "action": "click at 102,390",
+          "action": "click at 257,712",
           "file": "02-the-next-feed-soon/step-25.png"
         },
         {
-          "action": "1.1 s after click at 102,390",
+          "action": "1.1 s after click at 257,712",
           "file": "02-the-next-feed-soon/step-26.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 102,390",
+          "action": "2.1 s after click at 257,712",
           "file": "02-the-next-feed-soon/step-27.png",
           "watched": true
         },
         {
-          "action": "click at 258,712",
+          "action": "click at 357,712",
           "file": "02-the-next-feed-soon/step-28.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 258,712",
+          "action": "3.2 s after click at 357,712",
           "file": "02-the-next-feed-soon/step-29.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 258,712",
+          "action": "6.2 s after click at 357,712",
           "file": "02-the-next-feed-soon/step-30.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 258,712",
+          "action": "click at 289,27",
           "file": "02-the-next-feed-soon/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "02-the-next-feed-soon/step-32.png"
+        },
+        {
+          "action": "click at 159,208",
+          "file": "02-the-next-feed-soon/step-33.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "02-the-next-feed-soon/step-34.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "02-the-next-feed-soon/step-35.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-the-next-feed-soon/step-36.png"
+        },
+        {
+          "action": "1.1 s after click at 160,712",
+          "file": "02-the-next-feed-soon/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,712",
+          "file": "02-the-next-feed-soon/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "click at 257,712",
+          "file": "02-the-next-feed-soon/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 257,712",
+          "file": "02-the-next-feed-soon/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 257,712",
+          "file": "02-the-next-feed-soon/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 257,712",
+          "file": "02-the-next-feed-soon/step-42.png",
           "watched": true
         }
       ]
@@ -429,29 +373,30 @@
       "file": "03-the-next-feed-due-now/final.png",
       "doc": "03-the-next-feed-due-now/README.md",
       "ok": true,
-      "why": "With the app closed and notifications allowed, the shade shows a notification titled \"Feed due now\" with \"Around 2:40 AM\" beneath it, a clock time.",
+      "why": "The shade shows a notification reading \"Feed due now\" with \"Around 10:25 PM\" under it, a clock time, as the scenario states.",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
         "feeds four days ago at 8:00 AM and 11:00 AM",
-        "feeds three and two days ago at 8:00 AM, 11:00 AM and 2:00 PM",
-        "a feed 3 hours 10 minutes ago (11:39 PM)",
+        "feeds three days ago at 8:00 AM, 11:00 AM and 2:00 PM",
+        "feeds two days ago at 8:00 AM, 11:00 AM and 2:00 PM",
+        "a feed 3 hours 10 minutes before the install at 10:34 PM (7:24 PM)",
         "notifications allowed for the app in the system's settings"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,497",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,451",
           "file": "03-the-next-feed-due-now/step-01.png"
         },
         {
-          "action": "click at 956,497",
+          "action": "click at 957,453",
           "file": "03-the-next-feed-due-now/step-02.png"
         },
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,497",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,451",
           "file": "03-the-next-feed-due-now/step-03.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 357,712",
           "file": "03-the-next-feed-due-now/step-04.png"
         },
         {
@@ -463,126 +408,68 @@
           "file": "03-the-next-feed-due-now/step-06.png"
         },
         {
-          "action": "1.1 s after click at 160,712",
-          "file": "03-the-next-feed-due-now/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "03-the-next-feed-due-now/step-08.png",
-          "watched": true
+          "action": "let 1 min pass",
+          "file": "03-the-next-feed-due-now/step-07.png"
         },
         {
           "action": "click at 258,712",
-          "file": "03-the-next-feed-due-now/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,143",
-          "file": "03-the-next-feed-due-now/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click at 281,116",
-          "file": "03-the-next-feed-due-now/step-13.png"
-        },
-        {
-          "action": "1.1 s after click at 281,116",
-          "file": "03-the-next-feed-due-now/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 281,116",
-          "file": "03-the-next-feed-due-now/step-15.png",
-          "watched": true
+          "file": "03-the-next-feed-due-now/step-08.png"
         },
         {
           "action": "click at 160,712",
-          "file": "03-the-next-feed-due-now/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "03-the-next-feed-due-now/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "03-the-next-feed-due-now/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "03-the-next-feed-due-now/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,712",
-          "file": "03-the-next-feed-due-now/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 160,712",
-          "file": "03-the-next-feed-due-now/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 160,712",
-          "file": "03-the-next-feed-due-now/step-24.png",
-          "watched": true
+          "file": "03-the-next-feed-due-now/step-09.png"
         },
         {
           "action": "click at 102,390",
-          "file": "03-the-next-feed-due-now/step-25.png"
+          "file": "03-the-next-feed-due-now/step-10.png"
         },
         {
-          "action": "2.1 s after click at 102,390",
-          "file": "03-the-next-feed-due-now/step-26.png",
-          "watched": true
+          "action": "click at 289,27",
+          "file": "03-the-next-feed-due-now/step-11.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "03-the-next-feed-due-now/step-12.png"
+        },
+        {
+          "action": "click at 160,196",
+          "file": "03-the-next-feed-due-now/step-13.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "03-the-next-feed-due-now/step-14.png"
         },
         {
           "action": "click at 160,712",
-          "file": "03-the-next-feed-due-now/step-27.png",
-          "watched": true
+          "file": "03-the-next-feed-due-now/step-15.png"
+        },
+        {
+          "action": "let 1 min pass",
+          "file": "03-the-next-feed-due-now/step-16.png"
         },
         {
           "action": "click at 258,712",
-          "file": "03-the-next-feed-due-now/step-28.png"
+          "file": "03-the-next-feed-due-now/step-17.png"
         },
         {
-          "action": "1.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-29.png",
-          "watched": true
+          "action": "click at 160,712",
+          "file": "03-the-next-feed-due-now/step-18.png"
         },
         {
-          "action": "2.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-30.png",
-          "watched": true
+          "action": "click at 102,390",
+          "file": "03-the-next-feed-due-now/step-19.png"
         },
         {
-          "action": "3.1 s after click at 258,712",
-          "file": "03-the-next-feed-due-now/step-31.png",
-          "watched": true
+          "action": "click at 160,712",
+          "file": "03-the-next-feed-due-now/step-20.png"
+        },
+        {
+          "action": "let 1 min pass",
+          "file": "03-the-next-feed-due-now/step-21.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-the-next-feed-due-now/step-22.png"
         }
       ]
     },
@@ -592,171 +479,71 @@
       "file": "04-no-week-to-go-on-no-prediction/final.png",
       "doc": "04-no-week-to-go-on-no-prediction/README.md",
       "ok": true,
-      "why": "On a new install with notifications allowed (the system switch reads On) and a feed logged now with Just the time, the opened shade says \"No notifications\" and lists none; it stayed so over the 3 seconds watched.",
+      "why": "On a new install with notifications allowed and a single feed logged now, the open shade reads \"No notifications\" and lists none, even after a minute passed with the app closed.",
       "data": [
-        "a new US install with the baby step and the tour skipped, and no week of logs",
-        "Allow notifications turned on in the system's settings for the app",
-        "a feed logged with Just the time at 2:51 AM, before notifications were allowed",
-        "a feed logged with Just the time at 2:52 AM, with notifications allowed"
+        "typed “feed now”",
+        "a new US install with one feed logged now (Sun 27 Dec 22:36), Just the time",
+        "notifications allowed for the app in the system's notification settings"
       ],
       "steps": [
         {
-          "action": "click at 957,498",
+          "action": "type “feed now” at 620,451",
           "file": "04-no-week-to-go-on-no-prediction/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 957,453",
           "file": "04-no-week-to-go-on-no-prediction/step-02.png"
         },
         {
-          "action": "3.6 s after click at 359,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-03.png",
-          "watched": true
+          "action": "type “feed now” at 620,451",
+          "file": "04-no-week-to-go-on-no-prediction/step-03.png"
         },
         {
-          "action": "click at 160,429",
-          "file": "04-no-week-to-go-on-no-prediction/step-04.png",
-          "watched": true
+          "action": "click at 357,712",
+          "file": "04-no-week-to-go-on-no-prediction/step-04.png"
         },
         {
-          "action": "1.1 s after click at 160,429",
+          "action": "3.2 s after click at 357,712",
           "file": "04-no-week-to-go-on-no-prediction/step-05.png",
           "watched": true
         },
         {
-          "action": "click at 288,23",
+          "action": "6.2 s after click at 357,712",
           "file": "04-no-week-to-go-on-no-prediction/step-06.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click at 288,23",
+          "action": "click at 289,27",
           "file": "04-no-week-to-go-on-no-prediction/step-07.png",
           "watched": true
         },
         {
-          "action": "click at 85,553",
-          "file": "04-no-week-to-go-on-no-prediction/step-08.png",
-          "watched": true
+          "action": "scroll down at 160,500",
+          "file": "04-no-week-to-go-on-no-prediction/step-08.png"
         },
         {
-          "action": "1.1 s after click at 85,553",
-          "file": "04-no-week-to-go-on-no-prediction/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,641",
-          "file": "04-no-week-to-go-on-no-prediction/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 159,641",
-          "file": "04-no-week-to-go-on-no-prediction/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,641",
-          "file": "04-no-week-to-go-on-no-prediction/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,143",
-          "file": "04-no-week-to-go-on-no-prediction/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,143",
-          "file": "04-no-week-to-go-on-no-prediction/step-17.png",
-          "watched": true
+          "action": "click at 159,189",
+          "file": "04-no-week-to-go-on-no-prediction/step-09.png"
         },
         {
           "action": "click at 281,116",
-          "file": "04-no-week-to-go-on-no-prediction/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 281,116",
-          "file": "04-no-week-to-go-on-no-prediction/step-19.png",
-          "watched": true
+          "file": "04-no-week-to-go-on-no-prediction/step-10.png"
         },
         {
           "action": "click at 53,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-20.png",
-          "watched": true
+          "file": "04-no-week-to-go-on-no-prediction/step-11.png"
         },
         {
-          "action": "1.1 s after click at 53,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-21.png",
-          "watched": true
+          "action": "click at 160,712",
+          "file": "04-no-week-to-go-on-no-prediction/step-12.png"
         },
         {
-          "action": "click at 53,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 53,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click at 85,553",
-          "file": "04-no-week-to-go-on-no-prediction/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 85,553",
-          "file": "04-no-week-to-go-on-no-prediction/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,641",
-          "file": "04-no-week-to-go-on-no-prediction/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,641",
-          "file": "04-no-week-to-go-on-no-prediction/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,641",
-          "file": "04-no-week-to-go-on-no-prediction/step-28.png",
-          "watched": true
+          "action": "let 1 min pass",
+          "file": "04-no-week-to-go-on-no-prediction/step-13.png"
         },
         {
           "action": "click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 258,712",
-          "file": "04-no-week-to-go-on-no-prediction/step-32.png",
-          "watched": true
+          "file": "04-no-week-to-go-on-no-prediction/step-14.png"
         }
       ]
     },
@@ -766,295 +553,127 @@
       "file": "05-a-kind-turned-off-in-the-system-s-settin/final.png",
       "doc": "05-a-kind-turned-off-in-the-system-s-settin/README.md",
       "ok": true,
-      "why": "With \"Next feed\" turned off on the system's notification page and another feed logged afterwards (2:54 AM), the shade showed \"No notifications\", so no \"Next feed\". Settings › Notifications › What comes next reads Next feed \"Off\", Next poop \"On\", Next sleep and wake-up \"On\".",
+      "why": "With the Given's feeds logged, the shade showed \"Next feed in 3h 00m\" over \"Around 1:40 AM\". After \"Next feed\" was turned off on its system notification page and another feed was logged with Just the time, the shade showed \"No notifications\", so no \"Next feed\" notification. Settings › Notifications › What comes next now reads Next feed \"Off\", Next poop \"On\", Next sleep and wake-up \"On\".",
       "data": [
         "typed “feed 4d 08:00; feed 4d 11:00; feed 3d 0…”",
-        "a new US install with feeds at 8:00 AM and 11:00 AM four days ago, and at 8:00 AM, 11:00 AM and 2:00 PM three and two days ago",
-        "a feed logged now, with notifications allowed, which showed \"Next feed in 3h 00m\" in the shade",
-        "a second feed logged with Just the time at 2:54 AM, after Next feed was turned off"
+        "feeds at 8:00 AM and 11:00 AM four days ago, and at 8:00 AM, 11:00 AM and 2:00 PM three and two days ago",
+        "a feed logged now (10:37 PM) on a new US install",
+        "notifications allowed for the app in the system's settings",
+        "\"Next feed\" turned off in the system's notification settings",
+        "another feed logged with Just the time at 10:40 PM, after \"Next feed\" was turned off"
       ],
       "steps": [
         {
-          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 621,496",
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,444",
           "file": "05-a-kind-turned-off-in-the-system-s-settin/step-01.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 957,453",
           "file": "05-a-kind-turned-off-in-the-system-s-settin/step-02.png"
         },
         {
-          "action": "2.2 s after click at 359,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-03.png",
-          "watched": true
+          "action": "type “feed 4d 08:00; feed 4d 11:00; feed 3d 0…” at 630,452",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-03.png"
         },
         {
-          "action": "4.2 s after click at 359,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click at 359,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after click at 359,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-06.png",
-          "watched": true
+          "action": "click at 357,712",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-04.png"
         },
         {
           "action": "click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-09.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-05.png"
         },
         {
           "action": "click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-11.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-06.png"
         },
         {
           "action": "click at 289,27",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-13.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-07.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-14.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-08.png"
         },
         {
-          "action": "click at 159,190",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-15.png"
-        },
-        {
-          "action": "1.1 s after click at 159,190",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,190",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-17.png",
-          "watched": true
+          "action": "click at 159,199",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-09.png"
         },
         {
           "action": "click at 281,116",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 281,116",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 281,116",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-20.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-10.png"
         },
         {
           "action": "click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-23.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-11.png"
         },
         {
           "action": "click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-26.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-12.png"
         },
         {
           "action": "click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-27.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-13.png"
         },
         {
-          "action": "1.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-29.png",
-          "watched": true
+          "action": "click at 27,27",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-14.png"
         },
         {
           "action": "click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-32.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-15.png"
         },
         {
           "action": "click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,281",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,281",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,281",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click at 281,139",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 281,139",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 281,139",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "click at 26,27",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after click at 26,27",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "click at 85,552",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after click at 85,552",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "click at 159,641",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 159,641",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 159,641",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 258,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 53,712",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-54.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-16.png"
         },
         {
           "action": "click at 289,27",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-55.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 289,27",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-56.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-17.png"
         },
         {
           "action": "scroll down at 160,500",
-          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-57.png",
-          "watched": true
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-18.png"
+        },
+        {
+          "action": "click at 159,291",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-19.png"
+        },
+        {
+          "action": "click at 281,139",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-20.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-21.png"
+        },
+        {
+          "action": "click at 27,27",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-22.png"
+        },
+        {
+          "action": "click at 85,552",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-23.png"
+        },
+        {
+          "action": "click at 159,641",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-24.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-25.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-26.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-27.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "05-a-kind-turned-off-in-the-system-s-settin/step-28.png"
         }
       ]
     },
@@ -1064,10 +683,10 @@
       "file": "06-settings-opens-a-kind-s-system-page/final.png",
       "doc": "06-settings-opens-a-kind-s-system-page/README.md",
       "ok": true,
-      "why": "After tapping Next feed under What comes next in Settings, the system's notification settings opened on the app's channel: the page is headed \"Pooparazzi\" / \"Next feed\", with \"When the next feed is expected, from the past week\", a \"Show notifications\" switch and an \"All Pooparazzi notifications\" button.",
+      "why": "After tapping Next feed under What comes next in Settings, the system's notification settings opened, showing \"Pooparazzi\" with the heading \"Next feed\", the text \"When the next feed is expected, from the past week\", a \"Show notifications\" switch (Off, as an earlier scenario left it) and \"All Pooparazzi notifications\".",
       "steps": [
         {
-          "action": "click at 159,275",
+          "action": "click at 159,288",
           "file": "06-settings-opens-a-kind-s-system-page/step-01.png"
         }
       ]

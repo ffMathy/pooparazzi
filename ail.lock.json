@@ -267,7 +267,7 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "f6aa8af4452af108b46dc477a2d0accbbeba33e861f4f0fc9b1c65d8abe6f5ab",
+      "key": "03b9da0e1219d974e6c51c8fbc237f7c3f9c8beeed60feace918349b43a1a795",
       "tests": [
         "the next feed in a notification",
         "the next feed soon",
@@ -730,7 +730,7 @@
       ]
     },
     "WokenByLog": {
-      "key": "c937c8c815a67cbcf08ffbbf944f7b314d2218f734ed442a606152e78407a08a",
+      "key": "ab3fffb3fd4ee7882aed5fbc85d59e3ac79ae007caf96b9885442b5993f516e2",
       "tests": [
         "a diaper ends the sleep",
         "a feed ends the sleep",
