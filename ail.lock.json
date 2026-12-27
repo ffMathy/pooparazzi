@@ -299,7 +299,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "8b97891cf366c241f338f72e0d77f9b35c47f42645f89de7036be554abeb5d6e",
+      "key": "51b2806f2d6ebcec68d704dba6d5cc2fb3e2298324c5ce747188d5e37a4d3f30",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -466,7 +466,7 @@
       ]
     },
     "SinceRows": {
-      "key": "1bce752bebafee79a70f7169f2eea028883a1729b9855deb5294cc5b05b04963",
+      "key": "c09de297bb7fe47daa7ab7ba6a47e931cb3981cc3c874218f6a425b45fa0e8ca",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",
@@ -540,7 +540,7 @@
       "key": "b6a64c1f259f4b4a53320c9da614f59fdbb0bba3b1aeca953e7b9cc7eb814863"
     },
     "TodayGrid": {
-      "key": "8ed6b30247341d6ef4b7be904e523f10ab9108c59375fcdbf94a75da05334724",
+      "key": "c0b3b42ca379527a47360399226fe9f3fa808e4895c6e4a928bb97db9df2013c",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
