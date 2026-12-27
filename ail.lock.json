@@ -504,7 +504,7 @@
       ]
     },
     "StatisticsChart": {
-      "key": "a83698599dd16556dab78b652e4544abe23c8bbf07ee3cc552411da454a22625",
+      "key": "79777beabab39a419bb3f323a31837c22e518587d48fce406f7dc2dbd85409e0",
       "tests": [
         "the open row's chart",
         "pressing a bar shows its day, value and kinds",
@@ -555,7 +555,7 @@
       ]
     },
     "TypicalDay": {
-      "key": "2544b7a3e6c42d7d13eab49fd47730d660b3c624546fc13962fdd1eb705f0c8c",
+      "key": "5adeb9aba444bc0dd881dad91ee4b91673a61051cb5c3ac434076b6d01033887",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"
@@ -572,7 +572,7 @@
       ]
     },
     "Watch": {
-      "key": "33d75d389fe5b44123f463d8a0ba0935883522e308a9b8cd44aee2b97bfb3c14",
+      "key": "6d911bfa5ad8528db2ebdc0bf82647dc5efd3becf551f6b2f29c033cadcd148b",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",
