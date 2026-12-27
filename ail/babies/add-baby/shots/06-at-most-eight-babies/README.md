@@ -1,6 +1,6 @@
 # AddBaby · at most eight babies
 
-✅ **Holds.** After adding the eighth baby, "Add a baby" is gone: the last Name field and its "Add birth date" are followed directly by the birth date hint and Appearance, both in Settings and in the TalkBack list. The Name fields run up to the one with "Remove Baby 8", one per baby, so there are eight. With seven babies "Add a baby" was still there.
+✅ **Holds.** After adding the eighth baby, the last baby's remove button is spoken "Remove Baby 8", so there are eight babies, each with its own Name field. "Add a baby" is gone: the last "Add birth date" is followed directly by "The birth date is optional…", both on the phone and in the screen reader list. With seven babies the button was still there.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,7 @@ Then "Add a baby" is gone, and there are eight Name fields
 
 **Test data**
 
-- Settings already had 2 unnamed babies left from an earlier scenario
-- 5 more unnamed babies added through "Add a baby" to reach seven
-- an eighth unnamed baby added as the When
+- eight unnamed babies in Settings: two were there already, five were added to reach seven, then the eighth was added
 
 **Steps** (21)
 
@@ -47,45 +45,45 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 275,289<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 275,289">
 
-9. after: scroll down at 160,500<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,500">
+9. after: scroll down at 160,450<br>
+   <img src="step-09.png" width="512" alt="step 9: after: scroll down at 160,450">
 
-10. after: scroll up at 160,400<br>
-   <img src="step-10.png" width="512" alt="step 10: after: scroll up at 160,400">
+10. after: scroll up at 160,450<br>
+   <img src="step-10.png" width="512" alt="step 10: after: scroll up at 160,450">
 
-11. after: scroll up at 160,400<br>
-   <img src="step-11.png" width="512" alt="step 11: after: scroll up at 160,400">
+11. after: scroll up at 160,450<br>
+   <img src="step-11.png" width="512" alt="step 11: after: scroll up at 160,450">
 
-12. after: click at 73,203<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click at 73,203">
+12. after: click at 73,211<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 73,211">
 
 13. after: click at 275,289<br>
    <img src="step-13.png" width="512" alt="step 13: after: click at 275,289">
 
-14. after: click at 73,311<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click at 73,311">
+14. after: click at 73,319<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 73,319">
 
 15. after: click at 275,289<br>
    <img src="step-15.png" width="512" alt="step 15: after: click at 275,289">
 
-16. after: scroll down at 600,120<br>
-   <img src="step-16.png" width="512" alt="step 16: after: scroll down at 600,120">
+16. after: scroll down at 640,120<br>
+   <img src="step-16.png" width="512" alt="step 16: after: scroll down at 640,120">
 
-17. after: scroll down at 600,120<br>
-   <img src="step-17.png" width="512" alt="step 17: after: scroll down at 600,120">
+17. after: scroll down at 640,120<br>
+   <img src="step-17.png" width="512" alt="step 17: after: scroll down at 640,120">
 
-18. after: click at 73,419<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click at 73,419">
+18. after: click at 73,427<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click at 73,427">
 
 19. after: click at 275,289<br>
    <img src="step-19.png" width="512" alt="step 19: after: click at 275,289">
 
-20. after: scroll down at 600,120<br>
-   <img src="step-20.png" width="512" alt="step 20: after: scroll down at 600,120">
+20. after: scroll down at 640,120<br>
+   <img src="step-20.png" width="512" alt="step 20: after: scroll down at 640,120">
 
-21. after: scroll down at 600,120<br>
-   <img src="step-21.png" width="512" alt="step 21: after: scroll down at 600,120">
+21. after: scroll down at 640,120<br>
+   <img src="step-21.png" width="512" alt="step 21: after: scroll down at 640,120">
 
-**The screen it ended on**, after: scroll down at 600,120
+**The screen it ended on**, after: scroll down at 640,120
 
 <img src="final.png" width="512" alt="at most eight babies: the final screen">

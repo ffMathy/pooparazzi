@@ -1,6 +1,6 @@
 # AddBaby · adding a baby with a birth date
 
-✅ **Holds.** After tapping "Add birth date", picking today, OK and Add, the new (third, unnamed) baby in Settings has a pill reading "Born Dec 26, 2026", which is today's date.
+✅ **Holds.** After tapping Add birth date, picking today (Dec 27, 2026), OK and Add, Settings shows the new baby's Name field below Noa and Ida, and its pill reads "Born Dec 27, 2026", which is today's date.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the new baby's pill in Settings reads "Born" and today's date
 
 **Test data**
 
-- two babies already in Settings from earlier scenarios: Noa and Ida, neither with a birth date
-- a third, unnamed baby added with the birth date Dec 26, 2026 (today)
+- Babies Noa and Ida, already in Settings from an earlier scenario
+- a third, unnamed baby added with today's birth date, Dec 27, 2026
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -28,20 +28,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click at 80,424<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 80,424">
 
-4. after: click at 73,423<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 73,423">
+4. after: click at 87,139<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 87,139">
 
-5. after: click at 87,139<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 87,139">
+5. after: click at 41,360<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 41,360">
 
-6. after: click at 277,321<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 277,321">
-
-7. after: click at 278,438<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 278,438">
+6. after: click at 278,438<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 278,438">
 
 **The screen it ended on**, after: click at 275,289
 

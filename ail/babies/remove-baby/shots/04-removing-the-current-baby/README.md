@@ -1,6 +1,6 @@
 # RemoveBaby · removing the current baby
 
-✅ **Holds.** With Ida the current baby on Home, removing her in Settings (Remove in the "Remove Ida?" dialog) left Home showing Noa: the top bar reads "Noa", and the screen reader list also reads "Noa", with no mention of Ida.
+✅ **Holds.** With Ida the current baby on Home, I removed her in Settings and confirmed with Remove. Home now shows Noa: its top bar reads "Noa", and the screen reader list reads "Noa" with no mention of Ida.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then Home shows Noa, its top bar reading "Noa"
 
 - typed “Ida”
 - a second baby, "Ida", added in Settings next to "Noa"
-- Ida chosen as the current baby through Home's top bar switcher, then removed in Settings
+- Ida chosen as the current baby in Home's switcher before she was removed
 
 **Steps** (13)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 289,27<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
+2. after: click at 290,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 290,27">
 
 3. after: click at 73,317<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 73,317">
@@ -47,11 +47,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 40,27<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 40,27">
 
-9. after: click at 158,647<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 158,647">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. after: click at 289,27<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 289,27">
+10. after: click at 290,27<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 290,27">
 
 11. after: click at 283,332<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 283,332">
