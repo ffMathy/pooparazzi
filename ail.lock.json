@@ -143,7 +143,7 @@
       "key": "7e84c130f1fa7bf0d40b9301018fe026789ca420a417fb369cc2d8aed3002935"
     },
     "CoverWidget": {
-      "key": "1f5136bc37b7529d5e7b2c7a449c3b4a7793b82ea238b5cb6ee00bd4d02de3a5",
+      "key": "28091e50e1cf4999129a49ef76bd24e2ec32479a92be3ca9e5bad9103c7ea485",
       "tests": [
         "the cover widget shows the three buttons",
         "Start sleep on the cover widget logs at once"
@@ -393,7 +393,7 @@
       ]
     },
     "QuickWidget": {
-      "key": "f659a8230e1b99661d449b3e2660ff73010454d15d3459caa5da3962ed1204e8",
+      "key": "5637ef4432f49e184b08e1f07fba536c1779ab29ae120782efa715e6ade1fd55",
       "tests": [
         "the quick widget shows three labelled buttons",
         "the sleep button logs in place",
@@ -707,7 +707,7 @@
       ]
     },
     "WidgetReceipt": {
-      "key": "d5a305757fe5c546ca89ce82feef9f44556ce298d847e5ae74188d6174baca05",
+      "key": "e005422bdbc632d5d6b93e481e0c4f9a9140f511a554fbce8f1ac8322cca30da",
       "tests": [
         "Start sleep on the widget logs at once",
         "Undo on the widget takes the sleep back",

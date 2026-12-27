@@ -1,6 +1,6 @@
 # QuickWidget · Feed on the quick widget opens the Feed sheet
 
-✅ **Holds.** Tapping Feed on the 260 × 100 widget opened the app on Home ("Baby", "Last fed", "No feeds yet" dimmed behind) with the Feed sheet up. The sheet's window title reads "Feed · 2:15 AM", drawn as "Feed" over "2:15 AM", which matches the phone time of 2:15 AM noted at the tap.
+✅ **Holds.** Tapping Feed on the 260 × 100 widget opened the app on Home ("Last fed 3h 01m", 7:01 PM, dimmed behind) with the Feed sheet open. The screen reader list gives the sheet's title as "Feed · 10:02 PM", drawn as "Feed" with "10:02 PM" beneath it. 10:02 PM is the time now: 3 h 01 m after the 7:01 PM feed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,8 @@ Then the app opens on Home with the Feed sheet, titled "Feed ·" the time now
 
 **Test data**
 
-- a 3×1 widget set to 260 × 100 on the home screen, for a baby with no feeds logged
+- a feed logged 3 h before the install (Sun 27 Dec 19:01)
+- a 3×1 widget resized from 180 × 100 to 260 × 100 on the home screen
 
 **Steps** (3)
 
@@ -24,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: right-click at 159,267<br>
-   <img src="step-02.png" width="512" alt="step 2: after: right-click at 159,267">
+2. after: right-click at 159,268<br>
+   <img src="step-02.png" width="512" alt="step 2: after: right-click at 159,268">
 
 3. after: click at 159,292<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 159,292">
