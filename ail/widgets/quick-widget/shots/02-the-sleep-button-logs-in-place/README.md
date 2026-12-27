@@ -1,6 +1,6 @@
 # QuickWidget · the sleep button logs in place
 
-✅ **Holds.** After one tap on Start sleep, the 260 × 100 widget's sleep button read "Woke up", spoken "Woke up, end sleep", and the widget showed only its three buttons with no receipt. The app's Home now reads "Asleep", just now, since 1:57 PM.
+✅ **Holds.** After one tap on Start sleep on the 260 × 100 widget, its sleep button read "Woke up", the screen reader list gave "Woke up, end sleep", and the widget showed no receipt. The app's Home now reads "Asleep", just now, since 2:13 AM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,8 @@ And the widget shows no receipt
 
 **Test data**
 
-- a sleep started at 1:57 PM by tapping Start sleep on the 260 × 100 widget, still running
+- a fresh app with the baby awake and a 3×1 widget at 260 × 100
+- a running sleep started from the widget at 2:13 AM
 
 **Steps** (3)
 
@@ -28,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: wait 2 s<br>
    <img src="step-02.png" width="512" alt="step 2: after: wait 2 s">
 
-3. after: scroll down at 600,120<br>
-   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 600,120">
+3. after: scroll down at 600,130<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll down at 600,130">
 
 **The screen it ended on**, after: click at 102,390
 

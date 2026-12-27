@@ -1,6 +1,6 @@
 # QuickWidget · a narrow quick widget shows icons only
 
-✅ **Holds.** The 3×1 widget, captioned "Feed, diaper and sleep widget · 180 × 100", shows three buttons with only their icons (bottle, diaper, moon) and no text labels. The screen reader list under that widget reads "Log feed · button", "Log diaper · button" and "Start sleep · button".
+✅ **Holds.** The widget labelled "Feed, diaper and sleep widget · 180 × 100" shows three buttons with only their icons (bottle, diaper, moon) and no text labels; the screen reader list under that widget reads "Log feed · button", "Log diaper · button" and "Start sleep · button".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,8 +14,8 @@ Then its three buttons show their icons only, spoken "Log feed", "Log diaper" an
 
 **Test data**
 
-- a fresh US install with no logs, so the baby is awake
-- the 3×1 widget on the home screen resized from 260 × 100 to 180 × 100 through its size menu
+- a freshly installed app (New: US) with onboarding and the tour skipped, nothing logged, baby awake
+- the 3×1 "Feed, diaper and sleep" widget resized from 260 × 100 to 180 × 100 on the home screen
 
 **Steps** (7)
 
@@ -24,8 +24,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 957,497<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 957,497">
+2. after: click at 956,498<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 956,498">
 
 3. after: click at 359,712<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 359,712">

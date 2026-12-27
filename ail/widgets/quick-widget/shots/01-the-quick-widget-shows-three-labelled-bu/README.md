@@ -1,6 +1,6 @@
 # QuickWidget · the quick widget shows three labelled buttons
 
-✅ **Holds.** The widget placed at 260 × 100 shows three labelled buttons, "Feed", "Diaper" and "Start sleep", with no times on it; the screen reader list under "Feed, diaper and sleep widget · 260 × 100" reads "Log feed", "Log diaper" and "Start sleep", each a button.
+✅ **Holds.** The "Feed, diaper and sleep widget · 260 × 100" on the home screen shows three buttons, each with an icon and a label: Feed, Diaper and Start sleep (on two lines). The screen reader list under that widget reads "Log feed · button", "Log diaper · button" and "Start sleep · button". No times are shown or spoken on the widget.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

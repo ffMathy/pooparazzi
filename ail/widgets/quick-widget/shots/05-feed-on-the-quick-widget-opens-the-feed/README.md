@@ -1,6 +1,6 @@
 # QuickWidget · Feed on the quick widget opens the Feed sheet
 
-✅ **Holds.** After one tap on Feed in the 260 × 100 widget, the app opened on Home ("Baby", "Last fed", "No feeds yet") with the Feed sheet over it. The sheet shows "Feed" with "1:59 PM" beneath it, its window is titled "Feed · 1:59 PM" for the screen reader, and 1:59 PM was the time at the tap.
+✅ **Holds.** Tapping Feed on the 260 × 100 widget opened the app on Home ("Baby", "Last fed", "No feeds yet" dimmed behind) with the Feed sheet up. The sheet's window title reads "Feed · 2:15 AM", drawn as "Feed" over "2:15 AM", which matches the phone time of 2:15 AM noted at the tap.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Home with the Feed sheet, titled "Feed ·" the time now
 
 **Test data**
 
-- a 3×1 quick widget on the home screen, set to 260 × 100
+- a 3×1 widget set to 260 × 100 on the home screen, for a baby with no feeds logged
 
 **Steps** (3)
 

@@ -1,6 +1,6 @@
 # Notifications · a tap on the notification opens Home
 
-✅ **Holds.** With a sleep running and its notification in the shade ("Asleep", 1m · since 2:02 PM), one tap on the notification opened the app on Home, whose ring reads "Asleep", 1 m, 2:02 PM, with Feed, Diaper and Woke up below.
+✅ **Holds.** With a sleep running and its "Asleep" notification (since 2:19 AM) in the shade, tapping the notification closed the shade and opened the app on Home, which reads "Asleep", 1 m, 2:19 AM, with the Woke up button.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then the app opens on Home, reading "Asleep"
 
 **Test data**
 
-- a running sleep started at 2:02 PM, with notifications allowed
+- a running sleep since 2:19 AM, with its notification in the shade, left by the node's earlier scenario
 
 **Steps** (1)
 
