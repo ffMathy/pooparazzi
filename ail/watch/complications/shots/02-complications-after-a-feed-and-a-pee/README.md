@@ -1,6 +1,6 @@
 # WatchComplications · complications after a feed and a pee
 
-✅ **Holds.** At 12:27 PM, after a food feed and then a pee logged at 12:26 PM, the face's "Since last feed" reads "1m", spoken "Last feed 1 minute ago"; "Last diaper" reads "1m" with the title "Pee", spoken "Last diaper, pee, 1 minute ago".
+✅ **Holds.** At 12:47 AM, after a food feed and then a pee logged at 12:46 AM, the face shows "Since last feed" as "1m", spoken "Last feed 1 minute ago", and "Last diaper" as "1m" with the title "Pee", spoken "Last diaper, pee, 1 minute ago".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And "Last diaper" reads the time since the pee with the title "Pee", spoken "Las
 
 **Test data**
 
-- a food feed logged on the watch at 12:26 PM
-- a pee diaper logged on the watch at 12:26 PM, after the feed
+- a food feed logged on the watch at 12:46 AM
+- a pee diaper logged on the watch at 12:46 AM, after the feed
 
 **Steps** (9)
 
@@ -38,8 +38,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 226,250<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 226,250">
 
-6. after: click at 75,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 75,712">
+6. after: click at 76,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 76,712">
 
 7. after: click at 226,376<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 226,376">
@@ -47,8 +47,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click at 132,254<br>
    <img src="step-08.png" width="512" alt="step 8: after: click at 132,254">
 
-9. after: click at 226,496<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 226,496">
+9. after: click at 226,495<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 226,495">
 
 **The screen it ended on**, after: click at 226,712
 

@@ -1,6 +1,6 @@
 # WatchDiaper · pee alone
 
-✅ **Holds.** After ticking only Pee and tapping Save, Logged read "Pee at 12:18 PM", the time in Diaper's title when it was opened, although the clock was already at 12:19 PM. Logged then closed by itself, and Main shows the diaper as pee, at 12:18 PM.
+✅ **Holds.** After ticking only Pee and tapping Save, Logged read "Pee at 12:38 AM", the time of the Diaper tap (12:38 AM). Logged then closed by itself and Main reads "Last diaper, pee, just now, at 12:38 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Logged reads "Pee at" the time of the Diaper tap
 
 **Test data**
 
-- a pee diaper logged from the watch at 12:18 PM
+- a pee-only diaper logged on the watch at 12:38 AM
 
 **Steps** (9)
 

@@ -1,6 +1,6 @@
 # WatchDiaper · a plain change
 
-✅ **Holds.** After Save with nothing ticked, Logged read "Diaper at 12:18 PM", the time of the Diaper tap. Once Logged closed, the Diaper row on Main reads "just now" with the clock still at 12:18, spoken "Diaper. Last diaper, diaper, just now, at 12:18 PM".
+✅ **Holds.** After Save with nothing ticked, Logged read "Diaper at 12:38 AM", the time of the Diaper tap. Once Logged closed by itself, the Diaper row on Main read "just now" (clock still 12:38), spoken "Diaper. Last diaper, diaper, just now, at 12:38 AM".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ And once Logged has closed, the Diaper row reads how long since the change in cl
 
 **Test data**
 
-- a plain diaper change logged on the watch at 12:18 PM, with neither Pee nor Poop ticked
+- a plain diaper change logged from the watch at 12:38 AM, with neither Pee nor Poop ticked
 
 **Steps** (12)
 

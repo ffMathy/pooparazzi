@@ -1,6 +1,6 @@
 # WatchTile · a fresh tile
 
-✅ **Holds.** On the Tile, opened from the watch face after a fresh install, the Feed row reads "No feeds yet", the Diaper row reads "No diapers yet", the sleep button reads "Start sleep", and no title is shown above the rows (the screen reader list also has only those three entries).
+✅ **Holds.** On a fresh install, opening the Tile from the watch face shows "No feeds yet" in the Feed row (bottle icon), "No diapers yet" in the Diaper row (diaper icon) and "Start sleep" on the bottom button. There is no title above the rows, and the screen reader list has only those three buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -36,6 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 226,712<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 226,712">
 
-**The screen it ended on**, after: click at 364,712
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a fresh tile: the final screen">

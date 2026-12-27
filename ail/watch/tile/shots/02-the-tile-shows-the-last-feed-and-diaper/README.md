@@ -1,6 +1,6 @@
 # WatchTile · the tile shows the last feed and diaper
 
-✅ **Holds.** The Tile's title reads "Pee just now", spoken "Last diaper, pee, just now". The Feed row reads "1m", spoken "Feed. Last feed 1 minute ago", and the Diaper row reads "just now", spoken "Diaper. Last diaper just now", matching the feed logged at 12:19 PM and the pee logged at 12:20 PM.
+✅ **Holds.** The Tile's title reads "Pee 1m ago", spoken "Last diaper, pee, 1 minute ago". The Feed row and the Diaper row both read "1m", spoken "Feed. Last feed 1 minute ago" and "Diaper. Last diaper 1 minute ago", the same time since as the title.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And the rows read the same time since, spoken "Feed. Last feed" and "Diaper. Las
 
 **Test data**
 
-- a food feed logged on the watch at 12:19 PM
-- a pee diaper logged on the watch at 12:20 PM
+- a food feed logged on the watch at 12:39 AM
+- a pee diaper logged on the watch at 12:39 AM, after the feed
 
 **Steps** (8)
 
@@ -41,11 +41,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click at 227,376<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 227,376">
 
-7. after: click at 133,254<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 133,254">
+7. after: click at 132,254<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 132,254">
 
-8. after: click at 227,484<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 227,484">
+8. after: click at 227,496<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 227,496">
 
 **The screen it ended on**, after: click at 363,712
 

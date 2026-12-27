@@ -7,10 +7,7 @@
       "file": "01-complications-before-anything-is-logged/final.png",
       "doc": "01-complications-before-anything-is-logged/README.md",
       "ok": true,
-      "why": "On a new watch with nothing logged, the face shows all four complications: \"Since last feed\" reads \"--\" (spoken \"No feeds yet\"), \"Last diaper\" reads \"--\" (spoken \"No diapers yet\"), \"Asleep or awake\" reads \"--\" (spoken \"No sleep yet\"), and \"Sleep and last feed\" reads \"No sleep yet\".",
-      "data": [
-        "a newly installed watch (New watch) with nothing logged"
-      ],
+      "why": "On a newly installed watch with nothing logged, the face shows all four complications: \"Since last feed\" reads \"--\" (spoken \"No feeds yet\"), \"Last diaper\" reads \"--\" (spoken \"No diapers yet\"), \"Asleep or awake\" reads \"--\" (spoken \"No sleep yet\"), and \"Sleep and last feed\" reads \"No sleep yet\".",
       "steps": [
         {
           "action": "click at 572,712",
@@ -28,10 +25,10 @@
       "file": "02-complications-after-a-feed-and-a-pee/final.png",
       "doc": "02-complications-after-a-feed-and-a-pee/README.md",
       "ok": true,
-      "why": "At 12:27 PM, after a food feed and then a pee logged at 12:26 PM, the face's \"Since last feed\" reads \"1m\", spoken \"Last feed 1 minute ago\"; \"Last diaper\" reads \"1m\" with the title \"Pee\", spoken \"Last diaper, pee, 1 minute ago\".",
+      "why": "At 12:47 AM, after a food feed and then a pee logged at 12:46 AM, the face shows \"Since last feed\" as \"1m\", spoken \"Last feed 1 minute ago\", and \"Last diaper\" as \"1m\" with the title \"Pee\", spoken \"Last diaper, pee, 1 minute ago\".",
       "data": [
-        "a food feed logged on the watch at 12:26 PM",
-        "a pee diaper logged on the watch at 12:26 PM, after the feed"
+        "a food feed logged on the watch at 12:46 AM",
+        "a pee diaper logged on the watch at 12:46 AM, after the feed"
       ],
       "steps": [
         {
@@ -51,7 +48,7 @@
           "file": "02-complications-after-a-feed-and-a-pee/step-04.png"
         },
         {
-          "action": "click at 75,712",
+          "action": "click at 76,712",
           "file": "02-complications-after-a-feed-and-a-pee/step-05.png"
         },
         {
@@ -63,7 +60,7 @@
           "file": "02-complications-after-a-feed-and-a-pee/step-07.png"
         },
         {
-          "action": "click at 226,496",
+          "action": "click at 226,495",
           "file": "02-complications-after-a-feed-and-a-pee/step-08.png"
         },
         {
@@ -78,9 +75,9 @@
       "file": "03-complications-while-asleep/final.png",
       "doc": "03-complications-while-asleep/README.md",
       "ok": true,
-      "why": "With a sleep started on the watch at 12:27 PM and the face still at 12:27 PM, \"Asleep or awake\" reads \"<1m\" with the title \"Asleep\", spoken \"Asleep less than a minute, since 12:27 PM\"; \"Sleep and last feed\" reads \"Asleep <1m\".",
+      "why": "On the face at 12:47 AM, \"Asleep or awake\" reads \"<1m\" with the title \"Asleep\", spoken \"Asleep less than a minute, since 12:47 AM\"; \"Sleep and last feed\" reads \"Asleep <1m\".",
       "data": [
-        "a sleep started on the watch at 12:27 PM with Main's sleep edge button, still running"
+        "a sleep started on the watch from Main at 12:47 AM, still running"
       ],
       "steps": [
         {
@@ -103,11 +100,10 @@
       "file": "04-tapping-a-complication-opens-the-app/final.png",
       "doc": "04-tapping-a-complication-opens-the-app/README.md",
       "ok": true,
-      "why": "Tapping \"Asleep or awake\" on the face opened the app on Main, not on Feed type where it was left: it shows the title line \"Asleep <1m\", the Feed row, the Diaper row and the edge button \"Woke up, just now\". The sleep is still running, as the screen reader list says \"Asleep, less than a minute, since 12:27 PM\" and \"Woke up, end sleep\".",
+      "why": "With the app left on Feed type and a sleep running, tapping \"Asleep or awake\" on the face opened the app on Main: the title reads \"Asleep 1m\", the Feed and Diaper rows show, and the edge button reads \"Woke up 1m\" (spoken \"Asleep since 12:47 AM\"), so the sleep is still running.",
       "data": [
-        "a sleep started on the watch at 12:27 PM, still running",
-        "a food feed and a pee logged at 12:26 PM, left from an earlier scenario",
-        "the app left on Feed type before going to the face"
+        "a sleep running on the watch since 12:47 AM, started in an earlier scenario",
+        "a food feed and a pee diaper at 12:46 AM, left from an earlier scenario"
       ],
       "steps": [
         {
@@ -119,7 +115,7 @@
           "file": "04-tapping-a-complication-opens-the-app/step-02.png"
         },
         {
-          "action": "click at 225,712",
+          "action": "click at 226,712",
           "file": "04-tapping-a-complication-opens-the-app/step-03.png"
         },
         {
