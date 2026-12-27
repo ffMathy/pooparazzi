@@ -130,6 +130,18 @@ class AppViewModel(
         if (babyIntro == null) null else !welcome && !consentNeeded && !babyIntro && !seen && nothingLogged
     }.distinctUntilChanged().stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
+    init {
+        // A log on this phone answers the first run: a phone that has one (an update, a restore, a log from the widget
+        // or the watch) is never asked, and deleting its last entry later doesn't bring "Your baby" or the introduction
+        // back in place of the delete's receipt and Undo.
+        val log = repository.observeAllEntries()
+        viewModelScope.launch {
+            log.first { it.isNotEmpty() }
+            if (!babyAsked.value) finishBabyIntro()
+            if (!introSeen.value) finishIntro()
+        }
+    }
+
     /** The introduction was finished or skipped: not shown again on its own on this phone. */
     fun finishIntro() {
         welcomeSeen.introSeen = true

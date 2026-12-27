@@ -12,7 +12,7 @@ import kotlinx.coroutines.flow.Flow
 /** Timing rules shared by the repository and the apps (DESIGN_SPEC §5.12, V1_ADDITIONS §1). */
 object EntryRules {
     /** A sleep that ends less than this after its start is a mis-tap and is discarded. */
-    const val MIS_TAP_MILLIS: Long = 60_000L
+    const val MIS_TAP_MILLIS: Long = com.ffmathy.pooparazzi.core.ail.timing.sleepending.MIS_TAP_MILLIS
 
     /** Two logs of the same kind (and type / flags) whose times are closer than this are one entry. */
     const val DEDUPE_WINDOW_MILLIS: Long = 5_000L

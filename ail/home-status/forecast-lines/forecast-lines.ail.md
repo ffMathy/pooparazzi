@@ -5,7 +5,7 @@ what this baby's last week expects next: the next feed, the next poop, the next
 sleep or the wake-up.
 
 ```ail
-node ForecastLines : flow   level: experience
+node ForecastLines : flow   level: 2-experience
   why   A parent plans the next hour around the next feed or nap; the baby's own
         recent rhythm is the best guide there is, said briefly and never as a promise.   <- HomeStatus
   what

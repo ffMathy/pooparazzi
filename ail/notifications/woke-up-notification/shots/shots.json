@@ -3,19 +3,434 @@
   "shots": [
     {
       "test": "the woke-up notification",
-      "file": "01-the-woke-up-notification.png"
+      "dir": "01-the-woke-up-notification",
+      "file": "01-the-woke-up-notification/final.png",
+      "doc": "01-the-woke-up-notification/README.md",
+      "ok": true,
+      "why": "After one tap on Woke up at 2:30 AM, the shade showed \"Woke up at 2:30 AM\" over \"Slept 21m · 2:09 AM – 2:30 AM\", matching the shade's clock and the sleep's start. Expanded, it had the buttons −5M, −10M and −15M (the system draws labels in capitals, as the spec's look says). Dragging it sideways cleared it: the shade now reads \"No notifications\".",
+      "data": [
+        "typed “sleep 20m to now”",
+        "a running sleep started 20 minutes before setup (2:09 AM), on a new US install",
+        "notifications allowed for the app through its Settings",
+        "the sleep ended at 2:30 AM with Woke up on its notification"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 20m to now” at 630,490",
+          "file": "01-the-woke-up-notification/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "01-the-woke-up-notification/step-02.png"
+        },
+        {
+          "action": "2.2 s after click at 359,712",
+          "file": "01-the-woke-up-notification/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "01-the-woke-up-notification/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "01-the-woke-up-notification/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "8.2 s after click at 359,712",
+          "file": "01-the-woke-up-notification/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-the-woke-up-notification/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 53,712",
+          "file": "01-the-woke-up-notification/step-08.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-the-woke-up-notification/step-09.png"
+        },
+        {
+          "action": "scroll down at 160,450",
+          "file": "01-the-woke-up-notification/step-10.png"
+        },
+        {
+          "action": "click at 159,189",
+          "file": "01-the-woke-up-notification/step-11.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "01-the-woke-up-notification/step-12.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "01-the-woke-up-notification/step-13.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "01-the-woke-up-notification/step-14.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "01-the-woke-up-notification/step-15.png"
+        },
+        {
+          "action": "click at 77,201",
+          "file": "01-the-woke-up-notification/step-16.png"
+        },
+        {
+          "action": "1.1 s after click at 77,201",
+          "file": "01-the-woke-up-notification/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 77,201",
+          "file": "01-the-woke-up-notification/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click at 286,114",
+          "file": "01-the-woke-up-notification/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "drag from 60,131 to 300,131",
+          "file": "01-the-woke-up-notification/step-20.png"
+        },
+        {
+          "action": "0.6 s after drag from 60,131 to 300,131",
+          "file": "01-the-woke-up-notification/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after drag from 60,131 to 300,131",
+          "file": "01-the-woke-up-notification/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after drag from 60,131 to 300,131",
+          "file": "01-the-woke-up-notification/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after drag from 60,131 to 300,131",
+          "file": "01-the-woke-up-notification/step-24.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "an Earlier offset moves the wake-up",
-      "file": "02-an-earlier-offset-moves-the-wake-up.png"
+      "dir": "02-an-earlier-offset-moves-the-wake-up",
+      "file": "02-an-earlier-offset-moves-the-wake-up/final.png",
+      "doc": "02-an-earlier-offset-moves-the-wake-up/README.md",
+      "ok": true,
+      "why": "Woke up was tapped at 2:31 AM (\"Woke up at 2:31 AM\", \"Slept 21m · 2:10 AM – 2:31 AM\"). After one tap on −10m the notification reads \"Woke up at 2:21 AM\" and \"Slept 11m · 2:10 AM – 2:21 AM\", 10 minutes earlier and 10 minutes less. Its buttons read \"−5m\", \"✓ −10m\" and \"−15m\" (drawn in capitals by the system, as the look says).",
+      "data": [
+        "a fresh US install with a running sleep started 20 minutes ago, at 2:10 AM",
+        "notifications allowed for the app in system settings",
+        "the sleep ended with Woke up on its notification at 2:31 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-01.png"
+        },
+        {
+          "action": "2.1 s after click at 359,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 54,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-07.png"
+        },
+        {
+          "action": "0.6 s after click at 54,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 54,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 54,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 289,27",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "scroll down at 159,500",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-12.png"
+        },
+        {
+          "action": "click at 159,193",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-13.png"
+        },
+        {
+          "action": "1.1 s after click at 159,193",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 159,193",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click at 281,116",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 281,116",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click at 54,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 54,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click at 258,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 258,712",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click at 286,114",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 286,114",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "click at 77,201",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 77,201",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click at 286,114",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 286,114",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "click at 113,201",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click at 113,201",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click at 113,201",
+          "file": "02-an-earlier-offset-moves-the-wake-up/step-30.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "the selected offset tapped again goes back to the tapped time",
-      "file": "03-the-selected-offset-tapped-again-goes-back-to-the-tapped-tim.png"
+      "dir": "03-the-selected-offset-tapped-again-goes-ba",
+      "file": "03-the-selected-offset-tapped-again-goes-ba/final.png",
+      "doc": "03-the-selected-offset-tapped-again-goes-ba/README.md",
+      "ok": true,
+      "why": "Woke up was tapped at 2:33 AM, and −10m had moved the notification to 2:23 AM with \"✓ −10m\" selected. After tapping \"✓ −10m\" once, it reads \"Woke up at 2:33 AM\", \"Slept 21m · 2:12 AM – 2:33 AM\", with the buttons −5m, −10m and −15m and no check on any of them (drawn in capitals, as the spec's look says).",
+      "data": [
+        "a fresh US install with a sleep started 20 minutes ago (2:12 AM), still running",
+        "notifications allowed in the system settings",
+        "the sleep ended with Woke up on its notification at 2:33 AM, then moved with −10m to 2:23 AM"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-01.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-02.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-05.png"
+        },
+        {
+          "action": "click at 159,193",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-06.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-07.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-08.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-09.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-10.png"
+        },
+        {
+          "action": "click at 77,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-11.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-12.png"
+        },
+        {
+          "action": "click at 113,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-13.png"
+        },
+        {
+          "action": "click at 119,201",
+          "file": "03-the-selected-offset-tapped-again-goes-ba/step-14.png"
+        }
+      ]
     },
     {
       "test": "offsets before the start are left out",
-      "file": "04-offsets-before-the-start-are-left-out.png"
+      "dir": "04-offsets-before-the-start-are-left-out",
+      "file": "04-offsets-before-the-start-are-left-out/final.png",
+      "doc": "04-offsets-before-the-start-are-left-out/README.md",
+      "ok": true,
+      "why": "After tapping Woke up on the notification of a sleep started 5 minutes ago, the expanded woke-up notification reads \"Woke up at 2:34 AM\", \"Slept 5m · 2:29 AM – 2:34 AM\" and has only the button \"−5m\" (drawn \"−5M\" by the system); no −10m or −15m is shown or read by the screen reader.",
+      "data": [
+        "typed “sleep 5m to now”",
+        "a running sleep started 5 minutes ago (2:29 AM, at 2:34 AM), logged on a new US install",
+        "notifications allowed through the app's Settings and the system's notification settings"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 5m to now” at 630,490",
+          "file": "04-offsets-before-the-start-are-left-out/step-01.png"
+        },
+        {
+          "action": "click at 956,498",
+          "file": "04-offsets-before-the-start-are-left-out/step-02.png"
+        },
+        {
+          "action": "type “sleep 5m to now” at 630,490",
+          "file": "04-offsets-before-the-start-are-left-out/step-03.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-04.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-05.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-06.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "04-offsets-before-the-start-are-left-out/step-07.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "04-offsets-before-the-start-are-left-out/step-08.png"
+        },
+        {
+          "action": "click at 159,201",
+          "file": "04-offsets-before-the-start-are-left-out/step-09.png"
+        },
+        {
+          "action": "click at 281,116",
+          "file": "04-offsets-before-the-start-are-left-out/step-10.png"
+        },
+        {
+          "action": "click at 53,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-11.png"
+        },
+        {
+          "action": "click at 258,712",
+          "file": "04-offsets-before-the-start-are-left-out/step-12.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "04-offsets-before-the-start-are-left-out/step-13.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "04-offsets-before-the-start-are-left-out/step-14.png"
+        },
+        {
+          "action": "click at 286,114",
+          "file": "04-offsets-before-the-start-are-left-out/step-15.png"
+        }
+      ]
     }
   ]
 }

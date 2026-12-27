@@ -4,7 +4,7 @@ After Bottle, one list says what the bottle held and how much: Milk or Formula,
 an amount stepper and three amount chips, all optional, then Save.
 
 ```ail
-node WatchBottle : flow   level: experience
+node WatchBottle : flow   level: 2-experience
   why   A bottle's contents and amount help the parent see how much the baby
         drinks, but at 3am only the time is required, and the usual amount is one
         tap away.   <- WatchFeed

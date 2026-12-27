@@ -157,7 +157,7 @@ class TimerNotificationsTest : CoreTestBase() {
         TimerNotifications(app).render(asleep())
         val alarm = alarms.nextScheduledAlarm!!
         assertEquals(android.app.AlarmManager.RTC, alarm.type)
-        assertEquals(0L, alarm.triggerAtTime % 60_000L)
+        assertEquals("the minute after the state's, by the app's clock", asleep().now + 60_000L, alarm.triggerAtTime)
 
         TimerNotifications(app).render(asleep().copy(sleeping = emptyList()))
         assertNull("no sleep, no alarm", alarms.nextScheduledAlarm)
@@ -313,6 +313,46 @@ class TimerNotificationsTest : CoreTestBase() {
             assertTrue(wokeUp.title()!!.endsWith("14:52"))
             assertEquals("The feed ended the sleep · Slept 20m", text(wokeUp))
             assertEquals(listOf("−5m", "−10m", "−15m"), wokeUp.actions.map { it.title.toString() })
+        }
+    }
+
+    /**
+     * The woke-up notification follows the clock while it shows: the minute alarm turns "just now" into "1m ago", and it
+     * still goes 30 minutes after it was first posted (WokenByLog's "a diaper ends the sleep").
+     */
+    @Test
+    fun theWokeUpNotificationFollowsTheClock() = coreTest { rig ->
+        inReferenceZone {
+            SystemSurfaces.start(app, Core.graph)
+            rig.repository.startSleep(SampleData.NOW_1432).getOrThrow()
+            runCurrent()
+
+            rig.clock.advanceBy(20 * MINUTE)
+            val feed = rig.repository.logFeedChecked(null, rig.clock.now()).entry
+            rig.repository.wakeFor(feed)
+            runCurrent()
+            val first = wokeUpFor(Baby.FIRST_ID)!!
+            assertTrue(bigText(first), bigText(first).contains("just now"))
+            assertEquals(30 * MINUTE, first.timeoutAfter)
+            val alarms = shadowOf(app.getSystemService(android.app.AlarmManager::class.java))
+            assertNotNull("the minute alarm is set while it shows", alarms.peekNextScheduledAlarm())
+
+            rig.clock.advanceBy(MINUTE)
+            TimerActionReceiver.refresh(app)
+            runCurrent()
+            val later = wokeUpFor(Baby.FIRST_ID)!!
+            assertFalse(bigText(later), bigText(later).contains("just now"))
+            assertTrue(bigText(later), bigText(later).contains("1m ago"))
+            assertEquals("The feed ended the sleep · Slept 20m", text(later))
+            assertEquals(29 * MINUTE, later.timeoutAfter)
+
+            // Swiped away: it is not posted again.
+            manager.cancel(TimerNotifications.WOKE_UP_ID)
+            rig.clock.advanceBy(MINUTE)
+            TimerActionReceiver.refresh(app)
+            runCurrent()
+            assertNull(wokeUpFor(Baby.FIRST_ID))
+            assertTrue(SurfacePrefs(app).wokeUps.isEmpty())
         }
     }
 

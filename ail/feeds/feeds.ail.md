@@ -19,7 +19,7 @@ leaving-the-feed-sheet/leaving-the-feed-sheet.ail.md  LeavingTheFeedSheet: Cance
 ```
 
 ```ail
-node Feeds : flow   level: experience
+node Feeds : flow   level: 2-experience
   why   A parent logs a feed with one hand, often a while after it began; the time
         is the one thing that matters, and the details are only offered.   <- Pooparazzi
   what

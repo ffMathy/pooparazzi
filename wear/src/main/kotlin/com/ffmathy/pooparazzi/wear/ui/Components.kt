@@ -1,5 +1,14 @@
 package com.ffmathy.pooparazzi.wear.ui
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
+import com.ffmathy.pooparazzi.core.data.Clock
+import com.ffmathy.pooparazzi.core.data.ClockOverride
+import com.ffmathy.pooparazzi.wear.minuteTicks
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.text.SimpleDateFormat
+import java.util.Date
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Arrangement
@@ -124,7 +133,9 @@ fun XTimeText(masked: Boolean = true, baby: BabyTimeText? = LocalBabyTimeText.cu
             }
         }
     } else {
-        TimeTextDefaults.rememberTimeSource(TimeTextDefaults.timeFormat())
+        val override = ClockOverride.instance
+        if (override != null) rememberClockTimeSource(override, TimeTextDefaults.timeFormat())
+        else TimeTextDefaults.rememberTimeSource(TimeTextDefaults.timeFormat())
     }
     TimeText(
         backgroundColor = if (masked) TimeTextDefaults.backgroundColor() else Color.Transparent,
@@ -493,6 +504,28 @@ fun SaveEdgeButton(
                 XIcon(XIcons.check, null, tint = content, size = 24.dp, modifier = Modifier.clearAndSetSemantics { })
                 Text(label, style = MaterialTheme.typography.labelMedium, maxLines = 1)
             }
+        }
+    }
+}
+
+/**
+ * The time from [clock] in [format], redrawn as each minute turns. Only for a clock that is not the wall clock (the
+ * live watch's, [ClockOverride]): the system's time source reads the wall clock, so the time shown and the app's time
+ * would disagree.
+ */
+@Composable
+private fun rememberClockTimeSource(clock: Clock, format: String): TimeSource = remember(clock, format) {
+    object : TimeSource {
+        @Composable
+        override fun currentTime(): String {
+            // On the main thread's Handler, as the app's own minute ticks (MainViewModel): Compose's own dispatcher waits
+            // by the JVM's clock, not the device's, so on the live watch the time here lagged the screen's minutes
+            // (WatchSleep: "9:03" over "7m") when the watch's clock moved on faster than real time.
+            val now by produceState(clock.now(), clock) {
+                withContext(Dispatchers.Main) { minuteTicks(clock).collect { value = clock.now() } }
+            }
+            val locale = LocalConfiguration.current.locales[0]
+            return remember(now, locale) { SimpleDateFormat(format, locale).format(Date(now)) }
         }
     }
 }

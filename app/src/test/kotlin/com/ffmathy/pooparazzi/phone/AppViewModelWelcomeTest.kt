@@ -145,6 +145,45 @@ class AppViewModelWelcomeTest : CoreTestBase() {
         assertEquals("not again", false, again.intro.value)
     }
 
+    /**
+     * A phone with a log that was never asked (an update from a build before these screens): deleting its last entry
+     * shows neither "Your baby" nor the introduction, which would take the place of the delete's receipt and Undo.
+     */
+    @Test
+    fun deletingTheLastEntryDoesNotBringTheFirstRunBack() = coreTest(seed = emptyList()) { core ->
+        core.settings.renameBaby(Baby.FIRST_ID, "")
+        val only = core.repository.add(Entry.diaper(SampleData.NOW_1432, pee = true, poop = false))
+        val store = MemoryWelcomeStore(seen = true, babyAsked = false, introSeen = false)
+        val vm = AppViewModel(core.repository, core.settings, FakeAccounts(), store)
+        runCurrent()
+        assertEquals(false, vm.babyIntro.value)
+        assertTrue("a log answers it", store.babyAsked)
+        assertTrue(store.introSeen)
+        core.repository.delete(only.id)
+        runCurrent()
+        assertEquals("not back", false, vm.babyIntro.value)
+        assertEquals(false, vm.intro.value)
+    }
+
+    /** A first log made while "Your baby" shows (from the widget or the watch) answers it too. */
+    @Test
+    fun aFirstLogAnswersTheFirstRun() = coreTest(seed = emptyList()) { core ->
+        core.settings.renameBaby(Baby.FIRST_ID, "")
+        val store = MemoryWelcomeStore(seen = true, babyAsked = false, introSeen = false)
+        val vm = AppViewModel(core.repository, core.settings, FakeAccounts(), store)
+        runCurrent()
+        assertEquals(true, vm.babyIntro.value)
+        assertFalse("nothing logged: still to ask", store.babyAsked)
+        val first = core.repository.add(Entry.diaper(SampleData.NOW_1432, pee = true, poop = false))
+        runCurrent()
+        assertEquals(false, vm.babyIntro.value)
+        assertTrue(store.babyAsked)
+        core.repository.delete(first.id)
+        runCurrent()
+        assertEquals(false, vm.babyIntro.value)
+        assertEquals(false, vm.intro.value)
+    }
+
     /** A phone that already has a log (an update) is not shown the introduction; Settings › About still has it. */
     @Test
     fun aPhoneWithALogIsNotShownTheIntroduction() = coreTest(seed = emptyList()) { core ->

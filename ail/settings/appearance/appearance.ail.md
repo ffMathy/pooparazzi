@@ -3,7 +3,7 @@
 Auto, Night or Day: the phone's theme, and with it the widgets'.
 
 ```ail
-node Appearance : flow   level: experience
+node Appearance : flow   level: 2-experience
   why   At night the screen must not wake anyone, by day it must be readable in
         sunlight; most parents never want to choose, so Auto follows the night and
         the baby's sleep.   <- Settings

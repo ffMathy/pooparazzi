@@ -5,7 +5,7 @@ Just the time log at once; Breast and Bottle open a screen for their details
 (Side, Bottle), which logs at that same time.
 
 ```ail
-node WatchFeed : flow   level: experience
+node WatchFeed : flow   level: 2-experience
   why   A feed is logged at the moment it starts, from the wrist, with its type when
         the parent cares to say it; a double tap must not log it twice.   <- Watch
   what

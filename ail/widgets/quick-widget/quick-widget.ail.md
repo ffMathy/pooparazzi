@@ -4,7 +4,7 @@
 status row or the times.
 
 ```ail
-node QuickWidget : flow   level: experience
+node QuickWidget : flow   level: 2-experience
   why   A one-row widget fits a crowded home screen; it keeps the three taps a
         parent needs and drops everything else.   <- Widgets
   what

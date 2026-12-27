@@ -13,7 +13,7 @@ delete-entry/delete-entry.ail.md  DeleteEntry: Delete, the "… deleted" receipt
 ```
 
 ```ail
-node EditSheet : flow   level: experience
+node EditSheet : flow   level: 2-experience
   why   A late or wrong log must be fixable with a few taps, by the minute, without
         ever saving a log that can't be true.   <- HistoryScreen
   what

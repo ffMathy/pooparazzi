@@ -110,6 +110,10 @@ Logs offline and syncs with the phone. A Tile, four complications and an Ongoing
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/en/watch-undone.png" width="170" alt="Watch undone"> | <img src="docs/screenshots/en/watch-logged-diaper-woke-up.png" width="170" alt="Watch logged pee at 03:12 during a sleep: Woke up too, and Undo"> | <img src="docs/screenshots/en/watch-logged-sleep-started.png" width="170" alt="Watch Logged after Start sleep: Asleep at 14:32 on a tonal pill with a clock, the crown hint by the crown, and Undo"> | <img src="docs/screenshots/en/watch-time-sleep-started.png" width="170" alt="Watch Time screen for a sleep's start: Asleep · −10m over 14:22, −5m and +5m buttons and Done"> |
 
+| 12-hour clock | | | |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/en/watch-logged-diaper-12-hour.png" width="170" alt="Watch logged diaper on a 12-hour watch: Pee + poop at 2:32 PM on one line, the sync icon under it, and Undo"> | | | |
+
 ## Several babies
 
 Twins or siblings: each baby has its own log, sleep and notification.

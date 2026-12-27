@@ -112,7 +112,20 @@ class DataLayerEntrySyncTest {
     }
 
     @Test
+    fun noIconUntilTheOtherDeviceIsKnown() = runBlocking {
+        assertEquals(SyncStatus.Unavailable, sync.status.value)
+        layer.peers = PeerState.NONE
+        sync.attach(sink)
+        sync.pullAll()
+        assertEquals(SyncStatus.Unavailable, sync.status.value)
+        layer.failure = IllegalStateException("boom")
+        assertFalse(sync.push(feed))
+        assertEquals(SyncStatus.Unavailable, sync.status.value)
+    }
+
+    @Test
     fun otherFailuresAreErrors() = runBlocking {
+        assertTrue(sync.push(feed))
         layer.failure = IllegalStateException("boom")
         assertFalse(sync.push(feed))
         assertEquals(SyncStatus.Error, sync.status.value)

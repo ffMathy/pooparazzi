@@ -4,7 +4,7 @@ What the app is, the introduction again, the privacy policy, the parent's
 data (download and import), the font licences, and the footer.
 
 ```ail
-node About : flow   level: experience
+node About : flow   level: 2-experience
   why   A parent must be able to read what is stored and where, take their whole log
         with them or bring it back, and see who made the app and that it is open.   <- Settings
   what

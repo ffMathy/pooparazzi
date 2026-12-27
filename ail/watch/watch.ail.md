@@ -25,7 +25,7 @@ ongoing/watch-ongoing.ail.md        WatchOngoing: the Ongoing Activity
 ```
 
 ```ail
-node Watch : flow   level: experience
+node Watch : flow   level: 2-experience
   why   A parent with a baby on one arm logs from the wrist, without the phone: the
         watch says at a glance how long since the last feed, diaper and sleep, and
         logs each with one or two taps.   <- Pooparazzi
@@ -89,6 +89,7 @@ node Watch : flow   level: experience
     toggle.end        "Woke up"                      ; spoken "Woke up, end sleep"
     state.asleep      "Asleep since {time}"
     state.awake       "Awake since {time}"
+  uses      ClockMinutes, DurationText
   children  WatchSleep, WatchFeed, WatchDiaper, WatchLogged, WatchTime, WatchTile, WatchComplications, WatchOngoing
   sources
     docs/design/DESIGN_SPEC.md §3.5 (the Wear app), §3.5.1 (W1 Main idle), §3.5.2 (W2 Main asleep), §3.5.10, §5.4

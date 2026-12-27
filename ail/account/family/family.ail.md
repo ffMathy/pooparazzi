@@ -4,7 +4,7 @@ While signed in, Settings lists the family's members, invites someone, leaves
 the family and, for the one who started it, removes members.
 
 ```ail
-node Family : flow   level: experience
+node Family : flow   level: 2-experience
   why   Two parents and a grandparent log for the same babies; the family is how
         they share, and who is in it must always be visible.   <- Account
   what

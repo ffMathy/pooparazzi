@@ -5,7 +5,7 @@ notifications while the app is closed: one per kind, each one the parent can
 turn off.
 
 ```ail
-node ForecastNotifications : flow   level: experience
+node ForecastNotifications : flow   level: 2-experience
   why   A parent with the app closed should still see when the next feed is due,
         and choose which of these reminders they want at all.   <- Notifications
   what

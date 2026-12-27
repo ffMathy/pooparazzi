@@ -4,7 +4,7 @@ A feed's edit sheet changes its type (or clears it), a breast feed's side
 order, a bottle's contents and amount, and its time.
 
 ```ail
-node EditFeed : flow   level: experience
+node EditFeed : flow   level: 2-experience
   why   Only the time of a feed is ever required; the type and its extras are
         optional, so they must be changeable and removable afterwards too.   <- EditSheet
   what

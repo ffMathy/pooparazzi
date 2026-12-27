@@ -5,7 +5,7 @@ baby fed, or none, and Log feed. The next feed starts from the side the last
 one ended on, so the order is what Home shows.
 
 ```ail
-node BreastFeed : flow   level: experience
+node BreastFeed : flow   level: 2-experience
   why   The side the baby fed on last decides where the next feed starts, so the
         order is worth one or two more taps, but never required.   <- Feeds
   what
@@ -24,7 +24,7 @@ node BreastFeed : flow   level: experience
       When the parent unticks Right and ticks it again
       Then Left is first and Right second, and the order reads "Left → Right"
     Scenario: logging a breast feed with its order
-      Given the Breast step of a sheet nudged back 20 minutes, with Left and then Right ticked
+      Given a new install with no feeds, and the Breast step of a sheet nudged back 20 minutes, with Left and then Right ticked
       When the parent taps Log feed
       Then the sheet closes and no receipt follows
       And the Lamp reads "Last fed" 20 minutes ago, with the feed's time and "Left → Right"

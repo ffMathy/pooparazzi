@@ -16,7 +16,7 @@ import kotlinx.coroutines.withTimeoutOrNull
 enum class PeerState { CONNECTED, DISCONNECTED, NONE }
 
 /** The few Wearable Data Layer operations sync needs; a seam for tests. Calls may throw. */
-internal interface DataLayer {
+interface DataLayer {
     suspend fun put(path: String, data: ByteArray, urgent: Boolean)
 
     /** Every item whose path starts with [pathPrefix], from all nodes. */
@@ -95,4 +95,13 @@ internal fun isWearableUnavailable(error: Throwable): Boolean = when (error) {
     )
     is SecurityException, is NoClassDefFoundError -> true
     else -> false
+}
+
+/**
+ * The Data Layer that sync uses in place of Play Services' when set before Core starts: a test's, or the one the live
+ * phone and the live watch share (tools/live), whose devices have no Play Services. Null in the apps.
+ */
+object DataLayerOverride {
+    @Volatile
+    var instance: DataLayer? = null
 }

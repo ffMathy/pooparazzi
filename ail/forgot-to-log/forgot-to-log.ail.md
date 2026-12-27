@@ -5,7 +5,7 @@ says it most likely happened: the Feed sheet and the sleep receipt offer
 "Expected" under their nudges, and a second tap goes back.
 
 ```ail
-node ForgotToLog : flow   level: experience
+node ForgotToLog : flow   level: 2-experience
   why   A parent who forgot to log a feed or a sleep remembers only roughly when it
         was; the baby's own week is a better guess than nudging back blind.   <- Pooparazzi
   what

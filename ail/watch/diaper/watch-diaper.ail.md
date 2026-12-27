@@ -5,7 +5,7 @@ tiles, and with Poop on its colour and texture, then Save. Nothing ticked is a
 plain change.
 
 ```ail
-node WatchDiaper : flow   level: experience
+node WatchDiaper : flow   level: 2-experience
   why   A diaper is logged as it is changed, from the wrist; what was in it matters
         for the baby's health, but only the time is required.   <- Watch
   what

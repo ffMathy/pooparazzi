@@ -4,7 +4,7 @@ Woke up ends the running sleep now and brings up its receipt. A sleep that
 lasted less than a minute was a mis-tap, and is cancelled instead.
 
 ```ail
-node WakeUp : flow   level: experience
+node WakeUp : flow   level: 2-experience
   why   The end of a sleep is logged as late as its start, and a sleep started by
         mistake must not stay in the log as a sleep.   <- Sleep
   what
@@ -59,7 +59,7 @@ node WakeUp : flow   level: experience
     receipt.slept       "Slept {duration}"         ; "Slept 20m", "Slept <1m"
     notice.undone       "Undone"
     home.awake          "Awake"
-  uses      StartSleep
+  uses      StartSleep, SleepEnding, DurationText
   sources
     docs/design/DESIGN_SPEC.md §3.3.1 (the receipt table: Woke up, Sleep cancelled), §4.4 (mis-tap sleep), §11
     docs/design/V1_ADDITIONS.md §1 (mis-taps: a sleep that ends less than 60 s after its start is discarded)

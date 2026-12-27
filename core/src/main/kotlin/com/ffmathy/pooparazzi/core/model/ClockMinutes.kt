@@ -12,7 +12,8 @@ private const val MINUTE_MILLIS = 60_000L
  * dedupe) keep using raw milliseconds, and stored times are never rounded.
  */
 fun clockMinutesBetween(fromMillis: Long, toMillis: Long): Long =
-    (Math.floorDiv(toMillis, MINUTE_MILLIS) - Math.floorDiv(fromMillis, MINUTE_MILLIS)).coerceAtLeast(0L)
+    // The rule is the spec's (ail/timing/clock-minutes), generated and checked by its examples.
+    com.ffmathy.pooparazzi.core.ail.timing.clockminutes.clockMinutesBetween(fromMillis, toMillis).toLong()
 
 /** [clockMinutesBetween] in milliseconds (a whole number of minutes), ready for the duration formatter. */
 fun clockDurationMillis(fromMillis: Long, toMillis: Long): Long = clockMinutesBetween(fromMillis, toMillis) * MINUTE_MILLIS

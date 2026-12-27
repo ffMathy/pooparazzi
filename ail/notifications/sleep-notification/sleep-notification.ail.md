@@ -4,7 +4,7 @@ While a sleep runs, the shade shows how long and since when, the baby's last
 feed and diaper and today's counts, and Woke up.
 
 ```ail
-node SleepNotification : flow   level: experience
+node SleepNotification : flow   level: 2-experience
   why   At night the parent checks the lock screen, not the app: how long the baby
         has slept, when they last ate, and one tap to log the wake-up.   <- Notifications
   what

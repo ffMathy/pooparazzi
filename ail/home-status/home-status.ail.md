@@ -20,7 +20,7 @@ top-bar/top-bar.ail.md              TopBar: the baby's name, the sync icons, His
 ```
 
 ```ail
-node HomeStatus : flow   level: experience
+node HomeStatus : flow   level: 2-experience
   why   A parent at 3am needs the one number that matters (time since the last
         feed, or how long the baby has slept) and the last diaper, without
         opening anything, and a way to fix any of them with one tap.   <- Pooparazzi

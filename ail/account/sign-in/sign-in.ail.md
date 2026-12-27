@@ -4,7 +4,7 @@ The Account screen signed out: Google first, then a sign-in link by email.
 There are no passwords.
 
 ```ail
-node SignIn : flow   level: experience
+node SignIn : flow   level: 2-experience
   why   A tired parent must never have to invent, remember or reset a password, and
         a password nobody has can't leak.   <- Account
   what

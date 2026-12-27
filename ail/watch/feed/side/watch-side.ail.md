@@ -4,7 +4,7 @@ After Breast, Side asks which side, in the order the baby fed: the order of the
 ticks is the order recorded. The side is optional.
 
 ```ail
-node WatchSide : flow   level: experience
+node WatchSide : flow   level: 2-experience
   why   Which breast came first decides the next feed's first side, and a parent
         ticks it in the order it happened, with one finger.   <- WatchFeed
   what

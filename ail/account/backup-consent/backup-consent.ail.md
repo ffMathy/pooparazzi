@@ -4,7 +4,7 @@ Signing in only creates the account. Before anything is uploaded, a full
 screen asks for the parent's explicit yes.
 
 ```ail
-node BackupConsent : flow   level: experience
+node BackupConsent : flow   level: 2-experience
   why   A baby's log can say something about its health; the law and the parent's
         trust need an explicit, informed yes before any of it leaves the phone.   <- Account
   what

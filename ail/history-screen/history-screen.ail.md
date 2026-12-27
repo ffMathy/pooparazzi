@@ -15,7 +15,7 @@ edit-sheet/edit-sheet.ail.md          EditSheet: the edit sheet of a sleep, its 
 ```
 
 ```ail
-node HistoryScreen : flow   level: experience
+node HistoryScreen : flow   level: 2-experience
   why   Home shows only the latest of each kind; a parent needs to see and fix a
         whole day, and look back at the days before.   <- Pooparazzi
   what

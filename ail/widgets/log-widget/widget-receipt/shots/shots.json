@@ -3,35 +3,578 @@
   "shots": [
     {
       "test": "Start sleep on the widget logs at once",
-      "file": "01-start-sleep-on-the-widget-logs-at-once.png"
+      "dir": "01-start-sleep-on-the-widget-logs-at-once",
+      "file": "01-start-sleep-on-the-widget-logs-at-once/final.png",
+      "doc": "01-start-sleep-on-the-widget-logs-at-once/README.md",
+      "ok": true,
+      "why": "After one tap on the 4×2 widget's Start sleep, its status row read \"Sleep started at 2:04 AM\" (the phone's time then) with Undo, spoken \"Undo sleep start\", and its sleep button read \"Woke up\", still on the phone's home screen with no sheet opened. The app, opened afterwards, shows Home reading \"Asleep\", 1 m, since 2:04 AM, with no sheet.",
+      "data": [
+        "a fresh US install with the baby awake and nothing logged",
+        "a sleep started at 2:04 AM from the 4×2 widget's Start sleep"
+      ],
+      "steps": [
+        {
+          "action": "click at 358,712",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-03.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-04.png"
+        },
+        {
+          "action": "right-click at 160,84",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-05.png"
+        },
+        {
+          "action": "click at 159,248",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-06.png"
+        },
+        {
+          "action": "click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-07.png"
+        },
+        {
+          "action": "0.6 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click at 252,163",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 102,390",
+          "file": "01-start-sleep-on-the-widget-logs-at-once/step-21.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "Undo on the widget takes the sleep back",
-      "file": "02-undo-on-the-widget-takes-the-sleep-back.png"
+      "dir": "02-undo-on-the-widget-takes-the-sleep-back",
+      "file": "02-undo-on-the-widget-takes-the-sleep-back/final.png",
+      "doc": "02-undo-on-the-widget-takes-the-sleep-back/README.md",
+      "ok": true,
+      "why": "After tapping Undo on the 4×2 widget, its status row read \"Undone\" and the sleep button read \"Start sleep\". The row still read \"Undone\" one 0.85 s clock step later, and after the next step (about two seconds in all) it is empty, with the button still reading \"Start sleep\".",
+      "data": [
+        "a sleep started at 2:05 AM with Start sleep on the 4×2 widget, on a fresh New: US install, then taken back with Undo"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-03.png"
+        },
+        {
+          "action": "click at 710,712",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-04.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-05.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-06.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "02-undo-on-the-widget-takes-the-sleep-back/step-07.png"
+        }
+      ]
     },
     {
       "test": "a second tap within two seconds changes nothing",
-      "file": "03-a-second-tap-within-two-seconds-changes-nothing.png"
+      "dir": "03-a-second-tap-within-two-seconds-changes",
+      "file": "03-a-second-tap-within-two-seconds-changes/final.png",
+      "doc": "03-a-second-tap-within-two-seconds-changes/README.md",
+      "ok": true,
+      "why": "After Start sleep, one tap on Woke up within the two-second guard made the status row read \"Already asleep since 2:05 AM\", the sleep's start, while the button stayed \"Woke up\" with <1m, so the sleep kept running. After two 0.85 s clock steps the row reads \"Sleep started at 2:05 AM\" with Undo again, and the button still reads \"Woke up\" <1m.",
+      "data": [
+        "a sleep started at 2:05 AM with the 4×2 widget's Start sleep, still running"
+      ],
+      "steps": [
+        {
+          "action": "wait 1 s",
+          "file": "03-a-second-tap-within-two-seconds-changes/step-01.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-a-second-tap-within-two-seconds-changes/step-02.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-a-second-tap-within-two-seconds-changes/step-03.png"
+        }
+      ]
     },
     {
       "test": "the receipt goes after ten seconds",
-      "file": "04-the-receipt-goes-after-ten-seconds.png"
+      "dir": "04-the-receipt-goes-after-ten-seconds",
+      "file": "04-the-receipt-goes-after-ten-seconds/final.png",
+      "doc": "04-the-receipt-goes-after-ten-seconds/README.md",
+      "ok": true,
+      "why": "After Start sleep was tapped on the 4×2 widget, the status row read \"Sleep started at 2:07 AM\" with Undo through the watched screens (up to 10.1 s). On the screen now the status row is empty, with no receipt or Undo in the screen reader list either, and the sleep button still reads \"Woke up\" (<1m).",
+      "data": [
+        "a fresh US phone with no logs",
+        "a sleep started at 2:07 AM with Start sleep on the 4×2 Log and status widget, still running"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-03.png"
+        },
+        {
+          "action": "click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-04.png"
+        },
+        {
+          "action": "1.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "7.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after click at 252,163",
+          "file": "04-the-receipt-goes-after-ten-seconds/step-14.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "Woke up on the widget",
-      "file": "05-woke-up-on-the-widget.png"
+      "dir": "05-woke-up-on-the-widget",
+      "file": "05-woke-up-on-the-widget/final.png",
+      "doc": "05-woke-up-on-the-widget/README.md",
+      "ok": true,
+      "why": "After one tap on Woke up, the 4×2 widget's status row reads \"Woke up at 2:07 AM\", matching the phone's clock (2:07 AM), with \"Undo\" at its end; the screen reader list reads \"Undo woke up · button\".",
+      "data": [
+        "typed “sleep 15m to now”",
+        "a sleep started 15 minutes ago (Sun 27 Dec 01:52), still running, logged through the Logs box on a new US phone"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 15m to now” at 630,490",
+          "file": "05-woke-up-on-the-widget/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "05-woke-up-on-the-widget/step-02.png"
+        },
+        {
+          "action": "2.2 s after click at 359,712",
+          "file": "05-woke-up-on-the-widget/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "05-woke-up-on-the-widget/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "05-woke-up-on-the-widget/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 359,712",
+          "file": "05-woke-up-on-the-widget/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "05-woke-up-on-the-widget/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click at 252,163",
+          "file": "05-woke-up-on-the-widget/step-08.png"
+        },
+        {
+          "action": "0.9 s after click at 252,163",
+          "file": "05-woke-up-on-the-widget/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click at 252,163",
+          "file": "05-woke-up-on-the-widget/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click at 252,163",
+          "file": "05-woke-up-on-the-widget/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after click at 252,163",
+          "file": "05-woke-up-on-the-widget/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click at 252,163",
+          "file": "05-woke-up-on-the-widget/step-13.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "the background opens the receipt in the app",
-      "file": "06-the-background-opens-the-receipt-in-the-app.png"
+      "dir": "06-the-background-opens-the-receipt-in-the",
+      "file": "06-the-background-opens-the-receipt-in-the/final.png",
+      "doc": "06-the-background-opens-the-receipt-in-the/README.md",
+      "ok": true,
+      "why": "After tapping the 4x2 widget's background, the app opened on Home (Awake, <1m · 2:08 AM) with the receipt sheet \"Woke up\", \"2:08 AM · Slept 15m\" (window title read as \"Woke up · 2:08 AM\"), with Undo, the nudges −15m, −10m, −5m and +5m (dimmed), Edit and Done.",
+      "data": [
+        "a sleep started 15 minutes ago (1:53 AM), logged through the Logs box as \"sleep 15m to now\" on a new US phone",
+        "that sleep ended at 2:08 AM with Woke up on the 4x2 widget"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-01.png"
+        },
+        {
+          "action": "2.1 s after click at 359,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after click at 359,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click at 359,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "8.2 s after click at 359,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click at 710,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-07.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-08.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "06-the-background-opens-the-receipt-in-the/step-09.png"
+        }
+      ]
+    },
+    {
+      "test": "the background moves a running sleep's start",
+      "dir": "07-the-background-moves-a-running-sleep-s-s",
+      "file": "07-the-background-moves-a-running-sleep-s-s/final.png",
+      "doc": "07-the-background-moves-a-running-sleep-s-s/README.md",
+      "ok": true,
+      "why": "The widget said \"Sleep started at 2:09 AM\", and after ten seconds its status row was empty. Tapping the widget's background opened the app on \"Edit sleep\", with Fell asleep at Today 2:09 AM, Woke up reading \"Still asleep\" (with End now), and no receipt shown.",
+      "data": [
+        "a fresh install (New: US) with onboarding skipped and no logs",
+        "a running sleep started at 2:09 AM with Start sleep on the 4×2 widget"
+      ],
+      "steps": [
+        {
+          "action": "click at 956,497",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-02.png"
+        },
+        {
+          "action": "3.6 s after click at 359,712",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-05.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-06.png"
+        },
+        {
+          "action": "click at 252,163",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-07.png"
+        },
+        {
+          "action": "1.1 s after click at 252,163",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 252,163",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "wait 10 s",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,84",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-11.png"
+        },
+        {
+          "action": "1.1 s after click at 160,84",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click at 160,84",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click at 160,84",
+          "file": "07-the-background-moves-a-running-sleep-s-s/step-14.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "a sleep ended within a minute is cancelled on the widget",
-      "file": "07-a-sleep-ended-within-a-minute-is-cancelled-on-the-widget.png"
+      "dir": "08-a-sleep-ended-within-a-minute-is-cancell",
+      "file": "08-a-sleep-ended-within-a-minute-is-cancell/final.png",
+      "doc": "08-a-sleep-ended-within-a-minute-is-cancell/README.md",
+      "ok": true,
+      "why": "With a sleep started on the 4×2 widget and its two-second guard over, one tap on Woke up made the status row read \"Sleep cancelled\" with Undo, spoken \"Undo sleep cancelled\", and the sleep button \"Start sleep\". After tapping Undo, the sleep button reads \"Woke up\" with <1m (spoken \"Woke up, end sleep, Asleep <1m\") and the row reads \"Undone\": the sleep runs again.",
+      "data": [
+        "a fresh US install with onboarding skipped and the baby awake",
+        "a sleep started on the 4×2 widget at 2:10 AM, ended with Woke up after four 0.85 s clock steps, then made to run again with Undo"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-01.png"
+        },
+        {
+          "action": "4.1 s after click at 359,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "click at 160,429",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "click at 288,23",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-04.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-05.png"
+        },
+        {
+          "action": "click at 711,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-06.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-07.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-08.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-09.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-10.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "08-a-sleep-ended-within-a-minute-is-cancell/step-11.png"
+        }
+      ]
     },
     {
       "test": "a feed logged from the widget's sheet leaves the receipt",
-      "file": "08-a-feed-logged-from-the-widget-s-sheet-leaves-the-receipt.png"
+      "dir": "09-a-feed-logged-from-the-widget-s-sheet-le",
+      "file": "09-a-feed-logged-from-the-widget-s-sheet-le/final.png",
+      "doc": "09-a-feed-logged-from-the-widget-s-sheet-le/README.md",
+      "ok": true,
+      "why": "After logging Food from the 4×2 widget's Feed button, the widget's Feed reads \"just now\" (within its minute, the phone's clock at 2:11 AM), and the status row still reads \"Woke up at 2:11 AM\", the wake-up's time, with Undo at its end (spoken \"Undo woke up\").",
+      "data": [
+        "typed “sleep 15m to now”",
+        "a sleep started 15 minutes ago (1:56 AM), logged through the Logs box with New: US",
+        "that sleep ended at 2:11 AM with the 4×2 widget's Woke up",
+        "a Food feed at 2:11 AM, logged from the sheet the widget's Feed opened"
+      ],
+      "steps": [
+        {
+          "action": "type “sleep 15m to now” at 630,490",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-01.png"
+        },
+        {
+          "action": "click at 359,712",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-02.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-03.png"
+        },
+        {
+          "action": "click at 710,712",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-04.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-05.png"
+        },
+        {
+          "action": "click at 830,712",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-06.png"
+        },
+        {
+          "action": "click at 160,576",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-07.png"
+        },
+        {
+          "action": "click at 160,712",
+          "file": "09-a-feed-logged-from-the-widget-s-sheet-le/step-08.png"
+        }
+      ]
     }
   ]
 }

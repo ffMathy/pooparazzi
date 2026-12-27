@@ -1,0 +1,29 @@
+# RemoveBaby · cancelling keeps the baby
+
+✅ **Holds.** After tapping Cancel the "Remove Ida?" dialog is gone and the Babies section still lists both "Noa" and "Ida", each in its Name field with a remove button.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: cancelling keeps the baby
+Given the "Remove Ida?" dialog
+When the parent taps Cancel
+Then the section still lists Noa and Ida
+```
+
+**Test data**
+
+- two babies in Settings, "Noa" and "Ida", with the "Remove Ida?" dialog opened from Ida's remove button
+
+**Steps** (1)
+
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
+
+**The screen it ended on**, after: click at 191,134
+
+<img src="final.png" width="512" alt="cancelling keeps the baby: the final screen">

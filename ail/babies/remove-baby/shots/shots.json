@@ -3,19 +3,168 @@
   "shots": [
     {
       "test": "removing asks first",
-      "file": "01-removing-asks-first.png"
+      "dir": "01-removing-asks-first",
+      "file": "01-removing-asks-first/final.png",
+      "doc": "01-removing-asks-first/README.md",
+      "ok": true,
+      "why": "After tapping Ida's trash button in Settings with babies Noa and Ida, a dialog shows \"Remove Ida?\" with \"Their log is deleted from this phone and your watch. This can't be undone.\" and the buttons Cancel and Remove; the screen reader list reads the same texts and both buttons.",
+      "data": [
+        "typed “Noa”",
+        "typed “Ida”",
+        "a baby named Noa, entered in onboarding on a freshly installed app (US)",
+        "a second baby named Ida, added with Add a baby in Settings"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-removing-asks-first/step-01.png"
+        },
+        {
+          "action": "type “Noa” at 160,151",
+          "file": "01-removing-asks-first/step-02.png"
+        },
+        {
+          "action": "click at 160,376",
+          "file": "01-removing-asks-first/step-03.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-removing-asks-first/step-04.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-removing-asks-first/step-05.png"
+        },
+        {
+          "action": "click at 73,317",
+          "file": "01-removing-asks-first/step-06.png"
+        },
+        {
+          "action": "type “Ida” at 160,89",
+          "file": "01-removing-asks-first/step-07.png"
+        },
+        {
+          "action": "click at 275,288",
+          "file": "01-removing-asks-first/step-08.png"
+        },
+        {
+          "action": "click at 283,332",
+          "file": "01-removing-asks-first/step-09.png"
+        }
+      ]
     },
     {
       "test": "cancelling keeps the baby",
-      "file": "02-cancelling-keeps-the-baby.png"
+      "dir": "02-cancelling-keeps-the-baby",
+      "file": "02-cancelling-keeps-the-baby/final.png",
+      "doc": "02-cancelling-keeps-the-baby/README.md",
+      "ok": true,
+      "why": "After tapping Cancel the \"Remove Ida?\" dialog is gone and the Babies section still lists both \"Noa\" and \"Ida\", each in its Name field with a remove button.",
+      "data": [
+        "two babies in Settings, \"Noa\" and \"Ida\", with the \"Remove Ida?\" dialog opened from Ida's remove button"
+      ],
+      "steps": [
+        {
+          "action": "click at 191,134",
+          "file": "02-cancelling-keeps-the-baby/step-01.png"
+        }
+      ]
     },
     {
       "test": "removing a baby",
-      "file": "03-removing-a-baby.png"
+      "dir": "03-removing-a-baby",
+      "file": "03-removing-a-baby/final.png",
+      "doc": "03-removing-a-baby/README.md",
+      "ok": true,
+      "why": "After tapping Remove once in the \"Remove Ida?\" dialog, Settings showed the section called \"Baby\" again, with only Noa's field and no remove button. Back on Home, the top bar reads \"Noa\" with no switcher: the screen reader lists \"Noa\" as plain text, not a button, and Ida no longer appears.",
+      "data": [
+        "two babies, \"Noa\" and \"Ida\", in Settings, with Ida then removed through the \"Remove Ida?\" dialog"
+      ],
+      "steps": [
+        {
+          "action": "click at 283,332",
+          "file": "03-removing-a-baby/step-01.png"
+        },
+        {
+          "action": "click at 264,134",
+          "file": "03-removing-a-baby/step-02.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "03-removing-a-baby/step-03.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-removing-a-baby/step-04.png"
+        }
+      ]
     },
     {
       "test": "removing the current baby",
-      "file": "04-removing-the-current-baby.png"
+      "dir": "04-removing-the-current-baby",
+      "file": "04-removing-the-current-baby/final.png",
+      "doc": "04-removing-the-current-baby/README.md",
+      "ok": true,
+      "why": "With Ida the current baby on Home, I removed her in Settings and confirmed with Remove. Home now shows Noa: its top bar reads \"Noa\", and the screen reader list reads \"Noa\" with no mention of Ida.",
+      "data": [
+        "typed “Ida”",
+        "a second baby, \"Ida\", added in Settings next to \"Noa\"",
+        "Ida chosen as the current baby in Home's switcher before she was removed"
+      ],
+      "steps": [
+        {
+          "action": "click at 290,27",
+          "file": "04-removing-the-current-baby/step-01.png"
+        },
+        {
+          "action": "click at 73,317",
+          "file": "04-removing-the-current-baby/step-02.png"
+        },
+        {
+          "action": "type “Ida” at 159,89",
+          "file": "04-removing-the-current-baby/step-03.png"
+        },
+        {
+          "action": "click at 275,288",
+          "file": "04-removing-the-current-baby/step-04.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "04-removing-the-current-baby/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-removing-the-current-baby/step-06.png"
+        },
+        {
+          "action": "click at 40,27",
+          "file": "04-removing-the-current-baby/step-07.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-removing-the-current-baby/step-08.png"
+        },
+        {
+          "action": "click at 290,27",
+          "file": "04-removing-the-current-baby/step-09.png"
+        },
+        {
+          "action": "click at 283,332",
+          "file": "04-removing-the-current-baby/step-10.png"
+        },
+        {
+          "action": "click at 264,134",
+          "file": "04-removing-the-current-baby/step-11.png"
+        },
+        {
+          "action": "click at 26,27",
+          "file": "04-removing-the-current-baby/step-12.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-removing-the-current-baby/step-13.png"
+        }
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ Four complications put the time since the last feed, the last diaper and the
 sleep on the watch face. They never log: a tap opens the app.
 
 ```ail
-node WatchComplications : flow   level: experience
+node WatchComplications : flow   level: 2-experience
   why   The watch face is what the parent sees most; the time since the last feed
         or diaper should be there without opening anything.   <- Watch
   what

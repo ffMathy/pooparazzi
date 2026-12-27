@@ -4,7 +4,7 @@ With two or more babies, each name field ends with a remove button, which asks
 first and then deletes the baby and its log.
 
 ```ail
-node RemoveBaby : flow   level: experience
+node RemoveBaby : flow   level: 2-experience
   why   A baby added by mistake must be removable, but never by a stray tap, because
         its log goes with it.   <- Babies
   what

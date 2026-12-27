@@ -6,7 +6,7 @@ back with Undo. A running sleep's start is also fixed later, from Main's
 "Asleep" title or the crown. A second tap within two seconds changes nothing.
 
 ```ail
-node WatchSleep : flow   level: experience
+node WatchSleep : flow   level: 2-experience
   why   A parent logs when the baby fell asleep and woke up with one tap on the
         wrist, in the dark, and a double tap must never toggle a sleep twice.   <- Watch
   what
@@ -62,7 +62,7 @@ node WatchSleep : flow   level: experience
     logged.slept        "Slept {duration}"         ; "Slept 10m", "Slept <1m"; spoken "Slept 10 minutes", "Slept less than a minute"
     guard.asleep        "Already\nasleep"          ; spoken "Already asleep"
     guard.awake         "Already\nawake"           ; spoken "Already awake"
-  uses      WatchLogged, WatchTime
+  uses      WatchLogged, WatchTime, SleepEnding
   sources
     docs/design/DESIGN_SPEC.md §3.5.2 (W2 and the guard state), §3.5.6 (Logged's kinds), §3.5.11, §4.4, §5.12 (2 s)
     commit be99c60 "Move a sleep's start on the watch, as a feed's or diaper's time (#97)"

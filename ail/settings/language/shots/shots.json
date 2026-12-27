@@ -3,11 +3,50 @@
   "shots": [
     {
       "test": "a new install follows the phone's language",
-      "file": "01-a-new-install-follows-the-phone-s-language.png"
+      "dir": "01-a-new-install-follows-the-phone-s-langua",
+      "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
+      "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
+      "ok": true,
+      "why": "On a fresh US-English install with the first run skipped, Settings shows Language with three radio rows, \"System default\", \"English\" and \"Dansk\"; the \"System default\" radio is filled and the other two are empty.",
+      "data": [
+        "a new install on a phone set to English (New: US), with the baby step and the welcome tour skipped"
+      ],
+      "steps": [
+        {
+          "action": "click at 359,712",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
+        },
+        {
+          "action": "click at 160,429",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-02.png"
+        },
+        {
+          "action": "click at 288,23",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-03.png"
+        },
+        {
+          "action": "click at 289,27",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
+        },
+        {
+          "action": "scroll down at 160,500",
+          "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
+        }
+      ]
     },
     {
       "test": "choosing dansk",
-      "file": "02-choosing-dansk.png"
+      "dir": "02-choosing-dansk",
+      "file": "02-choosing-dansk/final.png",
+      "doc": "02-choosing-dansk/README.md",
+      "ok": true,
+      "why": "With \"System default\" chosen beforehand, one tap on Dansk left the Dansk row's radio filled, while \"System default\" and \"English\" both show empty radios.",
+      "steps": [
+        {
+          "action": "click at 159,232",
+          "file": "02-choosing-dansk/step-01.png"
+        }
+      ]
     }
   ]
 }

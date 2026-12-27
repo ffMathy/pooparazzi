@@ -4,7 +4,7 @@ A diaper's edit sheet changes Pee and Poop, a poop's colour and texture, and
 its time.
 
 ```ail
-node EditDiaper : flow   level: experience
+node EditDiaper : flow   level: 2-experience
   why   Pee, Poop, colour and texture are all optional and often added or fixed
         later, once the parent has had a proper look.   <- EditSheet
   what

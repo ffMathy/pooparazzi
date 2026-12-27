@@ -5,7 +5,7 @@ start ends that sleep there first, and the Feed sheet says so before it is
 saved.
 
 ```ail
-node FeedWhileAsleep : flow   level: experience
+node FeedWhileAsleep : flow   level: 2-experience
   why   A parent who feeds a waking baby should not need a second tap for Woke up,
         and must see that the feed will end the sleep before saving it.   <- Feeds
   what

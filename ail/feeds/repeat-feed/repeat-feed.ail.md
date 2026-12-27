@@ -4,19 +4,19 @@ A feed of the same type logged again within five seconds is the same feed,
 tapped twice: it is not logged again, and Home says so.
 
 ```ail
-node RepeatFeed : flow   level: experience
+node RepeatFeed : flow   level: 2-experience
   why   A double log at night, or the same feed logged on the phone and the watch,
         must not count as two feeds, and the refusal must never be silent.   <- Feeds
   what
     Scenario: the same feed again within five seconds
       Given Food logged from the Feed sheet a moment ago
-      When the parent logs Food again from the Feed sheet, within five seconds of the first
+      When the parent taps Feed again within five seconds of the first tap on Feed, and taps Food
       Then the notice reads "Food" over "Already logged at" the first feed's time
       And Today still counts 1 feed
       And two seconds later the notice is gone
     Scenario: another type within five seconds is a feed of its own
       Given Food logged from the Feed sheet a moment ago
-      When the parent logs Just the time from the Feed sheet, within five seconds of the first
+      When the parent taps Feed again within five seconds of the first tap on Feed, and taps Just the time
       Then no notice shows, and Today counts 2 feeds
   how
     decide two feeds of the same type (breast feeds whatever their side, and feeds with no type alike) less than 5 s apart are one; the first is kept

@@ -10,7 +10,6 @@ import com.ffmathy.pooparazzi.core.Core
 import com.ffmathy.pooparazzi.core.data.Clock
 import com.ffmathy.pooparazzi.core.data.EndResult
 import com.ffmathy.pooparazzi.core.data.EntryRepository
-import com.ffmathy.pooparazzi.core.data.EntryRules
 import com.ffmathy.pooparazzi.core.data.FixedClock
 import com.ffmathy.pooparazzi.core.data.LogResult
 import com.ffmathy.pooparazzi.core.data.sleepToWakeFor
@@ -40,7 +39,10 @@ import com.ffmathy.pooparazzi.wear.state.FeedDraft
 import com.ffmathy.pooparazzi.wear.state.Guard
 import com.ffmathy.pooparazzi.wear.state.GuardKind
 import com.ffmathy.pooparazzi.wear.state.GuardTarget
-import com.ffmathy.pooparazzi.wear.state.MAX_SHIFT_MINUTES
+import com.ffmathy.pooparazzi.core.ail.timing.sleepending.endsAsCancel
+import com.ffmathy.pooparazzi.core.ail.timing.timeshift.ShiftKind
+import com.ffmathy.pooparazzi.core.ail.timing.timeshift.SleepSpan
+import com.ffmathy.pooparazzi.core.ail.timing.timeshift.shiftLimits
 import com.ffmathy.pooparazzi.wear.state.MainUiState
 import com.ffmathy.pooparazzi.wear.state.QUICK_DAYS
 import com.ffmathy.pooparazzi.wear.state.Receipt
@@ -401,30 +403,16 @@ class MainViewModel(
      * sleep began; and a sleep's start or wake time never onto another of [entries]' sleeps (sleeps never overlap).
      */
     private fun timeDraft(title: TimeTitle, entry: Entry, base: Long, zone: ZoneId, entries: List<Entry>): TimeDraft {
-        val now = clock.now()
-        val otherSleeps = entries.filter { it.isSleep && !it.deleted && it.id != entry.id }
-        var earliest = base - MAX_SHIFT_MILLIS
-        var latest = now
-        when (title) {
-            TimeTitle.SLEEP_STARTED -> {
-                // Back to the end of the sleep before it at most; a running sleep's start stays before now.
-                otherSleeps.filter { it.startMillis < base }.mapNotNull { it.endMillis }.maxOrNull()?.let { earliest = maxOf(earliest, it) }
-                entry.endMillis?.let { latest = minOf(latest, it - MINUTE) }
-            }
-            TimeTitle.WOKE_UP -> {
-                earliest = entry.startMillis + MINUTE
-                // Up to the start of the sleep after it at most.
-                otherSleeps.filter { it.startMillis >= entry.startMillis }.minOfOrNull { it.startMillis }?.let { latest = minOf(latest, it) }
-            }
-            else -> Unit
+        // The limits are the spec's rule (ail/timing/time-shift), generated and checked by its examples.
+        val kind = when (title) {
+            TimeTitle.SLEEP_STARTED -> ShiftKind.SLEEP_START
+            TimeTitle.WOKE_UP -> ShiftKind.WAKE_UP
+            else -> ShiftKind.FEED
         }
-        return TimeDraft(
-            title = title,
-            base = base,
-            zone = zone,
-            minOffset = ceilMinutes(earliest - base).coerceIn(-MAX_SHIFT_MINUTES, 0),
-            maxOffset = Math.floorDiv(latest - base, MINUTE).toInt().coerceIn(0, MAX_SHIFT_MINUTES),
-        )
+        val otherSleeps = entries.filter { it.isSleep && !it.deleted && it.id != entry.id }.map { SleepSpan(it.startMillis, it.endMillis) }
+        val sleep = if (entry.isSleep) SleepSpan(entry.startMillis, entry.endMillis) else null
+        val limits = shiftLimits(kind, base, clock.now(), sleep, otherSleeps)
+        return TimeDraft(title = title, base = base, zone = zone, minOffset = limits.minOffset, maxOffset = limits.maxOffset)
     }
 
     /** The crown ([minutes] ±1 a step) or a ±5m button on the Time screen; a tick per change, nothing past a limit. */
@@ -644,7 +632,7 @@ class MainViewModel(
     /** What [logged] will wake the baby from once registered at its current time ("Woke up too"); null for nothing. */
     private suspend fun pendingWake(logged: Entry): Woke? {
         val sleep = repository.sleepToWakeFor(logged) ?: return null
-        return Woke(sleep, cancelled = logged.startMillis - sleep.startMillis < EntryRules.MIS_TAP_MILLIS, pending = true)
+        return Woke(sleep, cancelled = endsAsCancel(sleep.startMillis, logged.startMillis), pending = true)
     }
 
     /**
@@ -680,7 +668,7 @@ class MainViewModel(
     private suspend fun moveWake(woke: Woke, at: Long) {
         if (woke.cancelled) return
         val sleep = repository.get(woke.previous.id)?.takeUnless { it.deleted || it.endMillis == null } ?: return
-        if (at - sleep.startMillis < EntryRules.MIS_TAP_MILLIS) return
+        if (endsAsCancel(sleep.startMillis, at)) return
         try {
             repository.update(sleep.copy(endMillis = at))
         } catch (e: CancellationException) {
@@ -760,10 +748,6 @@ fun minuteTicks(clock: Clock): Flow<Unit> = flow {
 }
 
 private const val MINUTE = 60_000L
-private const val MAX_SHIFT_MILLIS = MAX_SHIFT_MINUTES * MINUTE
-
-/** [millis] in whole minutes, rounded up (towards later). */
-private fun ceilMinutes(millis: Long): Int = (-Math.floorDiv(-millis, MINUTE)).toInt()
 
 /** The optional choices the clear guard covers. */
 private enum class Choice { CONTENTS, AMOUNT, COLOUR, TEXTURE }

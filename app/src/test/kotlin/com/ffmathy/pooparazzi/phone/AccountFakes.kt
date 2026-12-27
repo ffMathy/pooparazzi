@@ -96,9 +96,13 @@ class FakeAccounts(
         }
     }
 
+    /** When set, signing out waits for it once signed out, as clearing the Google sign-in's memory can. */
+    var signOutTail: CompletableDeferred<Unit>? = null
+
     override suspend fun signOut() {
         calls += "signOut"
         current.value = null
+        signOutTail?.await()
     }
 
     override suspend fun reauthenticateWithGoogle(activity: Activity): AccountResult = answer("reauthGoogle")

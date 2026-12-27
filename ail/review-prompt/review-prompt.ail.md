@@ -4,7 +4,7 @@
 real use, over an idle Home by day.
 
 ```ail
-node ReviewPrompt : flow   level: experience
+node ReviewPrompt : flow   level: 2-experience
   why   Ratings help other tired parents find the app, but asking must never get in
         the way of a log, and never before the parent has really used it.   <- Pooparazzi
   what

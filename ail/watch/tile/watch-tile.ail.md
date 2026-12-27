@@ -5,7 +5,7 @@ and Diaper rows, the sleep button) and starts or ends a sleep without opening
 the app. The rows open the app's Feed type and Diaper screens.
 
 ```ail
-node WatchTile : flow   level: experience
+node WatchTile : flow   level: 2-experience
   why   A swipe from the watch face is quicker than opening an app: the Tile shows
         how long since each, and a sleep starts or ends from it in one tap.   <- Watch
   what

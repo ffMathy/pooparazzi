@@ -132,10 +132,16 @@ class TimerActionReceiver : BroadcastReceiver() {
             return moved
         }
 
-        /** Re-renders the running sleep's and the predictions' notifications with the current time (the once-a-minute alarm). */
+        /**
+         * Re-renders the running sleep's, the predictions' and the woke-up notifications with the current time (the
+         * once-a-minute alarm).
+         */
         suspend fun refresh(context: Context) {
             val graph = Core.ensureInitialized(context)
-            TimerNotifications(context).render(state(graph))
+            val state = state(graph)
+            val notifications = TimerNotifications(context)
+            notifications.refreshWokeUps(state) { graph.repository.get(it) }
+            notifications.render(state)
         }
 
         /** Every baby's state: each baby who is asleep keeps their notification (BABIES_AND_BACKUP §2.3). */
