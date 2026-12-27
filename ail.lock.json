@@ -59,7 +59,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "afaca4b2184edd1b429fa58900af1c41ca7df64efaf6b323a95cb13039982eb7",
+      "key": "6a786995bda11a75d3c75cff635ac8933fb591603079c6e751497a4c7c23fc11",
       "tests": [
         "what about offers",
         "the font licences"
@@ -72,7 +72,7 @@
       ]
     },
     "AddBaby": {
-      "key": "43ef3f477387c82b359a71e040fb3cbe1eed1f1febe9a9bb7da02ea73983278e",
+      "key": "c49f6c1acb7af3ed301b792f68094e576bf623cd82fa4125fe2576a08a853b69",
       "tests": [
         "what add a baby asks",
         "adding a second baby",
@@ -103,7 +103,7 @@
       ]
     },
     "Babies": {
-      "key": "7d0e8534821a37fe334aaf03a143aff9458e6418101406452a6b95f4a8fb7fbc",
+      "key": "5007eddca30de50589c3f09dd869c236c72e4c4ed1a85fe7e652bf2b1ab1052d",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",

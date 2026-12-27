@@ -1,6 +1,6 @@
 # AddBaby · adding a second baby
 
-✅ **Holds.** After adding "Ida", Settings called the section "Babies", showed the fields of Noa and Ida, and the screen reader list had "Remove Noa · button" and "Remove Ida · button". Back on Home, the top bar shows Noa and is spoken "Noa. Switch baby · button", so Noa stays the current baby.
+✅ **Holds.** After adding "Ida", Settings showed the section "Babies" with the fields of Noa and Ida, and the screen reader list had the buttons "Remove Noa" and "Remove Ida". Back on Home, the top bar shows "Noa" and is read as "Noa. Switch baby · button", so Noa stays the current baby.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,10 @@ And back on Home the top bar is a button spoken "Noa. Switch baby": Noa stays th
 **Test data**
 
 - typed “Ida”
-- a second baby named "Ida", with no birth date, added next to the one baby "Noa"
+- one baby named "Noa" in Settings
+- a second baby named "Ida", added through Add a baby without a birth date
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,9 +42,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: scroll down at 600,120<br>
    <img src="step-06.png" width="512" alt="step 6: after: scroll down at 600,120">
 
-7. after: click at 26,27<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 26,27">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click at 26,27
 
 <img src="final.png" width="512" alt="adding a second baby: the final screen">
