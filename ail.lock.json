@@ -622,7 +622,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "93867cc951ee32dbf3e021b94c981ea3bd4fb3ab54e83142793a4c219664a78f",
+      "key": "0fcb7e0588c8b3c4e04d4db93c059e5bb7d03de509fd1daa5c80333f71eda414",
       "tests": [
         "logged closes after five seconds",
         "logged ignores taps for its first second",
@@ -661,7 +661,7 @@
       ]
     },
     "WatchSleep": {
-      "key": "4b38411dd1d066a8e45aace1b87c34efcc10e06c7f1baa36bf87818d7075983e",
+      "key": "754c16b284746625e4b8d7123d08679a38d5052da0dacfd20c02911e1c7a0422",
       "tests": [
         "starting a sleep on the watch",
         "a second tap within two seconds changes nothing on the watch",
@@ -681,7 +681,7 @@
       ]
     },
     "WatchTime": {
-      "key": "071480a2dcda30c11c36ef85eb7d076a5b6d6ddad0ce08546dca926237abdae1",
+      "key": "f530cb50a7340fb1edcdce80fb1d383e63f5e5a91a5b7ff2a68a2b6d5f6ebd54",
       "tests": [
         "moving a feed's time",
         "moving a feed's time back ten minutes",
