@@ -1,6 +1,6 @@
 # WatchOngoing · no ongoing activity while awake with nothing predicted
 
-✅ **Holds.** After New watch (a new install, nothing logged), the watch face shows only the time 12:49 AM, the four empty complications (Last diaper --, Since last feed --, Asleep or awake --, Sleep and last feed: No sleep yet) and the Pooparazzi launcher. No Ongoing Activity is shown on the face, and the TalkBack list has no entry for one.
+✅ **Holds.** On a newly installed watch with nothing logged, the watch face shows only the time (8:29 PM), the four complications (Last diaper "--", Since last feed "--", Asleep or awake "--", Sleep and last feed "No sleep yet") and the "Pooparazzi" button that opens the app. No Ongoing Activity appears on the face, and the screen reader list has none either.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

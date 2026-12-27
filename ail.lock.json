@@ -248,7 +248,7 @@
       ]
     },
     "FirstRun": {
-      "key": "b8289acfd6fdda27b2b20c37c882903ff11232f96c494e55775241108cbe6e5e",
+      "key": "9acc17609675197caf4f9e59e090cfde8a0199585652ce354aa564a6146f37b1",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -636,7 +636,7 @@
       ]
     },
     "WatchOngoing": {
-      "key": "7fb1becf17453bbaf8aa90b02e04273bd0dc5b073ac917557648d8332acadbc0",
+      "key": "667b4fbeeb651d68f3a39af1884bee32625f23c439092cef21c1f65600d2e61c",
       "tests": [
         "a running sleep shows on the watch face",
         "no ongoing activity while awake with nothing predicted",
@@ -670,7 +670,7 @@
       ]
     },
     "WatchTile": {
-      "key": "368fd8e16100dd49637da402d8374c22ae846e12b67463554735c2d83259b0dd",
+      "key": "5a5c0184d42df31b5d7cb4f8b95fc9be14c391f1b3036121ac8a5ee6037c4af5",
       "tests": [
         "a fresh tile",
         "the tile shows the last feed and diaper",
@@ -758,6 +758,6 @@
     }
   },
   "harness": {
-    "app": "da5a638a81505a1bc69a254d7b51fd23231af4ea2bfa21db5c7a7df38d229f04"
+    "app": "4d4f149c9faea3efa57f88a3f6ef44209d3fbb9cacfd964a478afbdae8fa8a61"
   }
 }

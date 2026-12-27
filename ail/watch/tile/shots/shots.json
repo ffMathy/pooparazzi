@@ -7,18 +7,19 @@
       "file": "01-a-fresh-tile/final.png",
       "doc": "01-a-fresh-tile/README.md",
       "ok": true,
-      "why": "Opened from the watch face on a newly installed watch, the Tile reads \"No feeds yet\" in the Feed row, \"No diapers yet\" in the Diaper row and \"Start sleep\" on the bottom button. There is no title above the rows, and the screen reader lists only those three buttons.",
-      "data": [
-        "a watch just installed with New watch, with nothing logged"
-      ],
+      "why": "On a new install with nothing logged, the Tile opened from the watch face reads \"No feeds yet\" in the Feed row, \"No diapers yet\" in the Diaper row and \"Start sleep\" on the bottom button. No title shows above the rows, and the screen reader lists only those three buttons.",
       "steps": [
         {
-          "action": "click at 572,712",
+          "action": "click at 951,712",
           "file": "01-a-fresh-tile/step-01.png"
         },
         {
-          "action": "click at 364,712",
+          "action": "click at 226,712",
           "file": "01-a-fresh-tile/step-02.png"
+        },
+        {
+          "action": "click at 364,712",
+          "file": "01-a-fresh-tile/step-03.png"
         }
       ]
     },
@@ -27,11 +28,11 @@
       "dir": "02-the-tile-shows-the-last-feed-and-diaper",
       "file": "02-the-tile-shows-the-last-feed-and-diaper/final.png",
       "doc": "02-the-tile-shows-the-last-feed-and-diaper/README.md",
-      "ok": false,
-      "why": "After a food feed and then a pee were logged on the watch a moment ago (2:52 AM), the Tile's title reads \"Pee 3d 17h ago\", spoken \"Last diaper, pee, 3 days 17 hours ago\"; the scenario says \"Pee just now\" or \"Pee 1m ago\". The Feed and Diaper rows also show \"3d 17h\", while they are spoken \"Feed. Last feed 1 minute ago\" and \"Diaper. Last diaper 1 minute ago\", so the shown and spoken times disagree. It was unchanged after a 2 s wait. A possible cause, not confirmed: the Tile's self-ticking times may count from a different clock than the app's set time, which could lie in the app or in the harness's tile renderer.",
+      "ok": true,
+      "why": "The Tile's title reads \"Pee 1m ago\" (the minute has turned), spoken \"Last diaper, pee, 1 minute ago\". The Feed and Diaper rows both read \"1m\", spoken \"Feed. Last feed 1 minute ago\" and \"Diaper. Last diaper 1 minute ago\".",
       "data": [
-        "a food feed logged on the watch at 2:52 AM",
-        "a pee diaper logged on the watch right after the feed"
+        "a food feed logged on the watch at 8:13 PM",
+        "a pee diaper logged on the watch at 8:13 PM, after the feed"
       ],
       "steps": [
         {
@@ -39,36 +40,40 @@
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-01.png"
         },
         {
-          "action": "click at 227,484",
+          "action": "click at 227,271",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-02.png"
         },
         {
-          "action": "click at 227,250",
+          "action": "click at 75,712",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-03.png"
         },
         {
-          "action": "click at 75,712",
+          "action": "click at 227,484",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-04.png"
         },
         {
-          "action": "click at 227,376",
+          "action": "click at 227,250",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-05.png"
         },
         {
-          "action": "click at 133,254",
+          "action": "click at 75,712",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-06.png"
         },
         {
-          "action": "click at 227,496",
+          "action": "click at 227,376",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-07.png"
         },
         {
-          "action": "click at 363,712",
+          "action": "click at 132,254",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-08.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click at 227,496",
           "file": "02-the-tile-shows-the-last-feed-and-diaper/step-09.png"
+        },
+        {
+          "action": "click at 363,712",
+          "file": "02-the-tile-shows-the-last-feed-and-diaper/step-10.png"
         }
       ]
     },
@@ -77,10 +82,10 @@
       "dir": "03-starting-a-sleep-from-the-tile",
       "file": "03-starting-a-sleep-from-the-tile/final.png",
       "doc": "03-starting-a-sleep-from-the-tile/README.md",
-      "ok": false,
-      "why": "Right after tapping Start sleep, the sleep button reads \"Woke up\" over \"3d 17h\" on every watched screen and still now. The spec says it reads how long asleep in clock minutes (\"just now\" within the start's minute), and the button itself is spoken \"Asleep since 2:53 AM\", the sleep just started. The title \"Asleep 2:53 AM · Undo\", its spoken \"Asleep at 2:53 AM. Tap the tile to undo\" and the button's spoken text are as specified. The Diaper row has the same mismatch: it shows \"3d 17h\" but is spoken \"Last diaper 1 minute ago\". So the Tile's ticking times seem to use a different clock from the app's; whether that is the app or the test harness's moved clock is not visible from here. The title ten seconds later was not checked, as this line already fails.",
+      "ok": true,
+      "why": "After one tap on Start sleep, the Tile's title read \"Asleep 8:14 PM · Undo\", spoken \"Asleep at 8:14 PM. Tap the tile to undo\", and the sleep button read \"Woke up\" over \"just now\", spoken \"Woke up, end sleep, Asleep since 8:14 PM\". Ten seconds later the title read \"Asleep <1m\" with the Undo confirmation gone; when the clock minute turned it became \"Asleep 1m\", with \"1m\" under \"Woke up\".",
       "data": [
-        "a sleep started from the Tile at 2:53 AM, still running"
+        "a sleep started from the Tile at 8:14 PM, still running"
       ],
       "steps": [
         {
@@ -88,33 +93,73 @@
           "file": "03-starting-a-sleep-from-the-tile/step-01.png"
         },
         {
-          "action": "0.6 s after click at 227,464",
+          "action": "1.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-02.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click at 227,464",
+          "action": "2.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-03.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click at 227,464",
+          "action": "3.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-04.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click at 227,464",
+          "action": "4.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-05.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click at 227,464",
+          "action": "5.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-06.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click at 227,464",
+          "action": "6.1 s after click at 227,464",
           "file": "03-starting-a-sleep-from-the-tile/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "7.1 s after click at 227,464",
+          "file": "03-starting-a-sleep-from-the-tile/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click at 227,464",
+          "file": "03-starting-a-sleep-from-the-tile/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "9.1 s after click at 227,464",
+          "file": "03-starting-a-sleep-from-the-tile/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "let 10 s pass",
+          "file": "03-starting-a-sleep-from-the-tile/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after let 10 s pass",
+          "file": "03-starting-a-sleep-from-the-tile/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after let 10 s pass",
+          "file": "03-starting-a-sleep-from-the-tile/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after let 10 s pass",
+          "file": "03-starting-a-sleep-from-the-tile/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after let 10 s pass",
+          "file": "03-starting-a-sleep-from-the-tile/step-15.png",
           "watched": true
         }
       ]
@@ -125,10 +170,10 @@
       "file": "04-the-tile-s-background-opens-logged-with/final.png",
       "doc": "04-the-tile-s-background-opens-logged-with/README.md",
       "ok": true,
-      "why": "After Start sleep on the Tile (title \"Asleep 2:54 AM · Undo\"), tapping the Tile's background opened Logged \"Asleep at 2:54 AM\" with Undo. Undo was tapped right away and worked: \"Undone\" showed, then Main, which now reads \"No feeds yet\", \"No diapers yet\" and \"Start sleep\", with no sleep running.",
+      "why": "With the Tile's title reading \"Asleep 8:16 PM · Undo\", a tap on its background opened Logged \"Asleep at 8:16 PM\" with Undo. The first tap on Undo worked and showed \"Undone\", then Main came up with \"No feeds yet\", \"No diapers yet\" and \"Start sleep\", with no sleep running.",
       "data": [
-        "a new watch with nothing logged, on the 0.85 s step clock",
-        "a sleep started from the Tile at 2:54 AM, then undone from Logged"
+        "a new watch install with nothing logged",
+        "a sleep started from the Tile at 8:16 PM, then taken back with Undo"
       ],
       "steps": [
         {
@@ -140,73 +185,59 @@
           "file": "04-the-tile-s-background-opens-logged-with/step-02.png"
         },
         {
-          "action": "click at 227,465",
+          "action": "click at 840,712",
           "file": "04-the-tile-s-background-opens-logged-with/step-03.png"
         },
         {
-          "action": "click at 227,197",
+          "action": "wait 1 s",
           "file": "04-the-tile-s-background-opens-logged-with/step-04.png"
         },
         {
-          "action": "0.6 s after click at 227,197",
-          "file": "04-the-tile-s-background-opens-logged-with/step-05.png",
-          "watched": true
+          "action": "wait 1 s",
+          "file": "04-the-tile-s-background-opens-logged-with/step-05.png"
         },
         {
-          "action": "1.1 s after click at 227,197",
-          "file": "04-the-tile-s-background-opens-logged-with/step-06.png",
-          "watched": true
+          "action": "click at 227,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-06.png"
         },
         {
-          "action": "1.6 s after click at 227,197",
+          "action": "0.6 s after click at 227,508",
           "file": "04-the-tile-s-background-opens-logged-with/step-07.png",
           "watched": true
         },
         {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-08.png"
+          "action": "1.1 s after click at 227,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-08.png",
+          "watched": true
         },
         {
-          "action": "click at 572,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-09.png"
-        },
-        {
-          "action": "click at 840,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-10.png"
-        },
-        {
-          "action": "click at 364,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-11.png"
+          "action": "1.6 s after click at 227,508",
+          "file": "04-the-tile-s-background-opens-logged-with/step-09.png",
+          "watched": true
         },
         {
           "action": "click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-12.png"
+          "file": "04-the-tile-s-background-opens-logged-with/step-10.png",
+          "watched": true
         },
         {
-          "action": "click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-13.png"
-        },
-        {
-          "action": "click at 227,508",
-          "file": "04-the-tile-s-background-opens-logged-with/step-14.png"
-        },
-        {
-          "action": "click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-15.png"
+          "action": "0.6 s after click at 950,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-11.png",
+          "watched": true
         },
         {
           "action": "1.1 s after click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-16.png",
+          "file": "04-the-tile-s-background-opens-logged-with/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click at 950,712",
+          "file": "04-the-tile-s-background-opens-logged-with/step-13.png",
           "watched": true
         },
         {
           "action": "2.1 s after click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 950,712",
-          "file": "04-the-tile-s-background-opens-logged-with/step-18.png",
+          "file": "04-the-tile-s-background-opens-logged-with/step-14.png",
           "watched": true
         }
       ]
@@ -217,13 +248,13 @@
       "file": "05-the-tile-s-background-moves-a-running-sl/final.png",
       "doc": "05-the-tile-s-background-moves-a-running-sl/README.md",
       "ok": true,
-      "why": "Tapping the Tile's background, once the confirmation was gone, opened Time reading \"Asleep\" over 2:54 AM (the sleep's start) with −5m, +5m and Done. After −5m (2:49 AM) and Done, Main at 2:55 reads \"Asleep 6m\", with \"Woke up\" over 6m, spoken \"Asleep, 6 minutes, since 2:49 AM\". Outside this scenario's Thens: before the tap, the Tile itself read \"Asleep 3d 17h\" and \"Woke up 3d 17h\" for this sleep, which was about 1 minute old.",
+      "why": "Tapping the Tile's background (title \"Asleep 10m\", confirmation gone) opened the app on Time, reading \"Asleep\" over 8:16 PM with −5m, +5m and Done. After one −5m (8:11 PM) and Done, Main at 8:26 reads \"Asleep 15m\", the clock minutes since the moved start, with \"Woke up\" over 15m; the screen reader says \"Asleep, 15 minutes, since 8:11 PM\".",
       "data": [
-        "a sleep started from the Tile at 2:54 AM, its start then moved to 2:49 AM with −5m, still running"
+        "a sleep started from the Tile at 8:16 PM, left running for 10 minutes until its confirmation was gone"
       ],
       "steps": [
         {
-          "action": "click at 226,712",
+          "action": "click at 364,712",
           "file": "05-the-tile-s-background-moves-a-running-sl/step-01.png"
         },
         {
@@ -243,7 +274,7 @@
           "file": "05-the-tile-s-background-moves-a-running-sl/step-05.png"
         },
         {
-          "action": "click at 227,508",
+          "action": "click at 950,712",
           "file": "05-the-tile-s-background-moves-a-running-sl/step-06.png"
         }
       ]
@@ -254,53 +285,23 @@
       "file": "06-the-tile-s-rows-open-the-app/final.png",
       "doc": "06-the-tile-s-rows-open-the-app/README.md",
       "ok": true,
-      "why": "Tapping the Tile's Feed row opened Feed type titled \"Feed · 2:55 AM\" with the clock at 2:55. Tapping the Tile's Diaper row opened Diaper titled \"Diaper · 2:55 AM\" with the clock at 2:55, with Pee, Poop and Save shown. Both are stamped with the time of the tap.",
+      "why": "Tapping the Tile's Diaper row opened the app on Diaper, titled \"Diaper · 8:26 PM\" with the clock at 8:26 (Pee, Poop and Save shown). Earlier, tapping the Tile's Feed row opened Feed type, titled \"Feed · 8:26 PM\" with the clock at 8:26. Both are stamped with the time of the tap.",
       "steps": [
         {
-          "action": "wait 1.5 s",
+          "action": "click at 364,712",
           "file": "06-the-tile-s-rows-open-the-app/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 2 s",
           "file": "06-the-tile-s-rows-open-the-app/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 364,712",
           "file": "06-the-tile-s-rows-open-the-app/step-03.png"
         },
         {
-          "action": "click at 227,372",
+          "action": "wait 2 s",
           "file": "06-the-tile-s-rows-open-the-app/step-04.png"
-        },
-        {
-          "action": "0.6 s after click at 227,372",
-          "file": "06-the-tile-s-rows-open-the-app/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 227,372",
-          "file": "06-the-tile-s-rows-open-the-app/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 227,372",
-          "file": "06-the-tile-s-rows-open-the-app/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 227,372",
-          "file": "06-the-tile-s-rows-open-the-app/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 227,372",
-          "file": "06-the-tile-s-rows-open-the-app/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 227,372",
-          "file": "06-the-tile-s-rows-open-the-app/step-10.png",
-          "watched": true
         }
       ]
     }
