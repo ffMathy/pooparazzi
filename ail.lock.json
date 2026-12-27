@@ -41,7 +41,7 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "03988b5c1c5c2b50fec46abfd6d44be305da200ebab60f2ae0a428f8dbb8a41f",
+      "key": "afaca4b2184edd1b429fa58900af1c41ca7df64efaf6b323a95cb13039982eb7",
       "tests": [
         "what about offers",
         "the font licences"
@@ -353,7 +353,7 @@
       ]
     },
     "NotificationSettings": {
-      "key": "fba0c0d25811264ec5524047ee4aedbe9d0db5b636bfd8c51d60337739e55ec5",
+      "key": "10bbdd0462f6f60fbb3bb68f7c181592a0ff8f70ad9536fb2b19935f24cc2228",
       "tests": [
         "notifications not allowed yet"
       ]
@@ -620,7 +620,7 @@
       ]
     },
     "WatchSettings": {
-      "key": "3340529adc535d539356eaebd9e35c6f35df2b4a02e36f43fbe84e0cce86ecf6",
+      "key": "39a8aae388f1625b48d2d837442d40431abc02663361b636b52f47c55247a3e6",
       "tests": [
         "a phone with its watch",
         "what the watch face shows"
