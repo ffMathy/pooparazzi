@@ -66,7 +66,7 @@
       ]
     },
     "Account": {
-      "key": "72b995fca000350dfdf5067e9029116ac201ea582fe08e7e566088e202a50a17",
+      "key": "df29531a0370bcc3bac8687482e54c9a57c28b53a7b95fa4c544c0fa2f2c501c",
       "tests": [
         "a build without a backup"
       ]
@@ -403,7 +403,7 @@
       ]
     },
     "RemoveBaby": {
-      "key": "dd119d221c2ab1864d61e9176996242e978935f344d6ef445936b9da7652e479",
+      "key": "fdd4bb83f5e4f9f8308ff18796062a66ccfbfc03d1c31f5a255a0f58138ec422",
       "tests": [
         "removing asks first",
         "cancelling keeps the baby",
@@ -524,7 +524,7 @@
       ]
     },
     "SwitchBaby": {
-      "key": "62d0e255b99c8596d0de294362f1f1d259f6948800a5223068ad3442db0931c5",
+      "key": "b8ff5374194a03e2740eaa88264264c0ca4619e6ea8223aa0832f48442fabb5f",
       "tests": [
         "the switch baby sheet",
         "switching to the other baby",

@@ -1,6 +1,6 @@
 # SwitchBaby · the switch baby sheet
 
-✅ **Holds.** After one tap on the top bar's button spoken "Noa. Switch baby", a bottom sheet titled "Switch baby" lists Noa and Ida, with Noa's radio filled (read as "Noa · selected · radiobutton") and Ida's empty, and a Cancel button beside the title.
+✅ **Holds.** After tapping Noa in the top bar, a bottom sheet titled "Switch baby" lists Noa and Ida as radio rows. Noa is chosen (filled radio, read as "Noa · selected · radiobutton"), Ida is not, and a "Cancel" button is shown at the end of the title row.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,45 +15,37 @@ Then a sheet titled "Switch baby" lists Noa and Ida, with Noa chosen, and Cancel
 
 **Test data**
 
-- typed “Noa”
 - typed “Ida”
-- a first baby named Noa, made in onboarding, the current baby
-- a second baby named Ida, added in Settings with Add a baby
+- a second baby, "Ida", added in Settings next to the existing baby "Noa", with Noa left as the current baby
 
-**Steps** (10)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Noa” at 159,151<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Noa” at 159,151">
+2. after: click at 289,27<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: click at 159,376<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 159,376">
+3. after: wait 1 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1 s">
 
-4. after: wait 2 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 2 s">
+4. after: click at 73,317<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 73,317">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. after: type “Ida” at 159,89<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Ida” at 159,89">
 
-6. after: click at 73,317<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 73,317">
+6. after: click at 275,288<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 275,288">
 
-7. after: type “Ida” at 159,89<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “Ida” at 159,89">
+7. after: click at 26,27<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 26,27">
 
-8. after: click at 275,288<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 275,288">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
-9. after: click at 26,27<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 26,27">
-
-10. after: wait 1.5 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 1.5 s">
-
-**The screen it ended on**, after: click at 40,27
+**The screen it ended on**, after: click at 38,27
 
 <img src="final.png" width="512" alt="the switch baby sheet: the final screen">
