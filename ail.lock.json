@@ -315,7 +315,7 @@
       ]
     },
     "Introduction": {
-      "key": "0ed18ad7ccaf3dd1c1a970878bb83c1b24be159fea3d3796bfb49f2ac7ac76e7",
+      "key": "b320bcded95468e092dde7728c0d5a0cc999e9502bf4eef169d967c9a3e1d234",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -428,7 +428,7 @@
       "key": "f3aa3ffa394d95b4aa6084580017dbeee964188b40a3a0a8479f687a103ab06a"
     },
     "ReviewPrompt": {
-      "key": "8a54a29631187f7f69cac4ffe3d5cbb1facf088f72827b6c71d78a4c01e95a80",
+      "key": "54294bdf5700bb0c56e6a43696aaff6da5c1aef39f415e9244512ba0fa9b58f9",
       "tests": [
         "a new install is not asked"
       ]
@@ -747,7 +747,7 @@
       ]
     },
     "YourBaby": {
-      "key": "d54776d4c2e447761afd1a14709fc311f825c0768f225e7aed17726eb5bd95b4",
+      "key": "b148a288bffc352fbb89d3657b41c637083963e08b2fd06f82083eedad21dd4e",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",

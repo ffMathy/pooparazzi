@@ -1,6 +1,6 @@
 # YourBaby · naming the baby and giving a birth date
 
-✅ **Holds.** After typing Noa and picking today, the pill on Your baby read "Born Dec 27, 2026", which is today's date. After Continue and skipping the introduction, Home's top bar read "Noa". Settings now shows the name "Noa" and the same "Born Dec 27, 2026".
+✅ **Holds.** After typing "Noa", picking today and tapping OK, the pill on Your baby read "Born Dec 27, 2026" (today's date). After Continue and skipping the introduction, Home's top bar read "Noa". Settings now shows the Name field with "Noa" and the same "Born Dec 27, 2026" pill.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Noa” at 160,151<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Noa” at 160,151">
+2. after: type “Noa” at 159,151<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Noa” at 159,151">
 
 3. after: click at 83,202<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 83,202">
@@ -46,9 +46,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 288,23<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 288,23">
 
-8. after: click at 289,26<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 289,26">
+8. after: click at 289,27<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 289,27">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="naming the baby and giving a birth date: the final screen">
