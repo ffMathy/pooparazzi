@@ -219,7 +219,7 @@
       "key": "391694f8d621519a28652b9d5ffede68b0b72931c63b3005a3152a243669be9d"
     },
     "Family": {
-      "key": "01f32fd50852fa4b32f22e88703eed8ac6b6b9afdfbb99582ec7adf4e31684a0",
+      "key": "c56a06f856a333a37a4026c803cbe5d88f6a08ac3b43c5f74c40fef9265c6180",
       "tests": [
         "a family of one",
         "inviting someone",
@@ -441,7 +441,7 @@
       ]
     },
     "SignedIn": {
-      "key": "1be9b78560d71fbdf873c3002aecc2dcc2abac633bd31cd6c402e4cc4ec26964",
+      "key": "69d8101c502b2619af4151e05793755b2132b0ebd380584e5df4f5a1d26d4881",
       "tests": [
         "the account screen signed in",
         "signing out",
@@ -458,7 +458,7 @@
       ]
     },
     "SignInLink": {
-      "key": "96ba49474f9f02adcc57258bdcaf403f0aaf89aa8c1508231a67757a7615c424",
+      "key": "479d9b973dd37e992b9e9ba3a58f986ad5f5819a2ac19ee7a5c50b6cf24ded76",
       "tests": [
         "the link in the email signs in",
         "a link opened on a phone that didn't ask for it",
