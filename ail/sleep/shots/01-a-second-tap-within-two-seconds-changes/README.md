@@ -1,6 +1,6 @@
 # Sleep · a second tap within two seconds changes nothing
 
-✅ **Holds.** Tapping Woke up about 1.7 s after the sleep started, with its receipt closed with Done, did not end the sleep: the notice read "Asleep" over "Already asleep since 9:16 PM", matching the sleep's start, and the button still read "Woke up". After about two seconds of the phone's clock (three 0.85 s steps) the notice is gone and Today is back, while the ring still shows Asleep since 9:16 PM and the button still reads "Woke up".
+✅ **Holds.** Tapping Woke up right after closing the receipt with Done left the sleep running: the button still read "Woke up" and the notice read "Asleep" over "Already asleep since 2:46 AM", the sleep's start. It was still showing about 1.7 s later, and after about 2.55 s it is gone: Today is back in its place, Home still shows "Asleep, just now, 2:46 AM" and the button still reads "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,42 +17,42 @@ And two seconds later the notice is gone
 
 **Test data**
 
-- an earlier sleep started at 9:16 PM and ended within the same minute (receipt: Sleep cancelled), only to reset the setup
-- a running sleep started at 9:16 PM, its receipt closed with Done
+- a sleep started at 2:46 AM with Start sleep, its receipt closed with Done
+- an earlier sleep from a first try, interrupted by the notification prompt, removed with Undo
 
-**Steps** (13)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 160,429<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 160,429">
+2. after: click at 159,429<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 159,429">
 
 3. after: click at 288,23<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 288,23">
 
-4. after: click at 710,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 710,712">
+4. after: click at 680,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 680,712">
 
 5. after: wait 1 s<br>
    <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
 
-6. after: click at 830,712<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click at 830,712">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
 
-7. after: click at 830,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 830,712">
+7. after: wait 1 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1 s">
 
-8. after: click at 830,712<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 830,712">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
-9. after: click at 830,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 830,712">
+9. after: click at 784,712<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 784,712">
 
-10. after: click at 830,712<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 830,712">
+10. after: wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
 
 11. after: wait 1 s<br>
    <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
@@ -60,9 +60,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: wait 1 s<br>
    <img src="step-12.png" width="512" alt="step 12: after: wait 1 s">
 
-13. after: wait 1 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 1 s">
-
-**The screen it ended on**, after: click at 830,712
+**The screen it ended on**, after: click at 784,712
 
 <img src="final.png" width="512" alt="a second tap within two seconds changes nothing: the final screen">

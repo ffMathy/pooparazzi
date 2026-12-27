@@ -476,7 +476,7 @@
       ]
     },
     "Sleep": {
-      "key": "866720149a9815bcca7438786203fdcf976a3b111aa46c12eb16a8b043da19b9",
+      "key": "284a30818a008cbc06be8d8a715ca53a510a5e34acb1bcbca734580e32d50e11",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]
@@ -494,7 +494,7 @@
       ]
     },
     "StartSleep": {
-      "key": "511e7e87d7cc62cf719aa56fc6bb178c5161a77a22dd7472b936a4d08bdf04ea",
+      "key": "d28544a54c426c76cd26ace3b154796aea2c392e28280251660a9478bf66f556",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
@@ -562,7 +562,7 @@
       ]
     },
     "WakeUp": {
-      "key": "5f5f422f9f7f236a11b285bf155444d67ae0e7b2a30e3a2c28782c90c9e142c5",
+      "key": "710170f934919a2604c6170ae8066b4ce6ac7f0947db3454cd7b38e2b3d49ef2",
       "tests": [
         "waking up",
         "undoing a wake-up",
