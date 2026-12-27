@@ -1,6 +1,6 @@
 # WatchComplications · complications while asleep
 
-✅ **Holds.** On the face at 12:47 AM, "Asleep or awake" reads "&lt;1m" with the title "Asleep", spoken "Asleep less than a minute, since 12:47 AM"; "Sleep and last feed" reads "Asleep &lt;1m".
+✅ **Holds.** With a sleep started on the watch at 2:59 AM and the face still at 2:59 AM, "Asleep or awake" reads "&lt;1m" with the title "Asleep", and the screen reader list has "Asleep less than a minute, since 2:59 AM". "Sleep and last feed" reads "Asleep &lt;1m" (title "Fed 1m ago").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,8 @@ And "Sleep and last feed" reads "Asleep" and that duration ("Asleep <1m")
 
 **Test data**
 
-- a sleep started on the watch from Main at 12:47 AM, still running
+- a sleep started on the watch at 2:59 AM with the sleep edge button, still running
+- a feed and a pee from about a minute earlier, already logged when this scenario's sleep was started
 
 **Steps** (3)
 

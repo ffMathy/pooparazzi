@@ -592,7 +592,7 @@
       ]
     },
     "WatchComplications": {
-      "key": "89ecedc6db1e33ed8dd24160eac8c312042783298912add3d3973c53416282cf",
+      "key": "e9cee7e91ddd538d195f19296eaea84df1b5afa5ad6b09922ea91062796b11a0",
       "tests": [
         "complications before anything is logged",
         "complications after a feed and a pee",
@@ -601,7 +601,7 @@
       ]
     },
     "WatchDiaper": {
-      "key": "16e2a3d7e537a7e8fc020df990565398196cdd4dddf9d2a6b9304eaf5dda1849",
+      "key": "dae3294a4706a1947e85a770af2446c46eea184b04923631e815bbfa99d92ba5",
       "tests": [
         "the diaper screen",
         "poop shows its colour and texture",

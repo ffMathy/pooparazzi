@@ -1,6 +1,6 @@
 # WatchTile · the tile's background moves a running sleep's start
 
-✅ **Holds.** Tapping the Tile's background, with the confirmation gone, opened Time reading "Asleep" over 12:45 AM with −5m, +5m and Done. After −5m (start moved to 12:40 AM) and Done, Main at 12:45 reads "Asleep 5m", the clock minutes since 12:40 AM, and its sleep button reads "Woke up" over 5m.
+✅ **Holds.** Tapping the Tile's background, once the confirmation was gone, opened Time reading "Asleep" over 2:54 AM (the sleep's start) with −5m, +5m and Done. After −5m (2:49 AM) and Done, Main at 2:55 reads "Asleep 6m", with "Woke up" over 6m, spoken "Asleep, 6 minutes, since 2:49 AM". Outside this scenario's Thens: before the tap, the Tile itself read "Asleep 3d 17h" and "Woke up 3d 17h" for this sleep, which was about 1 minute old.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,7 @@ And after −5m and Done, Main reads "Asleep" and the clock minutes since the mo
 
 **Test data**
 
-- a sleep started from the Tile at 12:45 AM, its start then moved to 12:40 AM
-- a food feed and a pee diaper at 12:39 AM, already logged before this scenario
+- a sleep started from the Tile at 2:54 AM, its start then moved to 2:49 AM with −5m, still running
 
 **Steps** (6)
 
@@ -26,17 +25,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 364,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
+2. after: click at 226,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 226,712">
 
-3. after: click at 227,464<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,464">
+3. after: click at 950,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 950,712">
 
-4. after: wait 11 s<br>
-   <img src="step-04.png" width="512" alt="step 4: after: wait 11 s">
+4. after: click at 950,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 950,712">
 
-5. after: click at 227,150<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 227,150">
+5. after: click at 950,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 950,712">
 
 6. after: click at 155,324<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 155,324">
