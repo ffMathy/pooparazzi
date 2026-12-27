@@ -1,6 +1,6 @@
 # DanishPhone · the introduction on a danish phone
 
-✅ **Holds.** Five taps on "Næste" went through "Velkommen til Pooparazzi", "Søvn", "Måltider og bleskift", "Ret hvad som helst", "Hvad kommer nu" and "Altid ved hånden", with the dots read as "Side 1 af 6" to "Side 6 af 6". The last page now shows "Kom i gang" and "Tilbage", and "Spring over" is gone.
+✅ **Holds.** Tapping "Næste" five times showed "Velkommen til Pooparazzi", "Søvn", "Måltider og bleskift", "Ret hvad som helst", "Hvad kommer nu" and "Altid ved hånden", with the dots read as "Side 1 af 6" through "Side 6 af 6". The last page offers "Kom i gang" (and "Tilbage"), and "Spring over", shown on the first page, is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

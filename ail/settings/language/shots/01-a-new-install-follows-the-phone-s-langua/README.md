@@ -1,6 +1,6 @@
 # Language · a new install follows the phone's language
 
-✅ **Holds.** On a fresh US-English install with the first run skipped, Settings shows Language with three radio rows, "System default", "English" and "Dansk". Only "System default" is chosen (its radio is filled, the other two are empty), and the app's text is in English like the phone.
+✅ **Holds.** On a fresh US-English install with the first run skipped, Settings shows Language with three radio rows, "System default", "English" and "Dansk"; the "System default" radio is filled and the other two are empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Language offers "System default", "English" and "Dansk", with "System defau
 
 **Test data**
 
-- a new install on a phone set to English (US), with the baby setup and welcome tour skipped
+- a new install on a phone set to English (New: US), with the baby step and the welcome tour skipped
 
 **Steps** (5)
 
@@ -36,6 +36,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click at 289,27<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-**The screen it ended on**, after: scroll down at 160,540
+**The screen it ended on**, after: scroll down at 160,500
 
 <img src="final.png" width="512" alt="a new install follows the phone's language: the final screen">

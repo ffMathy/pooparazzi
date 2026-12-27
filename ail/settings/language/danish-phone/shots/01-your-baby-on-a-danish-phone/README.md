@@ -1,6 +1,6 @@
 # DanishPhone · your baby on a danish phone
 
-✅ **Holds.** On a new install on a Danish phone, the first screen read "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn." and offered "Navn", "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After picking today in the date picker and tapping OK, the pill reads "Født 26. dec. 2026", which is today's date.
+✅ **Holds.** On a new Danish install the first screen read "Dit barn" over "Begge dele er valgfrie. Du kan springe dem over nu og tilføje dem senere under Indstillinger › Barn." and offered "Navn", "Tilføj fødselsdato", "Fortsæt" and "Spring over for nu". After tapping "Tilføj fødselsdato", picking today and tapping OK, the pill reads "Født 27. dec. 2026", today's date in the format the spec gives.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ Then the pill reads "Født" and today's date, as "Født 27. nov. 2026"
 **Test data**
 
 - a new install on a phone set to Danish
-- a birth date of today, 26 Dec 2026, for the unnamed baby
+- birth date set to today, 27 Dec 2026, with no name typed
 
 **Steps** (4)
 
@@ -28,14 +28,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 465,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 465,712">
+2. after: click at 464,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 464,712">
 
 3. after: click at 91,222<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 91,222">
 
-4. after: click at 237,321<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 237,321">
+4. after: click at 277,321<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 277,321">
 
 **The screen it ended on**, after: click at 278,438
 
