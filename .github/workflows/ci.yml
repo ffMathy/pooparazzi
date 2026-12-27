@@ -55,7 +55,7 @@ jobs:
       - name: Debug builds
         run: ./gradlew --console=plain :app:assembleDebug :wear:assembleDebug
 
-      # The live phone and watch the AIL agents work in (ail/live-harness), driven with no agent, on a virtual display.
+      # The live phone and watch the AIL agents work in (ail.config.json's run.app: its harness and smoke check), driven with no agent, on a virtual display.
       - name: Live harness smoke test
         run: |
           # The window needs an X server; xdotool lets run-live.sh see it on screen.

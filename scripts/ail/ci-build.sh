@@ -6,7 +6,7 @@
 #   scripts/ail/ci-build.sh [Node…]
 #
 # With no nodes, it takes every node `ail owed` lists, BATCH at a time (default 6), and starts no batch once
-# BUDGET_MINUTES (default 300) have gone by. Before the first batch it runs the live harness's smoke test. Needs AIL (the path of ail's cli.ts) and, for the agent, the
+# BUDGET_MINUTES (default 300) have gone by. ail runs the harness's smoke check before any agent. Needs AIL (the path of ail's cli.ts) and, for the agent, the
 # Claude Code it runs in.
 set -uo pipefail
 cd "$(dirname "$0")/../.."
@@ -23,15 +23,11 @@ else
 fi
 echo "${#nodes[@]} node(s) to check: ${nodes[*]}"
 
-# The harness first (scripts/ail/smoke-live.sh, a few minutes, no agent): one that doesn't work would fail every agent's
-# check, each after half an hour. SMOKE=0 skips it.
-if [ "${SMOKE:-1}" != 0 ] && [ ${#nodes[@]} -gt 0 ]; then
-  echo "::group::smoke test of the live harness"
-  if ! scripts/ail/smoke-live.sh; then
-    echo "::endgroup::"
-    echo "::error::the live harness failed its smoke test (scripts/ail/smoke-live.sh): fix it before any agent checks"
-    exit 1
-  fi
+# ail runs the harness's smoke check (run.app.smoke) itself, each time it starts the app and before any agent; with no
+# node to check and only the harness changed, one build runs it alone, with no agent.
+if [ ${#nodes[@]} -eq 0 ] && bun "$AIL" owed 2>&1 | grep -q "^! harness"; then
+  echo "::group::the harness's smoke check"
+  bun "$AIL" build || { echo "::endgroup::"; echo "::error::the harness failed its smoke check (run.app.smoke): fix it before any agent checks"; exit 1; }
   echo "::endgroup::"
 fi
 

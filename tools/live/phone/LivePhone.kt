@@ -145,6 +145,11 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
                 // animation that asks for frame after frame (a popup's) would otherwise move the clock on with each
                 // one and keep an idle main thread (which the screenshot waits for) from ever coming.
                 ShadowChoreographer.setPaused(true)
+                // The install is up, and the time it started at, for what waits on it (scripts/ail/clock.sh).
+                File(dir, "installed").writeText(
+                    java.time.format.DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
+                        .format(Instant.ofEpochMilli(System.currentTimeMillis() + offset).atZone(ZoneId.systemDefault())) + "\n",
+                )
                 try {
                     loop()
                 } catch (e: Throwable) {
@@ -360,6 +365,14 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
     }
 
     override fun covering(): View? = system.view.takeIf { system.covering }
+
+    /** `time 2026-12-24 02:46`: the same install as before (language, backup), new, with its clock starting then. */
+    override fun startAt(time: String): Boolean {
+        if (time.isEmpty()) return false
+        System.setProperty("live.logs", "at $time")
+        System.clearProperty("live.week")
+        return true
+    }
 
     override fun reset(command: String) {
         val head = command.substringBefore(" logs ").trim().split(" ")

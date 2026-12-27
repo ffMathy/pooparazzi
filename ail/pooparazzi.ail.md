@@ -23,7 +23,6 @@ settings/              Settings: Appearance, Language (and a Danish phone), Watc
 babies/                Babies: names and birth dates, Add a baby, Remove, the Switch baby sheet
 account/               Account: a build without a backup; the Welcome, sign-in, consent, family and joining
 timing/                Timing: the shared rules of time (clock minutes, durations, the one-minute cancel, Time's limits, an estimate's time left), with derived checks
-live-harness/          LiveHarness: the window the agents check the app in, and its scripts; a fix to it sends no check back to owed
 ```
 
 ## Target
@@ -213,7 +212,7 @@ node Pooparazzi : system   level: 1-product
     14. Home-screen widgets start and end a sleep in place, with Undo, and open the app's Feed and Diaper sheets, showing how long since each.   refined-by: Widgets
     15. A running sleep shows in a silent notification that ends it from the lock screen and then lets its end be moved; a feed or diaper that ends a sleep says so; and what comes next shows as notifications the parent can turn off.   refined-by: Notifications
   entry     Sleep
-  children  Sleep, Feeds, Diapers, ForgotToLog, HomeStatus, HistoryScreen, StatisticsScreen, Watch, FirstRun, ReviewPrompt, Settings, Babies, Account, Widgets, Notifications, Timing, LiveHarness
+  children  Sleep, Feeds, Diapers, ForgotToLog, HomeStatus, HistoryScreen, StatisticsScreen, Watch, FirstRun, ReviewPrompt, Settings, Babies, Account, Widgets, Notifications, Timing
   sources
     README.md, "Pooparazzi", "Sleep" and "Watch"
     docs/design/DESIGN_SPEC.md §1, the core requirement in the owner's words: "register start and stop actions for

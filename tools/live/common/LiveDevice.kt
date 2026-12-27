@@ -69,6 +69,9 @@ abstract class LiveDevice {
     /** A `reset …` from the window: what the next install is to be. */
     protected abstract fun reset(command: String)
 
+    /** `time …`: a fresh install whose clock starts at that time; false where the device's clock isn't its own. */
+    protected open fun startAt(time: String): Boolean = false
+
     /** After each command. */
     protected open fun afterAct() = Unit
 
@@ -109,6 +112,15 @@ abstract class LiveDevice {
                     println("live: a fresh install after $frames frames")
                     return
                 }
+                if (words[0] == "time") {
+                    // `time 2026-12-24 02:46` (ail's run.app.clock.set): a fresh install whose clock starts then, as
+                    // the Logs box's `at` does. Only a device whose clock is its own takes it (the watch's follows).
+                    if (!startAt(command.substringAfter(" ", "").trim())) { System.err.println("live: unknown command $command"); continue }
+                    System.clearProperty("live.clock")
+                    heldAt = null
+                    println("live: a fresh install at ${command.substringAfter(" ")} after $frames frames")
+                    return
+                }
                 if (words[0] == "clock") {
                     val held = stepMillis() != null
                     System.setProperty("live.clock", words.getOrNull(1)?.toLongOrNull()?.toString() ?: "real")
@@ -134,6 +146,8 @@ abstract class LiveDevice {
                         ?.let { m -> (m.groupValues[1].ifEmpty { "0" }.toLong() * 60 + m.groupValues[2].ifEmpty { "0" }.toLong()) }
                     if (minutes == null || minutes <= 0 || minutes > 48 * 60) { System.err.println("live: unknown command $command"); continue }
                     runCatching { pass(minutes * 60_000) }.onFailure { problem(command, it) }
+                    // Said once the time has gone by, for what waits on it (scripts/ail/clock.sh).
+                    File(dir, "passed").writeText("$minutes\n")
                     acted = true
                     continue
                 }

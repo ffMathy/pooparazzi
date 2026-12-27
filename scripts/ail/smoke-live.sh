@@ -1,59 +1,42 @@
 #!/usr/bin/env bash
-# The live harness's smoke test (ail/live-harness: LiveHarness): drives the live phone and watch
+# The live harness's smoke test, ail's run.app.smoke (ail.config.json): drives the live phone and watch
 # (scripts/ail/run-live.sh) over their sockets, with no agent, and checks what their screen readers list
 # (spoken.txt). It proves in a few minutes what the agents' checks take for granted: a fresh install, `at` and the
-# logs at New, `pass` (+5 min, +1 h), the step clock, Home with its widgets following the clock, Mail, the
-# notification prompt and the shade, and the watch joined to the phone with its clock following the phone's.
-# scripts/ail/ci-build.sh runs it before any agent does: a harness that fails it would fail their checks too.
+# logs at New, ail's clock (scripts/ail/clock.sh: passing time, setting it), the step clock, Home with its widgets
+# following the clock, Mail, the notification prompt and the shade, and the watch joined to the phone with its clock
+# following the phone's. ail runs it before any agent performs, and alone when only the harness changed.
 #
-# It also checks that every file of the harness is named under LiveHarness's sources: a file no node names reaches
-# every node, and a change to it would send every check back to owed.
-#
-# SMOKE_DIR keeps the run's files (default: a new temporary folder); SMOKE_PORT is the phone's port (default 47931).
+# SMOKE_ATTACH=1 checks the phone ail already started (LIVE_DIR, LIVE_PORT; on the emulators there is nothing to
+# check). Else it starts its own: SMOKE_DIR keeps the run's files (default: a new temporary folder), SMOKE_PORT is
+# the phone's port (default 47931).
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 
-# 1. Every harness file is LiveHarness's own.
-python3 - <<'EOF'
-import os, re, subprocess, sys
-spec = open("ail/live-harness/live-harness.ail.md").read()
-lines = spec.split("  sources\n", 1)[1].split("```", 1)[0].splitlines()
-named = set()
-for line in lines:
-    folder = None
-    for token in re.findall(r"[\w.\-/]+\.[A-Za-z0-9]+", line):
-        if "/" in token:
-            folder = os.path.dirname(token)
-            named.add(os.path.normpath(token))
-        elif folder:
-            named.add(os.path.normpath(os.path.join(folder, token)))
-files = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "tools/live", "scripts/ail"],
-                       capture_output=True, text=True, check=True).stdout.split()
-files.append("ail.config.json")
-missing = sorted(f for f in files if f not in named and os.path.exists(f))
-if missing:
-    sys.exit("✗ not named under LiveHarness's sources (ail/live-harness/live-harness.ail.md), so a change to it "
-             "would send every check back to owed:\n  " + "\n  ".join(missing))
-print(f"✓ the harness's {len(files)} files are LiveHarness's own")
-EOF
-
-# 2. The window works.
 LIVE="${SMOKE_DIR:-$(mktemp -d)}"
 PORT="${SMOKE_PORT:-47931}"
-mkdir -p "$LIVE"
-xvfb=
-if [[ -z "${DISPLAY:-}" ]]; then
-  for n in $(seq 90 199); do [[ -e /tmp/.X11-unix/X$n || -e /tmp/.X$n-lock ]] || { export DISPLAY=":$n"; break; }; done
-  [[ -n "${DISPLAY:-}" ]] || { echo "✗ no free X display from :90 to :199"; exit 1; }
-  command -v Xvfb >/dev/null || { echo "✗ no DISPLAY, and no Xvfb to make one (apt-get install xvfb)"; exit 1; }
-  Xvfb "$DISPLAY" -screen 0 1024x768x24 >/dev/null 2>&1 & xvfb=$!
-  sleep 1
+xvfb= live=
+if [[ "${SMOKE_ATTACH:-0}" == 1 ]]; then
+  # ail's smoke check (run.app.smoke): the phone ail started for its agents, as run-live.sh left it.
+  LIVE="${LIVE_DIR:-$PWD/.ail/live}"
+  PORT="${LIVE_PORT:-47811}"
+  if [[ ! -f "$LIVE/ready" ]]; then
+    [[ -f .ail/app/ready ]] && { echo "✓ the app runs on the Android emulators (scripts/ail/run-app.sh), not the live harness: nothing to check"; exit 0; }
+    echo "✗ the live phone is not running (no $LIVE/ready)"; exit 1
+  fi
+else
+  mkdir -p "$LIVE"
+  if [[ -z "${DISPLAY:-}" ]]; then
+    for n in $(seq 90 199); do [[ -e /tmp/.X11-unix/X$n || -e /tmp/.X$n-lock ]] || { export DISPLAY=":$n"; break; }; done
+    [[ -n "${DISPLAY:-}" ]] || { echo "✗ no free X display from :90 to :199"; exit 1; }
+    command -v Xvfb >/dev/null || { echo "✗ no DISPLAY, and no Xvfb to make one (apt-get install xvfb)"; exit 1; }
+    Xvfb "$DISPLAY" -screen 0 1024x768x24 >/dev/null 2>&1 & xvfb=$!
+    sleep 1
+  fi
+  # Without the backup's emulators: nothing here uses them.
+  LIVE_DIR="$LIVE" LIVE_PORT="$PORT" LIVE_FIREBASE=0 scripts/ail/run-live.sh > "$LIVE/run.log" 2>&1 & live=$!
 fi
-# Without the backup's emulators: nothing here uses them.
-LIVE_DIR="$LIVE" LIVE_PORT="$PORT" LIVE_FIREBASE=0 scripts/ail/run-live.sh > "$LIVE/run.log" 2>&1 & live=$!
 finish() {
-  kill "$live" 2>/dev/null || true
-  wait "$live" 2>/dev/null || true
+  [[ -n "$live" ]] && { kill "$live" 2>/dev/null || true; wait "$live" 2>/dev/null || true; }
   [[ -n "$xvfb" ]] && kill "$xvfb" 2>/dev/null || true
 }
 trap finish EXIT
@@ -66,6 +49,8 @@ fail() {
   echo; echo "--- problems.txt:"; tail -40 "$LIVE/problems.txt" 2>/dev/null || true
   exit 1
 }
+# clock set|pass …: ail's clock (run.app.clock), on this phone.
+clock() { LIVE_DIR="$LIVE" LIVE_PORT="$PORT" scripts/ail/clock.sh "$@" >/dev/null || fail "scripts/ail/clock.sh $* failed"; }
 # send COMMAND…: one line each to the phone's socket.
 send() { exec 3<>"/dev/tcp/127.0.0.1/$PORT"; printf '%s\n' "$@" >&3; exec 3>&-; }
 # expect FILE TEXT [SECONDS]: waits until FILE (in the run's folder) holds TEXT, a fixed string.
@@ -78,7 +63,7 @@ expect() {
   echo "✓ $1: $text"
 }
 
-for _ in $(seq 1 180); do [[ -f "$LIVE/ready" ]] && break; kill -0 "$live" 2>/dev/null || fail "the live phone ended before it was ready (run.log: $(tail -5 "$LIVE/run.log"))"; sleep 5; done
+for _ in $(seq 1 180); do [[ -f "$LIVE/ready" ]] && break; [[ -z "$live" ]] || kill -0 "$live" 2>/dev/null || fail "the live phone ended before it was ready (run.log: $(tail -5 "$LIVE/run.log"))"; sleep 5; done
 [[ -f "$LIVE/ready" ]] || fail "the live phone was not ready in 15 minutes"
 expect spoken.txt "Your baby" 120
 
@@ -99,10 +84,10 @@ minutes=$(grep -oE "Last feed, 3 hours( [0-9]+ minutes?)? ago" "$LIVE/spoken.txt
 ago() { local m=$(( $2 + minutes )); echo "$1 hours$( ((m == 1)) && echo " 1 minute" || { ((m > 1)) && echo " $m minutes"; } ) ago"; }
 expect spoken.txt "Last feed, $(ago 3 0), at 11:46 PM"
 
-# An hour, then five minutes, go by at once.
-send "pass 1h"
+# An hour, then five minutes, go by at once, as ail's clock lets them.
+clock pass 60
 expect spoken.txt "Last feed, $(ago 4 0), at 11:46 PM"
-send "pass 5m"
+clock pass 5
 expect spoken.txt "Last feed, $(ago 4 5)"
 
 # The watch, joined to the phone, follows its clock (on real time, so a minute may have gone by on it since).
@@ -139,5 +124,9 @@ expect watch/spoken.txt "Asleep" 90
 # Back on real time.
 send "clock real"
 expect status.txt "en-US real"
+
+# ail's clock sets the time: a fresh install whose clock starts then.
+clock set 2026-12-24 02:46
+expect installed "2026-12-24 02:46"
 
 echo "✓ the live harness works"

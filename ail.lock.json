@@ -140,7 +140,7 @@
       ]
     },
     "ClockMinutes": {
-      "key": "b38faa85addddadff7643e0cc004da524bc4775a667e1f4dd929fe4c64072e3f"
+      "key": "7e84c130f1fa7bf0d40b9301018fe026789ca420a417fb369cc2d8aed3002935"
     },
     "CoverWidget": {
       "key": "1f5136bc37b7529d5e7b2c7a449c3b4a7793b82ea238b5cb6ee00bd4d02de3a5",
@@ -186,7 +186,7 @@
       ]
     },
     "DurationText": {
-      "key": "585826d780f7927854fcf65ce690f514a2b8f99ec91584ce8b1bac8af07a0387"
+      "key": "17eec735411be7e06734b8581c2ea2af48321a5d7ee9b55a5d087a9fd718f76e"
     },
     "EditDiaper": {
       "key": "93bb8d311ff9d8924e2b7116809382767fa5de35149e688e511da814c4d716e3",
@@ -216,7 +216,7 @@
       ]
     },
     "EstimateLeft": {
-      "key": "eee7fbb3bbcdd11d5f1e69e6390c963bb4a3da1fd134b15e42a47d1e72fce491"
+      "key": "391694f8d621519a28652b9d5ffede68b0b72931c63b3005a3152a243669be9d"
     },
     "Family": {
       "key": "01f32fd50852fa4b32f22e88703eed8ac6b6b9afdfbb99582ec7adf4e31684a0",
@@ -353,9 +353,6 @@
         "Home rests a moment after a feed is logged"
       ]
     },
-    "LiveHarness": {
-      "key": "55b3d1e720adc571ee1607e4fa3692b2fae7e0c21db8a20948265e9dc752c7a3"
-    },
     "LogWidget": {
       "key": "d8a2a9b26ca42c8a8d071f1fdd9432e830eeff351f7af964d44cf5f047a97448",
       "tests": [
@@ -383,7 +380,7 @@
       ]
     },
     "Pooparazzi": {
-      "key": "e0e11d0e834d6fb471e58d7ec1ebd9e2db36916d814a9600c3c88c01b6b6eb53"
+      "key": "d619e929a771b2ea66f4f69deb0d90119fefe968a8a29eb39ed34f70cb3301e8"
     },
     "PoopDetails": {
       "key": "0297441c18c2d98da84734d64597ab468bfc20ee2926d11d633060e1aa656c68",
@@ -428,7 +425,7 @@
       ]
     },
     "ReviewDue": {
-      "key": "a8fac5936b762fe5817fbad878aaa1a81596d118ce0e4c4e677f76e790bcf160"
+      "key": "f3aa3ffa394d95b4aa6084580017dbeee964188b40a3a0a8479f687a103ab06a"
     },
     "ReviewPrompt": {
       "key": "8a54a29631187f7f69cac4ffe3d5cbb1facf088f72827b6c71d78a4c01e95a80",
@@ -485,7 +482,7 @@
       ]
     },
     "SleepEnding": {
-      "key": "4a259a7acf8667623c9fdf2aa6d7a30aad849dab60abc3958bdba4dd249a80f6"
+      "key": "e493a5cee9025dfb699bb3a09c10cc3930690383c661be2fe9ceadc984a17f8c"
     },
     "SleepNotification": {
       "key": "23ac34fbcb53684ad04e2b1636927dc870019c8e3ff5f636ca827b77f57c90f0",
@@ -537,10 +534,10 @@
       ]
     },
     "TimeShift": {
-      "key": "8d6581bd37c9b498da5bab15e9a49f13fe27a6f378a21e57e89827f8dc703253"
+      "key": "cc962595ca50ecbef8554d8530a67d757cfc0e9bd7f1ef14cbbb9a9649d2d6bb"
     },
     "Timing": {
-      "key": "1b2cb4dce8d22b59d4e0ddc2cacc35867bc356bb1e74014e261b895373e62447"
+      "key": "b6a64c1f259f4b4a53320c9da614f59fdbb0bba3b1aeca953e7b9cc7eb814863"
     },
     "TodayGrid": {
       "key": "8ed6b30247341d6ef4b7be904e523f10ab9108c59375fcdbf94a75da05334724",
@@ -759,5 +756,8 @@
         "going back skips your baby"
       ]
     }
+  },
+  "harness": {
+    "app": "da5a638a81505a1bc69a254d7b51fd23231af4ea2bfa21db5c7a7df38d229f04"
   }
 }
