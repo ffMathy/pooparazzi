@@ -159,7 +159,7 @@
       ]
     },
     "DeleteEntry": {
-      "key": "33c01bb1ca68d4136cbb96bce0a2c795b5ef09722c8183a1d3d92fdcc08a0b3c",
+      "key": "9abd860816ef4010093e411918b3d90d6046530b583b11efac5add8ad66033c9",
       "tests": [
         "deleting from History, and Undo",
         "deleting from Home, and Undo",
@@ -189,7 +189,7 @@
       "key": "17eec735411be7e06734b8581c2ea2af48321a5d7ee9b55a5d087a9fd718f76e"
     },
     "EditDiaper": {
-      "key": "93bb8d311ff9d8924e2b7116809382767fa5de35149e688e511da814c4d716e3",
+      "key": "512153892b487995de2ab75762c352ba02e45471917e3fa5ed597697b0e1c979",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -514,7 +514,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "3cea38ece68b959af377502a5411b13d6e3b86a975f1155dca76ba1649b726b5",
+      "key": "a88275cba4ab86d655b8cd20896eb283b3bd25f3e2ea9c279025f205f97ba9aa",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",
