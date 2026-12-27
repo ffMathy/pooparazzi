@@ -365,7 +365,7 @@
       ]
     },
     "Notifications": {
-      "key": "4bab08c98b7f9059ecf768227f3b7d15eb5ec3796cfb5d674ad05b6246d7b0f4",
+      "key": "18f73fe9d29ec9e70259e69131e090ae86cd06d3bfd1136b1e7cf4465461fea6",
       "tests": [
         "the first sleep asks for notifications",
         "notifications not allowed show nothing",
@@ -485,7 +485,7 @@
       "key": "e493a5cee9025dfb699bb3a09c10cc3930690383c661be2fe9ceadc984a17f8c"
     },
     "SleepNotification": {
-      "key": "23ac34fbcb53684ad04e2b1636927dc870019c8e3ff5f636ca827b77f57c90f0",
+      "key": "b7fcf3930e535f8add7bff19ee19abefa0185a4592ddcac84d884c92f6e708c6",
       "tests": [
         "the notification of a running sleep",
         "the last feed shows in the expanded notification",
@@ -738,7 +738,7 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "3233ff06c8d297bc8d1832d37eb3bd5ff08e25173cd2582c3b744379f5fb55ed",
+      "key": "0047f96b25059f69314f838c6171c84b1302a58ed36b0f20e2c6acdbcd8e7e63",
       "tests": [
         "the woke-up notification",
         "an Earlier offset moves the wake-up",
