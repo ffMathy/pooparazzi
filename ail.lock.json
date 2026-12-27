@@ -461,7 +461,7 @@
       "key": "4a259a7acf8667623c9fdf2aa6d7a30aad849dab60abc3958bdba4dd249a80f6"
     },
     "SleepNotification": {
-      "key": "555f4b7d540139156ff4580a6fee42c3134e18dcc99cfc3e2f75b76cf567c878",
+      "key": "23ac34fbcb53684ad04e2b1636927dc870019c8e3ff5f636ca827b77f57c90f0",
       "tests": [
         "the notification of a running sleep",
         "the last feed shows in the expanded notification",
@@ -706,7 +706,7 @@
       ]
     },
     "WokenByLog": {
-      "key": "240edc1c9e2720fb25b66774f02c08f88bb04a879ca331677ddced7a0804cb94",
+      "key": "c937c8c815a67cbcf08ffbbf944f7b314d2218f734ed442a606152e78407a08a",
       "tests": [
         "a diaper ends the sleep",
         "a feed ends the sleep",
@@ -714,7 +714,7 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "deea7459dcfeadddb03b6afc18caf7ed65866fd17a3c4df0eaacc41a0d1a1201",
+      "key": "3233ff06c8d297bc8d1832d37eb3bd5ff08e25173cd2582c3b744379f5fb55ed",
       "tests": [
         "the woke-up notification",
         "an Earlier offset moves the wake-up",
