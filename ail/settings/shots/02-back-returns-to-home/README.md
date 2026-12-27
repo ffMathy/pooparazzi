@@ -1,6 +1,6 @@
 # Settings · back returns to home
 
-✅ **Holds.** With Settings fully open from Home, one tap on its Back arrow brought Home back: the screen shows "Baby" with the History, Statistics and Settings buttons, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings remains, and the screen reader list reads Home's items.
+✅ **Holds.** With Settings opened from Home, one tap on the Back arrow returned to Home: it shows "Baby" with the History, Statistics and Settings buttons, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. Nothing of Settings remains on screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then Home shows again
 
 **Test data**
 
-- a new US install with the first run skipped and nothing logged
+- a fresh US install with its first run skipped: default baby "Baby", nothing logged
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,12 +33,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click at 288,23<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
 
-5. after: click at 289,26<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,26">
+5. after: click at 289,27<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
-
-**The screen it ended on**, after: click at 26,26
+**The screen it ended on**, after: click at 26,27
 
 <img src="final.png" width="512" alt="back returns to home: the final screen">

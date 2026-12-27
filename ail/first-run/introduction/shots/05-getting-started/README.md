@@ -1,6 +1,6 @@
 # Introduction · getting started
 
-✅ **Holds.** After tapping "Get started" on the first run's last introduction page (Page 6 of 6), Home shows: "Baby" at the top with History, Statistics and Settings, "Last fed" with "No feeds yet", the Today summary, and the Feed, Diaper and Start sleep buttons. The introduction is gone.
+✅ **Holds.** On the first run's introduction, on its last page (reached with five taps on Next), one tap on "Get started" closed the introduction and Home shows: "Last fed" with "No feeds yet", the Today row (0 feeds, 0 pee, 0 poop, &lt;1m sleep), and the Feed, Diaper and Start sleep buttons.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ Then Home shows
 
 **Test data**
 
-- a fresh US install with no logs, Your baby skipped, and the introduction stepped with Next to its last page
+- a fresh US install of the app, with Your baby skipped and nothing logged
 
 **Steps** (8)
 
