@@ -57,7 +57,10 @@ jobs:
 
       # The live phone and watch the AIL agents work in (ail/live-harness), driven with no agent, on a virtual display.
       - name: Live harness smoke test
-        run: SMOKE_DIR="$RUNNER_TEMP/smoke" scripts/ail/smoke-live.sh
+        run: |
+          # The window needs an X server; xdotool lets run-live.sh see it on screen.
+          command -v Xvfb >/dev/null && command -v xdotool >/dev/null || { sudo apt-get update -q && sudo apt-get install -yq xvfb xdotool; }
+          SMOKE_DIR="$RUNNER_TEMP/smoke" scripts/ail/smoke-live.sh
 
       - name: Upload test reports
         if: failure()

@@ -43,7 +43,9 @@ PORT="${SMOKE_PORT:-47931}"
 mkdir -p "$LIVE"
 xvfb=
 if [[ -z "${DISPLAY:-}" ]]; then
-  for n in $(seq 90 99); do [[ -e /tmp/.X11-unix/X$n ]] || { export DISPLAY=":$n"; break; }; done
+  for n in $(seq 90 199); do [[ -e /tmp/.X11-unix/X$n || -e /tmp/.X$n-lock ]] || { export DISPLAY=":$n"; break; }; done
+  [[ -n "${DISPLAY:-}" ]] || { echo "✗ no free X display from :90 to :199"; exit 1; }
+  command -v Xvfb >/dev/null || { echo "✗ no DISPLAY, and no Xvfb to make one (apt-get install xvfb)"; exit 1; }
   Xvfb "$DISPLAY" -screen 0 1024x768x24 >/dev/null 2>&1 & xvfb=$!
   sleep 1
 fi
