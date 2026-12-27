@@ -83,7 +83,7 @@
       ]
     },
     "AddPastEntry": {
-      "key": "f4fb433261d9fa29956f4c9173db0f87aa0c993180ea36467637535210165b57",
+      "key": "b1819e95afe129874b6f270a0c8791d0f9b8dad914e7d761a12f4160b45f62b3",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
@@ -197,7 +197,7 @@
       ]
     },
     "EditFeed": {
-      "key": "e304c030c7c2776eb20ddc078cdc7dbb0310def2552bdcd8fa16689d98670f30",
+      "key": "f247d50a8dbb914f057a20f5ca7b60a0640d0c06e9e4f0772a241706d28c6efc",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -206,7 +206,7 @@
       ]
     },
     "EditSheet": {
-      "key": "506f5374ebfe16443681eee12d602b45abe126f46244aac1f683ba6d0786601f",
+      "key": "521638b9c511e10587d8f900d2457cb8307f7191e3a6a494a3f16cec3ec82f9a",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
