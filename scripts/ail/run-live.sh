@@ -8,7 +8,7 @@
 # watch is joined to it (tools/live/watch/LiveWatch.kt: the watch app, its face with the app's complications, its
 # tile), the two sharing a Data Layer in .ail/live/link (tools/live/common/LinkedDataLayer.kt) as Play services
 # joins them: the window's Watch button shows it.
-# LIVE_WATCH=0 leaves the watch out.
+# LIVE_WATCH=0 leaves the watch out; LIVE_FIREBASE=0 leaves the Firebase emulators off (no "+ backup").
 #
 # .ail/live/ready says the window shows the app; this then stays up until ail stops it, which closes the app.
 set -euo pipefail
@@ -30,7 +30,7 @@ fi
 
 phone= viewer= firebase=
 # The Firebase emulators, for the window's "+ backup": started here unless they already run.
-if ! curl -s -o /dev/null --max-time 2 http://127.0.0.1:9099/ && command -v bun >/dev/null; then
+if [[ "${LIVE_FIREBASE:-1}" != 0 ]] && ! curl -s -o /dev/null --max-time 2 http://127.0.0.1:9099/ && command -v bun >/dev/null; then
   setsid scripts/ail/firebase-emulators.sh > "$LIVE/firebase.log" 2>&1 &
   firebase=$!
 fi
@@ -73,11 +73,12 @@ java scripts/ail/live/Viewer.java "$LIVE" "$PORT" "${watch_args[@]}" > "$LIVE/vi
 viewer=$!
 for _ in $(seq 1 60); do
   # Ready once the window is there and has drawn the phone: a window that is only mapped is still black.
-  if [[ -f "$LIVE/painted" ]] && command -v xdotool >/dev/null && xdotool search --name "Pooparazzi phone" >/dev/null 2>&1; then
+  # Without xdotool, the window's own "painted" mark is all there is to go by.
+  if [[ -f "$LIVE/painted" ]] && { ! command -v xdotool >/dev/null || xdotool search --name "Pooparazzi phone" >/dev/null 2>&1; }; then
     touch "$LIVE/ready"; break
   fi
   kill -0 "$viewer" 2>/dev/null || { cat "$LIVE/viewer.log" >&2; exit 1; }
   sleep 1
 done
-[[ -f "$LIVE/ready" ]] || { cat "$LIVE/viewer.log" >&2; exit 1; }
+[[ -f "$LIVE/ready" ]] || { echo "the window did not show the phone within a minute (painted: $([[ -f "$LIVE/painted" ]] && echo yes || echo no))" >&2; cat "$LIVE/viewer.log" >&2; exit 1; }
 wait "$phone"

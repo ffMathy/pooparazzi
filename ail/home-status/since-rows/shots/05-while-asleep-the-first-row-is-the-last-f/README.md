@@ -1,6 +1,6 @@
 # SinceRows · while asleep the first row is the last feed
 
-✅ **Holds.** With the sleep running, the first row read "Last fed" over "15m · 10:02 PM" right after the sleep started, then "16m · 10:02 PM" once the minute turned. Tapping it opened "Edit feed" (Today · Sat 26 Dec) with the time 10:02 PM, the feed's time.
+✅ **Holds.** With the sleep started at 5:47 PM, the first row read "Last fed" over "15m · 5:32 PM", then "16m · 5:32 PM" after 1 minute passed. Tapping it opened "Edit feed" (Today · Sun 27 Dec) with Time 5:32 PM, the feed's time.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And tapping it opens "Edit feed" at the feed's time
 **Test data**
 
 - typed “feed 15m”
-- a feed with just the time, logged 15 minutes ago (Sat 26 Dec 10:02 PM) through the Logs box 'feed 15m' and New: US
-- a running sleep started at 10:17 PM with the app's sleep button
+- a feed with just the time, logged 15 minutes ago (Sun 27 Dec 5:32 PM, now 5:47 PM), through the Logs box at a new install
+- a sleep started now (5:47 PM) with Start sleep on Home, still running
 
 **Steps** (17)
 
@@ -26,54 +26,54 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed 15m” at 600,489<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 600,489">
+2. after: type “feed 15m” at 630,451<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed 15m” at 630,451">
 
-3. after: click at 956,498<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 956,498">
+3. after: click at 956,453<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,453">
 
-4. after: type “feed 15m” at 600,489<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 600,489">
+4. after: type “feed 15m” at 630,451<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “feed 15m” at 630,451">
 
-5. 👁 watched, 3.2 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.2 s after click at 359,712">
+5. after: click at 357,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 357,712">
 
-6. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 6.1 s after click at 359,712">
+6. after: click at 160,641<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 160,641">
 
-7. 👁 watched, click at 159,641<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, click at 159,641">
+7. after: click at 159,378<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,378">
 
-8. 👁 watched, 1.1 s after click at 159,641<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click at 159,641">
+8. after: click at 234,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 234,647">
 
-9. 👁 watched, 2.1 s after click at 159,641<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click at 159,641">
+9. after: let 1 min pass<br>
+   <img src="step-09.png" width="512" alt="step 9: after: let 1 min pass">
 
-10. 👁 watched, click at 159,378<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click at 159,378">
+10. after: click at 680,712<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 680,712">
 
-11. 👁 watched, 1.1 s after click at 159,378<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click at 159,378">
+11. after: click at 357,712<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 357,712">
 
-12. 👁 watched, click at 233,647<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click at 233,647">
+12. after: click at 680,712<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click at 680,712">
 
-13. 👁 watched, 1.1 s after click at 233,647<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click at 233,647">
+13. after: click at 784,712<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click at 784,712">
 
-14. 👁 watched, wait 1 s<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, wait 1 s">
+14. after: click at 784,712<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click at 784,712">
 
-15. 👁 watched, click at 159,311<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, click at 159,311">
+15. after: click at 784,712<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click at 784,712">
 
-16. 👁 watched, 1.1 s after click at 159,311<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click at 159,311">
+16. after: click at 784,712<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click at 784,712">
 
-17. 👁 watched, 2.1 s after click at 159,311<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.1 s after click at 159,311">
+17. after: let 1 min pass<br>
+   <img src="step-17.png" width="512" alt="step 17: after: let 1 min pass">
 
-**The screen it ended on**, after: click at 359,712
+**The screen it ended on**, after: click at 784,712
 
 <img src="final.png" width="512" alt="while asleep the first row is the last feed: the final screen">

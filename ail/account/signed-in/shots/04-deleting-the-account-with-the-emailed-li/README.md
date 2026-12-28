@@ -1,6 +1,6 @@
 # SignedIn · deleting the account with the emailed link
 
-✅ **Holds.** After "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account." with Cancel and "Send again". After opening the link from Mail on this phone, the Backend view showed "Authentication › Users: No users.", and the Account screen is signed out, with the empty Email field and "Email me a sign-in link".
+✅ **Holds.** After one tap on "Email me a link" the confirmation read "Check your email. Tapping the link in it on this phone deletes your account.", with Cancel and "Send again". Opening the link from the phone's Mail app left the Account screen signed out, with the Email field and "Email me a sign-in link" (seen in an earlier step). The Backend app now shows "No users." under Authentication, so the account is deleted. For the reviewer: Firestore still lists one document, families/kk33pBlrjX6-18qrFjCa, with only createdBy and createdAt. The scenario doesn't mention it and I didn't establish whether it belonged to this account, but the spec's how says what the backend holds for the account must go with it, so it is worth checking.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ Then the account is deleted from the backend, and the Account screen is signed o
 
 **Test data**
 
-- an account signed in by email as parent@example.com on the local Firebase emulators, deleted by the scenario
-- a deletion email for parent@example.com, its link opened from the phone's Mail
+- an account signed in by email as parent@example.com, on the build with a backup (Firebase emulators)
+- the account-deletion email sent by "Email me a link", its link opened from the phone's Mail app
 
-**Steps** (9)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,24 +33,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click at 231,493<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 231,493">
 
-4. after: click at 161,712<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 161,712">
+4. after: click at 160,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 160,712">
 
-5. after: click at 136,390<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 136,390">
+5. after: click at 135,390<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 135,390">
 
 6. after: click at 159,118<br>
    <img src="step-06.png" width="512" alt="step 6: after: click at 159,118">
 
-7. after: click at 161,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 161,712">
+7. after: click at 160,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 160,712">
 
-8. after: click at 194,390<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 194,390">
-
-9. after: click at 53,712<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 53,712">
-
-**The screen it ended on**, after: click at 72,390
+**The screen it ended on**, after: click at 194,390
 
 <img src="final.png" width="512" alt="deleting the account with the emailed link: the final screen">

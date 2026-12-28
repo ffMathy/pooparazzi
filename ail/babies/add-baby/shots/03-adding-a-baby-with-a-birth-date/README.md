@@ -1,6 +1,6 @@
 # AddBaby · adding a baby with a birth date
 
-✅ **Holds.** After tapping Add birth date, picking today (Dec 27, 2026), OK and Add, Settings shows the new baby's Name field below Noa and Ida, and its pill reads "Born Dec 27, 2026", which is today's date.
+✅ **Holds.** After tapping "Add birth date", picking today (Dec 27, 2026), OK and then Add, Settings shows a new third baby whose pill reads "Born Dec 27, 2026", which is "Born" and today's date. Noa and Ida still show "Add birth date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the new baby's pill in Settings reads "Born" and today's date
 
 **Test data**
 
-- Babies Noa and Ida, already in Settings from an earlier scenario
-- a third, unnamed baby added with today's birth date, Dec 27, 2026
+- Two babies already in Settings from earlier scenarios: Noa and Ida, neither with a birth date
+- A third, unnamed baby added with birth date Dec 27, 2026 (today)
 
 **Steps** (6)
 
@@ -28,8 +28,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 289,27<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 289,27">
 
-3. after: click at 80,424<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 80,424">
+3. after: click at 73,424<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 73,424">
 
 4. after: click at 87,139<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 87,139">

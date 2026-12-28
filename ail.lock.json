@@ -19,6 +19,24 @@
       "intent": "2bc357b287c64704e93a5e0aab6ed39844cb8e7276898718a761bf34816d941c",
       "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
     },
+    "EstimateLeft": {
+      "hash": "7c39964bfe551ea437f4cecf3fd0be4c63c57b4bb33ecd94ffc885b321c3b8de",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/timing/estimate-left/EstimateLeft.kt": "66e188fecb2ef791703f219d7b6cad85e0d06afb1e8a7fdab24bf25e5fee00c5"
+      },
+      "by": "claude-code",
+      "intent": "12f74f1ab971a1b14a81d730f7820df0462488a96973ddff056a5437c95f9339",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
+    "ReviewDue": {
+      "hash": "c118b89168cab54e7c01f7227a12c2a9cae3796dc2b0625f7c99f0a0215aa6be",
+      "files": {
+        "core/src/main/kotlin/com/ffmathy/pooparazzi/core/ail/review-prompt/review-due/ReviewDue.kt": "8aa9ff00708f0f613b81a4b2fc68202fe5b95b29ddbf4a84c7ca3d6df1d56d7b"
+      },
+      "by": "claude-code",
+      "intent": "b91d942be34982ee309a90cfa0e9ae77bef9ce18ab382bfe333161361f684a6f",
+      "conventions": "f4a97435930eb4439446b06cb1abc4ca10494c1266d26b1c1ab69e22c297e10d"
+    },
     "SleepEnding": {
       "hash": "2f24b41c7a974bd1e843ba0edbe96931a46fb8f249c869fe2ca9429e8aebbb2a",
       "files": {
@@ -41,20 +59,20 @@
   "glue": {},
   "checked": {
     "About": {
-      "key": "afaca4b2184edd1b429fa58900af1c41ca7df64efaf6b323a95cb13039982eb7",
+      "key": "6a786995bda11a75d3c75cff635ac8933fb591603079c6e751497a4c7c23fc11",
       "tests": [
         "what about offers",
         "the font licences"
       ]
     },
     "Account": {
-      "key": "72b995fca000350dfdf5067e9029116ac201ea582fe08e7e566088e202a50a17",
+      "key": "df29531a0370bcc3bac8687482e54c9a57c28b53a7b95fa4c544c0fa2f2c501c",
       "tests": [
         "a build without a backup"
       ]
     },
     "AddBaby": {
-      "key": "43ef3f477387c82b359a71e040fb3cbe1eed1f1febe9a9bb7da02ea73983278e",
+      "key": "c49f6c1acb7af3ed301b792f68094e576bf623cd82fa4125fe2576a08a853b69",
       "tests": [
         "what add a baby asks",
         "adding a second baby",
@@ -65,7 +83,7 @@
       ]
     },
     "AddPastEntry": {
-      "key": "f4fb433261d9fa29956f4c9173db0f87aa0c993180ea36467637535210165b57",
+      "key": "b1819e95afe129874b6f270a0c8791d0f9b8dad914e7d761a12f4160b45f62b3",
       "tests": [
         "Add entry opens a feed 15 minutes ago",
         "a past sleep starts as the last 15 minutes",
@@ -77,7 +95,7 @@
       ]
     },
     "Appearance": {
-      "key": "f809c7fef423e707c00b5045b59bf020dfae14f8f0e51dfde1033b153e9c97cc",
+      "key": "76822f122d7fcd5e94524c22cb52e3cee78c75422c294d5cea60bbc2a30f991a",
       "tests": [
         "a new install follows auto",
         "choosing night",
@@ -85,7 +103,7 @@
       ]
     },
     "Babies": {
-      "key": "7d0e8534821a37fe334aaf03a143aff9458e6418101406452a6b95f4a8fb7fbc",
+      "key": "5007eddca30de50589c3f09dd869c236c72e4c4ed1a85fe7e652bf2b1ab1052d",
       "tests": [
         "naming the baby in settings",
         "one baby has no remove button",
@@ -93,7 +111,7 @@
       ]
     },
     "BackupConsent": {
-      "key": "9b52143814966ffe96bd4ffd3f4d7e054d848e0f33f17f852e3692b9b38a4de7",
+      "key": "a775f0206703f56dea0d5208e94f88d39a03ad85f7153ba9afa04bcb18290063",
       "tests": [
         "the consent after signing in",
         "not now signs out",
@@ -101,7 +119,7 @@
       ]
     },
     "BottleFeed": {
-      "key": "ea6ee8906b222549b46b28e000d37db7443a1c0204d5b848879fd78aabd03dd4",
+      "key": "e27ac0c65c9ed4a47623d4141cb6aab0adb6cc4464b708769ce4309c78b37b71",
       "tests": [
         "the Bottle step",
         "picking the contents and the amount",
@@ -112,7 +130,7 @@
       ]
     },
     "BreastFeed": {
-      "key": "c65fbe04b4bb9bf07e312876f1d9ee33d3839cb5fb9a561265eac2fc6f103263",
+      "key": "60e63e80dcfa8cfa45ffacdcd9e49803ea3ec92fc2efbd6a128f7ad49a92b164",
       "tests": [
         "the Breast step",
         "ticking the sides in order",
@@ -122,17 +140,17 @@
       ]
     },
     "ClockMinutes": {
-      "key": "b38faa85addddadff7643e0cc004da524bc4775a667e1f4dd929fe4c64072e3f"
+      "key": "7e84c130f1fa7bf0d40b9301018fe026789ca420a417fb369cc2d8aed3002935"
     },
     "CoverWidget": {
-      "key": "1f5136bc37b7529d5e7b2c7a449c3b4a7793b82ea238b5cb6ee00bd4d02de3a5",
+      "key": "28091e50e1cf4999129a49ef76bd24e2ec32479a92be3ca9e5bad9103c7ea485",
       "tests": [
         "the cover widget shows the three buttons",
         "Start sleep on the cover widget logs at once"
       ]
     },
     "DanishPhone": {
-      "key": "fecdb19794dcc8d5fd0648036e8187365e5f1eb5c165e502a6f8efe57b60cfe1",
+      "key": "c5cb7aa50190620dcb7f857eb1de54688c6a8eb9c4486da0924c0e248ed8dc5d",
       "tests": [
         "your baby on a danish phone",
         "the introduction on a danish phone",
@@ -141,7 +159,7 @@
       ]
     },
     "DeleteEntry": {
-      "key": "33c01bb1ca68d4136cbb96bce0a2c795b5ef09722c8183a1d3d92fdcc08a0b3c",
+      "key": "9abd860816ef4010093e411918b3d90d6046530b583b11efac5add8ad66033c9",
       "tests": [
         "deleting from History, and Undo",
         "deleting from Home, and Undo",
@@ -149,7 +167,7 @@
       ]
     },
     "Diapers": {
-      "key": "c0e592746b7d4424c942429c75f9c0b3a8704bcd251b071a091d08f069bd3822",
+      "key": "db9d3ac48f5cb2a95df11692144498a27928c8b23255b4a494681a743f431942",
       "tests": [
         "opening the Diaper sheet",
         "saving a pee",
@@ -160,7 +178,7 @@
       ]
     },
     "DiaperWhileAsleep": {
-      "key": "e6ab6ffda77c0beb5a26096ccae16ab7ef6f76ea078c71a97462cd5ea6996160",
+      "key": "7264dd2f85f5cd07d83ffe973846e08a5cb9126325a4f343ba86b734d9c545b2",
       "tests": [
         "the Diaper sheet says the sleep will end",
         "saving the diaper ends the sleep",
@@ -168,10 +186,10 @@
       ]
     },
     "DurationText": {
-      "key": "585826d780f7927854fcf65ce690f514a2b8f99ec91584ce8b1bac8af07a0387"
+      "key": "17eec735411be7e06734b8581c2ea2af48321a5d7ee9b55a5d087a9fd718f76e"
     },
     "EditDiaper": {
-      "key": "93bb8d311ff9d8924e2b7116809382767fa5de35149e688e511da814c4d716e3",
+      "key": "512153892b487995de2ab75762c352ba02e45471917e3fa5ed597697b0e1c979",
       "tests": [
         "a pee diaper's sheet",
         "ticking Poop shows its colour and texture",
@@ -179,7 +197,7 @@
       ]
     },
     "EditFeed": {
-      "key": "e304c030c7c2776eb20ddc078cdc7dbb0310def2552bdcd8fa16689d98670f30",
+      "key": "f247d50a8dbb914f057a20f5ca7b60a0640d0c06e9e4f0772a241706d28c6efc",
       "tests": [
         "a bottle feed's sheet",
         "changing a feed's type to breast",
@@ -188,7 +206,7 @@
       ]
     },
     "EditSheet": {
-      "key": "506f5374ebfe16443681eee12d602b45abe126f46244aac1f683ba6d0786601f",
+      "key": "521638b9c511e10587d8f900d2457cb8307f7191e3a6a494a3f16cec3ec82f9a",
       "tests": [
         "a History row opens its entry",
         "a nudge shows what the time was",
@@ -197,8 +215,11 @@
         "Cancel keeps the entry as it was"
       ]
     },
+    "EstimateLeft": {
+      "key": "391694f8d621519a28652b9d5ffede68b0b72931c63b3005a3152a243669be9d"
+    },
     "Family": {
-      "key": "01f32fd50852fa4b32f22e88703eed8ac6b6b9afdfbb99582ec7adf4e31684a0",
+      "key": "c56a06f856a333a37a4026c803cbe5d88f6a08ac3b43c5f74c40fef9265c6180",
       "tests": [
         "a family of one",
         "inviting someone",
@@ -208,7 +229,7 @@
       ]
     },
     "Feeds": {
-      "key": "24302e1c06679b5958a8bfdc5d6431ab5cc0b2f438e56c2e1db619f472651861",
+      "key": "31c52e30d512333ee8070b8025a60af1685829daaf355dd07cf70059d451579d",
       "tests": [
         "opening the Feed sheet",
         "nudging the feed earlier",
@@ -217,7 +238,7 @@
       ]
     },
     "FeedWhileAsleep": {
-      "key": "057cbd8df3f5f73aac35edd066aa2726b15345881cebb2fadbe78bb13ca3427e",
+      "key": "4cf213696b5b2d66974a48bddb4ab2cd239fbdb2b569c7c2a0c82f3e9b87b98c",
       "tests": [
         "the sheet says the sleep will end",
         "a nudge to before the sleep began hides the note",
@@ -227,7 +248,7 @@
       ]
     },
     "FirstRun": {
-      "key": "b8289acfd6fdda27b2b20c37c882903ff11232f96c494e55775241108cbe6e5e",
+      "key": "9acc17609675197caf4f9e59e090cfde8a0199585652ce354aa564a6146f37b1",
       "tests": [
         "a new install starts with your baby",
         "deleting the last entry doesn't start over",
@@ -235,7 +256,7 @@
       ]
     },
     "ForecastLines": {
-      "key": "3e2c4d0564edce1cfeecd238a1ad838098667acf7fab9066024ff13eab3ed80b",
+      "key": "d732f0329a10bba26e5ff9178b892fa469d411ed2b137dbc94e7e180e95cbe78",
       "tests": [
         "no forecast without a week to go on",
         "Feed says when the next feed is expected",
@@ -246,7 +267,7 @@
       ]
     },
     "ForecastNotifications": {
-      "key": "f6aa8af4452af108b46dc477a2d0accbbeba33e861f4f0fc9b1c65d8abe6f5ab",
+      "key": "03b9da0e1219d974e6c51c8fbc237f7c3f9c8beeed60feace918349b43a1a795",
       "tests": [
         "the next feed in a notification",
         "the next feed soon",
@@ -257,7 +278,7 @@
       ]
     },
     "ForgotToLog": {
-      "key": "2e203beb3be358ecf76263cd752d3e0e942629e145cc214725e97759f57b30ed",
+      "key": "17c1f6a30e05e23eb1c07f3058fe984d9d6dfec555864362298ea025eceed0be",
       "tests": [
         "a forgotten feed is offered its expected time",
         "picking the expected time moves the feed there",
@@ -268,7 +289,7 @@
       ]
     },
     "HistoryScreen": {
-      "key": "4c17b523cfdc5f9d146ac0d48fd4bc65d559e42febb55ba45ba4ff3d1587c032",
+      "key": "f4d5cf2a86b07197bd681bcfdaa333ae30db8595921c3596fc65334bb3de68ba",
       "tests": [
         "History of a new install",
         "today's entries, newest first",
@@ -278,7 +299,7 @@
       ]
     },
     "HomeLamp": {
-      "key": "8b97891cf366c241f338f72e0d77f9b35c47f42645f89de7036be554abeb5d6e",
+      "key": "51b2806f2d6ebcec68d704dba6d5cc2fb3e2298324c5ce747188d5e37a4d3f30",
       "tests": [
         "the Lamp before the first feed",
         "the Lamp just after a feed",
@@ -288,13 +309,13 @@
       ]
     },
     "HomeStatus": {
-      "key": "a25bff705c63d2a2c8dde0c7c4e6eb30c2af5df0cfe5b5ae371d0e557a5dbfc3",
+      "key": "9eafb60fa454a93237566bee59571c6534b4df62e343bc1ddb2c9d2189da69f6",
       "tests": [
         "a new install has nothing to show yet"
       ]
     },
     "Introduction": {
-      "key": "0ed18ad7ccaf3dd1c1a970878bb83c1b24be159fea3d3796bfb49f2ac7ac76e7",
+      "key": "b320bcded95468e092dde7728c0d5a0cc999e9502bf4eef169d967c9a3e1d234",
       "tests": [
         "the six pages",
         "back on the first page can't be tapped",
@@ -305,7 +326,7 @@
       ]
     },
     "JoinFamily": {
-      "key": "499393062d16e82e17dcfcea0cd9f0b2fae03fcdf392c868132e35e1b39f0397",
+      "key": "f24deed6e9eb89f71eab13bace20041d5ee505127e4f52090f999d6ee04365a9",
       "tests": [
         "an invite asks first",
         "joining",
@@ -317,14 +338,14 @@
       ]
     },
     "Language": {
-      "key": "f095959a95bbc80be2ab842e7b67d256ac8d5f9c116ac0a5f633f5d2d6ea7857",
+      "key": "3a33d966f1d5535ebccb583d3b83a24ab203e0438daa7dcabd0b8a7ac4b7e108",
       "tests": [
         "a new install follows the phone's language",
         "choosing dansk"
       ]
     },
     "LeavingTheFeedSheet": {
-      "key": "35de270676de8a6603fffb6ec19b4a734d320deced85ff3fcbd60dff057245ae",
+      "key": "0035fe098f951331d8adc531c8cfd0d7363ff5bda6a2eaf7e3efb628ce96d88f",
       "tests": [
         "cancel logs nothing",
         "going back logs nothing",
@@ -333,7 +354,7 @@
       ]
     },
     "LogWidget": {
-      "key": "d8a2a9b26ca42c8a8d071f1fdd9432e830eeff351f7af964d44cf5f047a97448",
+      "key": "5fd4b028c24744597921dd54ba1dcd8955a73e95e166fa6e45b5b4b71c512289",
       "tests": [
         "a new widget has nothing to show yet",
         "the sleep button says how long the baby has slept",
@@ -344,7 +365,7 @@
       ]
     },
     "Notifications": {
-      "key": "4bab08c98b7f9059ecf768227f3b7d15eb5ec3796cfb5d674ad05b6246d7b0f4",
+      "key": "18f73fe9d29ec9e70259e69131e090ae86cd06d3bfd1136b1e7cf4465461fea6",
       "tests": [
         "the first sleep asks for notifications",
         "notifications not allowed show nothing",
@@ -353,16 +374,16 @@
       ]
     },
     "NotificationSettings": {
-      "key": "10bbdd0462f6f60fbb3bb68f7c181592a0ff8f70ad9536fb2b19935f24cc2228",
+      "key": "85a5b8c39ff1909ee53bce71e1586aeed369377a0f30872d8aab8ea2352bc8a5",
       "tests": [
         "notifications not allowed yet"
       ]
     },
     "Pooparazzi": {
-      "key": "e0e11d0e834d6fb471e58d7ec1ebd9e2db36916d814a9600c3c88c01b6b6eb53"
+      "key": "d619e929a771b2ea66f4f69deb0d90119fefe968a8a29eb39ed34f70cb3301e8"
     },
     "PoopDetails": {
-      "key": "0297441c18c2d98da84734d64597ab468bfc20ee2926d11d633060e1aa656c68",
+      "key": "b11d4542cb437899af2c0a1db653748d7df58268221ae1237bf16fdce7506fe9",
       "tests": [
         "poop reveals its colour and texture",
         "red poop shows the doctor hint",
@@ -372,7 +393,7 @@
       ]
     },
     "QuickWidget": {
-      "key": "f659a8230e1b99661d449b3e2660ff73010454d15d3459caa5da3962ed1204e8",
+      "key": "5637ef4432f49e184b08e1f07fba536c1779ab29ae120782efa715e6ade1fd55",
       "tests": [
         "the quick widget shows three labelled buttons",
         "the sleep button logs in place",
@@ -382,7 +403,7 @@
       ]
     },
     "RemoveBaby": {
-      "key": "dd119d221c2ab1864d61e9176996242e978935f344d6ef445936b9da7652e479",
+      "key": "fdd4bb83f5e4f9f8308ff18796062a66ccfbfc03d1c31f5a255a0f58138ec422",
       "tests": [
         "removing asks first",
         "cancelling keeps the baby",
@@ -391,33 +412,36 @@
       ]
     },
     "RepeatDiaper": {
-      "key": "fe334e008c3dc5372fb5336c2913beb327b092bb4265e7afc5ffaa0dae5a1c61",
+      "key": "8194e219b7d2fe1583a34850561d7249ec9a1359d435fb71672b8abd1bf354a9",
       "tests": [
         "the same diaper again within five seconds"
       ]
     },
     "RepeatFeed": {
-      "key": "32df498d3fffedc8ea89500d771438077707304e9ce5fdad5bbf0c183442dfcb",
+      "key": "c86cb5fb12b690bff9c0bb13c522e3c1bf482683a3c588481c1e433de832b3bc",
       "tests": [
         "the same feed again within five seconds",
         "another type within five seconds is a feed of its own"
       ]
     },
+    "ReviewDue": {
+      "key": "f3aa3ffa394d95b4aa6084580017dbeee964188b40a3a0a8479f687a103ab06a"
+    },
     "ReviewPrompt": {
-      "key": "8a54a29631187f7f69cac4ffe3d5cbb1facf088f72827b6c71d78a4c01e95a80",
+      "key": "54294bdf5700bb0c56e6a43696aaff6da5c1aef39f415e9244512ba0fa9b58f9",
       "tests": [
         "a new install is not asked"
       ]
     },
     "Settings": {
-      "key": "603150506e099a85a46c2d0fa50500f9c44d5f4f1928e108bde12841d2580501",
+      "key": "1c710c8049c9dcebf66bf3198fc4035061b163d9159aeacf12217b962d3e17db",
       "tests": [
         "the sections of settings",
         "back returns to home"
       ]
     },
     "SignedIn": {
-      "key": "1be9b78560d71fbdf873c3002aecc2dcc2abac633bd31cd6c402e4cc4ec26964",
+      "key": "69d8101c502b2619af4151e05793755b2132b0ebd380584e5df4f5a1d26d4881",
       "tests": [
         "the account screen signed in",
         "signing out",
@@ -426,7 +450,7 @@
       ]
     },
     "SignIn": {
-      "key": "24bdea748a62d834d46b33b840bb87969aafee3567b14c02ee781f4623a24a09",
+      "key": "e3a65a902d14d2650544f3e1745a71e666cfad63f6bf48f22230caee54dc6b3a",
       "tests": [
         "the account screen signed out",
         "asking for a sign-in link",
@@ -434,7 +458,7 @@
       ]
     },
     "SignInLink": {
-      "key": "96ba49474f9f02adcc57258bdcaf403f0aaf89aa8c1508231a67757a7615c424",
+      "key": "479d9b973dd37e992b9e9ba3a58f986ad5f5819a2ac19ee7a5c50b6cf24ded76",
       "tests": [
         "the link in the email signs in",
         "a link opened on a phone that didn't ask for it",
@@ -442,7 +466,7 @@
       ]
     },
     "SinceRows": {
-      "key": "1bce752bebafee79a70f7169f2eea028883a1729b9855deb5294cc5b05b04963",
+      "key": "c09de297bb7fe47daa7ab7ba6a47e931cb3981cc3c874218f6a425b45fa0e8ca",
       "tests": [
         "a diaper shows in the second row",
         "tapping the diaper row opens the diaper",
@@ -452,16 +476,16 @@
       ]
     },
     "Sleep": {
-      "key": "866720149a9815bcca7438786203fdcf976a3b111aa46c12eb16a8b043da19b9",
+      "key": "284a30818a008cbc06be8d8a715ca53a510a5e34acb1bcbca734580e32d50e11",
       "tests": [
         "a second tap within two seconds changes nothing"
       ]
     },
     "SleepEnding": {
-      "key": "4a259a7acf8667623c9fdf2aa6d7a30aad849dab60abc3958bdba4dd249a80f6"
+      "key": "e493a5cee9025dfb699bb3a09c10cc3930690383c661be2fe9ceadc984a17f8c"
     },
     "SleepNotification": {
-      "key": "23ac34fbcb53684ad04e2b1636927dc870019c8e3ff5f636ca827b77f57c90f0",
+      "key": "b7fcf3930e535f8add7bff19ee19abefa0185a4592ddcac84d884c92f6e708c6",
       "tests": [
         "the notification of a running sleep",
         "the last feed shows in the expanded notification",
@@ -470,7 +494,7 @@
       ]
     },
     "StartSleep": {
-      "key": "511e7e87d7cc62cf719aa56fc6bb178c5161a77a22dd7472b936a4d08bdf04ea",
+      "key": "d28544a54c426c76cd26ace3b154796aea2c392e28280251660a9478bf66f556",
       "tests": [
         "starting a sleep",
         "nudging the start earlier",
@@ -480,7 +504,7 @@
       ]
     },
     "StatisticsChart": {
-      "key": "a83698599dd16556dab78b652e4544abe23c8bbf07ee3cc552411da454a22625",
+      "key": "79777beabab39a419bb3f323a31837c22e518587d48fce406f7dc2dbd85409e0",
       "tests": [
         "the open row's chart",
         "pressing a bar shows its day, value and kinds",
@@ -490,7 +514,7 @@
       ]
     },
     "StatisticsScreen": {
-      "key": "3cea38ece68b959af377502a5411b13d6e3b86a975f1155dca76ba1649b726b5",
+      "key": "a88275cba4ab86d655b8cd20896eb283b3bd25f3e2ea9c279025f205f97ba9aa",
       "tests": [
         "Statistics before anything is logged",
         "averages per day over the last 30 days",
@@ -500,7 +524,7 @@
       ]
     },
     "SwitchBaby": {
-      "key": "62d0e255b99c8596d0de294362f1f1d259f6948800a5223068ad3442db0931c5",
+      "key": "b8ff5374194a03e2740eaa88264264c0ca4619e6ea8223aa0832f48442fabb5f",
       "tests": [
         "the switch baby sheet",
         "switching to the other baby",
@@ -510,13 +534,13 @@
       ]
     },
     "TimeShift": {
-      "key": "8d6581bd37c9b498da5bab15e9a49f13fe27a6f378a21e57e89827f8dc703253"
+      "key": "cc962595ca50ecbef8554d8530a67d757cfc0e9bd7f1ef14cbbb9a9649d2d6bb"
     },
     "Timing": {
-      "key": "ffbee27a0ee3ec23cb4e0a1d7586c030ac89869ce0b6346b06c26fa7b35a8d6a"
+      "key": "b6a64c1f259f4b4a53320c9da614f59fdbb0bba3b1aeca953e7b9cc7eb814863"
     },
     "TodayGrid": {
-      "key": "8ed6b30247341d6ef4b7be904e523f10ab9108c59375fcdbf94a75da05334724",
+      "key": "c0b3b42ca379527a47360399226fe9f3fa808e4895c6e4a928bb97db9df2013c",
       "tests": [
         "Today before anything is logged",
         "Today counts what was logged today",
@@ -524,21 +548,21 @@
       ]
     },
     "TopBar": {
-      "key": "6d8a0a3cc6d31d4fcd64b0a9f1836fd31458ec464c95962e72053dbd81335db1",
+      "key": "46c923710626240c19e2b9e664a399119cd22a6afc0e36ee52d637eea5ce3d8b",
       "tests": [
         "the top bar of a new install",
         "the top bar opens History, Statistics and Settings"
       ]
     },
     "TypicalDay": {
-      "key": "2544b7a3e6c42d7d13eab49fd47730d660b3c624546fc13962fdd1eb705f0c8c",
+      "key": "5adeb9aba444bc0dd881dad91ee4b91673a61051cb5c3ac434076b6d01033887",
       "tests": [
         "a typical day needs three logged days",
         "the usual time between feeds and the usual sleep"
       ]
     },
     "WakeUp": {
-      "key": "5f5f422f9f7f236a11b285bf155444d67ae0e7b2a30e3a2c28782c90c9e142c5",
+      "key": "710170f934919a2604c6170ae8066b4ce6ac7f0947db3454cd7b38e2b3d49ef2",
       "tests": [
         "waking up",
         "undoing a wake-up",
@@ -548,7 +572,7 @@
       ]
     },
     "Watch": {
-      "key": "33d75d389fe5b44123f463d8a0ba0935883522e308a9b8cd44aee2b97bfb3c14",
+      "key": "6d911bfa5ad8528db2ebdc0bf82647dc5efd3becf551f6b2f29c033cadcd148b",
       "tests": [
         "a fresh watch has nothing logged",
         "main shows how long since the last feed and diaper",
@@ -557,7 +581,7 @@
       ]
     },
     "WatchBottle": {
-      "key": "c38eac36e397aacf570cff26528e9a5f25d77bc772cdc4a80516cf5a2b8aab4e",
+      "key": "6efdac51be78ae386c90dec24d9feab1148f7b206d6ca982b3ad722510df50ed",
       "tests": [
         "the bottle screen",
         "a second tap within half a second keeps a choice",
@@ -568,7 +592,7 @@
       ]
     },
     "WatchComplications": {
-      "key": "89ecedc6db1e33ed8dd24160eac8c312042783298912add3d3973c53416282cf",
+      "key": "e9cee7e91ddd538d195f19296eaea84df1b5afa5ad6b09922ea91062796b11a0",
       "tests": [
         "complications before anything is logged",
         "complications after a feed and a pee",
@@ -577,7 +601,7 @@
       ]
     },
     "WatchDiaper": {
-      "key": "16e2a3d7e537a7e8fc020df990565398196cdd4dddf9d2a6b9304eaf5dda1849",
+      "key": "dae3294a4706a1947e85a770af2446c46eea184b04923631e815bbfa99d92ba5",
       "tests": [
         "the diaper screen",
         "poop shows its colour and texture",
@@ -588,7 +612,7 @@
       ]
     },
     "WatchFeed": {
-      "key": "17c6a74139a40ee2cf5db9fa9a7f4c2fe84c331aa0f24dfb82a3b923133385c8",
+      "key": "e016852e1a1bb2c2fa8f9cb921c61fab34f1a2d2eca3f368ffa8aba9c144fda5",
       "tests": [
         "the feed type screen",
         "logging food on the watch",
@@ -598,7 +622,7 @@
       ]
     },
     "WatchLogged": {
-      "key": "93867cc951ee32dbf3e021b94c981ea3bd4fb3ab54e83142793a4c219664a78f",
+      "key": "0fcb7e0588c8b3c4e04d4db93c059e5bb7d03de509fd1daa5c80333f71eda414",
       "tests": [
         "logged closes after five seconds",
         "logged ignores taps for its first second",
@@ -612,7 +636,7 @@
       ]
     },
     "WatchOngoing": {
-      "key": "7fb1becf17453bbaf8aa90b02e04273bd0dc5b073ac917557648d8332acadbc0",
+      "key": "667b4fbeeb651d68f3a39af1884bee32625f23c439092cef21c1f65600d2e61c",
       "tests": [
         "a running sleep shows on the watch face",
         "no ongoing activity while awake with nothing predicted",
@@ -620,14 +644,14 @@
       ]
     },
     "WatchSettings": {
-      "key": "39a8aae388f1625b48d2d837442d40431abc02663361b636b52f47c55247a3e6",
+      "key": "b574ac522d3343e32ab7df0d1592ce69a99a45c6422f67ff2d629f21f124ea47",
       "tests": [
         "a phone with its watch",
         "what the watch face shows"
       ]
     },
     "WatchSide": {
-      "key": "fbf126609179a9b3d2036c7bfdbbd29f8dbee41197df63cb915d8e900631db1e",
+      "key": "e02fa5ecc7cc9374dc5d6b296380b5950901b7a9299eebedf669ee87bc5606cf",
       "tests": [
         "the side screen",
         "ticking both sides records their order",
@@ -637,7 +661,7 @@
       ]
     },
     "WatchSleep": {
-      "key": "4b38411dd1d066a8e45aace1b87c34efcc10e06c7f1baa36bf87818d7075983e",
+      "key": "754c16b284746625e4b8d7123d08679a38d5052da0dacfd20c02911e1c7a0422",
       "tests": [
         "starting a sleep on the watch",
         "a second tap within two seconds changes nothing on the watch",
@@ -646,7 +670,7 @@
       ]
     },
     "WatchTile": {
-      "key": "368fd8e16100dd49637da402d8374c22ae846e12b67463554735c2d83259b0dd",
+      "key": "5a5c0184d42df31b5d7cb4f8b95fc9be14c391f1b3036121ac8a5ee6037c4af5",
       "tests": [
         "a fresh tile",
         "the tile shows the last feed and diaper",
@@ -657,7 +681,7 @@
       ]
     },
     "WatchTime": {
-      "key": "071480a2dcda30c11c36ef85eb7d076a5b6d6ddad0ce08546dca926237abdae1",
+      "key": "f530cb50a7340fb1edcdce80fb1d383e63f5e5a91a5b7ff2a68a2b6d5f6ebd54",
       "tests": [
         "moving a feed's time",
         "moving a feed's time back ten minutes",
@@ -675,7 +699,7 @@
       ]
     },
     "Welcome": {
-      "key": "d27498f59344636d8137e4dc53607d9903ea7f6b97c5bc4b9112e0ec64f86dab",
+      "key": "f5682c8af7adab9c1262e95e6504d0189384a62a8dfb49211749752711e0f86d",
       "tests": [
         "the welcome on a first run with backup",
         "continuing without an account",
@@ -683,7 +707,7 @@
       ]
     },
     "WidgetReceipt": {
-      "key": "d5a305757fe5c546ca89ce82feef9f44556ce298d847e5ae74188d6174baca05",
+      "key": "e005422bdbc632d5d6b93e481e0c4f9a9140f511a554fbce8f1ac8322cca30da",
       "tests": [
         "Start sleep on the widget logs at once",
         "Undo on the widget takes the sleep back",
@@ -697,7 +721,7 @@
       ]
     },
     "Widgets": {
-      "key": "1faed997707394742caf373875701a6f70d1eb7fba6ac41aa03e213ac305f813",
+      "key": "a5c67131fe384af2976bae187d2595692542ce9d90d95ed89582ef415b846522",
       "tests": [
         "Feed on a widget opens the Feed sheet",
         "Diaper on a widget opens the Diaper sheet",
@@ -706,7 +730,7 @@
       ]
     },
     "WokenByLog": {
-      "key": "c937c8c815a67cbcf08ffbbf944f7b314d2218f734ed442a606152e78407a08a",
+      "key": "ab3fffb3fd4ee7882aed5fbc85d59e3ac79ae007caf96b9885442b5993f516e2",
       "tests": [
         "a diaper ends the sleep",
         "a feed ends the sleep",
@@ -714,7 +738,7 @@
       ]
     },
     "WokeUpNotification": {
-      "key": "3233ff06c8d297bc8d1832d37eb3bd5ff08e25173cd2582c3b744379f5fb55ed",
+      "key": "0047f96b25059f69314f838c6171c84b1302a58ed36b0f20e2c6acdbcd8e7e63",
       "tests": [
         "the woke-up notification",
         "an Earlier offset moves the wake-up",
@@ -723,7 +747,7 @@
       ]
     },
     "YourBaby": {
-      "key": "d54776d4c2e447761afd1a14709fc311f825c0768f225e7aed17726eb5bd95b4",
+      "key": "b148a288bffc352fbb89d3657b41c637083963e08b2fd06f82083eedad21dd4e",
       "tests": [
         "what your baby asks",
         "naming the baby and giving a birth date",
@@ -732,5 +756,8 @@
         "going back skips your baby"
       ]
     }
+  },
+  "harness": {
+    "app": "4d4f149c9faea3efa57f88a3f6ef44209d3fbb9cacfd964a478afbdae8fa8a61"
   }
 }

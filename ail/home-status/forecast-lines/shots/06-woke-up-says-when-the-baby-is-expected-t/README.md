@@ -1,6 +1,6 @@
 # ForecastLines · Woke up says when the baby is expected to wake
 
-✅ **Holds.** After Start sleep, then Done, the sleep button reads "Woke up" with the second line "1h 30m". The screen reader list says "wakes up in about 1 hour 30 minutes, around 11:54 PM", which is 90 minutes after the sleep's start at 10:24 PM.
+✅ **Holds.** After Start sleep and Done, the sleep button (Woke up) shows the second line "1h 30m", and the screen reader reads "wakes up in about 1 hour 30 minutes, around 7:25 PM", which is 90 minutes after the current time, 5:55 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,9 @@ And it is spoken "wakes up in about 1 hour 30 minutes, around" the time 90 minut
 **Test data**
 
 - typed “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…”
-- six logged sleeps: 12:00 PM to 1:30 PM and 3:00 PM to 4:30 PM, on each of the days four, three and two days ago (22, 23 and 24 Dec)
-- a running sleep started at 10:24 PM on 26 Dec with Start sleep, then Done
+- sleeps from 12:00 PM to 1:30 PM two, three and four days ago
+- sleeps from 3:00 PM to 4:30 PM two, three and four days ago
+- a running sleep started at 5:55 PM with Start sleep, then Done
 
 **Steps** (8)
 
@@ -27,27 +28,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,496<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,496">
+2. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,451<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,451">
 
-3. after: click at 957,498<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 957,498">
+3. after: click at 956,453<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 956,453">
 
-4. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,496<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,496">
+4. after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,451<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “sleep 4d 12:00 to 4d 13:30; sleep 4d 15…” at 630,451">
 
-5. 👁 watched, 3.7 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 3.7 s after click at 359,712">
+5. after: click at 357,712<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 357,712">
 
-6. 👁 watched, click at 160,641<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 160,641">
+6. after: click at 159,641<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 159,641">
 
-7. after: click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click at 359,712">
+7. after: click at 159,378<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 159,378">
 
-8. after: click at 159,378<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,378">
+8. after: click at 234,647<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 234,647">
 
-**The screen it ended on**, after: click at 234,647
+**The screen it ended on**, after: scroll down at 630,110
 
 <img src="final.png" width="512" alt="Woke up says when the baby is expected to wake: the final screen">

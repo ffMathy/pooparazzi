@@ -1,6 +1,6 @@
 # Account · a build without a backup
 
-✅ **Holds.** After a fresh install without a backup, the app opened on Your baby with no Welcome or sign-in, and its hint read "Names and birth dates stay on this phone and your watch." After skipping the first run, Settings › Account reads "Backup isn't set up in this build. Everything is saved on this phone."; it isn't announced as a button and tapping it did nothing. The full TalkBack list of Settings, read to its end, has no Family section: Baby follows Account directly.
+✅ **Holds.** On a new install without a backup, the app opened on Your baby, with no Welcome or sign-in, and its hint read "Names and birth dates stay on this phone and your watch." After skipping the first run, Settings › Account reads "Backup isn't set up in this build. Everything is saved on this phone." The screen reader lists that row as plain text, not a button, and tapping it did nothing. Scrolling Settings from top to end showed no Family section: Account is followed directly by Baby, then Appearance and Language.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,33 +19,66 @@ And there is no Family section
 
 **Test data**
 
-- a new US install of the build without a backup, with nothing logged and the first run skipped
+- a new US install of the build without a backup, with no logs and the first run skipped
 
-**Steps** (7)
+**Steps** (18)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. 👁 watched, 2.1 s after click at 356,712<br>
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 2.1 s after click at 356,712">
 
-3. after: click at 160,429<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 160,429">
+3. 👁 watched, 4.1 s after click at 356,712<br>
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 4.1 s after click at 356,712">
 
-4. after: click at 288,23<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 288,23">
+4. 👁 watched, 6.1 s after click at 356,712<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 6.1 s after click at 356,712">
 
-5. after: click at 289,27<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 289,27">
+5. 👁 watched, 8.1 s after click at 356,712<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 8.1 s after click at 356,712">
 
-6. after: scroll down at 640,120<br>
-   <img src="step-06.png" width="512" alt="step 6: after: scroll down at 640,120">
+6. 👁 watched, click at 160,429<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, click at 160,429">
 
-7. after: scroll down at 640,120<br>
-   <img src="step-07.png" width="512" alt="step 7: after: scroll down at 640,120">
+7. after: click at 356,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 356,712">
 
-**The screen it ended on**, after: scroll down at 640,120
+8. after: click at 288,23<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 288,23">
+
+9. after: click at 289,27<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 289,27">
+
+10. after: wait 1.5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1.5 s">
+
+11. after: scroll down at 160,500<br>
+   <img src="step-11.png" width="512" alt="step 11: after: scroll down at 160,500">
+
+12. after: scroll down at 160,500<br>
+   <img src="step-12.png" width="512" alt="step 12: after: scroll down at 160,500">
+
+13. 👁 watched, 0.6 s after scroll down at 640,100<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after scroll down at 640,100">
+
+14. 👁 watched, 1.1 s after scroll down at 640,100<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after scroll down at 640,100">
+
+15. 👁 watched, scroll up at 160,300<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, scroll up at 160,300">
+
+16. 👁 watched, 0.6 s after scroll up at 160,300<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.6 s after scroll up at 160,300">
+
+17. 👁 watched, 1.1 s after scroll up at 160,300<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.1 s after scroll up at 160,300">
+
+18. 👁 watched, 1.6 s after scroll up at 160,300<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.6 s after scroll up at 160,300">
+
+**The screen it ended on**, after: scroll down at 640,100
 
 <img src="final.png" width="512" alt="a build without a backup: the final screen">

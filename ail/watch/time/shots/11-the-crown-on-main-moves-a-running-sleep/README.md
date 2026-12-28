@@ -1,6 +1,6 @@
 # WatchTime · the crown on main moves a running sleep's start
 
-✅ **Holds.** After one turn of the crown on Main, Time opened with the heading "Asleep" (no offset) over "11:44 PM", the running sleep's start, 30 minutes before the watch's clock of 12:14; −5m, +5m and Done are shown.
+✅ **Holds.** After turning the crown on Main, Time opened reading "Asleep" over "6:58 PM", the start of the sleep that began 30 minutes before the clock's 7:28, with −5m, +5m and Done below.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,27 +15,34 @@ Then Time reads "Asleep" over the sleep's start
 
 **Test data**
 
-- a running sleep whose start was moved to 11:44 PM, 30 minutes before the watch's clock (12:14)
+- typed “sleep 30m to now”
+- a running sleep started 30 minutes ago, at 6:58 PM (logged with "sleep 30m to now")
 
-**Steps** (5)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 228,191<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 228,191">
+2. after: click at 494,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 494,712">
 
-3. after: click at 299,324<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 299,324">
+3. after: type “sleep 30m to now” at 620,444<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “sleep 30m to now” at 620,444">
 
-4. after: scroll down at 228,400<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll down at 228,400">
+4. after: click at 957,453<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 957,453">
 
-5. after: click at 228,508<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click at 228,508">
+5. after: type “sleep 30m to now” at 620,451<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “sleep 30m to now” at 620,451">
 
-**The screen it ended on**, after: scroll down at 228,400
+6. after: click at 357,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 357,712">
+
+7. after: click at 951,712<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click at 951,712">
+
+**The screen it ended on**, after: scroll down at 227,345
 
 <img src="final.png" width="512" alt="the crown on main moves a running sleep's start: the final screen">

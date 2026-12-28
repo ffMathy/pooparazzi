@@ -1,6 +1,6 @@
 # WatchTile · the tile's rows open the app
 
-✅ **Holds.** Tapping the Tile's Feed row opened Feed type titled "Feed · 12:45 AM" with the watch clock at 12:45. Tapping the Tile's Diaper row opened Diaper titled "Diaper · 12:46 AM" with the watch clock at 12:46, showing Pee, Poop and Save. Both screens are stamped with the time of the tap.
+✅ **Holds.** Tapping the Tile's Diaper row opened the app on Diaper, titled "Diaper · 8:26 PM" with the clock at 8:26 (Pee, Poop and Save shown). Earlier, tapping the Tile's Feed row opened Feed type, titled "Feed · 8:26 PM" with the clock at 8:26. Both are stamped with the time of the tap.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,12 +27,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 364,712<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 364,712">
 
-3. after: click at 227,270<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 227,270">
+3. after: wait 2 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 2 s">
 
 4. after: click at 364,712<br>
    <img src="step-04.png" width="512" alt="step 4: after: click at 364,712">
 
-**The screen it ended on**, after: click at 227,372
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="the tile's rows open the app: the final screen">

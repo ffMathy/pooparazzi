@@ -1,6 +1,6 @@
 # PoopDetails · poop reveals its colour and texture
 
-✅ **Holds.** With Poop ticked, the Diaper sheet shows "Colour" with Yellow, Green, Brown, Black, Red and Pale, and "Texture" with Watery, Seedy, Mushy, Formed and Hard. All eleven chips are outlined only, with no fill or check, so none is picked, and no doctor hint shows under the chips.
+✅ **Holds.** With Poop ticked, the sheet shows "Colour" with Yellow, Green, Brown, Black, Red and Pale, and "Texture" with Watery, Seedy, Mushy, Formed and Hard. All chips are outlined only, with no fill or check, so none is picked, and no doctor hint shows under the colours or elsewhere on the sheet.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

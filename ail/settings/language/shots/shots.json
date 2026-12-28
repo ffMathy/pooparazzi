@@ -7,13 +7,13 @@
       "file": "01-a-new-install-follows-the-phone-s-langua/final.png",
       "doc": "01-a-new-install-follows-the-phone-s-langua/README.md",
       "ok": true,
-      "why": "On a fresh US-English install with the first run skipped, Settings shows Language with three radio rows, \"System default\", \"English\" and \"Dansk\"; the \"System default\" radio is filled and the other two are empty.",
+      "why": "On a fresh US (English) install with the first run skipped, Settings shows Language with three rows, \"System default\", \"English\" and \"Dansk\"; the radio on \"System default\" is filled and the other two are empty.",
       "data": [
-        "a new install on a phone set to English (New: US), with the baby step and the welcome tour skipped"
+        "a new install on a US phone set to English, first run skipped with \"Skip for now\" and the welcome tour skipped"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 357,712",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-01.png"
         },
         {
@@ -29,7 +29,7 @@
           "file": "01-a-new-install-follows-the-phone-s-langua/step-04.png"
         },
         {
-          "action": "scroll down at 160,500",
+          "action": "scroll down at 160,450",
           "file": "01-a-new-install-follows-the-phone-s-langua/step-05.png"
         }
       ]
@@ -40,10 +40,10 @@
       "file": "02-choosing-dansk/final.png",
       "doc": "02-choosing-dansk/README.md",
       "ok": true,
-      "why": "With \"System default\" chosen beforehand, one tap on Dansk left the Dansk row's radio filled, while \"System default\" and \"English\" both show empty radios.",
+      "why": "After one tap on Dansk in Settings, the Dansk row is highlighted and its radio button is filled, while \"System default\" (chosen before the tap) and \"English\" show empty radio buttons.",
       "steps": [
         {
-          "action": "click at 159,232",
+          "action": "click at 159,412",
           "file": "02-choosing-dansk/step-01.png"
         }
       ]

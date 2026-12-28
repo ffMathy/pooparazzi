@@ -57,6 +57,7 @@ node ForecastLines : flow   level: 2-experience
     forecast.spoken     "next feed in about {duration}, around {time}" "next poop in about {duration}, around {time}" "sleeps again in about {duration}, around {time}" "wakes up in about {duration}, around {time}"
     forecast.spoken.soon  "next feed soon" "next poop soon" "sleeps again soon" "wakes up soon"
     forecast.spoken.now   "next feed expected now" "next poop expected now" "expected to sleep again now" "expected to wake up now"
+  uses      EstimateLeft
   sources
     docs/design/V1_ADDITIONS.md §9 (Forecast: what comes next, the estimate, its steps); DESIGN_SPEC §3.3.1 (Forecast line)
     commit 665a924 (forecasts say "now" once due), 1b7624c (age-aware forecasts), 0071f65 (poop after a feed)

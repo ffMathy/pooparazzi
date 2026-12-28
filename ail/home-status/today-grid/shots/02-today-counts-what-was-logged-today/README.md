@@ -1,6 +1,6 @@
 # TodayGrid · Today counts what was logged today
 
-✅ **Holds.** Today shows "1" "feed", "1" "pee", "1" "poop" and "20m" "sleep", matching the running sleep's 20m on the Lamp (asleep since 9:59 PM, now 10:19 PM). The screen reader list reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
+✅ **Holds.** Today reads "1 feed", "1 pee", "1 poop" and "20m sleep", matching the running sleep's clock (Asleep 20 m, since 5:29 PM), and the screen reader list reads "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,35 +16,23 @@ And it is spoken "Today: 1 feed, 1 pee, 1 poop, 20 minutes sleep"
 **Test data**
 
 - typed “feed now; pee+poop now; sleep 20m to now”
-- a feed with just the time, logged now (Sat 26 Dec 22:19)
-- a diaper with pee and poop, logged now (Sat 26 Dec 22:19)
-- a sleep started 20 minutes ago (Sat 26 Dec 21:59), still running
+- a feed logged now (5:49 PM) with just the time
+- a diaper with pee and poop logged now (5:49 PM)
+- a sleep started 20 minutes ago (5:29 PM), still running
 
-**Steps** (7)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “feed now; pee+poop now; sleep 20m to now” at 630,490<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “feed now; pee+poop now; sleep 20m to now” at 630,490">
+2. after: type “feed now; pee+poop now; sleep 20m to now” at 630,451<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “feed now; pee+poop now; sleep 20m to now” at 630,451">
 
-3. 👁 watched, 2.1 s after click at 359,712<br>
-   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 2.1 s after click at 359,712">
+3. after: click at 356,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 356,712">
 
-4. 👁 watched, 4.2 s after click at 359,712<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 4.2 s after click at 359,712">
-
-5. 👁 watched, 6.1 s after click at 359,712<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 6.1 s after click at 359,712">
-
-6. 👁 watched, 8.1 s after click at 359,712<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 8.1 s after click at 359,712">
-
-7. 👁 watched, 10.1 s after click at 359,712<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 10.1 s after click at 359,712">
-
-**The screen it ended on**, after: click at 359,712
+**The screen it ended on**, after: scroll down at 640,110
 
 <img src="final.png" width="512" alt="Today counts what was logged today: the final screen">

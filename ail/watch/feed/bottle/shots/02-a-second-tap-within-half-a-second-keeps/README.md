@@ -1,6 +1,6 @@
 # WatchBottle · a second tap within half a second keeps a choice
 
-✅ **Holds.** After two taps on Milk within half a second, Milk stayed chosen (seen on the screen before the last tap). After one more tap over a second later, Milk's radio circle is empty and the screen reader list reads just "Milk · radiobutton", so the choice was cleared.
+✅ **Holds.** With the clock at 0.3 s a step, two taps on Milk 0.3 s apart left Milk chosen, and it was still chosen after four waited steps (about 1.2 s). One more tap on Milk then cleared it: its radio is now empty and the screen reader reads "Milk · radiobutton" with no selected state, with Formula also not chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,21 +16,30 @@ And a tap on Milk a second later clears it
 
 **Test data**
 
-- an unsaved Bottle entry at 12:28 AM, with Milk chosen by a double tap and then cleared by a later single tap
+- nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: scroll up at 227,345<br>
-   <img src="step-02.png" width="512" alt="step 2: after: scroll up at 227,345">
+2. after: scroll up at 227,300<br>
+   <img src="step-02.png" width="512" alt="step 2: after: scroll up at 227,300">
 
-3. after: double-click at 200,208<br>
-   <img src="step-03.png" width="512" alt="step 3: after: double-click at 200,208">
+3. after: click at 840,712<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 840,712">
 
-**The screen it ended on**, after: click at 200,208
+4. after: click at 840,712<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 840,712">
+
+5. after: click at 227,243<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click at 227,243">
+
+6. after: click at 952,712<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click at 952,712">
+
+**The screen it ended on**, after: click at 227,243
 
 <img src="final.png" width="512" alt="a second tap within half a second keeps a choice: the final screen">

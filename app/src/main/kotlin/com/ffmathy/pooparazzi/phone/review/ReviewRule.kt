@@ -1,5 +1,9 @@
 package com.ffmathy.pooparazzi.phone.review
 
+import com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.LoggedEntry
+import com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.ReviewMemory as GeneratedMemory
+import com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.askLater
+import com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.reviewDue
 import com.ffmathy.pooparazzi.core.model.Entry
 import java.time.Instant
 import java.time.ZoneId
@@ -30,25 +34,23 @@ data class ReviewMemory(
  *   at least [MIN_LOG_DAYS] different days. Entries from an import or a restored backup, older than that, do not count.
  */
 object ReviewRule {
-    const val MIN_DAYS = 3
-    const val MIN_ENTRIES = 15
-    const val MIN_LOG_DAYS = 3
-    const val ASK_AGAIN_DAYS = 30
-    const val MAX_ASKS = 2
+    const val MIN_DAYS = com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.MIN_DAYS
+    const val MIN_ENTRIES = com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.MIN_ENTRIES
+    const val MIN_LOG_DAYS = com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.MIN_LOG_DAYS
+    const val ASK_AGAIN_DAYS = com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.ASK_AGAIN_DAYS
+    const val MAX_ASKS = com.ffmathy.pooparazzi.core.ail.reviewprompt.reviewdue.MAX_ASKS
 
-    private const val DAY_MILLIS = 24L * 60 * 60 * 1000
-
-    fun shouldAsk(memory: ReviewMemory, entries: List<Entry>, now: Long, zone: ZoneId): Boolean {
-        val firstSeen = memory.firstSeenMillis ?: return false
-        if (memory.done || memory.timesAsked >= MAX_ASKS || now < memory.askAgainAtMillis) return false
-        if (now - firstSeen < MIN_DAYS * DAY_MILLIS) return false
-        val real = entries.filter { !it.deleted && it.startMillis >= firstSeen - DAY_MILLIS && it.startMillis <= now }
-        if (real.size < MIN_ENTRIES) return false
-        val days = real.mapTo(HashSet()) { Instant.ofEpochMilli(it.startMillis).atZone(zone).toLocalDate() }
-        return days.size >= MIN_LOG_DAYS
-    }
+    /** The rule itself is the spec's ReviewDue (ail/review-prompt/review-due), generated into core and checked there. */
+    fun shouldAsk(memory: ReviewMemory, entries: List<Entry>, now: Long, zone: ZoneId): Boolean =
+        reviewDue(
+            memory.generated(),
+            entries.map { LoggedEntry(it.startMillis, Instant.ofEpochMilli(it.startMillis).atZone(zone).toLocalDate().toEpochDay().toInt(), it.deleted) },
+            now,
+        )
 
     /** The memory after "Not now": asked once more at most, [ASK_AGAIN_DAYS] days later. */
     fun later(memory: ReviewMemory, now: Long): ReviewMemory =
-        memory.copy(timesAsked = memory.timesAsked + 1, askAgainAtMillis = now + ASK_AGAIN_DAYS * DAY_MILLIS)
+        askLater(memory.generated(), now).let { memory.copy(timesAsked = it.timesAsked, askAgainAtMillis = it.askAgainAt) }
+
+    private fun ReviewMemory.generated() = GeneratedMemory(firstSeenMillis, done, timesAsked, askAgainAtMillis)
 }

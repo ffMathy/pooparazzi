@@ -1,6 +1,6 @@
 # AddPastEntry · a past sleep can't overlap another
 
-✅ **Holds.** With a sleep yesterday from 1:00 PM to 2:00 PM already logged, the new sleep set to Yesterday 1:30 PM – Yesterday 3:00 PM (Duration 1h 30m) shows "Overlaps the 1:00 PM sleep. Sleeps can't overlap." Save is greyed out, and tapping it did nothing: the sheet stayed open with the error still showing.
+✅ **Holds.** With a sleep yesterday from 1:00 PM to 2:00 PM already logged, the new sleep set to Yesterday 1:30 PM – Yesterday 3:00 PM shows "Overlaps the 1:00 PM sleep. Sleeps can't overlap." Save is greyed out, and tapping it did nothing: the sheet stayed open unchanged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then it reads "Overlaps the 1:00 PM sleep. Sleeps can't overlap." and Save can't
 
 **Test data**
 
-- a sleep yesterday from 1:00 PM to 2:00 PM, already logged
-- an unsaved new sleep yesterday from 1:30 PM to 3:00 PM in the Add past entry sheet
+- an existing sleep yesterday from 1:00 PM to 2:00 PM
+- a new, unsaved sleep yesterday from 1:30 PM to 3:00 PM in the Add past entry sheet
 
 **Steps** (11)
 
@@ -28,11 +28,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click at 243,654<br>
    <img src="step-02.png" width="512" alt="step 2: after: click at 243,654">
 
-3. after: click at 65,126<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click at 65,126">
+3. after: click at 65,127<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click at 65,127">
 
-4. after: click at 159,225<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click at 159,225">
+4. after: click at 146,225<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click at 146,225">
 
 5. after: click at 200,162<br>
    <img src="step-05.png" width="512" alt="step 5: after: click at 200,162">
@@ -43,14 +43,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 250,377<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 250,377">
 
-8. after: click at 159,384<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,384">
+8. after: click at 146,384<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 146,384">
 
-9. after: click at 241,233<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 241,233">
+9. after: click at 241,234<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 241,234">
 
-10. after: click at 159,151<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click at 159,151">
+10. after: click at 159,152<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click at 159,152">
 
 11. after: click at 250,377<br>
    <img src="step-11.png" width="512" alt="step 11: after: click at 250,377">

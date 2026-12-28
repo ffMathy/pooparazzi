@@ -22,7 +22,7 @@ review-prompt/         ReviewPrompt: "Enjoying Pooparazzi?", when it is due and 
 settings/              Settings: Appearance, Language (and a Danish phone), Watch, Notifications, About
 babies/                Babies: names and birth dates, Add a baby, Remove, the Switch baby sheet
 account/               Account: a build without a backup; the Welcome, sign-in, consent, family and joining
-timing/                Timing: the shared rules of time (clock minutes, durations, the one-minute cancel, Time's limits), with derived checks
+timing/                Timing: the shared rules of time (clock minutes, durations, the one-minute cancel, Time's limits, an estimate's time left), with derived checks
 ```
 
 ## Target

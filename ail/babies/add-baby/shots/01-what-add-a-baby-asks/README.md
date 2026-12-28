@@ -15,7 +15,7 @@ Then a dialog reads "Add a baby" with a Name field, "Add birth date", why a birt
 
 **Test data**
 
-- one baby named "Noa" in Settings
+- nothing typed or made beyond what the steps below show
 
 **Steps** (1)
 

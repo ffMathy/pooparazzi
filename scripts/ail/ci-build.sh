@@ -6,7 +6,7 @@
 #   scripts/ail/ci-build.sh [Node…]
 #
 # With no nodes, it takes every node `ail owed` lists, BATCH at a time (default 6), and starts no batch once
-# BUDGET_MINUTES (default 300) have gone by. Needs AIL (the path of ail's cli.ts) and, for the agent, the
+# BUDGET_MINUTES (default 300) have gone by. ail runs the harness's smoke check before any agent. Needs AIL (the path of ail's cli.ts) and, for the agent, the
 # Claude Code it runs in.
 set -uo pipefail
 cd "$(dirname "$0")/../.."
@@ -22,6 +22,14 @@ else
   mapfile -t nodes < <(bun "$AIL" owed 2>&1 | sed -n 's/^    \([A-Za-z0-9]*\): .*/\1/p')
 fi
 echo "${#nodes[@]} node(s) to check: ${nodes[*]}"
+
+# ail runs the harness's smoke check (run.app.smoke) itself, each time it starts the app and before any agent; with no
+# node to check and only the harness changed, one build runs it alone, with no agent.
+if [ ${#nodes[@]} -eq 0 ] && bun "$AIL" owed 2>&1 | grep -q "^! harness"; then
+  echo "::group::the harness's smoke check"
+  bun "$AIL" build || { echo "::endgroup::"; echo "::error::the harness failed its smoke check (run.app.smoke): fix it before any agent checks"; exit 1; }
+  echo "::endgroup::"
+fi
 
 failed=0 left=()
 for ((i = 0; i < ${#nodes[@]}; i += BATCH)); do

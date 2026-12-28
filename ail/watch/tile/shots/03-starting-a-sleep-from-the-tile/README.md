@@ -1,6 +1,6 @@
 # WatchTile · starting a sleep from the tile
 
-✅ **Holds.** After one tap on Start sleep at 12:40 AM, the title read "Asleep · Undo" (time left out, as the spec allows where it does not fit), spoken "Asleep at 12:40 AM. Tap the tile to undo". The sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 12:40 AM". The confirmation was still there at 10.1 s, and on the screen now the title is "Asleep &lt;1m" with the confirmation gone.
+✅ **Holds.** After one tap on Start sleep, the Tile's title read "Asleep 8:14 PM · Undo", spoken "Asleep at 8:14 PM. Tap the tile to undo", and the sleep button read "Woke up" over "just now", spoken "Woke up, end sleep, Asleep since 8:14 PM". Ten seconds later the title read "Asleep &lt;1m" with the Undo confirmation gone; when the clock minute turned it became "Asleep 1m", with "1m" under "Woke up".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ And ten seconds later the title is "Asleep" and how long in clock minutes ("Asle
 
 **Test data**
 
-- a sleep started from the Tile at 12:40 AM, still running
+- a sleep started from the Tile at 8:14 PM, still running
 
-**Steps** (11)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -54,8 +54,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 9.1 s after click at 227,464<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 9.1 s after click at 227,464">
 
-11. 👁 watched, 10.1 s after click at 227,464<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 10.1 s after click at 227,464">
+11. 👁 watched, let 10 s pass<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, let 10 s pass">
+
+12. 👁 watched, 0.6 s after let 10 s pass<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after let 10 s pass">
+
+13. 👁 watched, 1.1 s after let 10 s pass<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after let 10 s pass">
+
+14. 👁 watched, 1.6 s after let 10 s pass<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after let 10 s pass">
+
+15. 👁 watched, 2.1 s after let 10 s pass<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after let 10 s pass">
 
 **The screen it ended on**, after: click at 227,464
 

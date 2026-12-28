@@ -7,46 +7,38 @@
       "file": "01-a-phone-with-its-watch/final.png",
       "doc": "01-a-phone-with-its-watch/README.md",
       "ok": true,
-      "why": "In Settings, opened on a new install with its first run skipped and the watch joined, the Watch section reads \"Synced with watch · 1:07 AM\" with a \"Sync now\" button under it. \"No watch yet\" is not shown anywhere in the section, which goes straight on to \"On the watch face\".",
+      "why": "On a new install with the first run skipped and the watch joined, Settings' Watch section reads \"Synced with watch · 8:41 PM\" with a \"Sync now\" button, and no \"No watch yet\" is shown in the section.",
       "data": [
-        "a new install (New: US) on a phone joined to its watch, with the first run skipped (Skip for now, then Skip on the intro)"
+        "a new US install with its first run skipped, on a phone with its watch already joined"
       ],
       "steps": [
         {
-          "action": "click at 912,712",
+          "action": "click at 356,712",
           "file": "01-a-phone-with-its-watch/step-01.png"
         },
         {
-          "action": "click at 494,712",
+          "action": "click at 160,429",
           "file": "01-a-phone-with-its-watch/step-02.png"
         },
         {
-          "action": "click at 359,712",
+          "action": "click at 288,23",
           "file": "01-a-phone-with-its-watch/step-03.png"
         },
         {
-          "action": "click at 160,429",
+          "action": "click at 289,26",
           "file": "01-a-phone-with-its-watch/step-04.png"
         },
         {
-          "action": "click at 288,23",
+          "action": "scroll down at 160,550",
           "file": "01-a-phone-with-its-watch/step-05.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "scroll up at 160,400",
           "file": "01-a-phone-with-its-watch/step-06.png"
         },
         {
-          "action": "scroll down at 159,500",
+          "action": "scroll up at 160,400",
           "file": "01-a-phone-with-its-watch/step-07.png"
-        },
-        {
-          "action": "scroll up at 159,400",
-          "file": "01-a-phone-with-its-watch/step-08.png"
-        },
-        {
-          "action": "scroll up at 159,400",
-          "file": "01-a-phone-with-its-watch/step-09.png"
         }
       ]
     },
@@ -56,13 +48,13 @@
       "file": "02-what-the-watch-face-shows/final.png",
       "doc": "02-what-the-watch-face-shows/README.md",
       "ok": true,
-      "why": "On a new install, \"On the watch face\" listed \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, with \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" under them. After one tap on \"Next poop\" its checkbox is empty, and \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
+      "why": "On a new install, Settings showed \"On the watch face\" with \"Next feed\", \"Next poop\" and \"Next sleep and wake-up\", all ticked, and under them \"The watch face shows the earliest of these, while the baby sleeps and while awake.\" After one tap on \"Next poop\", its checkbox is empty while \"Next feed\" and \"Next sleep and wake-up\" are still ticked.",
       "data": [
-        "a new US install with its first run and welcome tour skipped, no baby details or logs entered"
+        "a new install (New: US), with its first run and welcome tour skipped and nothing logged"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 357,712",
           "file": "02-what-the-watch-face-shows/step-01.png"
         },
         {
@@ -74,7 +66,7 @@
           "file": "02-what-the-watch-face-shows/step-03.png"
         },
         {
-          "action": "click at 289,27",
+          "action": "click at 289,26",
           "file": "02-what-the-watch-face-shows/step-04.png"
         },
         {
@@ -82,11 +74,11 @@
           "file": "02-what-the-watch-face-shows/step-05.png"
         },
         {
-          "action": "scroll up at 160,300",
+          "action": "scroll up at 160,400",
           "file": "02-what-the-watch-face-shows/step-06.png"
         },
         {
-          "action": "click at 160,205",
+          "action": "click at 279,206",
           "file": "02-what-the-watch-face-shows/step-07.png"
         }
       ]

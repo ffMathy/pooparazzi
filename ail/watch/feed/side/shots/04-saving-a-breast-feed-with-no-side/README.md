@@ -1,6 +1,6 @@
 # WatchSide · saving a breast feed with no side
 
-✅ **Holds.** After tapping Save with no side ticked, Logged read "Breast at 12:27 AM", the time of the Feed tap, with no second line for a side: only the synced-with-phone icon and Undo were below it, and the screen reader list named no side either. Logged then closed by itself to Main, whose Feed row reads "just now".
+✅ **Holds.** After tapping Save on a fresh Side with nothing ticked, Logged read "Breast at 7:39 PM", the time of the Feed tap, with no second line for a side: only the synced-with-phone icon and Undo were below it, and the screen reader list had no side either. Logged then closed by itself and Main shows the last feed as breast at 7:39 PM.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then Logged reads "Breast at" the time of the Feed tap, with no second line
 
 **Test data**
 
-- a new watch with nothing logged
-- a breast feed with no side, logged on the watch at 12:27 AM
+- a watch reset with New watch, with no feeds logged
+- a breast feed with no side, started by tapping Feed at 7:39 PM and saved from Side
 
 **Steps** (10)
 

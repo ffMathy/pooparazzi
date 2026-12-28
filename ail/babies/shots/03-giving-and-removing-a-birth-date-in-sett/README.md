@@ -17,8 +17,8 @@ Then the pill reads "Add birth date" again
 
 **Test data**
 
-- one baby, Noa, without a birth date
-- birth date Dec 27, 2026 (today) given to Noa, then removed
+- one baby named Noa without a birth date
+- birth date Dec 27, 2026 (today), set and then removed
 
 **Steps** (5)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: wait 1.5 s<br>
-   <img src="step-02.png" width="512" alt="step 2: after: wait 1.5 s">
+2. after: click at 83,275<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 83,275">
 
 3. after: click at 41,360<br>
    <img src="step-03.png" width="512" alt="step 3: after: click at 41,360">

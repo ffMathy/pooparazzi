@@ -18,19 +18,19 @@ Then it says "That link has expired or was already used. Send a new one."
 **Test data**
 
 - typed “parent@example.com”
-- a new US install with backup on the Firebase emulators
-- an account for parent@example.com, signed in with an emailed link, consent agreed, then signed out
-- the same, already used sign-in link opened a second time from Mail
+- a new US install with + backup, on the Firebase emulators
+- an account for parent@example.com, signed in with the emailed link and then signed out
+- the used sign-in link to parent@example.com, kept in the Mail app
 
-**Steps** (21)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 357,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 357,712">
 
 3. after: type “parent@example.com” at 159,588<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “parent@example.com” at 159,588">
@@ -47,17 +47,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click at 159,118<br>
    <img src="step-07.png" width="512" alt="step 7: after: click at 159,118">
 
-8. after: click at 159,554<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click at 159,554">
+8. after: click at 160,554<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click at 160,554">
 
-9. after: click at 159,429<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click at 159,429">
+9. after: click at 160,429<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click at 160,429">
 
 10. after: click at 288,23<br>
    <img src="step-10.png" width="512" alt="step 10: after: click at 288,23">
 
-11. after: click at 289,27<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click at 289,27">
+11. after: click at 289,26<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click at 289,26">
 
 12. after: click at 159,116<br>
    <img src="step-12.png" width="512" alt="step 12: after: click at 159,116">
@@ -85,9 +85,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 20. 👁 watched, 3.1 s after click at 159,345<br>
    <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3.1 s after click at 159,345">
-
-21. 👁 watched, 4.1 s after click at 159,345<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 4.1 s after click at 159,345">
 
 **The screen it ended on**, after: click at 159,345
 

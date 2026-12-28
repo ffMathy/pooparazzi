@@ -1,6 +1,6 @@
 # StatisticsChart · pressing a bar shows its day, value and kinds
 
-✅ **Holds.** The first press on yesterday's bar replaced the dates with "Fri 25 Dec · 2" and the legend read "Poop only 2" and "Pee + poop 0". The second press took them away: the dates "26 Nov" and "25 Dec" are back and the legend reads "Poop only 1.3" and "Pee + poop 0.0" again.
+✅ **Holds.** The first press on yesterday's bar replaced the dates with "Sat 26 Dec · 2", and the legend read "Poop only 2" and "Pee + poop 0". The second press took them away: the chart shows "27 Nov" and "26 Dec" again, and the legend is back to "Poop only 1.3" and "Pee + poop 0.0".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then the dates make way for yesterday's short date and "· 2", the legend reads 
 
 **Test data**
 
-- poop diapers at 9:00 AM on 22, 23, 24 and 25 Dec (the last four days)
-- one more poop diaper at 1:00 PM on Fri 25 Dec (yesterday)
+- poop diapers at 9:00 AM on each of the last four days (23, 24, 25 and 26 December)
+- one more poop diaper at 1:00 PM yesterday (26 December)
 
 **Steps** (2)
 

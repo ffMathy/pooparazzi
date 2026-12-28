@@ -1,5 +1,9 @@
 package com.ffmathy.pooparazzi.core.domain
 
+import com.ffmathy.pooparazzi.core.ail.timing.estimateleft.EstimateState
+import com.ffmathy.pooparazzi.core.ail.timing.estimateleft.estimateClock
+import com.ffmathy.pooparazzi.core.ail.timing.estimateleft.estimateLeftMillis
+import com.ffmathy.pooparazzi.core.ail.timing.estimateleft.estimateState
 import com.ffmathy.pooparazzi.core.model.BottleContents
 import com.ffmathy.pooparazzi.core.model.Entry
 import com.ffmathy.pooparazzi.core.model.EntryKind
@@ -22,20 +26,17 @@ data class Expected(val atMillis: Long, val goneAtMillis: Long, val samples: Int
      * Time until it, rounded up to [STEP_MILLIS] ("in 55m": a week's typical gap, not a minute-exact promise); null
      * when it is near ("soon", under one step away) or due ([isDue]).
      */
-    fun remainingMillis(now: Long): Long? {
-        val left = atMillis - now
-        if (left < STEP_MILLIS) return null
-        return (left + STEP_MILLIS - 1) / STEP_MILLIS * STEP_MILLIS
-    }
+    fun remainingMillis(now: Long): Long? =
+        if (estimateState(atMillis, now) == EstimateState.IN) estimateLeftMillis(atMillis, now) else null
 
     /** Whether it has come ("now"): surfaces never say how long ago an estimate passed. */
-    fun isDue(now: Long): Boolean = now >= atMillis
+    fun isDue(now: Long): Boolean = estimateState(atMillis, now) == EstimateState.NOW
 
     /** [atMillis] to the nearest [STEP_MILLIS], for surfaces that show a clock time ("~15:25"). */
-    val roundedAtMillis: Long get() = (atMillis + STEP_MILLIS / 2) / STEP_MILLIS * STEP_MILLIS
+    val roundedAtMillis: Long get() = estimateClock(atMillis)
 
     companion object {
-        const val STEP_MILLIS = 5 * 60_000L
+        const val STEP_MILLIS = com.ffmathy.pooparazzi.core.ail.timing.estimateleft.STEP_MILLIS
     }
 }
 

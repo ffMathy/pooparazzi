@@ -145,6 +145,11 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
                 // animation that asks for frame after frame (a popup's) would otherwise move the clock on with each
                 // one and keep an idle main thread (which the screenshot waits for) from ever coming.
                 ShadowChoreographer.setPaused(true)
+                // The install is up, and the time it started at, for what waits on it (scripts/ail/clock.sh).
+                File(dir, "installed").writeText(
+                    java.time.format.DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
+                        .format(Instant.ofEpochMilli(System.currentTimeMillis() + offset).atZone(ZoneId.systemDefault())) + "\n",
+                )
                 try {
                     loop()
                 } catch (e: Throwable) {
@@ -171,7 +176,10 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
      */
     private fun phoneClock(): CoreGraph {
         val app = ApplicationProvider.getApplicationContext<android.app.Application>()
-        val wall = System.currentTimeMillis()
+        val real = System.currentTimeMillis()
+        // `at 02:46` in the Logs box: the phone's clock starts at that time today, else at the wall clock's.
+        val wall = startAt(real) ?: real
+        offset = wall - real
         val uptime = SystemClock.uptimeMillis()
         val clock = Clock { wall + SystemClock.uptimeMillis() - uptime }
         // The shade and the lock screen show this time too, not the wall clock's (SystemUi).
@@ -187,6 +195,8 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
                 forget("phone")
                 forget("watch")
                 apart = false
+                // The watch's clock follows the phone's (UptimeClock): set it before the watch starts again.
+                File(root, "clock-offset").writeText(offset.toString())
                 File(root, "new-install").writeText(System.currentTimeMillis().toString())
             }
         }
@@ -196,6 +206,44 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
         graph.adoptBabiesFromEntries()
         SystemSurfaces.start(app, graph)
         return graph
+    }
+
+    /** How far the phone's time is ahead of the wall clock's: `at` at New, and every `pass` since. */
+    private var offset = 0L
+
+    /**
+     * The time New starts the phone's clock at, from the Logs box's `at`: `at 02:46` (today at 2:46 AM), `at sun 02:46`
+     * (the last Sunday, today if it is one), `at 2026-12-24 02:46`; null without one. What the logs give (`4d 08:00`,
+     * `2h58m`) counts back from it.
+     */
+    private fun startAt(real: Long): Long? {
+        unreadAt = null
+        val at = System.getProperty("live.logs").orEmpty().split(';').map { it.trim().lowercase() }.firstOrNull { it.startsWith("at ") } ?: return null
+        val zone = ZoneId.systemDefault()
+        val today = Instant.ofEpochMilli(real).atZone(zone).toLocalDate()
+        val m = Regex("""at\s+(?:(\d{4}-\d{2}-\d{2})|(mon|tue|wed|thu|fri|sat|sun)[a-z]*)?\s*(\d{1,2}):(\d{2})""").matchEntire(at)
+            ?.takeIf { it.groupValues[3].toInt() <= 23 && it.groupValues[4].toInt() <= 59 }
+        // Not understood: the phone starts on the wall clock's time, and the window says so (logGiven).
+        unreadAt = if (m == null) at else null
+        if (m == null) return null
+        val day = when {
+            m.groupValues[1].isNotEmpty() -> java.time.LocalDate.parse(m.groupValues[1])
+            m.groupValues[2].isNotEmpty() -> {
+                val wanted = listOf("mon", "tue", "wed", "thu", "fri", "sat", "sun").indexOf(m.groupValues[2]) + 1
+                today.minusDays(((today.dayOfWeek.value - wanted + 7) % 7).toLong())
+            }
+            else -> today
+        }
+        return day.atTime(m.groupValues[3].toInt(), m.groupValues[4].toInt()).atZone(zone).toInstant().toEpochMilli()
+    }
+
+    /** An `at` that [startAt] could not read, for logs.txt to say. */
+    private var unreadAt: String? = null
+
+    /** A `pass`: the phone's time went ahead at once, and the watch's goes with it. */
+    override fun passed(millis: Long) {
+        offset += millis
+        LinkedDataLayer.root()?.let { File(it, "clock-offset").writeText(offset.toString()) }
     }
 
     /**
@@ -217,7 +265,8 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
      * a kind (`food`, `breast`, `bottle`, `feed` for just the time, `pee`, `poop`, `pee+poop`, `sleep`) and when: `4d
      * 08:00` (four days ago at 8:00, `0d` today), `08:00` (today), `2h58m`, `1h` or `15m` (that long ago) or `now`; a
      * sleep from one to another, `sleep 1d 13:00 to 1d 14:00`, or `sleep 20m to now` for one still running. What it
-     * logged, or could not read, goes to logs.txt, which the window shows.
+     * logged, or could not read, goes to logs.txt, which the window shows. An `at 02:46` among them sets the time New
+     * starts the phone's clock at ([startAt]), and the others count back from it.
      */
     private fun logGiven(graph: CoreGraph, text: String) {
         val now = graph.clock.now()
@@ -238,9 +287,10 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
         }
         val shown = DateTimeFormatter.ofPattern("EEE d MMM HH:mm", Locale.US).withZone(zone)
         val logged = mutableListOf<String>()
-        val unread = mutableListOf<String>()
+        val unread = listOfNotNull(unreadAt).toMutableList()
         val entries = mutableListOf<Pair<Entry, String>>()
-        for (part in text.split(';').map { it.trim().lowercase() }.filter { it.isNotEmpty() }) {
+        // `at …` set the phone's clock ([startAt]); it logs nothing.
+        for (part in text.split(';').map { it.trim().lowercase() }.filter { it.isNotEmpty() && !it.startsWith("at ") }) {
             val m = Regex("""(food|breast|bottle|feed|pee\+poop|poop\+pee|pee|poop|sleep)\s+(.+?)(?:\s+to\s+(.+))?""").matchEntire(part)
             val kind = m?.groupValues?.get(1)
             val start = m?.let { at(it.groupValues[2]) }
@@ -310,11 +360,19 @@ class LivePhone(@Suppress("unused") private val install: Int) : LiveDevice() {
         link?.beat()
         link?.deliver()
         system.tick()
-        system.runDue()
+        system.runDue(force = passing)
         system.refresh(fingerDown)
     }
 
     override fun covering(): View? = system.view.takeIf { system.covering }
+
+    /** `time 2026-12-24 02:46`: the same install as before (language, backup), new, with its clock starting then. */
+    override fun startAt(time: String): Boolean {
+        if (time.isEmpty()) return false
+        System.setProperty("live.logs", "at $time")
+        System.clearProperty("live.week")
+        return true
+    }
 
     override fun reset(command: String) {
         val head = command.substringBefore(" logs ").trim().split(" ")

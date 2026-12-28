@@ -7,9 +7,9 @@
       "file": "01-the-breast-step/final.png",
       "doc": "01-the-breast-step/README.md",
       "ok": true,
-      "why": "After tapping Breast, the sheet's title reads \"Breast\" over \"9:11 PM · was 9:31 PM\" (20 minutes back), and the nudges −15m, −10m, −5m and +5m are still shown. The hint \"Tick the sides in the order you fed. Optional.\" stands over Left and Right, both with empty checkboxes. The order reads \"No side\", with Log feed next to it.",
+      "why": "After tapping Breast, the sheet's title reads \"Breast\" over \"2:26 AM · was 2:46 AM\" (20 minutes ago, was the time now), and the nudges −15m, −10m, −5m and +5m are still there. \"Tick the sides in the order you fed. Optional.\" stands over Left and Right, both with empty checkboxes. The order reads \"No side\", with the Log feed button beside it.",
       "data": [
-        "a Feed sheet opened at 9:31 PM and nudged back 20 minutes (−15m, then −5m) to 9:11 PM"
+        "a Feed sheet opened at 2:46 AM and nudged back 20 minutes (−15m, then −5m) to 2:26 AM"
       ],
       "steps": [
         {
@@ -21,7 +21,7 @@
           "file": "01-the-breast-step/step-02.png"
         },
         {
-          "action": "click at 203,372",
+          "action": "click at 195,372",
           "file": "01-the-breast-step/step-03.png"
         },
         {
@@ -36,9 +36,9 @@
       "file": "02-ticking-the-sides-in-order/final.png",
       "doc": "02-ticking-the-sides-in-order/README.md",
       "ok": true,
-      "why": "After ticking Right and then Left on the Breast step, both tiles are checked, Right shows the badge \"1\" and Left the badge \"2\", and the order under the tiles reads \"Right → Left\" beside Log feed.",
+      "why": "After ticking Right and then Left on the Breast step, Right is checked with badge \"1\", Left is checked with badge \"2\", and the order under the tiles reads \"Right → Left\".",
       "data": [
-        "a Feed sheet nudged back 20 minutes (9:11 PM, was 9:31 PM) on its Breast step, with Right and then Left ticked, not logged"
+        "a Breast step on a feed sheet nudged back 20 minutes (2:26 AM, was 2:46 AM), with Right and then Left ticked, not logged"
       ],
       "steps": [
         {
@@ -57,9 +57,9 @@
       "file": "03-unticking-a-side-takes-it-out-of-the-ord/final.png",
       "doc": "03-unticking-a-side-takes-it-out-of-the-ord/README.md",
       "ok": true,
-      "why": "Starting from Right (1) then Left (2) ticked, Right was unticked and ticked again. The sheet now shows Left with badge \"1\" and Right with badge \"2\", both boxes checked, and the order reads \"Left → Right\".",
+      "why": "With Right then Left ticked, unticking Right and ticking it again leaves Left ticked with badge \"1\" and Right ticked with badge \"2\", and the order under the tiles reads \"Left → Right\".",
       "data": [
-        "a Breast step on a feed sheet nudged back 20 minutes (9:11 PM, was 9:31 PM), with Right and then Left ticked"
+        "a Breast step at 2:26 AM (nudged back 20 minutes from 2:46 AM) with Right ticked first and Left second, not logged"
       ],
       "steps": [
         {
@@ -78,14 +78,14 @@
       "file": "04-logging-a-breast-feed-with-its-order/final.png",
       "doc": "04-logging-a-breast-feed-with-its-order/README.md",
       "ok": true,
-      "why": "After one tap on Log feed the sheet closed and no receipt followed, neither on the watched screens nor after a further clock step. The Lamp reads \"Last fed\", \"20 m\" and \"9:15 PM · Left → Right\", which matches the sheet's 9:15 PM, was 9:35 PM. In two earlier runs the Lamp read 21 m because the clock passed into the next minute between opening the sheet and logging; the time and side order were right there too.",
+      "why": "After tapping Log feed the sheet closed and no receipt appeared on any screen watched from 0.6 s to 3.1 s after the tap. The Lamp reads \"Last fed\", \"20 m\" and \"2:26 AM · Left → Right\", and Today counts 1 feed.",
       "data": [
-        "a fresh US install with no feeds, intro skipped",
-        "one breast feed at 9:15 PM (sheet opened at 9:35 PM, nudged back 15 and 5 minutes), Left then Right ticked"
+        "a new US install at 2026-12-24 02:46 with nothing logged, first run skipped",
+        "a breast feed nudged back 20 minutes to 2:26 AM, with Left and then Right ticked"
       ],
       "steps": [
         {
-          "action": "click at 359,712",
+          "action": "click at 357,712",
           "file": "04-logging-a-breast-feed-with-its-order/step-01.png"
         },
         {
@@ -105,7 +105,7 @@
           "file": "04-logging-a-breast-feed-with-its-order/step-05.png"
         },
         {
-          "action": "click at 203,372",
+          "action": "click at 195,372",
           "file": "04-logging-a-breast-feed-with-its-order/step-06.png"
         },
         {
@@ -113,7 +113,7 @@
           "file": "04-logging-a-breast-feed-with-its-order/step-07.png"
         },
         {
-          "action": "click at 87,566",
+          "action": "click at 86,566",
           "file": "04-logging-a-breast-feed-with-its-order/step-08.png"
         },
         {
@@ -150,203 +150,8 @@
           "watched": true
         },
         {
-          "action": "3.2 s after click at 233,647",
+          "action": "3.1 s after click at 233,647",
           "file": "04-logging-a-breast-feed-with-its-order/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click at 359,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,429",
-          "file": "04-logging-a-breast-feed-with-its-order/step-21.png"
-        },
-        {
-          "action": "click at 288,23",
-          "file": "04-logging-a-breast-feed-with-its-order/step-22.png"
-        },
-        {
-          "action": "click at 711,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-23.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-24.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-25.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-26.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-27.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-28.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-29.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-30.png"
-        },
-        {
-          "action": "0.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click at 359,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "click at 160,429",
-          "file": "04-logging-a-breast-feed-with-its-order/step-39.png"
-        },
-        {
-          "action": "click at 288,23",
-          "file": "04-logging-a-breast-feed-with-its-order/step-40.png"
-        },
-        {
-          "action": "click at 711,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-41.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-42.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-43.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-44.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-45.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-46.png"
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-47.png"
-        },
-        {
-          "action": "click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-48.png"
-        },
-        {
-          "action": "0.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-54.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click at 233,647",
-          "file": "04-logging-a-breast-feed-with-its-order/step-55.png",
-          "watched": true
-        },
-        {
-          "action": "click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-56.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-57.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 831,712",
-          "file": "04-logging-a-breast-feed-with-its-order/step-59.png",
           "watched": true
         }
       ]
@@ -357,53 +162,23 @@
       "file": "05-logging-a-breast-feed-with-no-side/final.png",
       "doc": "05-logging-a-breast-feed-with-no-side/README.md",
       "ok": true,
-      "why": "With both sides unticked and the order reading \"No side\", tapping Log feed closed the sheet. The Lamp reads \"Last fed\" over \"just now\" with \"9:35 PM · Breast\", still within the feed's minute (9:35 PM).",
+      "why": "After tapping Log feed with no side ticked, the Lamp reads \"Last fed\" over \"just now\" with \"2:47 AM · Breast\" under it, matching the sheet's 2:47 AM stamp; the screen reader list says \"Last feed, breast, just now, at 2:47 AM\".",
       "data": [
-        "a breast feed logged at 9:35 PM with no side ticked",
-        "an earlier feed at 9:15 PM, Left → Right, left by a previous scenario"
+        "a breast feed at 2:47 AM logged with no side ticked",
+        "an earlier breast feed at 2:26 AM, Left → Right, left by a previous scenario"
       ],
       "steps": [
         {
-          "action": "wait 1.5 s",
+          "action": "click at 85,553",
           "file": "05-logging-a-breast-feed-with-no-side/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click at 159,431",
           "file": "05-logging-a-breast-feed-with-no-side/step-02.png"
         },
         {
-          "action": "click at 234,648",
+          "action": "click at 233,648",
           "file": "05-logging-a-breast-feed-with-no-side/step-03.png"
-        },
-        {
-          "action": "0.6 s after click at 234,648",
-          "file": "05-logging-a-breast-feed-with-no-side/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click at 234,648",
-          "file": "05-logging-a-breast-feed-with-no-side/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click at 234,648",
-          "file": "05-logging-a-breast-feed-with-no-side/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click at 234,648",
-          "file": "05-logging-a-breast-feed-with-no-side/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click at 234,648",
-          "file": "05-logging-a-breast-feed-with-no-side/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "3.2 s after click at 234,648",
-          "file": "05-logging-a-breast-feed-with-no-side/step-09.png",
-          "watched": true
         }
       ]
     }

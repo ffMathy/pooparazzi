@@ -57,7 +57,7 @@ class LiveWatch(@Suppress("unused") private val install: Int) : LiveDevice() {
         if (root != null && DataLayerOverride.instance == null) {
             DataLayerOverride.instance = LinkedDataLayer(root, "watch", "phone")
             // The app's time follows the watch's own, as the live phone's does (LivePhone.phoneClock).
-            ClockOverride.instance = UptimeClock()
+            ClockOverride.instance = UptimeClock(File(root, "clock-offset"))
             Core.reset()
             forgetDataStores()
             return

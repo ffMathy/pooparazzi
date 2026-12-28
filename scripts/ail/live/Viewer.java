@@ -21,11 +21,12 @@ public class Viewer {
     // it with nothing touched.
     static final String[][] PHONE_BUTTONS = {
         {"reset en-US", "New: US"}, {"reset en-GB", "UK"}, {"reset da-DK", "Denmark"},
-        {"week", "+ a week"}, {"backup", "+ backup"}, {"clock", ""}, {"wait", "Wait one step"}, {"switch", "Watch"},
+        {"week", "+ a week"}, {"backup", "+ backup"}, {"clock", ""}, {"wait", "Wait a step"}, {"pass 5m", "+5 min"},
+        {"pass 1h", "+1 h"}, {"switch", "Watch"},
     };
-    static final int[] PHONE_WIDTHS = {60, 34, 60, 64, 68, 132, 96, 56};
+    static final int[] PHONE_WIDTHS = {56, 30, 56, 58, 62, 118, 80, 48, 36, 50};
     // The watch's: back to the phone, a new install of the watch alone, and its clock.
-    static final String[][] WATCH_BUTTONS = {{"switch", "Phone"}, {"reset", "New watch"}, {"apart", ""}, {"clock", ""}, {"wait", "Wait one step"}};
+    static final String[][] WATCH_BUTTONS = {{"switch", "Phone"}, {"reset", "New watch"}, {"apart", ""}, {"clock", ""}, {"wait", "Wait a step"}};
     static final int[] WATCH_WIDTHS = {60, 84, 140, 150, 100};
     static final int WATCH_SIZE = 454; // the watch at its own pixels (227 dp at xhdpi)
     static final int SCREEN_HEIGHT = 690; // of a 768-pixel display, with the bar under it
@@ -34,7 +35,7 @@ public class Viewer {
     // The phone's panel, top to bottom: the screen reader's list, the close-up of the phone at its own pixels (ZOOM),
     // the Logs box and what the phone made of it (LOGS), the notes (NOTES), the buttons. The watch's has no close-up
     // (the watch shows at its own pixels) and no Logs box.
-    static final int NOTES = 142, LOGS = 74, ZOOM = 236;
+    static final int NOTES = 187, LOGS = 74, ZOOM = 236;
 
     public static void main(String[] args) throws Exception {
         Phone phone = connect(new File(args[0]), Integer.parseInt(args[1]), false);
@@ -157,6 +158,8 @@ public class Viewer {
                         if (b >= 0 && b == apartAt) { out.println(apart ? "apart off" : "apart on"); return; }
                         if (b >= 0 && b == clockAt) out.println(step == 0 ? "clock 850" : step == 850 ? "clock 300" : "clock real");
                         else if (b >= 0 && b == waitAt) { if (step > 0) out.println("wait"); }
+                        // +5 min, +1 h: that much of the phone's time goes by at once (the watch's with it).
+                        else if (b >= 0 && buttons[b][0].startsWith("pass ")) out.println(buttons[b][0]);
                         else if (b >= 0 && watch) { out.println("reset"); spoken = java.util.List.of("(a fresh install of the watch: the app starts again)"); repaint(); }
                         else if (b >= 0) { out.println(buttons[b][0] + (weekNext ? " week" : "") + (backupNext ? " backup" : "") + (logs.toString().isBlank() ? "" : " logs " + logs.toString().replace('\n', ' '))); spoken = java.util.List.of("(a fresh install: the app starts again)"); touchedY = -1; repaint(); }
                     }
@@ -351,7 +354,7 @@ public class Viewer {
             g2.fillRect(width, height, panel, BAR);
             g2.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 12));
             for (int i = 0; i < buttons.length; i++) {
-                String label = i == apartAt ? (apart ? "Phone: out of reach" : "Phone: in reach") : i == clockAt ? (step > 0 ? "Clock: " + (step / 1000.0) + " s a step" : "Clock: real time") : buttons[i][1];
+                String label = i == apartAt ? (apart ? "Phone: out of reach" : "Phone: in reach") : i == clockAt ? (step > 0 ? "Clock: " + (step / 1000.0) + " s/step" : "Clock: real time") : buttons[i][1];
                 boolean on = i == apartAt ? apart : i == clockAt ? step > 0 : i == weekAt ? weekNext : i == backupAt ? backupNext : !watch && buttons[i][0].equals("reset " + region);
                 g2.setColor(on ? new Color(0x2f, 0x4f, 0x7a) : new Color(0x3a, 0x3a, 0x3a));
                 g2.fillRoundRect(buttonLeft(i), height + 6, buttonWidth(i), BAR - 12, 14, 14);
@@ -380,8 +383,11 @@ public class Viewer {
                 "down from the top edge: the notifications. Logs: what New logs first, for a Given (click the box, type, then New;",
                 "it stays for the next New; × clears). Split by ; each is food, breast, bottle, feed (just the time), pee, poop,",
                 "pee+poop or sleep, then when: 4d 08:00 (4 days ago at 8:00; 0d: today), 2h58m or 15m (that long ago), or now.",
-                "Sleeps: sleep 1d 13:00 to 1d 14:00, sleep 20m to now (running). Clock (real time, 0.85 s, 0.3 s a step): stepped, the",
-                "phone's time stands still between actions; back on real time it catches up. No Play services or watch: \"Couldn't save\" is the phone's.",
+                "Sleeps: sleep 1d 13:00 to 1d 14:00, sleep 20m to now (running). at 02:46 (or at sun 02:46, at 2026-12-24 02:46): New",
+                "starts the phone's clock then, and the logs count back from it. Clock (real time, 0.85 s, 0.3 s a step): stepped, the",
+                "phone's time stands still between actions; back on real time it catches up. +5 min, +1 h: that much of the phone's",
+                "time (and the watch's) goes by at once; what comes due in it fires.",
+                "No Play services or watch: \"Couldn't save\" is the phone's.",
             };
             for (int i = 0; i < notes.length; i++) g2.drawString(notes[i], width + 16, ny + 15 * i);
             if (logsH > 0) {

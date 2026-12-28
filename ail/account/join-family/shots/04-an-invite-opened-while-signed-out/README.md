@@ -1,6 +1,6 @@
 # JoinFamily · an invite opened while signed out
 
-✅ **Holds.** With the phone signed out on the Account screen, opening parent@example.com's invite link made the Account screen read "Sign in to join the family." After signing in by email as partner@example.com and tapping "I agree", the "Family invite" screen asks "Join parent@example.com's family?", with Join and "Not now".
+✅ **Holds.** After opening parent@example.com's invite while signed out, the Account screen read "Sign in to join the family." (seen earlier, before typing the partner's email). After signing in by email as partner@example.com and tapping "I agree", the "Family invite" screen asks "Join parent@example.com's family?", with Join and "Not now".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ Then the join screen asks "Join parent@example.com's family?"
 - typed “parent@example.com”
 - typed “partner@example.com”
 - an account parent@example.com, signed in by email link and agreed to the backup, then signed out
-- a family invite link from parent@example.com, sent by Mail
+- a family invite from parent@example.com, sent by Mail
 - an account partner@example.com, signed in by email link and agreed to the backup
 
 **Steps** (25)
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click at 359,712<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click at 359,712">
+2. after: click at 356,712<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click at 356,712">
 
 3. after: type “parent@example.com” at 159,588<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “parent@example.com” at 159,588">
